@@ -3412,7 +3412,21 @@
           "label_en": "Food · EU"
         }
       ],
-      "receipt": "74f02c030e895a4a82829fbb3ced2f35be3ff9da725c6fa063ad578154f6e2ae"
+      "receipt": "74f02c030e895a4a82829fbb3ced2f35be3ff9da725c6fa063ad578154f6e2ae",
+      "reading": {
+        "fr": {
+          "how_to_read": "Chaque rectangle représente un montant en milliards d’euros : sa surface augmente avec ce montant. Il ne représente ni un score de risque ni le nombre d’entreprises concernées. Les cinq postes appartiennent à des secteurs distincts ou, pour le raffinage, à des pays distincts.",
+          "what_it_shows": "Dans cette sélection de 45,6 Md€, le poste alimentation à l’échelle de l’UE est le plus élevé (14,4 Md€), devant le raffinage allemand (10,7 Md€). Les surfaces indiquent leur poids dans ces cinq montants seulement. Le mélange de périmètres nationaux et européen ne permet pas de classer les pays entre eux ; ce prototype historique ne constitue pas un chiffrage actualisé des coûts de diversification.",
+          "takeaway": "Dans ce prototype partiel, l’alimentation dans l’UE représente le montant le plus élevé. La surface indique un montant, pas un risque.",
+          "method_note": "Les cinq montants historiques sont repris sans refaire le calcul du prototype. Leur somme est de 45,6 Md€. La sélection ne couvre pas tous les pays et secteurs ; aucune valeur manquante n’est remplacée par zéro."
+        },
+        "en": {
+          "how_to_read": "Each rectangle represents an amount in billions of euros: its area increases with that amount. It represents neither a risk score nor the number of firms concerned. The five entries cover different sectors or, for refining, different countries.",
+          "what_it_shows": "Within this €45.6bn selection, the EU-wide food entry is the largest (€14.4bn), followed by German refining (€10.7bn). Areas show their weight within these five amounts only. Mixing national and EU-wide scopes does not support a country ranking; this historical prototype is not an updated estimate of diversification costs.",
+          "takeaway": "In this partial prototype, EU food has the largest amount. Area represents money, not risk.",
+          "method_note": "The five historical amounts are reproduced without rerunning the prototype. They sum to €45.6bn. This selection does not cover every country and sector; missing values are not replaced with zero."
+        }
+      }
     },
     {
       "id": "g7-growth-matrix",
@@ -3684,7 +3698,21 @@
           "value": "2.16"
         }
       ],
-      "receipt": "5e349ebcc1eaabbd471de4b3a1b95d37b5125f6fca43bc6c640b45c39546ae9e"
+      "receipt": "5e349ebcc1eaabbd471de4b3a1b95d37b5125f6fca43bc6c640b45c39546ae9e",
+      "reading": {
+        "fr": {
+          "how_to_read": "La croissance réelle mesure l’évolution du PIB après correction de la hausse des prix. Lire une ligne permet de suivre le taux annuel d’un pays ; lire une colonne permet de comparer les sept pays pour une même année. Le centre blanc de l’échelle correspond à zéro. La couleur mesure un taux de variation, pas le niveau du PIB.",
+          "what_it_shows": "Les sept pays enregistrent une croissance négative en 2020, puis positive en 2021 dans l’archive conservée. L’ampleur de la baisse et du rebond diffère d’un pays à l’autre. Un rebond plus fort après une récession plus profonde ne suffit pas à établir une meilleure performance cumulée : il faudrait comparer les niveaux du PIB sur une base commune. Les valeurs 2025 restent à revérifier ; la matrice ne présente donc pas un diagnostic conjoncturel actualisé.",
+          "takeaway": "Le recul de 2020 et le rebond de 2021 concernent les sept pays. Un rebond plus fort ne signifie pas un PIB plus élevé.",
+          "method_note": "Les 42 taux annuels de l’archive sont repris sans recalcul. Les valeurs 2025 restent à revérifier. Aucune valeur manquante n’est remplacée par zéro ; cette édition ne doit pas servir de prévision actualisée."
+        },
+        "en": {
+          "how_to_read": "Real growth measures the change in GDP after adjusting for rising prices. Read across a row to follow a country’s annual rate; read down a column to compare the seven countries in the same year. The white centre of the scale corresponds to zero. Colour measures a rate of change, not the level of GDP.",
+          "what_it_shows": "All seven countries record negative growth in 2020 and positive growth in 2021 in the retained archive. The size of the decline and rebound differs across countries. A stronger rebound after a deeper recession does not establish better cumulative performance: GDP levels would need to be compared on a common basis. The 2025 values still require verification, so this matrix is not an updated assessment of current economic conditions.",
+          "takeaway": "All seven countries show a decline in 2020 and a rebound in 2021. A stronger rebound does not mean a higher GDP level.",
+          "method_note": "The archive’s 42 annual rates are reproduced without recalculation. The 2025 values still require verification. Missing values are not replaced with zero; this edition is not an updated forecast."
+        }
+      }
     },
     {
       "id": "gpr-vix-monthly",
@@ -5145,7 +5173,21 @@
           "group": "2020–2026"
         }
       ],
-      "receipt": "1a6ce79e9b1642708a0bd040240f8f8b33b005dbeaf8e4ba3067b2b7e3240501"
+      "receipt": "1a6ce79e9b1642708a0bd040240f8f8b33b005dbeaf8e4ba3067b2b7e3240501",
+      "reading": {
+        "fr": {
+          "how_to_read": "Le GPR mesure la présence des risques géopolitiques dans la presse. Le VIX mesure l’ampleur des variations boursières anticipées par le marché des options ; ici, ses observations quotidiennes sont moyennées par mois. Chaque point représente un mois : à droite, le GPR est plus élevé ; en haut, le VIX est plus élevé. Les couleurs distinguent les périodes. Les deux indices ont des échelles différentes : leurs valeurs ne se comparent pas directement.",
+          "what_it_shows": "Deux mois illustrent la différence entre ces mesures. En mars 2020, le GPR est d’environ 81,54 et la moyenne du VIX de 57,74 ; en mars 2022, ils atteignent respectivement 318,95 et 26,97. Le mois où le GPR est le plus élevé de ces deux exemples n’est donc pas celui où le VIX est le plus élevé. Ces observations ne démontrent ni absence de relation générale ni causalité : le graphique juxtapose deux mesures, sans régression ni contrôle.",
+          "takeaway": "Un risque géopolitique plus élevé ne s’accompagne pas nécessairement d’une volatilité boursière plus élevée.",
+          "method_note": "Le GPR mensuel est rapproché de la moyenne des observations quotidiennes du VIX disponibles pour le même mois. Seuls les mois clos avant octobre 2026 comptant au moins dix observations VIX sont retenus. Pas d’interpolation ni de remplacement par zéro ; le nombre de jours disponibles figure dans le CSV."
+        },
+        "en": {
+          "how_to_read": "GPR measures the presence of geopolitical risks in the news. VIX measures the scale of stock-market fluctuations expected by the options market; here, its daily observations are averaged by month. Each point represents a month: further right means higher GPR, and higher up means higher VIX. Colours distinguish periods. The two indices use different scales, so their values cannot be compared directly.",
+          "what_it_shows": "Two months illustrate the difference between these measures. In March 2020, GPR is about 81.54 and mean VIX is 57.74; in March 2022, they reach 318.95 and 26.97 respectively. The month with the higher GPR in these two examples is therefore not the one with the higher VIX. These observations establish neither the absence of a general relationship nor causality: the chart juxtaposes two measures, without a regression or controls.",
+          "takeaway": "Higher geopolitical risk does not necessarily coincide with higher stock-market volatility.",
+          "method_note": "Monthly GPR is paired with the mean of the available daily VIX observations for the same month. Only closed months before October 2026 with at least ten VIX observations are retained. No interpolation or zero-filling is used; the CSV gives the number of available days."
+        }
+      }
     },
     {
       "id": "oil-aid-reported-coefficients",
@@ -5253,7 +5295,21 @@
           "n": "218"
         }
       ],
-      "receipt": "86e7bae2bf8801d867ccc70a08012307c77858709bad04f850cac68efc1e1304"
+      "receipt": "86e7bae2bf8801d867ccc70a08012307c77858709bad04f850cac68efc1e1304",
+      "reading": {
+        "fr": {
+          "how_to_read": "Le modèle étudie le lien entre la part d’aide attribuée par un donateur et celles attribuées par les autres, en tenant compte de leur concurrence pour le pétrole. Chaque point est un coefficient estimé de ce lien. La ligne zéro sépare les coefficients positifs et négatifs. Le trait autour du point représente une erreur-type de part et d’autre : il rappelle l’imprécision de l’estimation, mais n’est pas un intervalle de confiance à 95 %. Les effectifs diffèrent entre donateurs.",
+          "what_it_shows": "L’Italie présente le coefficient rapporté le plus élevé (49,10), tandis que celui du Japon est négatif (−9,78). Pour le Royaume-Uni, le coefficient de 1,91 s’accompagne d’une erreur-type de 9,498 : le point seul donnerait une lecture incomplète. Ces écarts portent sur les coefficients du modèle publié en 2017, pas sur un classement de l’efficacité des donateurs, un effet total de réseau ou les résultats de l’article de 2020.",
+          "takeaway": "Ces estimations concernent la concurrence pétrolière dans l’allocation de l’aide. Ce ne sont pas des montants d’aide versés.",
+          "method_note": "Les sept coefficients, erreurs-types et effectifs proviennent du tableau 4, page 18, du document de travail de 2017. Ils sont transcrits sans nouvelle estimation. Les traits couvrent une erreur-type de chaque côté du coefficient ; ils ne représentent pas un intervalle de confiance à 95 %."
+        },
+        "en": {
+          "how_to_read": "The model examines the relationship between the aid share allocated by one donor and those allocated by others, accounting for their competition for oil. Each point is an estimated coefficient of that relationship. The zero line separates positive and negative coefficients. The whisker extends one standard error on either side: it indicates estimation uncertainty but is not a 95% confidence interval. Sample sizes differ across donors.",
+          "what_it_shows": "Italy has the highest reported coefficient (49.10), while Japan’s is negative (−9.78). For the United Kingdom, a coefficient of 1.91 comes with a standard error of 9.498: reading the point alone would be incomplete. These differences concern coefficients from the model published in 2017, not a ranking of donor effectiveness, total network effects or the results of the 2020 article.",
+          "takeaway": "These estimates concern oil competition in aid allocation. They are not amounts of aid paid out.",
+          "method_note": "The seven coefficients, standard errors and sample sizes come from Table 4, page 18, of the 2017 working paper. They are transcribed without a new estimation. Whiskers extend one standard error on either side of the coefficient; they are not 95% confidence intervals."
+        }
+      }
     }
   ],
   "retained": {
