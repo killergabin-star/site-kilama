@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+
+<html data-palette="vivid-bloomberg" data-site-layout="complete" lang="fr">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Foresight · Bifurcations — Eric Gabin Kilama</title>
+<meta content="Eric Gabin Kilama — Macroéconomiste, Conseiller stratégique, Chercheur" name="description"/>
+<meta content="Eric Gabin Kilama" name="author"/>
+<meta content="Foresight · Bifurcations" property="og:title"/>
+<meta content="Eric Gabin Kilama — Macroéconomiste, Conseiller stratégique, Chercheur" property="og:description"/>
+<meta content="website" property="og:type"/>
+<meta content="https://erickilama.com/scenario-map/" property="og:url"/>
+<meta content="https://erickilama.com/portraits/eric-dark_hu_27ea6375feb555ef.jpg" property="og:image"/>
+<meta content="summary" name="twitter:card"/>
+<meta content="https://erickilama.com/portraits/eric-dark_hu_27ea6375feb555ef.jpg" name="twitter:image"/>
+<meta content="fr_FR" property="og:locale"/>
+<link href="https://erickilama.com/scenario-map/" hreflang="fr" rel="alternate"/><link href="https://erickilama.com/en/scenario-map/" hreflang="en" rel="alternate"/>
+<link href="https://erickilama.com/index.xml" rel="alternate" title="Eric Gabin Kilama — Flux RSS" type="application/rss+xml"/>
+<link as="font" crossorigin="" href="/fonts/source/serif-roman.woff2" rel="preload" type="font/woff2"/>
+<link as="font" crossorigin="" href="/fonts/source/sans-roman.woff2" rel="preload" type="font/woff2"/>
+<link href="https://erickilama.com/scenario-map/" rel="canonical"/>
+<link href="/css/tokens.css?v=59fc15167865" rel="stylesheet"/>
+<link href="/css/brand-layer.css?v=7d516ddd8431" rel="stylesheet"/>
+<link href="/css/components.css?v=04e74dc3fb1a" rel="stylesheet"/>
+<link href="/css/grammars/editorial.css?v=7cfd4d2cac56" rel="stylesheet"/>
+<link href="/css/theme-toggle.css" rel="stylesheet"/>
+<link href="/favicon.svg" rel="icon" type="image/svg+xml"/>
+<link href="/favicon-32x32.png" rel="icon" sizes="32x32" type="image/png"/>
+<link href="/favicon-16x16.png" rel="icon" sizes="16x16" type="image/png"/>
+<link href="/apple-touch-icon.png" rel="apple-touch-icon" sizes="180x180"/>
+<link href="/css/publication-system.css?v=e95024269069" rel="stylesheet"/>
+<script type="text/javascript">
+(function(c,l,a,r,i,t,y){
+    c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+    t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+    y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+})(window, document, "clarity", "script", "w9edchhwok");
+</script>
+<script>
+(function() {
+  'use strict';
+
+  
+  var DOMAIN_PROFILES = {
+    
+    'worldbank.org':      {type: 'institution', org: 'World Bank'},
+    'imf.org':            {type: 'institution', org: 'IMF'},
+    'oecd.org':           {type: 'institution', org: 'OECD'},
+    'afd.fr':             {type: 'institution', org: 'AFD'},
+    'afdb.org':           {type: 'institution', org: 'AfDB'},
+    'undp.org':           {type: 'institution', org: 'UNDP'},
+    'europa.eu':          {type: 'institution', org: 'EU'},
+    'eib.org':            {type: 'institution', org: 'EIB'},
+    'ebrd.com':           {type: 'institution', org: 'EBRD'},
+    'g7germany.de':       {type: 'institution', org: 'G7'},
+    'g7italy.it':         {type: 'institution', org: 'G7'},
+    'elysee.fr':          {type: 'institution', org: 'Elysee'},
+    
+    'diplomatie.gouv.fr': {type: 'gov_fr', org: 'MEAE'},
+    'gouv.fr':            {type: 'gov_fr', org: 'Govt FR'},
+    'defense.gouv.fr':    {type: 'gov_fr', org: 'MinArm'},
+    'economie.gouv.fr':   {type: 'gov_fr', org: 'DG Tresor'},
+    'sgdsn.gouv.fr':      {type: 'gov_fr', org: 'SGDSN'},
+    'assemblee-nationale.fr': {type: 'gov_fr', org: 'AN'},
+    'senat.fr':           {type: 'gov_fr', org: 'Senat'},
+    
+    'bruegel.org':        {type: 'thinktank', org: 'Bruegel'},
+    'piie.com':           {type: 'thinktank', org: 'PIIE'},
+    'ifri.org':           {type: 'thinktank', org: 'IFRI'},
+    'irsem.fr':           {type: 'thinktank', org: 'IRSEM'},
+    'ecfr.eu':            {type: 'thinktank', org: 'ECFR'},
+    'cgdev.org':          {type: 'thinktank', org: 'CGD'},
+    'odi.org':            {type: 'thinktank', org: 'ODI'},
+    'ferdi.fr':           {type: 'thinktank', org: 'FERDI'},
+    'cerdi.uca.fr':       {type: 'thinktank', org: 'CERDI'},
+    'fondapol.org':       {type: 'thinktank', org: 'Fondapol'},
+    'iddri.org':          {type: 'thinktank', org: 'IDDRI'},
+    'iris-france.org':    {type: 'thinktank', org: 'IRIS'},
+    'csis.org':           {type: 'thinktank', org: 'CSIS'},
+    'chathamhouse.org':   {type: 'thinktank', org: 'Chatham House'},
+    
+    'mckinsey.com':       {type: 'consulting', org: 'McKinsey'},
+    'bcg.com':            {type: 'consulting', org: 'BCG'},
+    'deloitte.com':       {type: 'consulting', org: 'Deloitte'},
+    'oliverwyman.com':    {type: 'consulting', org: 'Oliver Wyman'},
+    'rolandberger.com':   {type: 'consulting', org: 'Roland Berger'},
+    
+    'edu':                {type: 'academic', org: 'University'},
+    'ac.uk':              {type: 'academic', org: 'UK University'},
+    'univ-':              {type: 'academic', org: 'FR University'},
+    'cnrs.fr':            {type: 'academic', org: 'CNRS'},
+    'nber.org':           {type: 'academic', org: 'NBER'},
+    'cepr.org':           {type: 'academic', org: 'CEPR'},
+    'ssrn.com':           {type: 'academic', org: 'SSRN'},
+    'repec.org':          {type: 'academic', org: 'RePEc'},
+    
+    'galaxie.enseignementsup-recherche.gouv.fr': {type: 'recruitment', org: 'Galaxie MCF'},
+    'emploi-territorial.fr': {type: 'recruitment', org: 'FPT'},
+    'place-emploi-public.gouv.fr': {type: 'recruitment', org: 'FP Emploi'},
+    
+    'ft.com':             {type: 'media', org: 'Financial Times'},
+    'lemonde.fr':         {type: 'media', org: 'Le Monde'},
+    'economist.com':      {type: 'media', org: 'The Economist'},
+    'bloomberg.com':      {type: 'media', org: 'Bloomberg'},
+    
+    'linkedin.com':       {type: 'social', org: 'LinkedIn'},
+    'twitter.com':        {type: 'social', org: 'X/Twitter'},
+    'x.com':              {type: 'social', org: 'X/Twitter'},
+    't.co':               {type: 'social', org: 'X/Twitter'}
+  };
+
+  function classifyReferrer(ref) {
+    if (!ref) return {type: 'direct', org: 'Direct'};
+    try {
+      var hostname = new URL(ref).hostname.toLowerCase();
+      
+      for (var domain in DOMAIN_PROFILES) {
+        if (hostname === domain || hostname.endsWith('.' + domain)) {
+          return DOMAIN_PROFILES[domain];
+        }
+      }
+      
+      for (var pattern in DOMAIN_PROFILES) {
+        if (hostname.includes(pattern)) {
+          return DOMAIN_PROFILES[pattern];
+        }
+      }
+      
+      if (hostname.includes('google') || hostname.includes('bing') || hostname.includes('duckduckgo')) {
+        return {type: 'search', org: 'Search'};
+      }
+      return {type: 'other', org: hostname};
+    } catch(e) {
+      return {type: 'unknown', org: 'Unknown'};
+    }
+  }
+
+  
+  function getUTM() {
+    var params = new URLSearchParams(window.location.search);
+    return {
+      source:   params.get('utm_source')   || '',
+      medium:   params.get('utm_medium')   || '',
+      campaign: params.get('utm_campaign') || '',
+      content:  params.get('utm_content')  || '',
+      term:     params.get('utm_term')     || ''
+    };
+  }
+
+  
+  var engagement = {
+    startTime: Date.now(),
+    maxScroll: 0,
+    section: document.title,
+    path: window.location.pathname
+  };
+
+  window.addEventListener('scroll', function() {
+    var scrollPct = Math.round(
+      (window.scrollY / (document.documentElement.scrollHeight - window.innerHeight)) * 100
+    );
+    if (scrollPct > engagement.maxScroll) {
+      engagement.maxScroll = scrollPct;
+    }
+  });
+
+  
+  function tagClarity(visitor, utm) {
+    if (typeof clarity !== 'function') return;
+
+    
+    clarity('set', 'visitor_type', visitor.type);
+    clarity('set', 'visitor_org', visitor.org);
+
+    
+    if (utm.source)   clarity('set', 'utm_source', utm.source);
+    if (utm.campaign) clarity('set', 'utm_campaign', utm.campaign);
+    if (utm.medium)   clarity('set', 'utm_medium', utm.medium);
+    if (utm.content)  clarity('set', 'utm_content', utm.content);
+
+    
+    clarity('set', 'page_section', engagement.path.split('/')[1] || 'home');
+  }
+
+  
+  function logVisit(visitor, utm) {
+    try {
+      var visits = JSON.parse(localStorage.getItem('ek_visits') || '[]');
+      visits.push({
+        ts: new Date().toISOString(),
+        path: engagement.path,
+        ref: document.referrer,
+        type: visitor.type,
+        org: visitor.org,
+        utm_source: utm.source,
+        utm_campaign: utm.campaign,
+        scroll: engagement.maxScroll,
+        duration: 0
+      });
+      
+      if (visits.length > 500) visits = visits.slice(-500);
+      localStorage.setItem('ek_visits', JSON.stringify(visits));
+    } catch(e) {   }
+  }
+
+  
+  function sendEngagement() {
+    var duration = Math.round((Date.now() - engagement.startTime) / 1000);
+    if (typeof clarity === 'function') {
+      clarity('set', 'scroll_depth', String(engagement.maxScroll));
+      clarity('set', 'time_on_page', String(duration));
+      if (engagement.maxScroll > 75 && duration > 30) {
+        clarity('set', 'engaged_reader', 'true');
+      }
+    }
+    
+    try {
+      var visits = JSON.parse(localStorage.getItem('ek_visits') || '[]');
+      if (visits.length > 0) {
+        visits[visits.length - 1].duration = duration;
+        visits[visits.length - 1].scroll = engagement.maxScroll;
+        localStorage.setItem('ek_visits', JSON.stringify(visits));
+      }
+    } catch(e) {}
+  }
+
+  
+  document.addEventListener('click', function(e) {
+    var link = e.target.closest('a');
+    if (link && link.href && link.href.match(/\.(pdf|docx|xlsx)$/i)) {
+      if (typeof clarity === 'function') {
+        clarity('set', 'download', link.href.split('/').pop());
+      }
+    }
+  });
+
+  
+  var visitor = classifyReferrer(document.referrer);
+  var utm = getUTM();
+
+  
+  setTimeout(function() {
+    tagClarity(visitor, utm);
+    logVisit(visitor, utm);
+  }, 1500);
+
+  
+  window.addEventListener('beforeunload', sendEngagement);
+  document.addEventListener('visibilitychange', function() {
+    if (document.visibilityState === 'hidden') sendEngagement();
+  });
+
+})();
+</script>
+<link href="/css/reader-shell.css?v=b550a4b71aa5" rel="stylesheet"/>
+<link href="/css/site-continuity.css?v=98c028bb92c2" rel="stylesheet"/>
+<link href="/observatory-assets/scenario-map.css" rel="stylesheet"/><link href="/css/quantitative-shell.css" rel="stylesheet"/>
+<link href="/css/section-navigation.css" rel="stylesheet"/><script defer="True" src="/js/section-navigation.js?v=75c99e7d357cd1b0"></script></head>
+<body class="quantitative scenario-map" data-room="scenario-map">
+<a class="skip-link" href="#main-content">Aller au contenu</a>
+<header class="ek-mast site-header">
+<a class="ek-wordmark" href="/">Eric Kilama<span>Économie · Géopolitique · Prospective</span></a>
+<nav aria-label="Navigation principale" class="ek-primary">
+<div class="ek-nav-item"><a href="/research/">Recherche</a><details class="ek-nav-group"><summary aria-label="Rubriques : Recherche"></summary><div class="ek-nav-panel"><div class="ek-nav-intro"><a href="/research/">Recherche ↗</a><p>Les questions, les articles et leurs méthodes.</p></div><div class="ek-nav-links"><a href="/research/#publications">Articles publiés</a><a href="/research/#manuscripts">Manuscrits</a><a href="/research/#fields">Questions de recherche</a><a href="/research/#methods">Données et méthodes</a><a href="/figures/?figure=oil-aid-reported-coefficients">Lire les résultats en figures</a></div></div></details></div>
+<div class="ek-nav-item"><a href="/policy/">Policy</a><details class="ek-nav-group"><summary aria-label="Rubriques : Policy"></summary><div class="ek-nav-panel"><div class="ek-nav-intro"><a href="/policy/">Policy ↗</a><p>Entrer par un sujet, suivre un dossier, retrouver un texte.</p></div><div class="ek-nav-links"><a href="/policy/dossiers/puissance/">Puissances et interdépendances</a><a href="/policy/dossiers/entreprises/">Entreprises et chaînes de valeur</a><a href="/policy/dossiers/normes-expertise/">Normes et expertise</a><a href="/policy/dossiers/financement/">Finance et développement</a><a href="/policy/dossiers/energie/">Énergie et ressources</a><a href="/policy/#weekly-figure">Le Graphique de la semaine</a><a href="/policy/catalogue/">Toutes les analyses</a><a href="/reports/">Rapports de fond</a></div></div></details></div>
+<div class="ek-nav-item"><a href="/data/">Données</a><details class="ek-nav-group"><summary aria-label="Rubriques : Données"></summary><div class="ek-nav-panel"><div class="ek-nav-intro"><a href="/data/">Données ↗</a><p>Des chocs aux expositions : explorer les mesures et leur portée.</p></div><div class="ek-nav-links"><a href="/panorama/">Panorama économique</a><a href="/figures/">Données et résultats en figures</a><a href="/data/#questions">Partir d’une question</a><a href="/data/?view=observations">Séries et observations</a><a href="/data/?view=indices&amp;index=gvi">Expositions géoéconomiques</a><a href="/data/?view=indices&amp;index=fsci">Coûts de diversification</a><a href="/data/?view=sources">Sources et méthodes</a><a href="/data/#constructed">Modèles, prototypes et archives</a><a href="/library/">Bibliothèque de données</a><a href="/data/#data-views">Toutes les explorations</a></div></div></details></div>
+<div class="ek-nav-item"><a href="/foresight/">Prospective</a><details class="ek-nav-group"><summary aria-label="Rubriques : Prospective"></summary><div class="ek-nav-panel"><div class="ek-nav-intro"><a href="/foresight/">Prospective ↗</a><p>Futurs possibles, quantification et conditions de décision.</p></div><div class="ek-nav-links"><a href="/foresight/#dossiers">Les dossiers</a><a href="/foresight/dossiers/ormuz/">Ormuz et approvisionnements</a><a href="/foresight/dossiers/polycrisis/">Crises et transmissions</a><a href="/foresight/dossiers/development/">Financement du développement</a><a href="/foresight/#approach">Notre approche</a><a href="/foresight/#revision">Réviser les hypothèses</a></div></div></details></div>
+<div class="ek-nav-item"><a href="/teaching/">Enseignement</a><details class="ek-nav-group"><summary aria-label="Rubriques : Enseignement"></summary><div class="ek-nav-panel"><div class="ek-nav-intro"><a href="/teaching/">Enseignement ↗</a><p>Travailler les mécanismes, les données et le jugement.</p></div><div class="ek-nav-links"><a href="/teaching/#workshops">Ateliers</a><a href="/teaching/#courses">Cours</a><a href="/teaching/#resources">Supports et ressources</a></div></div></details></div>
+<div class="ek-nav-item"><a href="/reports/">Rapports</a><details class="ek-nav-group"><summary aria-label="Rubriques : Rapports"></summary><div class="ek-nav-panel"><div class="ek-nav-intro"><a href="/reports/">Rapports ↗</a><p>Des études au long cours et leurs dossiers de lecture.</p></div><div class="ek-nav-links"><a href="/reports/">Tous les rapports</a><a href="/policy/catalogue/">Notes et policy briefs</a><a href="/research/#publications">Articles de recherche</a></div></div></details></div></nav>
+<div class="ek-language"><span aria-current="true" class="active" lang="fr">FR</span>/ <a class="language" data-language-link="" href="/en/scenario-map/" hreflang="en" lang="en" title="Read this page in English">EN</a></div>
+</header>
+<main id="main-content" tabindex="-1">
+<section class="quantitative-fallback"><p class="eyebrow">Données et prospective</p><h1>Foresight · Bifurcations</h1>
+<p>Observations datées, unités originales et sources publiques. Choisir une mesure pour explorer sa série.</p>
+<div class="table-wrap"><table><caption>Dernière observation disponible par série</caption><thead><tr><th>Mesure</th><th>Série</th><th>Date</th><th>Valeur</th><th>Source</th><th>CSV</th></tr></thead><tbody>
+<tr><th scope="row"><a href="/data/?indicator=gpr-index">Risque géopolitique mondial</a></th><td>Global</td><td><time datetime="2026-09-01">2026-09-01</time></td><td>146.20989990234375 index</td><td><a href="https://www.matteoiacoviello.com/gpr.htm">Caldara–Iacoviello, Geopolitical Risk Index</a></td><td><a download="" href="/workroom-assets/gpr-index.csv">CSV</a></td></tr><tr><th scope="row"><a href="/data/?indicator=yield-curve">Courbe des taux américaine · 10 ans − 2 ans</a></th><td>United States</td><td><time datetime="2026-10-22">2026-10-22</time></td><td>0.31 pp</td><td><a href="https://fred.stlouisfed.org/series/T10Y2Y">FRED T10Y2Y</a></td><td><a download="" href="/workroom-assets/yield-curve.csv">CSV</a></td></tr><tr><th scope="row"><a href="/data/?indicator=sovereign-spreads">Écarts souverains face à l’Allemagne</a></th><td>France</td><td><time datetime="2026-05-01">2026-05-01</time></td><td>69.5 bp</td><td><a href="https://fred.stlouisfed.org/categories/115">FRED/OECD long-term government bond yields, spread vs Germany</a></td><td><a download="" href="/workroom-assets/sovereign-spreads.csv">CSV</a></td></tr><tr><th scope="row"><a href="/data/?indicator=sovereign-spreads">Écarts souverains face à l’Allemagne</a></th><td>Greece</td><td><time datetime="2026-05-01">2026-05-01</time></td><td>70.3 bp</td><td><a href="https://fred.stlouisfed.org/categories/115">FRED/OECD long-term government bond yields, spread vs Germany</a></td><td><a download="" href="/workroom-assets/sovereign-spreads.csv">CSV</a></td></tr><tr><th scope="row"><a href="/data/?indicator=sovereign-spreads">Écarts souverains face à l’Allemagne</a></th><td>Italy</td><td><time datetime="2026-04-01">2026-04-01</time></td><td>81.7 bp</td><td><a href="https://fred.stlouisfed.org/categories/115">FRED/OECD long-term government bond yields, spread vs Germany</a></td><td><a download="" href="/workroom-assets/sovereign-spreads.csv">CSV</a></td></tr><tr><th scope="row"><a href="/data/?indicator=sovereign-spreads">Écarts souverains face à l’Allemagne</a></th><td>Spain</td><td><time datetime="2026-05-01">2026-05-01</time></td><td>43.6 bp</td><td><a href="https://fred.stlouisfed.org/categories/115">FRED/OECD long-term government bond yields, spread vs Germany</a></td><td><a download="" href="/workroom-assets/sovereign-spreads.csv">CSV</a></td></tr><tr><th scope="row"><a href="/data/?indicator=g7-growth">Croissance réelle · G7</a></th><td>Canada</td><td><time datetime="2025-01-01">2025-01-01</time></td><td>1.74 %</td><td><a href="https://datatopics.worldbank.org/world-development-indicators/release-note/apr-2026.html">World Development Indicators · archive du site</a></td><td><a download="" href="/workroom-assets/g7-growth.csv">CSV</a></td></tr><tr><th scope="row"><a href="/data/?indicator=g7-growth">Croissance réelle · G7</a></th><td>France</td><td><time datetime="2025-01-01">2025-01-01</time></td><td>0.84 %</td><td><a href="https://datatopics.worldbank.org/world-development-indicators/release-note/apr-2026.html">World Development Indicators · archive du site</a></td><td><a download="" href="/workroom-assets/g7-growth.csv">CSV</a></td></tr><tr><th scope="row"><a href="/data/?indicator=g7-growth">Croissance réelle · G7</a></th><td>Germany</td><td><time datetime="2025-01-01">2025-01-01</time></td><td>0.24 %</td><td><a href="https://datatopics.worldbank.org/world-development-indicators/release-note/apr-2026.html">World Development Indicators · archive du site</a></td><td><a download="" href="/workroom-assets/g7-growth.csv">CSV</a></td></tr><tr><th scope="row"><a href="/data/?indicator=g7-growth">Croissance réelle · G7</a></th><td>Italy</td><td><time datetime="2025-01-01">2025-01-01</time></td><td>0.54 %</td><td><a href="https://datatopics.worldbank.org/world-development-indicators/release-note/apr-2026.html">World Development Indicators · archive du site</a></td><td><a download="" href="/workroom-assets/g7-growth.csv">CSV</a></td></tr><tr><th scope="row"><a href="/data/?indicator=g7-growth">Croissance réelle · G7</a></th><td>Japan</td><td><time datetime="2025-01-01">2025-01-01</time></td><td>1.19 %</td><td><a href="https://datatopics.worldbank.org/world-development-indicators/release-note/apr-2026.html">World Development Indicators · archive du site</a></td><td><a download="" href="/workroom-assets/g7-growth.csv">CSV</a></td></tr><tr><th scope="row"><a href="/data/?indicator=g7-growth">Croissance réelle · G7</a></th><td>United Kingdom</td><td><time datetime="2025-01-01">2025-01-01</time></td><td>1.39 %</td><td><a href="https://datatopics.worldbank.org/world-development-indicators/release-note/apr-2026.html">World Development Indicators · archive du site</a></td><td><a download="" href="/workroom-assets/g7-growth.csv">CSV</a></td></tr><tr><th scope="row"><a href="/data/?indicator=g7-growth">Croissance réelle · G7</a></th><td>United States</td><td><time datetime="2025-01-01">2025-01-01</time></td><td>2.16 %</td><td><a href="https://datatopics.worldbank.org/world-development-indicators/release-note/apr-2026.html">World Development Indicators · archive du site</a></td><td><a download="" href="/workroom-assets/g7-growth.csv">CSV</a></td></tr><tr><th scope="row"><a href="/data/?indicator=oda">Aide publique au développement / RNB</a></th><td>DAC</td><td><time datetime="2025-01-01">2025-01-01</time></td><td>0.26 %</td><td><a href="https://www.oecd.org/en/data/insights/data-explainers/2026/04/a-historic-decline-in-foreign-aid-preliminary-2025-oda-data.html">OCDE–DAC · archive du site</a></td><td><a download="" href="/workroom-assets/oda.csv">CSV</a></td></tr><tr><th scope="row"><a href="/data/?indicator=brent">Pétrole Brent</a></th><td>Brent Europe</td><td><time datetime="2026-10-20">2026-10-20</time></td><td>115.22 USD/bbl</td><td><a href="https://fred.stlouisfed.org/series/DCOILBRENTEU">EIA, Brent Europe · FRED DCOILBRENTEU</a></td><td><a download="" href="/workroom-assets/brent.csv">CSV</a></td></tr><tr><th scope="row"><a href="/data/?indicator=dollar">Dollar · indice nominal large</a></th><td>United States</td><td><time datetime="2026-10-16">2026-10-16</time></td><td>121.4048 index</td><td><a href="https://fred.stlouisfed.org/series/DTWEXBGS">Federal Reserve, nominal broad dollar · FRED DTWEXBGS</a></td><td><a download="" href="/workroom-assets/dollar.csv">CSV</a></td></tr><tr><th scope="row"><a href="/data/?indicator=vix">Volatilité VIX</a></th><td>VIX</td><td><time datetime="2026-10-22">2026-10-22</time></td><td>19.03 index</td><td><a href="https://fred.stlouisfed.org/series/VIXCLS">CBOE, VIX · FRED VIXCLS</a></td><td><a download="" href="/workroom-assets/vix.csv">CSV</a></td></tr><tr><th scope="row"><a href="/data/?indicator=eur-usd">Euro / dollar</a></th><td>Euro / US dollar</td><td><time datetime="2026-10-16">2026-10-16</time></td><td>1.1231 USD/EUR</td><td><a href="https://fred.stlouisfed.org/series/DEXUSEU">Federal Reserve, USD per euro · FRED DEXUSEU</a></td><td><a download="" href="/workroom-assets/eur-usd.csv">CSV</a></td></tr><tr><th scope="row"><a href="/data/?indicator=us-hy">Crédit américain · haut rendement</a></th><td>United States</td><td><time datetime="2026-07-10">2026-07-10</time></td><td>2.69 pp</td><td><a href="https://fred.stlouisfed.org/series/BAMLH0A0HYM2">FRED</a></td><td><a download="" href="/workroom-assets/us-hy.csv">CSV</a></td></tr>
+</tbody></table></div>
+<section><h2>Dossiers conditionnels</h2><article><h3>Finance du développement</h3><h4>Coordination</h4><p>Une coordination institutionnelle préserve l’accès aux ressources.</p><p>Réviser la lecture si : Des engagements qui ne se traduisent pas en versements ou en accès effectif.</p><h4>Réallocation</h4><p>Les priorités déplacent les ressources entre usages et bénéficiaires.</p><p>Réviser la lecture si : Une stabilité observable des allocations et des conditions d’accès.</p><h4>Fragmentation</h4><p>L’accès au financement se différencie davantage selon les relations institutionnelles.</p><p>Réviser la lecture si : Des conditions convergentes et un accès effectif indépendamment des alignements supposés.</p><section><h4>Ressources disponibles</h4><p>Quelles ressources sont effectivement mobilisables ?</p><p><strong>Coordination.</strong> Mobiliser les versements</p><p><strong>Réallocation.</strong> Reprioriser les usages</p><p><strong>Fragmentation.</strong> Diversifier les ressources</p><p>Observations nécessaires : Versements, engagements et bénéficiaires ; distinguer les annonces des flux.</p></section><section><h4>Conditions de dette</h4><p>Comment l’accès et les conditions de financement pourraient-ils évoluer ?</p><p><strong>Coordination.</strong> Préserver les marges</p><p><strong>Réallocation.</strong> Revoir les financements</p><p><strong>Fragmentation.</strong> Examiner les risques</p><p>Observations nécessaires : Coût, maturité, devises et créanciers ; aucune estimation de soutenabilité n’est produite par cette table.</p></section><section><h4>Relations institutionnelles</h4><p>Quels partenariats élargissent les options disponibles ?</p><p><strong>Coordination.</strong> Coordonner les appuis</p><p><strong>Réallocation.</strong> Renégocier les partenariats</p><p><strong>Fragmentation.</strong> Comparer les partenariats</p><p>Observations nécessaires : Règles d’allocation, coordination et choix des institutions et des bénéficiaires.</p></section><a href="/policy/reports/apd-rapport-g7-financement-developpement/">Lire le résumé du rapport</a><details><summary>Modèle chiffré de l’édition antérieure</summary><p>Ces pondérations et résultats d’archive ne chiffrent pas les hypothèses conditionnelles ci-dessus.</p><div class="table-wrap"><table><thead><tr><th scope="col">Scénario d’archive</th><th scope="col">Pondération publiée</th><th scope="col">PIB · valeur du modèle</th></tr></thead><tbody><tr><th scope="row">Reform Surge</th><td>10 %</td><td>+0.8%</td></tr><tr><th scope="row">Gradual Recovery</th><td>25 %</td><td>+0.5%</td></tr><tr><th scope="row">Status Quo</th><td>35 %</td><td>+0.2%</td></tr><tr><th scope="row">Erosion</th><td>20 %</td><td>-0.3%</td></tr><tr><th scope="row">Collapse</th><td>10 %</td><td>-1.0%</td></tr></tbody></table></div><a href="/archive/foresight/">Graphiques et contexte d’origine</a></details></article><article><h3>Ormuz &amp; approvisionnements</h3><h4>Rétablissement</h4><p>Le passage redevient durablement praticable.</p><p>Réviser la lecture si : Une nouvelle interruption durable, ou une capacité de substitution moindre que celle supposée.</p><h4>Perturbation prolongée</h4><p>La perturbation persiste et les capacités de substitution restent limitées.</p><p>Réviser la lecture si : Un rétablissement durable du transit ou une substitution vérifiable des approvisionnements.</p><h4>Recomposition durable</h4><p>Les acteurs réorganisent leurs routes autour d’une contrainte persistante.</p><p>Réviser la lecture si : Le retour aux circuits antérieurs, sans réallocation durable des capacités.</p><section><h4>Flux physiques</h4><p>Quelles capacités peuvent réellement remplacer le passage contraint ?</p><p><strong>Rétablissement.</strong> Réévaluer les routes</p><p><strong>Perturbation prolongée.</strong> Substituer les routes</p><p><strong>Recomposition durable.</strong> Redessiner les circuits</p><p>Observations nécessaires : Transit effectif, stocks, ports et capacités de substitution. Ces séries ne sont pas encore exposées dans cet espace.</p></section><section><h4>Coûts &amp; financement</h4><p>Qui porte le coût, et à quel moment ?</p><p><strong>Rétablissement.</strong> Réexaminer les coûts</p><p><strong>Perturbation prolongée.</strong> Absorber le surcoût</p><p><strong>Recomposition durable.</strong> Renégocier les engagements</p><p>Observations nécessaires : Fret, assurance et coût des approvisionnements ; puis conditions financières. Les spreads archivés ne mesurent pas cet effet.</p></section><section><h4>Chaînes de valeur</h4><p>Quels arbitrages deviennent nécessaires si la contrainte dure ?</p><p><strong>Rétablissement.</strong> Recaler l’investissement</p><p><strong>Perturbation prolongée.</strong> Revoir l’investissement</p><p><strong>Recomposition durable.</strong> Revoir les localisations</p><p>Observations nécessaires : Délais, contrats, localisation et possibilités de substitution des entreprises.</p></section><a href="/policy/notes/ormuz-choc-petrolier-xxi/">Lire le dossier Ormuz</a><details><summary>Modèle chiffré de l’édition antérieure</summary><p>Ces pondérations et résultats d’archive ne chiffrent pas les hypothèses conditionnelles ci-dessus.</p><div class="table-wrap"><table><thead><tr><th scope="col">Scénario d’archive</th><th scope="col">Pondération publiée</th><th scope="col">PIB · valeur du modèle</th></tr></thead><tbody><tr><th scope="row">De-escalation</th><td>20 %</td><td>+1.8%</td></tr><tr><th scope="row">Contained</th><td>35 %</td><td>+1.2%</td></tr><tr><th scope="row">Partial Closure</th><td>25 %</td><td>+0.3%</td></tr><tr><th scope="row">Full Blockade</th><td>15 %</td><td>-0.8%</td></tr><tr><th scope="row">Regional War</th><td>5 %</td><td>-2.5%</td></tr></tbody></table></div><a href="/archive/foresight/">Graphiques et contexte d’origine</a></details></article><article><h3>Convergence des crises</h3><h4>Amortissement</h4><p>Les marges disponibles permettent d’absorber des contraintes simultanées.</p><p>Réviser la lecture si : Des marges qui ne sont pas mobilisables au moment du choc.</p><h4>Accumulation</h4><p>Les contraintes s’accumulent sans déclencher la même réaction partout.</p><p>Réviser la lecture si : Des transmissions plus faibles ou des capacités d’absorption plus fortes que supposé.</p><h4>Bascule</h4><p>Une contrainte supplémentaire change les arbitrages disponibles.</p><p>Réviser la lecture si : L’absence de changement dans les arbitrages malgré la contrainte supplémentaire.</p><section><h4>Approvisionnement</h4><p>Où plusieurs contraintes peuvent-elles se renforcer ?</p><p><strong>Amortissement.</strong> Mobiliser les capacités</p><p><strong>Accumulation.</strong> Redéployer les capacités</p><p><strong>Bascule.</strong> Examiner les substitutions</p><p>Observations nécessaires : Dépendances physiques et possibilités de substitution, avant leurs conséquences agrégées.</p></section><section><h4>Marges budgétaires</h4><p>Quelles marges restent mobilisables lorsque les besoins se cumulent ?</p><p><strong>Amortissement.</strong> Déployer les amortisseurs</p><p><strong>Accumulation.</strong> Arbitrer les soutiens</p><p><strong>Bascule.</strong> Revoir les priorités</p><p>Observations nécessaires : Engagements, financement et dispositifs mobilisables ; les interactions restent à établir.</p></section><section><h4>Décisions productives</h4><p>Quelles décisions changent lorsque les contraintes convergent ?</p><p><strong>Amortissement.</strong> Maintenir les options</p><p><strong>Accumulation.</strong> Recomposer l’investissement</p><p><strong>Bascule.</strong> Reconsidérer les engagements</p><p>Observations nécessaires : Décisions des entreprises, délais, expositions et capacité d’adaptation.</p></section><a href="/policy/reports/convergence-polycrisis/">Lire le cadre publié</a><details><summary>Modèle chiffré de l’édition antérieure</summary><p>Ces pondérations et résultats d’archive ne chiffrent pas les hypothèses conditionnelles ci-dessus.</p><div class="table-wrap"><table><thead><tr><th scope="col">Scénario d’archive</th><th scope="col">Pondération publiée</th><th scope="col">PIB · valeur du modèle</th></tr></thead><tbody><tr><th scope="row">Reform</th><td>19 %</td><td>+1.0%</td></tr><tr><th scope="row">Cooperative</th><td>30 %</td><td>+0.8%</td></tr><tr><th scope="row">Status Quo</th><td>24 %</td><td>+1.3%</td></tr><tr><th scope="row">Fragmentation</th><td>19 %</td><td>-0.8%</td></tr><tr><th scope="row">Crisis</th><td>8 %</td><td>-1.8%</td></tr></tbody></table></div><a href="/archive/foresight/">Graphiques et contexte d’origine</a></details></article></section>
+<noscript><p>Les filtres interactifs nécessitent JavaScript. Les observations, sources et fichiers CSV complets restent accessibles ici.</p></noscript></section>
+</main>
+<footer class="ek-foot site-footer"><a class="ek-wordmark" href="/">Eric Kilama</a>
+<nav aria-label="Lectures et informations"><a href="/about/">À propos</a><a href="/policy/catalogue/">Toutes les analyses</a><a href="/library/">Bibliothèque de données</a><a href="/index.xml">RSS</a><a href="mailto:kilamaericgabin@yahoo.fr">Contact</a><a href="/trust/">Authenticité et sécurité</a></nav>
+<p>© 2026 Eric Gabin Kilama</p>
+</footer>
+<script>
+(function() {
+  var header = document.querySelector('.site-header');
+  if (!header) return;
+  window.addEventListener('scroll', function() {
+    header.classList.toggle('scrolled', window.scrollY > 40);
+  });
+})();
+</script>
+<script src="/observatory-assets/scenario-map.js" type="module"></script>
+<script defer="" src="/js/site-continuity.js"></script>
+<script defer="" src="/js/public-document-access.js"></script></body>
+</html>

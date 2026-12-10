@@ -345,6 +345,16 @@
   z-index: 1;
 }
 
+/* ---------- COMMENCER ICI — PILIERS (policy index) ---------- */
+
+.policy-pillars .article-subtitle {
+  max-width: 78ch;
+}
+
+.policy-pillars .policy-catalog {
+  margin-bottom: var(--space-5);
+}
+
 /* ---------- DEBATE CARDS NUMBERED ---------- */
 
 .debate-card {
@@ -734,6 +744,12 @@
 [data-palette="editorial-light"] .policy-catalog .card-note-title a:hover {
   border-bottom-color: var(--brand-accent);
   color: var(--brand-accent-soft, var(--brand-accent));
+}
+
+/* Piliers « Commencer ici » : tag légèrement teinté pour signaler le parcours */
+[data-palette="vivid-editorial"] .policy-pillars .card-note-tag,
+[data-palette="editorial-light"] .policy-pillars .card-note-tag {
+  background: rgba(230, 32, 58, 0.06);
 }
 
 /* Section headers (Catalogue / Débats / Rapports) : titre + barre rouge */

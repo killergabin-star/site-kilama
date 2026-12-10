@@ -1,0 +1,5022 @@
+{
+  "schema": "site-data-edition-comparison/v1",
+  "baseline": {
+    "id": "site-edition-july-august-2026",
+    "as_of": "2026-10-02",
+    "sources": {
+      "gpr-index": {
+        "sha256": "7281e57c4a1c81b1d69a9469f7c0416439b0fcbdfde75c0edd0a78cf87765240",
+        "class": "public-observation",
+        "label": "Caldara–Iacoviello, Geopolitical Risk Index",
+        "url": "https://www.matteoiacoviello.com/gpr.htm"
+      },
+      "yield-curve": {
+        "sha256": "8416add2f0ef7b1c7fc32bb6f2765c61d0882d496ec1ed0a2115438d09027fd2",
+        "class": "public-observation",
+        "label": "FRED T10Y2Y",
+        "url": "https://fred.stlouisfed.org/series/T10Y2Y"
+      },
+      "sovereign-spreads": {
+        "sha256": "f55c0ef75770a15b249a1c5c96755a3cf90977d201790e3a236ed91111071cda",
+        "class": "public-observation",
+        "label": "FRED/OECD long-term government bond yields, spread vs Germany",
+        "url": "https://fred.stlouisfed.org/categories/115"
+      },
+      "snapshot": {
+        "sha256": "8c3f88a536baeaf2e9cde7eea365b626f9729edd8621be31b3a35c60135da71d",
+        "class": "published-archive",
+        "label": "Published site snapshot, 14 July 2026"
+      },
+      "ormuz": {
+        "sha256": "41f9b17d8cd9f37d330cf7e388492d1c69921fa13e0846bf2d438e4212de4ab8",
+        "class": "published-archive",
+        "label": "Published ormuz dossier archive"
+      },
+      "development": {
+        "sha256": "13d6e9901c283d46526ab03f949233fccd83d201ec8daf12ad140d578388853d",
+        "class": "published-archive",
+        "label": "Published development dossier archive"
+      },
+      "polycrisis": {
+        "sha256": "2b3d85249d9c7d1fd38265338ae42c8d55d1f447c4a416ae599bda7893786c1e",
+        "class": "published-archive",
+        "label": "Published polycrisis dossier archive"
+      },
+      "conditional": {
+        "sha256": "ff86fe5ed160811312d7f19592a3dcd7bda7106293b7b67eabc69260e3258e51",
+        "class": "editorial-conditional",
+        "label": "Conditional dossier study; pending editorial review"
+      },
+      "records": {
+        "sha256": "ac526822232f71886c78ccd33eb4f1dc9a0e1cb712b1ab3717852e327af66b93",
+        "class": "prototype-registry",
+        "label": "Preserved published collection and sector prototypes"
+      }
+    }
+  },
+  "candidate": {
+    "id": "producer-snapshot-2026-10-02-candidate",
+    "as_of": "2026-10-02",
+    "sources": {
+      "gpr-index": {
+        "sha256": "68aacd59ad0e3aa6c14e0e96d39461be08a15830294cf20a36f7357a3649d344",
+        "class": "public-observation",
+        "label": "Caldara–Iacoviello, Geopolitical Risk Index · producer extract, 2 October 2026",
+        "url": "https://www.matteoiacoviello.com/gpr.htm"
+      },
+      "yield-curve": {
+        "sha256": "e495a93efd9e55f2de600edc6531793fad0a1d9ac8bdab77c78a1e490ea044c7",
+        "class": "public-observation",
+        "label": "FRED T10Y2Y · producer extract, 2 October 2026",
+        "url": "https://fred.stlouisfed.org/series/T10Y2Y"
+      },
+      "sovereign-spreads": {
+        "sha256": "f2a5d95db1c696170ba51bc630a3c2b6a26c7d24038a0499dca3abc7204e1bc6",
+        "class": "public-observation",
+        "label": "FRED/OECD long-term government bond yields, spread vs Germany · producer extract, 2 October 2026",
+        "url": "https://fred.stlouisfed.org/categories/115"
+      },
+      "snapshot": {
+        "sha256": "8c3f88a536baeaf2e9cde7eea365b626f9729edd8621be31b3a35c60135da71d",
+        "class": "published-archive",
+        "label": "Published site snapshot, 14 July 2026"
+      },
+      "ormuz": {
+        "sha256": "41f9b17d8cd9f37d330cf7e388492d1c69921fa13e0846bf2d438e4212de4ab8",
+        "class": "published-archive",
+        "label": "Published ormuz dossier archive"
+      },
+      "development": {
+        "sha256": "13d6e9901c283d46526ab03f949233fccd83d201ec8daf12ad140d578388853d",
+        "class": "published-archive",
+        "label": "Published development dossier archive"
+      },
+      "polycrisis": {
+        "sha256": "2b3d85249d9c7d1fd38265338ae42c8d55d1f447c4a416ae599bda7893786c1e",
+        "class": "published-archive",
+        "label": "Published polycrisis dossier archive"
+      },
+      "conditional": {
+        "sha256": "ff86fe5ed160811312d7f19592a3dcd7bda7106293b7b67eabc69260e3258e51",
+        "class": "editorial-conditional",
+        "label": "Conditional dossier study; pending editorial review"
+      },
+      "records": {
+        "sha256": "ac526822232f71886c78ccd33eb4f1dc9a0e1cb712b1ab3717852e327af66b93",
+        "class": "prototype-registry",
+        "label": "Preserved published collection and sector prototypes"
+      }
+    }
+  },
+  "instruments": [
+    {
+      "id": "brent",
+      "before": {
+        "id": "brent",
+        "title": [
+          "Pétrole Brent",
+          "Brent crude oil"
+        ],
+        "unit": "USD/bbl",
+        "source": "FRED",
+        "url": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
+        "state": "archive",
+        "note": [
+          "Point repris de l’instantané du 14 juillet 2026. Pas d’historique public associé dans ce paquet.",
+          "Point retained from the 14 July 2026 snapshot. No associated public history in this package."
+        ],
+        "rows": [
+          {
+            "series": "Global",
+            "date": "2026-07-06",
+            "value": 69.56
+          }
+        ]
+      },
+      "after": {
+        "id": "brent",
+        "title": [
+          "Pétrole Brent",
+          "Brent crude oil"
+        ],
+        "unit": "USD/bbl",
+        "source": "FRED",
+        "url": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
+        "state": "archive",
+        "note": [
+          "Point repris de l’instantané du 14 juillet 2026. Pas d’historique public associé dans ce paquet.",
+          "Point retained from the 14 July 2026 snapshot. No associated public history in this package."
+        ],
+        "rows": [
+          {
+            "series": "Global",
+            "date": "2026-07-06",
+            "value": 69.56
+          }
+        ]
+      },
+      "comparable_units": true,
+      "metadata_changes": {},
+      "lineage_changed": false,
+      "source_metadata_changed": false,
+      "added": [],
+      "removed": [],
+      "revised": [],
+      "status": "UNCHANGED"
+    },
+    {
+      "id": "dollar",
+      "before": {
+        "id": "dollar",
+        "title": [
+          "Dollar · indice large",
+          "Broad dollar index"
+        ],
+        "unit": "index",
+        "source": "FRED",
+        "url": "https://fred.stlouisfed.org/series/DTWEXBGS",
+        "state": "archive",
+        "note": [
+          "Point repris de l’instantané du 14 juillet 2026. Pas d’historique public associé dans ce paquet.",
+          "Point retained from the 14 July 2026 snapshot. No associated public history in this package."
+        ],
+        "rows": [
+          {
+            "series": "Global",
+            "date": "2026-07-10",
+            "value": 120.5
+          }
+        ]
+      },
+      "after": {
+        "id": "dollar",
+        "title": [
+          "Dollar · indice large",
+          "Broad dollar index"
+        ],
+        "unit": "index",
+        "source": "FRED",
+        "url": "https://fred.stlouisfed.org/series/DTWEXBGS",
+        "state": "archive",
+        "note": [
+          "Point repris de l’instantané du 14 juillet 2026. Pas d’historique public associé dans ce paquet.",
+          "Point retained from the 14 July 2026 snapshot. No associated public history in this package."
+        ],
+        "rows": [
+          {
+            "series": "Global",
+            "date": "2026-07-10",
+            "value": 120.5
+          }
+        ]
+      },
+      "comparable_units": true,
+      "metadata_changes": {},
+      "lineage_changed": false,
+      "source_metadata_changed": false,
+      "added": [],
+      "removed": [],
+      "revised": [],
+      "status": "UNCHANGED"
+    },
+    {
+      "id": "eur-usd",
+      "before": {
+        "id": "eur-usd",
+        "title": [
+          "Euro / dollar",
+          "Euro / dollar"
+        ],
+        "unit": "USD/EUR",
+        "source": "FRED",
+        "url": "https://fred.stlouisfed.org/series/DEXUSEU",
+        "state": "archive",
+        "note": [
+          "Point repris de l’instantané du 14 juillet 2026. Pas d’historique public associé dans ce paquet.",
+          "Point retained from the 14 July 2026 snapshot. No associated public history in this package."
+        ],
+        "rows": [
+          {
+            "series": "Euro area",
+            "date": "2026-07-10",
+            "value": 1.1438
+          }
+        ]
+      },
+      "after": {
+        "id": "eur-usd",
+        "title": [
+          "Euro / dollar",
+          "Euro / dollar"
+        ],
+        "unit": "USD/EUR",
+        "source": "FRED",
+        "url": "https://fred.stlouisfed.org/series/DEXUSEU",
+        "state": "archive",
+        "note": [
+          "Point repris de l’instantané du 14 juillet 2026. Pas d’historique public associé dans ce paquet.",
+          "Point retained from the 14 July 2026 snapshot. No associated public history in this package."
+        ],
+        "rows": [
+          {
+            "series": "Euro area",
+            "date": "2026-07-10",
+            "value": 1.1438
+          }
+        ]
+      },
+      "comparable_units": true,
+      "metadata_changes": {},
+      "lineage_changed": false,
+      "source_metadata_changed": false,
+      "added": [],
+      "removed": [],
+      "revised": [],
+      "status": "UNCHANGED"
+    },
+    {
+      "id": "g7-growth",
+      "before": {
+        "id": "g7-growth",
+        "title": [
+          "Croissance réelle · G7",
+          "Real GDP growth · G7"
+        ],
+        "unit": "%",
+        "source": "World Development Indicators · archive du site",
+        "url": "https://datatopics.worldbank.org/world-development-indicators/release-note/apr-2026.html",
+        "state": "archive",
+        "note": [
+          "Série de l’instantané publié. Le libellé source indique 2020–2024 mais contient 2025 : cette dernière année reste à revérifier.",
+          "Published snapshot series. The source caption says 2020–2024 but includes 2025: the final year remains to be rechecked."
+        ],
+        "rows": [
+          {
+            "series": "Canada",
+            "date": "2020-01-01",
+            "value": -5.04
+          },
+          {
+            "series": "Canada",
+            "date": "2021-01-01",
+            "value": 5.95
+          },
+          {
+            "series": "Canada",
+            "date": "2022-01-01",
+            "value": 4.7
+          },
+          {
+            "series": "Canada",
+            "date": "2023-01-01",
+            "value": 1.95
+          },
+          {
+            "series": "Canada",
+            "date": "2024-01-01",
+            "value": 2.05
+          },
+          {
+            "series": "Canada",
+            "date": "2025-01-01",
+            "value": 1.74
+          },
+          {
+            "series": "France",
+            "date": "2020-01-01",
+            "value": -7.44
+          },
+          {
+            "series": "France",
+            "date": "2021-01-01",
+            "value": 6.88
+          },
+          {
+            "series": "France",
+            "date": "2022-01-01",
+            "value": 2.72
+          },
+          {
+            "series": "France",
+            "date": "2023-01-01",
+            "value": 1.44
+          },
+          {
+            "series": "France",
+            "date": "2024-01-01",
+            "value": 1.19
+          },
+          {
+            "series": "France",
+            "date": "2025-01-01",
+            "value": 0.84
+          },
+          {
+            "series": "Germany",
+            "date": "2020-01-01",
+            "value": -4.13
+          },
+          {
+            "series": "Germany",
+            "date": "2021-01-01",
+            "value": 3.91
+          },
+          {
+            "series": "Germany",
+            "date": "2022-01-01",
+            "value": 1.81
+          },
+          {
+            "series": "Germany",
+            "date": "2023-01-01",
+            "value": -0.87
+          },
+          {
+            "series": "Germany",
+            "date": "2024-01-01",
+            "value": -0.5
+          },
+          {
+            "series": "Germany",
+            "date": "2025-01-01",
+            "value": 0.24
+          },
+          {
+            "series": "Italy",
+            "date": "2020-01-01",
+            "value": -8.87
+          },
+          {
+            "series": "Italy",
+            "date": "2021-01-01",
+            "value": 8.93
+          },
+          {
+            "series": "Italy",
+            "date": "2022-01-01",
+            "value": 4.82
+          },
+          {
+            "series": "Italy",
+            "date": "2023-01-01",
+            "value": 0.92
+          },
+          {
+            "series": "Italy",
+            "date": "2024-01-01",
+            "value": 0.78
+          },
+          {
+            "series": "Italy",
+            "date": "2025-01-01",
+            "value": 0.54
+          },
+          {
+            "series": "Japan",
+            "date": "2020-01-01",
+            "value": -4.28
+          },
+          {
+            "series": "Japan",
+            "date": "2021-01-01",
+            "value": 3.56
+          },
+          {
+            "series": "Japan",
+            "date": "2022-01-01",
+            "value": 1.33
+          },
+          {
+            "series": "Japan",
+            "date": "2023-01-01",
+            "value": 0.72
+          },
+          {
+            "series": "Japan",
+            "date": "2024-01-01",
+            "value": -0.24
+          },
+          {
+            "series": "Japan",
+            "date": "2025-01-01",
+            "value": 1.19
+          },
+          {
+            "series": "United Kingdom",
+            "date": "2020-01-01",
+            "value": -10.05
+          },
+          {
+            "series": "United Kingdom",
+            "date": "2021-01-01",
+            "value": 8.54
+          },
+          {
+            "series": "United Kingdom",
+            "date": "2022-01-01",
+            "value": 5.15
+          },
+          {
+            "series": "United Kingdom",
+            "date": "2023-01-01",
+            "value": 0.27
+          },
+          {
+            "series": "United Kingdom",
+            "date": "2024-01-01",
+            "value": 1.08
+          },
+          {
+            "series": "United Kingdom",
+            "date": "2025-01-01",
+            "value": 1.39
+          },
+          {
+            "series": "United States",
+            "date": "2020-01-01",
+            "value": -2.08
+          },
+          {
+            "series": "United States",
+            "date": "2021-01-01",
+            "value": 6.15
+          },
+          {
+            "series": "United States",
+            "date": "2022-01-01",
+            "value": 2.52
+          },
+          {
+            "series": "United States",
+            "date": "2023-01-01",
+            "value": 2.93
+          },
+          {
+            "series": "United States",
+            "date": "2024-01-01",
+            "value": 2.79
+          },
+          {
+            "series": "United States",
+            "date": "2025-01-01",
+            "value": 2.16
+          }
+        ]
+      },
+      "after": {
+        "id": "g7-growth",
+        "title": [
+          "Croissance réelle · G7",
+          "Real GDP growth · G7"
+        ],
+        "unit": "%",
+        "source": "World Development Indicators · archive du site",
+        "url": "https://datatopics.worldbank.org/world-development-indicators/release-note/apr-2026.html",
+        "state": "archive",
+        "note": [
+          "Série de l’instantané publié. Le libellé source indique 2020–2024 mais contient 2025 : cette dernière année reste à revérifier.",
+          "Published snapshot series. The source caption says 2020–2024 but includes 2025: the final year remains to be rechecked."
+        ],
+        "rows": [
+          {
+            "series": "Canada",
+            "date": "2020-01-01",
+            "value": -5.04
+          },
+          {
+            "series": "Canada",
+            "date": "2021-01-01",
+            "value": 5.95
+          },
+          {
+            "series": "Canada",
+            "date": "2022-01-01",
+            "value": 4.7
+          },
+          {
+            "series": "Canada",
+            "date": "2023-01-01",
+            "value": 1.95
+          },
+          {
+            "series": "Canada",
+            "date": "2024-01-01",
+            "value": 2.05
+          },
+          {
+            "series": "Canada",
+            "date": "2025-01-01",
+            "value": 1.74
+          },
+          {
+            "series": "France",
+            "date": "2020-01-01",
+            "value": -7.44
+          },
+          {
+            "series": "France",
+            "date": "2021-01-01",
+            "value": 6.88
+          },
+          {
+            "series": "France",
+            "date": "2022-01-01",
+            "value": 2.72
+          },
+          {
+            "series": "France",
+            "date": "2023-01-01",
+            "value": 1.44
+          },
+          {
+            "series": "France",
+            "date": "2024-01-01",
+            "value": 1.19
+          },
+          {
+            "series": "France",
+            "date": "2025-01-01",
+            "value": 0.84
+          },
+          {
+            "series": "Germany",
+            "date": "2020-01-01",
+            "value": -4.13
+          },
+          {
+            "series": "Germany",
+            "date": "2021-01-01",
+            "value": 3.91
+          },
+          {
+            "series": "Germany",
+            "date": "2022-01-01",
+            "value": 1.81
+          },
+          {
+            "series": "Germany",
+            "date": "2023-01-01",
+            "value": -0.87
+          },
+          {
+            "series": "Germany",
+            "date": "2024-01-01",
+            "value": -0.5
+          },
+          {
+            "series": "Germany",
+            "date": "2025-01-01",
+            "value": 0.24
+          },
+          {
+            "series": "Italy",
+            "date": "2020-01-01",
+            "value": -8.87
+          },
+          {
+            "series": "Italy",
+            "date": "2021-01-01",
+            "value": 8.93
+          },
+          {
+            "series": "Italy",
+            "date": "2022-01-01",
+            "value": 4.82
+          },
+          {
+            "series": "Italy",
+            "date": "2023-01-01",
+            "value": 0.92
+          },
+          {
+            "series": "Italy",
+            "date": "2024-01-01",
+            "value": 0.78
+          },
+          {
+            "series": "Italy",
+            "date": "2025-01-01",
+            "value": 0.54
+          },
+          {
+            "series": "Japan",
+            "date": "2020-01-01",
+            "value": -4.28
+          },
+          {
+            "series": "Japan",
+            "date": "2021-01-01",
+            "value": 3.56
+          },
+          {
+            "series": "Japan",
+            "date": "2022-01-01",
+            "value": 1.33
+          },
+          {
+            "series": "Japan",
+            "date": "2023-01-01",
+            "value": 0.72
+          },
+          {
+            "series": "Japan",
+            "date": "2024-01-01",
+            "value": -0.24
+          },
+          {
+            "series": "Japan",
+            "date": "2025-01-01",
+            "value": 1.19
+          },
+          {
+            "series": "United Kingdom",
+            "date": "2020-01-01",
+            "value": -10.05
+          },
+          {
+            "series": "United Kingdom",
+            "date": "2021-01-01",
+            "value": 8.54
+          },
+          {
+            "series": "United Kingdom",
+            "date": "2022-01-01",
+            "value": 5.15
+          },
+          {
+            "series": "United Kingdom",
+            "date": "2023-01-01",
+            "value": 0.27
+          },
+          {
+            "series": "United Kingdom",
+            "date": "2024-01-01",
+            "value": 1.08
+          },
+          {
+            "series": "United Kingdom",
+            "date": "2025-01-01",
+            "value": 1.39
+          },
+          {
+            "series": "United States",
+            "date": "2020-01-01",
+            "value": -2.08
+          },
+          {
+            "series": "United States",
+            "date": "2021-01-01",
+            "value": 6.15
+          },
+          {
+            "series": "United States",
+            "date": "2022-01-01",
+            "value": 2.52
+          },
+          {
+            "series": "United States",
+            "date": "2023-01-01",
+            "value": 2.93
+          },
+          {
+            "series": "United States",
+            "date": "2024-01-01",
+            "value": 2.79
+          },
+          {
+            "series": "United States",
+            "date": "2025-01-01",
+            "value": 2.16
+          }
+        ]
+      },
+      "comparable_units": true,
+      "metadata_changes": {},
+      "lineage_changed": false,
+      "source_metadata_changed": false,
+      "added": [],
+      "removed": [],
+      "revised": [],
+      "status": "UNCHANGED"
+    },
+    {
+      "id": "gpr-index",
+      "before": {
+        "id": "gpr-index",
+        "title": [
+          "Risque géopolitique mondial",
+          "Global geopolitical risk"
+        ],
+        "unit": "index",
+        "source": "Caldara–Iacoviello, Geopolitical Risk Index",
+        "url": "https://www.matteoiacoviello.com/gpr.htm",
+        "state": "observed",
+        "note": [
+          "Indice de couverture médiatique. Ne mesure ni le trafic maritime ni une probabilité de conflit. Édition locale : août 2026 ; l’archive publiée s’arrête en juin.",
+          "News-based index. Neither maritime traffic nor a probability of conflict. Local edition: August 2026; the published archive ends in June."
+        ],
+        "rows": [
+          {
+            "series": "Global",
+            "date": "2010-01-01",
+            "value": 91.58102416992188
+          },
+          {
+            "series": "Global",
+            "date": "2010-02-01",
+            "value": 80.72535705566406
+          },
+          {
+            "series": "Global",
+            "date": "2010-03-01",
+            "value": 74.116943359375
+          },
+          {
+            "series": "Global",
+            "date": "2010-04-01",
+            "value": 88.76158142089844
+          },
+          {
+            "series": "Global",
+            "date": "2010-05-01",
+            "value": 88.95870971679688
+          },
+          {
+            "series": "Global",
+            "date": "2010-06-01",
+            "value": 96.45369720458984
+          },
+          {
+            "series": "Global",
+            "date": "2010-07-01",
+            "value": 79.38137817382812
+          },
+          {
+            "series": "Global",
+            "date": "2010-08-01",
+            "value": 80.99386596679688
+          },
+          {
+            "series": "Global",
+            "date": "2010-09-01",
+            "value": 71.16854858398438
+          },
+          {
+            "series": "Global",
+            "date": "2010-10-01",
+            "value": 65.99193572998047
+          },
+          {
+            "series": "Global",
+            "date": "2010-11-01",
+            "value": 94.70516967773438
+          },
+          {
+            "series": "Global",
+            "date": "2010-12-01",
+            "value": 97.20389556884766
+          },
+          {
+            "series": "Global",
+            "date": "2011-01-01",
+            "value": 79.42161560058594
+          },
+          {
+            "series": "Global",
+            "date": "2011-02-01",
+            "value": 90.01448822021484
+          },
+          {
+            "series": "Global",
+            "date": "2011-03-01",
+            "value": 136.8883056640625
+          },
+          {
+            "series": "Global",
+            "date": "2011-04-01",
+            "value": 91.01776885986328
+          },
+          {
+            "series": "Global",
+            "date": "2011-05-01",
+            "value": 105.34491729736328
+          },
+          {
+            "series": "Global",
+            "date": "2011-06-01",
+            "value": 84.391845703125
+          },
+          {
+            "series": "Global",
+            "date": "2011-07-01",
+            "value": 78.92475891113281
+          },
+          {
+            "series": "Global",
+            "date": "2011-08-01",
+            "value": 86.95156860351562
+          },
+          {
+            "series": "Global",
+            "date": "2011-09-01",
+            "value": 83.35044860839844
+          },
+          {
+            "series": "Global",
+            "date": "2011-10-01",
+            "value": 76.33993530273438
+          },
+          {
+            "series": "Global",
+            "date": "2011-11-01",
+            "value": 83.15767669677734
+          },
+          {
+            "series": "Global",
+            "date": "2011-12-01",
+            "value": 85.34132385253906
+          },
+          {
+            "series": "Global",
+            "date": "2012-01-01",
+            "value": 79.63497161865234
+          },
+          {
+            "series": "Global",
+            "date": "2012-02-01",
+            "value": 92.4458236694336
+          },
+          {
+            "series": "Global",
+            "date": "2012-03-01",
+            "value": 88.75997924804688
+          },
+          {
+            "series": "Global",
+            "date": "2012-04-01",
+            "value": 96.01668548583984
+          },
+          {
+            "series": "Global",
+            "date": "2012-05-01",
+            "value": 78.17115783691406
+          },
+          {
+            "series": "Global",
+            "date": "2012-06-01",
+            "value": 77.82243347167969
+          },
+          {
+            "series": "Global",
+            "date": "2012-07-01",
+            "value": 82.80802154541016
+          },
+          {
+            "series": "Global",
+            "date": "2012-08-01",
+            "value": 74.87835693359375
+          },
+          {
+            "series": "Global",
+            "date": "2012-09-01",
+            "value": 69.28050994873047
+          },
+          {
+            "series": "Global",
+            "date": "2012-10-01",
+            "value": 81.66366577148438
+          },
+          {
+            "series": "Global",
+            "date": "2012-11-01",
+            "value": 81.38964080810547
+          },
+          {
+            "series": "Global",
+            "date": "2012-12-01",
+            "value": 74.83155822753906
+          },
+          {
+            "series": "Global",
+            "date": "2013-01-01",
+            "value": 90.6574935913086
+          },
+          {
+            "series": "Global",
+            "date": "2013-02-01",
+            "value": 81.59033203125
+          },
+          {
+            "series": "Global",
+            "date": "2013-03-01",
+            "value": 75.89672088623047
+          },
+          {
+            "series": "Global",
+            "date": "2013-04-01",
+            "value": 95.10787200927734
+          },
+          {
+            "series": "Global",
+            "date": "2013-05-01",
+            "value": 83.71731567382812
+          },
+          {
+            "series": "Global",
+            "date": "2013-06-01",
+            "value": 82.97300720214844
+          },
+          {
+            "series": "Global",
+            "date": "2013-07-01",
+            "value": 73.97581481933594
+          },
+          {
+            "series": "Global",
+            "date": "2013-08-01",
+            "value": 90.95674896240234
+          },
+          {
+            "series": "Global",
+            "date": "2013-09-01",
+            "value": 100.4593276977539
+          },
+          {
+            "series": "Global",
+            "date": "2013-10-01",
+            "value": 72.95311737060547
+          },
+          {
+            "series": "Global",
+            "date": "2013-11-01",
+            "value": 77.77902221679688
+          },
+          {
+            "series": "Global",
+            "date": "2013-12-01",
+            "value": 70.37248992919922
+          },
+          {
+            "series": "Global",
+            "date": "2014-01-01",
+            "value": 77.91596984863281
+          },
+          {
+            "series": "Global",
+            "date": "2014-02-01",
+            "value": 69.00352478027344
+          },
+          {
+            "series": "Global",
+            "date": "2014-03-01",
+            "value": 119.83855438232422
+          },
+          {
+            "series": "Global",
+            "date": "2014-04-01",
+            "value": 93.22154235839844
+          },
+          {
+            "series": "Global",
+            "date": "2014-05-01",
+            "value": 83.4288558959961
+          },
+          {
+            "series": "Global",
+            "date": "2014-06-01",
+            "value": 98.76710510253906
+          },
+          {
+            "series": "Global",
+            "date": "2014-07-01",
+            "value": 138.7539520263672
+          },
+          {
+            "series": "Global",
+            "date": "2014-08-01",
+            "value": 136.44558715820312
+          },
+          {
+            "series": "Global",
+            "date": "2014-09-01",
+            "value": 131.55665588378906
+          },
+          {
+            "series": "Global",
+            "date": "2014-10-01",
+            "value": 83.66100311279297
+          },
+          {
+            "series": "Global",
+            "date": "2014-11-01",
+            "value": 84.38005065917969
+          },
+          {
+            "series": "Global",
+            "date": "2014-12-01",
+            "value": 86.5262222290039
+          },
+          {
+            "series": "Global",
+            "date": "2015-01-01",
+            "value": 111.9856948852539
+          },
+          {
+            "series": "Global",
+            "date": "2015-02-01",
+            "value": 111.92469787597656
+          },
+          {
+            "series": "Global",
+            "date": "2015-03-01",
+            "value": 104.23526763916016
+          },
+          {
+            "series": "Global",
+            "date": "2015-04-01",
+            "value": 102.19049072265625
+          },
+          {
+            "series": "Global",
+            "date": "2015-05-01",
+            "value": 76.2623291015625
+          },
+          {
+            "series": "Global",
+            "date": "2015-06-01",
+            "value": 85.90596771240234
+          },
+          {
+            "series": "Global",
+            "date": "2015-07-01",
+            "value": 106.80866241455078
+          },
+          {
+            "series": "Global",
+            "date": "2015-08-01",
+            "value": 82.47853088378906
+          },
+          {
+            "series": "Global",
+            "date": "2015-09-01",
+            "value": 98.7674560546875
+          },
+          {
+            "series": "Global",
+            "date": "2015-10-01",
+            "value": 91.931884765625
+          },
+          {
+            "series": "Global",
+            "date": "2015-11-01",
+            "value": 150.71588134765625
+          },
+          {
+            "series": "Global",
+            "date": "2015-12-01",
+            "value": 148.23687744140625
+          },
+          {
+            "series": "Global",
+            "date": "2016-01-01",
+            "value": 118.21114349365234
+          },
+          {
+            "series": "Global",
+            "date": "2016-02-01",
+            "value": 103.74964904785156
+          },
+          {
+            "series": "Global",
+            "date": "2016-03-01",
+            "value": 109.72029113769531
+          },
+          {
+            "series": "Global",
+            "date": "2016-04-01",
+            "value": 85.22145080566406
+          },
+          {
+            "series": "Global",
+            "date": "2016-05-01",
+            "value": 88.3324203491211
+          },
+          {
+            "series": "Global",
+            "date": "2016-06-01",
+            "value": 90.16812896728516
+          },
+          {
+            "series": "Global",
+            "date": "2016-07-01",
+            "value": 114.6104507446289
+          },
+          {
+            "series": "Global",
+            "date": "2016-08-01",
+            "value": 98.73848724365234
+          },
+          {
+            "series": "Global",
+            "date": "2016-09-01",
+            "value": 104.54522705078125
+          },
+          {
+            "series": "Global",
+            "date": "2016-10-01",
+            "value": 85.74778747558594
+          },
+          {
+            "series": "Global",
+            "date": "2016-11-01",
+            "value": 82.91875457763672
+          },
+          {
+            "series": "Global",
+            "date": "2016-12-01",
+            "value": 102.18046569824219
+          },
+          {
+            "series": "Global",
+            "date": "2017-01-01",
+            "value": 105.20123291015625
+          },
+          {
+            "series": "Global",
+            "date": "2017-02-01",
+            "value": 114.20635986328125
+          },
+          {
+            "series": "Global",
+            "date": "2017-03-01",
+            "value": 96.63587951660156
+          },
+          {
+            "series": "Global",
+            "date": "2017-04-01",
+            "value": 119.45992279052734
+          },
+          {
+            "series": "Global",
+            "date": "2017-05-01",
+            "value": 102.57996368408203
+          },
+          {
+            "series": "Global",
+            "date": "2017-06-01",
+            "value": 126.78901672363281
+          },
+          {
+            "series": "Global",
+            "date": "2017-07-01",
+            "value": 102.81346130371094
+          },
+          {
+            "series": "Global",
+            "date": "2017-08-01",
+            "value": 138.5316162109375
+          },
+          {
+            "series": "Global",
+            "date": "2017-09-01",
+            "value": 115.5344467163086
+          },
+          {
+            "series": "Global",
+            "date": "2017-10-01",
+            "value": 91.4615707397461
+          },
+          {
+            "series": "Global",
+            "date": "2017-11-01",
+            "value": 92.59601593017578
+          },
+          {
+            "series": "Global",
+            "date": "2017-12-01",
+            "value": 82.71825408935547
+          },
+          {
+            "series": "Global",
+            "date": "2018-01-01",
+            "value": 92.42678833007812
+          },
+          {
+            "series": "Global",
+            "date": "2018-02-01",
+            "value": 64.49137115478516
+          },
+          {
+            "series": "Global",
+            "date": "2018-03-01",
+            "value": 111.96229553222656
+          },
+          {
+            "series": "Global",
+            "date": "2018-04-01",
+            "value": 123.26347351074219
+          },
+          {
+            "series": "Global",
+            "date": "2018-05-01",
+            "value": 125.66661834716797
+          },
+          {
+            "series": "Global",
+            "date": "2018-06-01",
+            "value": 103.96858978271484
+          },
+          {
+            "series": "Global",
+            "date": "2018-07-01",
+            "value": 110.02842712402344
+          },
+          {
+            "series": "Global",
+            "date": "2018-08-01",
+            "value": 112.74168395996094
+          },
+          {
+            "series": "Global",
+            "date": "2018-09-01",
+            "value": 75.05390930175781
+          },
+          {
+            "series": "Global",
+            "date": "2018-10-01",
+            "value": 92.0164794921875
+          },
+          {
+            "series": "Global",
+            "date": "2018-11-01",
+            "value": 80.40758514404297
+          },
+          {
+            "series": "Global",
+            "date": "2018-12-01",
+            "value": 90.607666015625
+          },
+          {
+            "series": "Global",
+            "date": "2019-01-01",
+            "value": 87.42410278320312
+          },
+          {
+            "series": "Global",
+            "date": "2019-02-01",
+            "value": 96.80016326904297
+          },
+          {
+            "series": "Global",
+            "date": "2019-03-01",
+            "value": 82.32829284667969
+          },
+          {
+            "series": "Global",
+            "date": "2019-04-01",
+            "value": 79.25344848632812
+          },
+          {
+            "series": "Global",
+            "date": "2019-05-01",
+            "value": 106.4719009399414
+          },
+          {
+            "series": "Global",
+            "date": "2019-06-01",
+            "value": 106.58845520019531
+          },
+          {
+            "series": "Global",
+            "date": "2019-07-01",
+            "value": 93.52125549316406
+          },
+          {
+            "series": "Global",
+            "date": "2019-08-01",
+            "value": 103.4044189453125
+          },
+          {
+            "series": "Global",
+            "date": "2019-09-01",
+            "value": 90.36798858642578
+          },
+          {
+            "series": "Global",
+            "date": "2019-10-01",
+            "value": 97.83673095703125
+          },
+          {
+            "series": "Global",
+            "date": "2019-11-01",
+            "value": 73.07838439941406
+          },
+          {
+            "series": "Global",
+            "date": "2019-12-01",
+            "value": 74.27989196777344
+          },
+          {
+            "series": "Global",
+            "date": "2020-01-01",
+            "value": 138.4209442138672
+          },
+          {
+            "series": "Global",
+            "date": "2020-02-01",
+            "value": 75.95555877685547
+          },
+          {
+            "series": "Global",
+            "date": "2020-03-01",
+            "value": 81.54003143310547
+          },
+          {
+            "series": "Global",
+            "date": "2020-04-01",
+            "value": 69.33940124511719
+          },
+          {
+            "series": "Global",
+            "date": "2020-05-01",
+            "value": 68.50721740722656
+          },
+          {
+            "series": "Global",
+            "date": "2020-06-01",
+            "value": 71.22785949707031
+          },
+          {
+            "series": "Global",
+            "date": "2020-07-01",
+            "value": 66.47328186035156
+          },
+          {
+            "series": "Global",
+            "date": "2020-08-01",
+            "value": 65.46604919433594
+          },
+          {
+            "series": "Global",
+            "date": "2020-09-01",
+            "value": 80.37738037109375
+          },
+          {
+            "series": "Global",
+            "date": "2020-10-01",
+            "value": 76.08316802978516
+          },
+          {
+            "series": "Global",
+            "date": "2020-11-01",
+            "value": 70.06746673583984
+          },
+          {
+            "series": "Global",
+            "date": "2020-12-01",
+            "value": 64.06729125976562
+          },
+          {
+            "series": "Global",
+            "date": "2021-01-01",
+            "value": 77.418701171875
+          },
+          {
+            "series": "Global",
+            "date": "2021-02-01",
+            "value": 73.95680236816406
+          },
+          {
+            "series": "Global",
+            "date": "2021-03-01",
+            "value": 78.61876678466797
+          },
+          {
+            "series": "Global",
+            "date": "2021-04-01",
+            "value": 88.16622161865234
+          },
+          {
+            "series": "Global",
+            "date": "2021-05-01",
+            "value": 93.00713348388672
+          },
+          {
+            "series": "Global",
+            "date": "2021-06-01",
+            "value": 74.12712097167969
+          },
+          {
+            "series": "Global",
+            "date": "2021-07-01",
+            "value": 58.42076873779297
+          },
+          {
+            "series": "Global",
+            "date": "2021-08-01",
+            "value": 89.4865493774414
+          },
+          {
+            "series": "Global",
+            "date": "2021-09-01",
+            "value": 80.69696807861328
+          },
+          {
+            "series": "Global",
+            "date": "2021-10-01",
+            "value": 79.02923583984375
+          },
+          {
+            "series": "Global",
+            "date": "2021-11-01",
+            "value": 86.56914520263672
+          },
+          {
+            "series": "Global",
+            "date": "2021-12-01",
+            "value": 105.34542083740234
+          },
+          {
+            "series": "Global",
+            "date": "2022-01-01",
+            "value": 138.67498779296875
+          },
+          {
+            "series": "Global",
+            "date": "2022-02-01",
+            "value": 216.1590118408203
+          },
+          {
+            "series": "Global",
+            "date": "2022-03-01",
+            "value": 318.9549255371094
+          },
+          {
+            "series": "Global",
+            "date": "2022-04-01",
+            "value": 191.14309692382812
+          },
+          {
+            "series": "Global",
+            "date": "2022-05-01",
+            "value": 142.25848388671875
+          },
+          {
+            "series": "Global",
+            "date": "2022-06-01",
+            "value": 130.7073211669922
+          },
+          {
+            "series": "Global",
+            "date": "2022-07-01",
+            "value": 117.17676544189453
+          },
+          {
+            "series": "Global",
+            "date": "2022-08-01",
+            "value": 132.86322021484375
+          },
+          {
+            "series": "Global",
+            "date": "2022-09-01",
+            "value": 131.98587036132812
+          },
+          {
+            "series": "Global",
+            "date": "2022-10-01",
+            "value": 143.16241455078125
+          },
+          {
+            "series": "Global",
+            "date": "2022-11-01",
+            "value": 116.7162857055664
+          },
+          {
+            "series": "Global",
+            "date": "2022-12-01",
+            "value": 111.19593811035156
+          },
+          {
+            "series": "Global",
+            "date": "2023-01-01",
+            "value": 104.26704406738281
+          },
+          {
+            "series": "Global",
+            "date": "2023-02-01",
+            "value": 120.99437713623047
+          },
+          {
+            "series": "Global",
+            "date": "2023-03-01",
+            "value": 105.37997436523438
+          },
+          {
+            "series": "Global",
+            "date": "2023-04-01",
+            "value": 106.80965423583984
+          },
+          {
+            "series": "Global",
+            "date": "2023-05-01",
+            "value": 108.46768188476562
+          },
+          {
+            "series": "Global",
+            "date": "2023-06-01",
+            "value": 110.52894592285156
+          },
+          {
+            "series": "Global",
+            "date": "2023-07-01",
+            "value": 107.44878387451172
+          },
+          {
+            "series": "Global",
+            "date": "2023-08-01",
+            "value": 101.14118194580078
+          },
+          {
+            "series": "Global",
+            "date": "2023-09-01",
+            "value": 98.63481140136719
+          },
+          {
+            "series": "Global",
+            "date": "2023-10-01",
+            "value": 197.8870086669922
+          },
+          {
+            "series": "Global",
+            "date": "2023-11-01",
+            "value": 156.69613647460938
+          },
+          {
+            "series": "Global",
+            "date": "2023-12-01",
+            "value": 142.2794647216797
+          },
+          {
+            "series": "Global",
+            "date": "2024-01-01",
+            "value": 160.3736572265625
+          },
+          {
+            "series": "Global",
+            "date": "2024-02-01",
+            "value": 146.59817504882812
+          },
+          {
+            "series": "Global",
+            "date": "2024-03-01",
+            "value": 133.21316528320312
+          },
+          {
+            "series": "Global",
+            "date": "2024-04-01",
+            "value": 163.9473419189453
+          },
+          {
+            "series": "Global",
+            "date": "2024-05-01",
+            "value": 130.52186584472656
+          },
+          {
+            "series": "Global",
+            "date": "2024-06-01",
+            "value": 113.0927963256836
+          },
+          {
+            "series": "Global",
+            "date": "2024-07-01",
+            "value": 92.3948745727539
+          },
+          {
+            "series": "Global",
+            "date": "2024-08-01",
+            "value": 140.97506713867188
+          },
+          {
+            "series": "Global",
+            "date": "2024-09-01",
+            "value": 130.35877990722656
+          },
+          {
+            "series": "Global",
+            "date": "2024-10-01",
+            "value": 130.689208984375
+          },
+          {
+            "series": "Global",
+            "date": "2024-11-01",
+            "value": 128.90164184570312
+          },
+          {
+            "series": "Global",
+            "date": "2024-12-01",
+            "value": 142.36643981933594
+          },
+          {
+            "series": "Global",
+            "date": "2025-01-01",
+            "value": 113.233154296875
+          },
+          {
+            "series": "Global",
+            "date": "2025-02-01",
+            "value": 136.9805908203125
+          },
+          {
+            "series": "Global",
+            "date": "2025-03-01",
+            "value": 175.901123046875
+          },
+          {
+            "series": "Global",
+            "date": "2025-04-01",
+            "value": 141.1845245361328
+          },
+          {
+            "series": "Global",
+            "date": "2025-05-01",
+            "value": 167.42288208007812
+          },
+          {
+            "series": "Global",
+            "date": "2025-06-01",
+            "value": 222.58563232421875
+          },
+          {
+            "series": "Global",
+            "date": "2025-07-01",
+            "value": 134.64071655273438
+          },
+          {
+            "series": "Global",
+            "date": "2025-08-01",
+            "value": 138.98846435546875
+          },
+          {
+            "series": "Global",
+            "date": "2025-09-01",
+            "value": 125.86952209472656
+          },
+          {
+            "series": "Global",
+            "date": "2025-10-01",
+            "value": 153.4799346923828
+          },
+          {
+            "series": "Global",
+            "date": "2025-11-01",
+            "value": 103.939208984375
+          },
+          {
+            "series": "Global",
+            "date": "2025-12-01",
+            "value": 132.48622131347656
+          },
+          {
+            "series": "Global",
+            "date": "2026-01-01",
+            "value": 168.62986755371094
+          },
+          {
+            "series": "Global",
+            "date": "2026-02-01",
+            "value": 119.86540985107422
+          },
+          {
+            "series": "Global",
+            "date": "2026-03-01",
+            "value": 330.17681884765625
+          },
+          {
+            "series": "Global",
+            "date": "2026-04-01",
+            "value": 250.28366088867188
+          },
+          {
+            "series": "Global",
+            "date": "2026-05-01",
+            "value": 203.5819854736328
+          },
+          {
+            "series": "Global",
+            "date": "2026-06-01",
+            "value": 179.9416961669922
+          },
+          {
+            "series": "Global",
+            "date": "2026-07-01",
+            "value": 167.53224182128906
+          },
+          {
+            "series": "Global",
+            "date": "2026-08-01",
+            "value": 117.9188461303711
+          }
+        ]
+      },
+      "after": {
+        "id": "gpr-index",
+        "title": [
+          "Risque géopolitique mondial",
+          "Global geopolitical risk"
+        ],
+        "unit": "index",
+        "source": "Caldara–Iacoviello, Geopolitical Risk Index",
+        "url": "https://www.matteoiacoviello.com/gpr.htm",
+        "state": "observed",
+        "note": [
+          "Extrait du producteur daté du 2 octobre 2026, jusqu’à septembre. Des valeurs historiques diffèrent de l’édition précédente ; leur cause reste à examiner. Candidat local, sans fusion.",
+          "Producer extract dated 2 October 2026, through September. Historical values differ from the previous edition; the cause remains to be reviewed. Local candidate, without merging."
+        ],
+        "rows": [
+          {
+            "series": "Global",
+            "date": "2010-01-01",
+            "value": 91.6
+          },
+          {
+            "series": "Global",
+            "date": "2010-02-01",
+            "value": 80.7
+          },
+          {
+            "series": "Global",
+            "date": "2010-03-01",
+            "value": 74.1
+          },
+          {
+            "series": "Global",
+            "date": "2010-04-01",
+            "value": 88.8
+          },
+          {
+            "series": "Global",
+            "date": "2010-05-01",
+            "value": 89.0
+          },
+          {
+            "series": "Global",
+            "date": "2010-06-01",
+            "value": 96.5
+          },
+          {
+            "series": "Global",
+            "date": "2010-07-01",
+            "value": 79.4
+          },
+          {
+            "series": "Global",
+            "date": "2010-08-01",
+            "value": 81.0
+          },
+          {
+            "series": "Global",
+            "date": "2010-09-01",
+            "value": 71.2
+          },
+          {
+            "series": "Global",
+            "date": "2010-10-01",
+            "value": 66.0
+          },
+          {
+            "series": "Global",
+            "date": "2010-11-01",
+            "value": 94.7
+          },
+          {
+            "series": "Global",
+            "date": "2010-12-01",
+            "value": 97.2
+          },
+          {
+            "series": "Global",
+            "date": "2011-01-01",
+            "value": 79.4
+          },
+          {
+            "series": "Global",
+            "date": "2011-02-01",
+            "value": 90.0
+          },
+          {
+            "series": "Global",
+            "date": "2011-03-01",
+            "value": 136.9
+          },
+          {
+            "series": "Global",
+            "date": "2011-04-01",
+            "value": 91.0
+          },
+          {
+            "series": "Global",
+            "date": "2011-05-01",
+            "value": 105.3
+          },
+          {
+            "series": "Global",
+            "date": "2011-06-01",
+            "value": 84.4
+          },
+          {
+            "series": "Global",
+            "date": "2011-07-01",
+            "value": 78.9
+          },
+          {
+            "series": "Global",
+            "date": "2011-08-01",
+            "value": 87.0
+          },
+          {
+            "series": "Global",
+            "date": "2011-09-01",
+            "value": 83.4
+          },
+          {
+            "series": "Global",
+            "date": "2011-10-01",
+            "value": 76.3
+          },
+          {
+            "series": "Global",
+            "date": "2011-11-01",
+            "value": 83.2
+          },
+          {
+            "series": "Global",
+            "date": "2011-12-01",
+            "value": 85.3
+          },
+          {
+            "series": "Global",
+            "date": "2012-01-01",
+            "value": 79.6
+          },
+          {
+            "series": "Global",
+            "date": "2012-02-01",
+            "value": 92.4
+          },
+          {
+            "series": "Global",
+            "date": "2012-03-01",
+            "value": 88.8
+          },
+          {
+            "series": "Global",
+            "date": "2012-04-01",
+            "value": 96.0
+          },
+          {
+            "series": "Global",
+            "date": "2012-05-01",
+            "value": 78.2
+          },
+          {
+            "series": "Global",
+            "date": "2012-06-01",
+            "value": 77.8
+          },
+          {
+            "series": "Global",
+            "date": "2012-07-01",
+            "value": 82.8
+          },
+          {
+            "series": "Global",
+            "date": "2012-08-01",
+            "value": 74.9
+          },
+          {
+            "series": "Global",
+            "date": "2012-09-01",
+            "value": 69.3
+          },
+          {
+            "series": "Global",
+            "date": "2012-10-01",
+            "value": 81.7
+          },
+          {
+            "series": "Global",
+            "date": "2012-11-01",
+            "value": 81.4
+          },
+          {
+            "series": "Global",
+            "date": "2012-12-01",
+            "value": 74.8
+          },
+          {
+            "series": "Global",
+            "date": "2013-01-01",
+            "value": 90.7
+          },
+          {
+            "series": "Global",
+            "date": "2013-02-01",
+            "value": 81.6
+          },
+          {
+            "series": "Global",
+            "date": "2013-03-01",
+            "value": 75.9
+          },
+          {
+            "series": "Global",
+            "date": "2013-04-01",
+            "value": 95.1
+          },
+          {
+            "series": "Global",
+            "date": "2013-05-01",
+            "value": 83.7
+          },
+          {
+            "series": "Global",
+            "date": "2013-06-01",
+            "value": 83.0
+          },
+          {
+            "series": "Global",
+            "date": "2013-07-01",
+            "value": 74.0
+          },
+          {
+            "series": "Global",
+            "date": "2013-08-01",
+            "value": 91.0
+          },
+          {
+            "series": "Global",
+            "date": "2013-09-01",
+            "value": 100.5
+          },
+          {
+            "series": "Global",
+            "date": "2013-10-01",
+            "value": 73.0
+          },
+          {
+            "series": "Global",
+            "date": "2013-11-01",
+            "value": 77.8
+          },
+          {
+            "series": "Global",
+            "date": "2013-12-01",
+            "value": 70.4
+          },
+          {
+            "series": "Global",
+            "date": "2014-01-01",
+            "value": 77.9
+          },
+          {
+            "series": "Global",
+            "date": "2014-02-01",
+            "value": 69.0
+          },
+          {
+            "series": "Global",
+            "date": "2014-03-01",
+            "value": 119.8
+          },
+          {
+            "series": "Global",
+            "date": "2014-04-01",
+            "value": 93.2
+          },
+          {
+            "series": "Global",
+            "date": "2014-05-01",
+            "value": 83.4
+          },
+          {
+            "series": "Global",
+            "date": "2014-06-01",
+            "value": 98.8
+          },
+          {
+            "series": "Global",
+            "date": "2014-07-01",
+            "value": 138.8
+          },
+          {
+            "series": "Global",
+            "date": "2014-08-01",
+            "value": 136.4
+          },
+          {
+            "series": "Global",
+            "date": "2014-09-01",
+            "value": 131.6
+          },
+          {
+            "series": "Global",
+            "date": "2014-10-01",
+            "value": 83.7
+          },
+          {
+            "series": "Global",
+            "date": "2014-11-01",
+            "value": 84.4
+          },
+          {
+            "series": "Global",
+            "date": "2014-12-01",
+            "value": 86.5
+          },
+          {
+            "series": "Global",
+            "date": "2015-01-01",
+            "value": 112.0
+          },
+          {
+            "series": "Global",
+            "date": "2015-02-01",
+            "value": 111.9
+          },
+          {
+            "series": "Global",
+            "date": "2015-03-01",
+            "value": 104.2
+          },
+          {
+            "series": "Global",
+            "date": "2015-04-01",
+            "value": 102.2
+          },
+          {
+            "series": "Global",
+            "date": "2015-05-01",
+            "value": 76.3
+          },
+          {
+            "series": "Global",
+            "date": "2015-06-01",
+            "value": 85.9
+          },
+          {
+            "series": "Global",
+            "date": "2015-07-01",
+            "value": 106.8
+          },
+          {
+            "series": "Global",
+            "date": "2015-08-01",
+            "value": 82.5
+          },
+          {
+            "series": "Global",
+            "date": "2015-09-01",
+            "value": 98.8
+          },
+          {
+            "series": "Global",
+            "date": "2015-10-01",
+            "value": 91.9
+          },
+          {
+            "series": "Global",
+            "date": "2015-11-01",
+            "value": 150.7
+          },
+          {
+            "series": "Global",
+            "date": "2015-12-01",
+            "value": 148.2
+          },
+          {
+            "series": "Global",
+            "date": "2016-01-01",
+            "value": 118.2
+          },
+          {
+            "series": "Global",
+            "date": "2016-02-01",
+            "value": 103.7
+          },
+          {
+            "series": "Global",
+            "date": "2016-03-01",
+            "value": 109.7
+          },
+          {
+            "series": "Global",
+            "date": "2016-04-01",
+            "value": 85.2
+          },
+          {
+            "series": "Global",
+            "date": "2016-05-01",
+            "value": 88.3
+          },
+          {
+            "series": "Global",
+            "date": "2016-06-01",
+            "value": 90.2
+          },
+          {
+            "series": "Global",
+            "date": "2016-07-01",
+            "value": 114.6
+          },
+          {
+            "series": "Global",
+            "date": "2016-08-01",
+            "value": 98.7
+          },
+          {
+            "series": "Global",
+            "date": "2016-09-01",
+            "value": 104.5
+          },
+          {
+            "series": "Global",
+            "date": "2016-10-01",
+            "value": 85.7
+          },
+          {
+            "series": "Global",
+            "date": "2016-11-01",
+            "value": 82.9
+          },
+          {
+            "series": "Global",
+            "date": "2016-12-01",
+            "value": 102.2
+          },
+          {
+            "series": "Global",
+            "date": "2017-01-01",
+            "value": 105.2
+          },
+          {
+            "series": "Global",
+            "date": "2017-02-01",
+            "value": 114.2
+          },
+          {
+            "series": "Global",
+            "date": "2017-03-01",
+            "value": 96.6
+          },
+          {
+            "series": "Global",
+            "date": "2017-04-01",
+            "value": 119.5
+          },
+          {
+            "series": "Global",
+            "date": "2017-05-01",
+            "value": 102.6
+          },
+          {
+            "series": "Global",
+            "date": "2017-06-01",
+            "value": 126.8
+          },
+          {
+            "series": "Global",
+            "date": "2017-07-01",
+            "value": 102.8
+          },
+          {
+            "series": "Global",
+            "date": "2017-08-01",
+            "value": 138.5
+          },
+          {
+            "series": "Global",
+            "date": "2017-09-01",
+            "value": 115.5
+          },
+          {
+            "series": "Global",
+            "date": "2017-10-01",
+            "value": 91.5
+          },
+          {
+            "series": "Global",
+            "date": "2017-11-01",
+            "value": 92.6
+          },
+          {
+            "series": "Global",
+            "date": "2017-12-01",
+            "value": 82.7
+          },
+          {
+            "series": "Global",
+            "date": "2018-01-01",
+            "value": 92.4
+          },
+          {
+            "series": "Global",
+            "date": "2018-02-01",
+            "value": 64.5
+          },
+          {
+            "series": "Global",
+            "date": "2018-03-01",
+            "value": 112.0
+          },
+          {
+            "series": "Global",
+            "date": "2018-04-01",
+            "value": 123.3
+          },
+          {
+            "series": "Global",
+            "date": "2018-05-01",
+            "value": 125.7
+          },
+          {
+            "series": "Global",
+            "date": "2018-06-01",
+            "value": 104.0
+          },
+          {
+            "series": "Global",
+            "date": "2018-07-01",
+            "value": 110.0
+          },
+          {
+            "series": "Global",
+            "date": "2018-08-01",
+            "value": 112.7
+          },
+          {
+            "series": "Global",
+            "date": "2018-09-01",
+            "value": 75.1
+          },
+          {
+            "series": "Global",
+            "date": "2018-10-01",
+            "value": 92.0
+          },
+          {
+            "series": "Global",
+            "date": "2018-11-01",
+            "value": 80.4
+          },
+          {
+            "series": "Global",
+            "date": "2018-12-01",
+            "value": 90.6
+          },
+          {
+            "series": "Global",
+            "date": "2019-01-01",
+            "value": 87.4
+          },
+          {
+            "series": "Global",
+            "date": "2019-02-01",
+            "value": 96.8
+          },
+          {
+            "series": "Global",
+            "date": "2019-03-01",
+            "value": 82.3
+          },
+          {
+            "series": "Global",
+            "date": "2019-04-01",
+            "value": 79.3
+          },
+          {
+            "series": "Global",
+            "date": "2019-05-01",
+            "value": 106.5
+          },
+          {
+            "series": "Global",
+            "date": "2019-06-01",
+            "value": 106.6
+          },
+          {
+            "series": "Global",
+            "date": "2019-07-01",
+            "value": 93.5
+          },
+          {
+            "series": "Global",
+            "date": "2019-08-01",
+            "value": 103.4
+          },
+          {
+            "series": "Global",
+            "date": "2019-09-01",
+            "value": 90.4
+          },
+          {
+            "series": "Global",
+            "date": "2019-10-01",
+            "value": 97.8
+          },
+          {
+            "series": "Global",
+            "date": "2019-11-01",
+            "value": 73.1
+          },
+          {
+            "series": "Global",
+            "date": "2019-12-01",
+            "value": 74.3
+          },
+          {
+            "series": "Global",
+            "date": "2020-01-01",
+            "value": 138.4
+          },
+          {
+            "series": "Global",
+            "date": "2020-02-01",
+            "value": 76.0
+          },
+          {
+            "series": "Global",
+            "date": "2020-03-01",
+            "value": 81.5
+          },
+          {
+            "series": "Global",
+            "date": "2020-04-01",
+            "value": 69.3
+          },
+          {
+            "series": "Global",
+            "date": "2020-05-01",
+            "value": 68.5
+          },
+          {
+            "series": "Global",
+            "date": "2020-06-01",
+            "value": 71.2
+          },
+          {
+            "series": "Global",
+            "date": "2020-07-01",
+            "value": 66.5
+          },
+          {
+            "series": "Global",
+            "date": "2020-08-01",
+            "value": 65.5
+          },
+          {
+            "series": "Global",
+            "date": "2020-09-01",
+            "value": 80.4
+          },
+          {
+            "series": "Global",
+            "date": "2020-10-01",
+            "value": 76.1
+          },
+          {
+            "series": "Global",
+            "date": "2020-11-01",
+            "value": 70.1
+          },
+          {
+            "series": "Global",
+            "date": "2020-12-01",
+            "value": 64.1
+          },
+          {
+            "series": "Global",
+            "date": "2021-01-01",
+            "value": 77.4
+          },
+          {
+            "series": "Global",
+            "date": "2021-02-01",
+            "value": 74.0
+          },
+          {
+            "series": "Global",
+            "date": "2021-03-01",
+            "value": 78.6
+          },
+          {
+            "series": "Global",
+            "date": "2021-04-01",
+            "value": 88.2
+          },
+          {
+            "series": "Global",
+            "date": "2021-05-01",
+            "value": 93.0
+          },
+          {
+            "series": "Global",
+            "date": "2021-06-01",
+            "value": 74.1
+          },
+          {
+            "series": "Global",
+            "date": "2021-07-01",
+            "value": 58.4
+          },
+          {
+            "series": "Global",
+            "date": "2021-08-01",
+            "value": 89.5
+          },
+          {
+            "series": "Global",
+            "date": "2021-09-01",
+            "value": 80.7
+          },
+          {
+            "series": "Global",
+            "date": "2021-10-01",
+            "value": 79.0
+          },
+          {
+            "series": "Global",
+            "date": "2021-11-01",
+            "value": 86.6
+          },
+          {
+            "series": "Global",
+            "date": "2021-12-01",
+            "value": 105.3
+          },
+          {
+            "series": "Global",
+            "date": "2022-01-01",
+            "value": 138.7
+          },
+          {
+            "series": "Global",
+            "date": "2022-02-01",
+            "value": 216.2
+          },
+          {
+            "series": "Global",
+            "date": "2022-03-01",
+            "value": 319.0
+          },
+          {
+            "series": "Global",
+            "date": "2022-04-01",
+            "value": 191.1
+          },
+          {
+            "series": "Global",
+            "date": "2022-05-01",
+            "value": 142.3
+          },
+          {
+            "series": "Global",
+            "date": "2022-06-01",
+            "value": 130.7
+          },
+          {
+            "series": "Global",
+            "date": "2022-07-01",
+            "value": 117.2
+          },
+          {
+            "series": "Global",
+            "date": "2022-08-01",
+            "value": 132.9
+          },
+          {
+            "series": "Global",
+            "date": "2022-09-01",
+            "value": 132.0
+          },
+          {
+            "series": "Global",
+            "date": "2022-10-01",
+            "value": 143.2
+          },
+          {
+            "series": "Global",
+            "date": "2022-11-01",
+            "value": 116.7
+          },
+          {
+            "series": "Global",
+            "date": "2022-12-01",
+            "value": 111.2
+          },
+          {
+            "series": "Global",
+            "date": "2023-01-01",
+            "value": 104.3
+          },
+          {
+            "series": "Global",
+            "date": "2023-02-01",
+            "value": 121.0
+          },
+          {
+            "series": "Global",
+            "date": "2023-03-01",
+            "value": 105.4
+          },
+          {
+            "series": "Global",
+            "date": "2023-04-01",
+            "value": 106.8
+          },
+          {
+            "series": "Global",
+            "date": "2023-05-01",
+            "value": 108.5
+          },
+          {
+            "series": "Global",
+            "date": "2023-06-01",
+            "value": 110.5
+          },
+          {
+            "series": "Global",
+            "date": "2023-07-01",
+            "value": 107.4
+          },
+          {
+            "series": "Global",
+            "date": "2023-08-01",
+            "value": 101.1
+          },
+          {
+            "series": "Global",
+            "date": "2023-09-01",
+            "value": 98.6
+          },
+          {
+            "series": "Global",
+            "date": "2023-10-01",
+            "value": 197.9
+          },
+          {
+            "series": "Global",
+            "date": "2023-11-01",
+            "value": 156.7
+          },
+          {
+            "series": "Global",
+            "date": "2023-12-01",
+            "value": 142.3
+          },
+          {
+            "series": "Global",
+            "date": "2024-01-01",
+            "value": 160.4
+          },
+          {
+            "series": "Global",
+            "date": "2024-02-01",
+            "value": 146.6
+          },
+          {
+            "series": "Global",
+            "date": "2024-03-01",
+            "value": 133.2
+          },
+          {
+            "series": "Global",
+            "date": "2024-04-01",
+            "value": 163.9
+          },
+          {
+            "series": "Global",
+            "date": "2024-05-01",
+            "value": 130.5
+          },
+          {
+            "series": "Global",
+            "date": "2024-06-01",
+            "value": 113.1
+          },
+          {
+            "series": "Global",
+            "date": "2024-07-01",
+            "value": 92.4
+          },
+          {
+            "series": "Global",
+            "date": "2024-08-01",
+            "value": 141.0
+          },
+          {
+            "series": "Global",
+            "date": "2024-09-01",
+            "value": 130.4
+          },
+          {
+            "series": "Global",
+            "date": "2024-10-01",
+            "value": 130.7
+          },
+          {
+            "series": "Global",
+            "date": "2024-11-01",
+            "value": 128.9
+          },
+          {
+            "series": "Global",
+            "date": "2024-12-01",
+            "value": 142.4
+          },
+          {
+            "series": "Global",
+            "date": "2025-01-01",
+            "value": 113.2
+          },
+          {
+            "series": "Global",
+            "date": "2025-02-01",
+            "value": 137.0
+          },
+          {
+            "series": "Global",
+            "date": "2025-03-01",
+            "value": 175.9
+          },
+          {
+            "series": "Global",
+            "date": "2025-04-01",
+            "value": 141.2
+          },
+          {
+            "series": "Global",
+            "date": "2025-05-01",
+            "value": 167.0
+          },
+          {
+            "series": "Global",
+            "date": "2025-06-01",
+            "value": 222.3
+          },
+          {
+            "series": "Global",
+            "date": "2025-07-01",
+            "value": 134.2
+          },
+          {
+            "series": "Global",
+            "date": "2025-08-01",
+            "value": 139.0
+          },
+          {
+            "series": "Global",
+            "date": "2025-09-01",
+            "value": 124.1
+          },
+          {
+            "series": "Global",
+            "date": "2025-10-01",
+            "value": 154.3
+          },
+          {
+            "series": "Global",
+            "date": "2025-11-01",
+            "value": 104.2
+          },
+          {
+            "series": "Global",
+            "date": "2025-12-01",
+            "value": 132.5
+          },
+          {
+            "series": "Global",
+            "date": "2026-01-01",
+            "value": 168.0
+          },
+          {
+            "series": "Global",
+            "date": "2026-02-01",
+            "value": 121.6
+          },
+          {
+            "series": "Global",
+            "date": "2026-03-01",
+            "value": 330.2
+          },
+          {
+            "series": "Global",
+            "date": "2026-04-01",
+            "value": 248.2
+          },
+          {
+            "series": "Global",
+            "date": "2026-05-01",
+            "value": 202.1
+          },
+          {
+            "series": "Global",
+            "date": "2026-06-01",
+            "value": 178.0
+          },
+          {
+            "series": "Global",
+            "date": "2026-07-01",
+            "value": 167.9
+          },
+          {
+            "series": "Global",
+            "date": "2026-08-01",
+            "value": 125.6
+          },
+          {
+            "series": "Global",
+            "date": "2026-09-01",
+            "value": 146.2
+          }
+        ]
+      },
+      "comparable_units": true,
+      "metadata_changes": {
+        "note": {
+          "before": [
+            "Indice de couverture médiatique. Ne mesure ni le trafic maritime ni une probabilité de conflit. Édition locale : août 2026 ; l’archive publiée s’arrête en juin.",
+            "News-based index. Neither maritime traffic nor a probability of conflict. Local edition: August 2026; the published archive ends in June."
+          ],
+          "after": [
+            "Extrait du producteur daté du 2 octobre 2026, jusqu’à septembre. Des valeurs historiques diffèrent de l’édition précédente ; leur cause reste à examiner. Candidat local, sans fusion.",
+            "Producer extract dated 2 October 2026, through September. Historical values differ from the previous edition; the cause remains to be reviewed. Local candidate, without merging."
+          ]
+        }
+      },
+      "lineage_changed": true,
+      "source_metadata_changed": true,
+      "added": [
+        {
+          "series": "Global",
+          "date": "2026-09-01",
+          "value": 146.2
+        }
+      ],
+      "removed": [],
+      "revised": [
+        {
+          "series": "Global",
+          "date": "2010-01-01",
+          "before": 91.58102416992188,
+          "after": 91.6
+        },
+        {
+          "series": "Global",
+          "date": "2010-02-01",
+          "before": 80.72535705566406,
+          "after": 80.7
+        },
+        {
+          "series": "Global",
+          "date": "2010-03-01",
+          "before": 74.116943359375,
+          "after": 74.1
+        },
+        {
+          "series": "Global",
+          "date": "2010-04-01",
+          "before": 88.76158142089844,
+          "after": 88.8
+        },
+        {
+          "series": "Global",
+          "date": "2010-05-01",
+          "before": 88.95870971679688,
+          "after": 89.0
+        },
+        {
+          "series": "Global",
+          "date": "2010-06-01",
+          "before": 96.45369720458984,
+          "after": 96.5
+        },
+        {
+          "series": "Global",
+          "date": "2010-07-01",
+          "before": 79.38137817382812,
+          "after": 79.4
+        },
+        {
+          "series": "Global",
+          "date": "2010-08-01",
+          "before": 80.99386596679688,
+          "after": 81.0
+        },
+        {
+          "series": "Global",
+          "date": "2010-09-01",
+          "before": 71.16854858398438,
+          "after": 71.2
+        },
+        {
+          "series": "Global",
+          "date": "2010-10-01",
+          "before": 65.99193572998047,
+          "after": 66.0
+        },
+        {
+          "series": "Global",
+          "date": "2010-11-01",
+          "before": 94.70516967773438,
+          "after": 94.7
+        },
+        {
+          "series": "Global",
+          "date": "2010-12-01",
+          "before": 97.20389556884766,
+          "after": 97.2
+        },
+        {
+          "series": "Global",
+          "date": "2011-01-01",
+          "before": 79.42161560058594,
+          "after": 79.4
+        },
+        {
+          "series": "Global",
+          "date": "2011-02-01",
+          "before": 90.01448822021484,
+          "after": 90.0
+        },
+        {
+          "series": "Global",
+          "date": "2011-03-01",
+          "before": 136.8883056640625,
+          "after": 136.9
+        },
+        {
+          "series": "Global",
+          "date": "2011-04-01",
+          "before": 91.01776885986328,
+          "after": 91.0
+        },
+        {
+          "series": "Global",
+          "date": "2011-05-01",
+          "before": 105.34491729736328,
+          "after": 105.3
+        },
+        {
+          "series": "Global",
+          "date": "2011-06-01",
+          "before": 84.391845703125,
+          "after": 84.4
+        },
+        {
+          "series": "Global",
+          "date": "2011-07-01",
+          "before": 78.92475891113281,
+          "after": 78.9
+        },
+        {
+          "series": "Global",
+          "date": "2011-08-01",
+          "before": 86.95156860351562,
+          "after": 87.0
+        },
+        {
+          "series": "Global",
+          "date": "2011-09-01",
+          "before": 83.35044860839844,
+          "after": 83.4
+        },
+        {
+          "series": "Global",
+          "date": "2011-10-01",
+          "before": 76.33993530273438,
+          "after": 76.3
+        },
+        {
+          "series": "Global",
+          "date": "2011-11-01",
+          "before": 83.15767669677734,
+          "after": 83.2
+        },
+        {
+          "series": "Global",
+          "date": "2011-12-01",
+          "before": 85.34132385253906,
+          "after": 85.3
+        },
+        {
+          "series": "Global",
+          "date": "2012-01-01",
+          "before": 79.63497161865234,
+          "after": 79.6
+        },
+        {
+          "series": "Global",
+          "date": "2012-02-01",
+          "before": 92.4458236694336,
+          "after": 92.4
+        },
+        {
+          "series": "Global",
+          "date": "2012-03-01",
+          "before": 88.75997924804688,
+          "after": 88.8
+        },
+        {
+          "series": "Global",
+          "date": "2012-04-01",
+          "before": 96.01668548583984,
+          "after": 96.0
+        },
+        {
+          "series": "Global",
+          "date": "2012-05-01",
+          "before": 78.17115783691406,
+          "after": 78.2
+        },
+        {
+          "series": "Global",
+          "date": "2012-06-01",
+          "before": 77.82243347167969,
+          "after": 77.8
+        },
+        {
+          "series": "Global",
+          "date": "2012-07-01",
+          "before": 82.80802154541016,
+          "after": 82.8
+        },
+        {
+          "series": "Global",
+          "date": "2012-08-01",
+          "before": 74.87835693359375,
+          "after": 74.9
+        },
+        {
+          "series": "Global",
+          "date": "2012-09-01",
+          "before": 69.28050994873047,
+          "after": 69.3
+        },
+        {
+          "series": "Global",
+          "date": "2012-10-01",
+          "before": 81.66366577148438,
+          "after": 81.7
+        },
+        {
+          "series": "Global",
+          "date": "2012-11-01",
+          "before": 81.38964080810547,
+          "after": 81.4
+        },
+        {
+          "series": "Global",
+          "date": "2012-12-01",
+          "before": 74.83155822753906,
+          "after": 74.8
+        },
+        {
+          "series": "Global",
+          "date": "2013-01-01",
+          "before": 90.6574935913086,
+          "after": 90.7
+        },
+        {
+          "series": "Global",
+          "date": "2013-02-01",
+          "before": 81.59033203125,
+          "after": 81.6
+        },
+        {
+          "series": "Global",
+          "date": "2013-03-01",
+          "before": 75.89672088623047,
+          "after": 75.9
+        },
+        {
+          "series": "Global",
+          "date": "2013-04-01",
+          "before": 95.10787200927734,
+          "after": 95.1
+        },
+        {
+          "series": "Global",
+          "date": "2013-05-01",
+          "before": 83.71731567382812,
+          "after": 83.7
+        },
+        {
+          "series": "Global",
+          "date": "2013-06-01",
+          "before": 82.97300720214844,
+          "after": 83.0
+        },
+        {
+          "series": "Global",
+          "date": "2013-07-01",
+          "before": 73.97581481933594,
+          "after": 74.0
+        },
+        {
+          "series": "Global",
+          "date": "2013-08-01",
+          "before": 90.95674896240234,
+          "after": 91.0
+        },
+        {
+          "series": "Global",
+          "date": "2013-09-01",
+          "before": 100.4593276977539,
+          "after": 100.5
+        },
+        {
+          "series": "Global",
+          "date": "2013-10-01",
+          "before": 72.95311737060547,
+          "after": 73.0
+        },
+        {
+          "series": "Global",
+          "date": "2013-11-01",
+          "before": 77.77902221679688,
+          "after": 77.8
+        },
+        {
+          "series": "Global",
+          "date": "2013-12-01",
+          "before": 70.37248992919922,
+          "after": 70.4
+        },
+        {
+          "series": "Global",
+          "date": "2014-01-01",
+          "before": 77.91596984863281,
+          "after": 77.9
+        },
+        {
+          "series": "Global",
+          "date": "2014-02-01",
+          "before": 69.00352478027344,
+          "after": 69.0
+        },
+        {
+          "series": "Global",
+          "date": "2014-03-01",
+          "before": 119.83855438232422,
+          "after": 119.8
+        },
+        {
+          "series": "Global",
+          "date": "2014-04-01",
+          "before": 93.22154235839844,
+          "after": 93.2
+        },
+        {
+          "series": "Global",
+          "date": "2014-05-01",
+          "before": 83.4288558959961,
+          "after": 83.4
+        },
+        {
+          "series": "Global",
+          "date": "2014-06-01",
+          "before": 98.76710510253906,
+          "after": 98.8
+        },
+        {
+          "series": "Global",
+          "date": "2014-07-01",
+          "before": 138.7539520263672,
+          "after": 138.8
+        },
+        {
+          "series": "Global",
+          "date": "2014-08-01",
+          "before": 136.44558715820312,
+          "after": 136.4
+        },
+        {
+          "series": "Global",
+          "date": "2014-09-01",
+          "before": 131.55665588378906,
+          "after": 131.6
+        },
+        {
+          "series": "Global",
+          "date": "2014-10-01",
+          "before": 83.66100311279297,
+          "after": 83.7
+        },
+        {
+          "series": "Global",
+          "date": "2014-11-01",
+          "before": 84.38005065917969,
+          "after": 84.4
+        },
+        {
+          "series": "Global",
+          "date": "2014-12-01",
+          "before": 86.5262222290039,
+          "after": 86.5
+        },
+        {
+          "series": "Global",
+          "date": "2015-01-01",
+          "before": 111.9856948852539,
+          "after": 112.0
+        },
+        {
+          "series": "Global",
+          "date": "2015-02-01",
+          "before": 111.92469787597656,
+          "after": 111.9
+        },
+        {
+          "series": "Global",
+          "date": "2015-03-01",
+          "before": 104.23526763916016,
+          "after": 104.2
+        },
+        {
+          "series": "Global",
+          "date": "2015-04-01",
+          "before": 102.19049072265625,
+          "after": 102.2
+        },
+        {
+          "series": "Global",
+          "date": "2015-05-01",
+          "before": 76.2623291015625,
+          "after": 76.3
+        },
+        {
+          "series": "Global",
+          "date": "2015-06-01",
+          "before": 85.90596771240234,
+          "after": 85.9
+        },
+        {
+          "series": "Global",
+          "date": "2015-07-01",
+          "before": 106.80866241455078,
+          "after": 106.8
+        },
+        {
+          "series": "Global",
+          "date": "2015-08-01",
+          "before": 82.47853088378906,
+          "after": 82.5
+        },
+        {
+          "series": "Global",
+          "date": "2015-09-01",
+          "before": 98.7674560546875,
+          "after": 98.8
+        },
+        {
+          "series": "Global",
+          "date": "2015-10-01",
+          "before": 91.931884765625,
+          "after": 91.9
+        },
+        {
+          "series": "Global",
+          "date": "2015-11-01",
+          "before": 150.71588134765625,
+          "after": 150.7
+        },
+        {
+          "series": "Global",
+          "date": "2015-12-01",
+          "before": 148.23687744140625,
+          "after": 148.2
+        },
+        {
+          "series": "Global",
+          "date": "2016-01-01",
+          "before": 118.21114349365234,
+          "after": 118.2
+        },
+        {
+          "series": "Global",
+          "date": "2016-02-01",
+          "before": 103.74964904785156,
+          "after": 103.7
+        },
+        {
+          "series": "Global",
+          "date": "2016-03-01",
+          "before": 109.72029113769531,
+          "after": 109.7
+        },
+        {
+          "series": "Global",
+          "date": "2016-04-01",
+          "before": 85.22145080566406,
+          "after": 85.2
+        },
+        {
+          "series": "Global",
+          "date": "2016-05-01",
+          "before": 88.3324203491211,
+          "after": 88.3
+        },
+        {
+          "series": "Global",
+          "date": "2016-06-01",
+          "before": 90.16812896728516,
+          "after": 90.2
+        },
+        {
+          "series": "Global",
+          "date": "2016-07-01",
+          "before": 114.6104507446289,
+          "after": 114.6
+        },
+        {
+          "series": "Global",
+          "date": "2016-08-01",
+          "before": 98.73848724365234,
+          "after": 98.7
+        },
+        {
+          "series": "Global",
+          "date": "2016-09-01",
+          "before": 104.54522705078125,
+          "after": 104.5
+        },
+        {
+          "series": "Global",
+          "date": "2016-10-01",
+          "before": 85.74778747558594,
+          "after": 85.7
+        },
+        {
+          "series": "Global",
+          "date": "2016-11-01",
+          "before": 82.91875457763672,
+          "after": 82.9
+        },
+        {
+          "series": "Global",
+          "date": "2016-12-01",
+          "before": 102.18046569824219,
+          "after": 102.2
+        },
+        {
+          "series": "Global",
+          "date": "2017-01-01",
+          "before": 105.20123291015625,
+          "after": 105.2
+        },
+        {
+          "series": "Global",
+          "date": "2017-02-01",
+          "before": 114.20635986328125,
+          "after": 114.2
+        },
+        {
+          "series": "Global",
+          "date": "2017-03-01",
+          "before": 96.63587951660156,
+          "after": 96.6
+        },
+        {
+          "series": "Global",
+          "date": "2017-04-01",
+          "before": 119.45992279052734,
+          "after": 119.5
+        },
+        {
+          "series": "Global",
+          "date": "2017-05-01",
+          "before": 102.57996368408203,
+          "after": 102.6
+        },
+        {
+          "series": "Global",
+          "date": "2017-06-01",
+          "before": 126.78901672363281,
+          "after": 126.8
+        },
+        {
+          "series": "Global",
+          "date": "2017-07-01",
+          "before": 102.81346130371094,
+          "after": 102.8
+        },
+        {
+          "series": "Global",
+          "date": "2017-08-01",
+          "before": 138.5316162109375,
+          "after": 138.5
+        },
+        {
+          "series": "Global",
+          "date": "2017-09-01",
+          "before": 115.5344467163086,
+          "after": 115.5
+        },
+        {
+          "series": "Global",
+          "date": "2017-10-01",
+          "before": 91.4615707397461,
+          "after": 91.5
+        },
+        {
+          "series": "Global",
+          "date": "2017-11-01",
+          "before": 92.59601593017578,
+          "after": 92.6
+        },
+        {
+          "series": "Global",
+          "date": "2017-12-01",
+          "before": 82.71825408935547,
+          "after": 82.7
+        },
+        {
+          "series": "Global",
+          "date": "2018-01-01",
+          "before": 92.42678833007812,
+          "after": 92.4
+        },
+        {
+          "series": "Global",
+          "date": "2018-02-01",
+          "before": 64.49137115478516,
+          "after": 64.5
+        },
+        {
+          "series": "Global",
+          "date": "2018-03-01",
+          "before": 111.96229553222656,
+          "after": 112.0
+        },
+        {
+          "series": "Global",
+          "date": "2018-04-01",
+          "before": 123.26347351074219,
+          "after": 123.3
+        },
+        {
+          "series": "Global",
+          "date": "2018-05-01",
+          "before": 125.66661834716797,
+          "after": 125.7
+        },
+        {
+          "series": "Global",
+          "date": "2018-06-01",
+          "before": 103.96858978271484,
+          "after": 104.0
+        },
+        {
+          "series": "Global",
+          "date": "2018-07-01",
+          "before": 110.02842712402344,
+          "after": 110.0
+        },
+        {
+          "series": "Global",
+          "date": "2018-08-01",
+          "before": 112.74168395996094,
+          "after": 112.7
+        },
+        {
+          "series": "Global",
+          "date": "2018-09-01",
+          "before": 75.05390930175781,
+          "after": 75.1
+        },
+        {
+          "series": "Global",
+          "date": "2018-10-01",
+          "before": 92.0164794921875,
+          "after": 92.0
+        },
+        {
+          "series": "Global",
+          "date": "2018-11-01",
+          "before": 80.40758514404297,
+          "after": 80.4
+        },
+        {
+          "series": "Global",
+          "date": "2018-12-01",
+          "before": 90.607666015625,
+          "after": 90.6
+        },
+        {
+          "series": "Global",
+          "date": "2019-01-01",
+          "before": 87.42410278320312,
+          "after": 87.4
+        },
+        {
+          "series": "Global",
+          "date": "2019-02-01",
+          "before": 96.80016326904297,
+          "after": 96.8
+        },
+        {
+          "series": "Global",
+          "date": "2019-03-01",
+          "before": 82.32829284667969,
+          "after": 82.3
+        },
+        {
+          "series": "Global",
+          "date": "2019-04-01",
+          "before": 79.25344848632812,
+          "after": 79.3
+        },
+        {
+          "series": "Global",
+          "date": "2019-05-01",
+          "before": 106.4719009399414,
+          "after": 106.5
+        },
+        {
+          "series": "Global",
+          "date": "2019-06-01",
+          "before": 106.58845520019531,
+          "after": 106.6
+        },
+        {
+          "series": "Global",
+          "date": "2019-07-01",
+          "before": 93.52125549316406,
+          "after": 93.5
+        },
+        {
+          "series": "Global",
+          "date": "2019-08-01",
+          "before": 103.4044189453125,
+          "after": 103.4
+        },
+        {
+          "series": "Global",
+          "date": "2019-09-01",
+          "before": 90.36798858642578,
+          "after": 90.4
+        },
+        {
+          "series": "Global",
+          "date": "2019-10-01",
+          "before": 97.83673095703125,
+          "after": 97.8
+        },
+        {
+          "series": "Global",
+          "date": "2019-11-01",
+          "before": 73.07838439941406,
+          "after": 73.1
+        },
+        {
+          "series": "Global",
+          "date": "2019-12-01",
+          "before": 74.27989196777344,
+          "after": 74.3
+        },
+        {
+          "series": "Global",
+          "date": "2020-01-01",
+          "before": 138.4209442138672,
+          "after": 138.4
+        },
+        {
+          "series": "Global",
+          "date": "2020-02-01",
+          "before": 75.95555877685547,
+          "after": 76.0
+        },
+        {
+          "series": "Global",
+          "date": "2020-03-01",
+          "before": 81.54003143310547,
+          "after": 81.5
+        },
+        {
+          "series": "Global",
+          "date": "2020-04-01",
+          "before": 69.33940124511719,
+          "after": 69.3
+        },
+        {
+          "series": "Global",
+          "date": "2020-05-01",
+          "before": 68.50721740722656,
+          "after": 68.5
+        },
+        {
+          "series": "Global",
+          "date": "2020-06-01",
+          "before": 71.22785949707031,
+          "after": 71.2
+        },
+        {
+          "series": "Global",
+          "date": "2020-07-01",
+          "before": 66.47328186035156,
+          "after": 66.5
+        },
+        {
+          "series": "Global",
+          "date": "2020-08-01",
+          "before": 65.46604919433594,
+          "after": 65.5
+        },
+        {
+          "series": "Global",
+          "date": "2020-09-01",
+          "before": 80.37738037109375,
+          "after": 80.4
+        },
+        {
+          "series": "Global",
+          "date": "2020-10-01",
+          "before": 76.08316802978516,
+          "after": 76.1
+        },
+        {
+          "series": "Global",
+          "date": "2020-11-01",
+          "before": 70.06746673583984,
+          "after": 70.1
+        },
+        {
+          "series": "Global",
+          "date": "2020-12-01",
+          "before": 64.06729125976562,
+          "after": 64.1
+        },
+        {
+          "series": "Global",
+          "date": "2021-01-01",
+          "before": 77.418701171875,
+          "after": 77.4
+        },
+        {
+          "series": "Global",
+          "date": "2021-02-01",
+          "before": 73.95680236816406,
+          "after": 74.0
+        },
+        {
+          "series": "Global",
+          "date": "2021-03-01",
+          "before": 78.61876678466797,
+          "after": 78.6
+        },
+        {
+          "series": "Global",
+          "date": "2021-04-01",
+          "before": 88.16622161865234,
+          "after": 88.2
+        },
+        {
+          "series": "Global",
+          "date": "2021-05-01",
+          "before": 93.00713348388672,
+          "after": 93.0
+        },
+        {
+          "series": "Global",
+          "date": "2021-06-01",
+          "before": 74.12712097167969,
+          "after": 74.1
+        },
+        {
+          "series": "Global",
+          "date": "2021-07-01",
+          "before": 58.42076873779297,
+          "after": 58.4
+        },
+        {
+          "series": "Global",
+          "date": "2021-08-01",
+          "before": 89.4865493774414,
+          "after": 89.5
+        },
+        {
+          "series": "Global",
+          "date": "2021-09-01",
+          "before": 80.69696807861328,
+          "after": 80.7
+        },
+        {
+          "series": "Global",
+          "date": "2021-10-01",
+          "before": 79.02923583984375,
+          "after": 79.0
+        },
+        {
+          "series": "Global",
+          "date": "2021-11-01",
+          "before": 86.56914520263672,
+          "after": 86.6
+        },
+        {
+          "series": "Global",
+          "date": "2021-12-01",
+          "before": 105.34542083740234,
+          "after": 105.3
+        },
+        {
+          "series": "Global",
+          "date": "2022-01-01",
+          "before": 138.67498779296875,
+          "after": 138.7
+        },
+        {
+          "series": "Global",
+          "date": "2022-02-01",
+          "before": 216.1590118408203,
+          "after": 216.2
+        },
+        {
+          "series": "Global",
+          "date": "2022-03-01",
+          "before": 318.9549255371094,
+          "after": 319.0
+        },
+        {
+          "series": "Global",
+          "date": "2022-04-01",
+          "before": 191.14309692382812,
+          "after": 191.1
+        },
+        {
+          "series": "Global",
+          "date": "2022-05-01",
+          "before": 142.25848388671875,
+          "after": 142.3
+        },
+        {
+          "series": "Global",
+          "date": "2022-06-01",
+          "before": 130.7073211669922,
+          "after": 130.7
+        },
+        {
+          "series": "Global",
+          "date": "2022-07-01",
+          "before": 117.17676544189453,
+          "after": 117.2
+        },
+        {
+          "series": "Global",
+          "date": "2022-08-01",
+          "before": 132.86322021484375,
+          "after": 132.9
+        },
+        {
+          "series": "Global",
+          "date": "2022-09-01",
+          "before": 131.98587036132812,
+          "after": 132.0
+        },
+        {
+          "series": "Global",
+          "date": "2022-10-01",
+          "before": 143.16241455078125,
+          "after": 143.2
+        },
+        {
+          "series": "Global",
+          "date": "2022-11-01",
+          "before": 116.7162857055664,
+          "after": 116.7
+        },
+        {
+          "series": "Global",
+          "date": "2022-12-01",
+          "before": 111.19593811035156,
+          "after": 111.2
+        },
+        {
+          "series": "Global",
+          "date": "2023-01-01",
+          "before": 104.26704406738281,
+          "after": 104.3
+        },
+        {
+          "series": "Global",
+          "date": "2023-02-01",
+          "before": 120.99437713623047,
+          "after": 121.0
+        },
+        {
+          "series": "Global",
+          "date": "2023-03-01",
+          "before": 105.37997436523438,
+          "after": 105.4
+        },
+        {
+          "series": "Global",
+          "date": "2023-04-01",
+          "before": 106.80965423583984,
+          "after": 106.8
+        },
+        {
+          "series": "Global",
+          "date": "2023-05-01",
+          "before": 108.46768188476562,
+          "after": 108.5
+        },
+        {
+          "series": "Global",
+          "date": "2023-06-01",
+          "before": 110.52894592285156,
+          "after": 110.5
+        },
+        {
+          "series": "Global",
+          "date": "2023-07-01",
+          "before": 107.44878387451172,
+          "after": 107.4
+        },
+        {
+          "series": "Global",
+          "date": "2023-08-01",
+          "before": 101.14118194580078,
+          "after": 101.1
+        },
+        {
+          "series": "Global",
+          "date": "2023-09-01",
+          "before": 98.63481140136719,
+          "after": 98.6
+        },
+        {
+          "series": "Global",
+          "date": "2023-10-01",
+          "before": 197.8870086669922,
+          "after": 197.9
+        },
+        {
+          "series": "Global",
+          "date": "2023-11-01",
+          "before": 156.69613647460938,
+          "after": 156.7
+        },
+        {
+          "series": "Global",
+          "date": "2023-12-01",
+          "before": 142.2794647216797,
+          "after": 142.3
+        },
+        {
+          "series": "Global",
+          "date": "2024-01-01",
+          "before": 160.3736572265625,
+          "after": 160.4
+        },
+        {
+          "series": "Global",
+          "date": "2024-02-01",
+          "before": 146.59817504882812,
+          "after": 146.6
+        },
+        {
+          "series": "Global",
+          "date": "2024-03-01",
+          "before": 133.21316528320312,
+          "after": 133.2
+        },
+        {
+          "series": "Global",
+          "date": "2024-04-01",
+          "before": 163.9473419189453,
+          "after": 163.9
+        },
+        {
+          "series": "Global",
+          "date": "2024-05-01",
+          "before": 130.52186584472656,
+          "after": 130.5
+        },
+        {
+          "series": "Global",
+          "date": "2024-06-01",
+          "before": 113.0927963256836,
+          "after": 113.1
+        },
+        {
+          "series": "Global",
+          "date": "2024-07-01",
+          "before": 92.3948745727539,
+          "after": 92.4
+        },
+        {
+          "series": "Global",
+          "date": "2024-08-01",
+          "before": 140.97506713867188,
+          "after": 141.0
+        },
+        {
+          "series": "Global",
+          "date": "2024-09-01",
+          "before": 130.35877990722656,
+          "after": 130.4
+        },
+        {
+          "series": "Global",
+          "date": "2024-10-01",
+          "before": 130.689208984375,
+          "after": 130.7
+        },
+        {
+          "series": "Global",
+          "date": "2024-11-01",
+          "before": 128.90164184570312,
+          "after": 128.9
+        },
+        {
+          "series": "Global",
+          "date": "2024-12-01",
+          "before": 142.36643981933594,
+          "after": 142.4
+        },
+        {
+          "series": "Global",
+          "date": "2025-01-01",
+          "before": 113.233154296875,
+          "after": 113.2
+        },
+        {
+          "series": "Global",
+          "date": "2025-02-01",
+          "before": 136.9805908203125,
+          "after": 137.0
+        },
+        {
+          "series": "Global",
+          "date": "2025-03-01",
+          "before": 175.901123046875,
+          "after": 175.9
+        },
+        {
+          "series": "Global",
+          "date": "2025-04-01",
+          "before": 141.1845245361328,
+          "after": 141.2
+        },
+        {
+          "series": "Global",
+          "date": "2025-05-01",
+          "before": 167.42288208007812,
+          "after": 167.0
+        },
+        {
+          "series": "Global",
+          "date": "2025-06-01",
+          "before": 222.58563232421875,
+          "after": 222.3
+        },
+        {
+          "series": "Global",
+          "date": "2025-07-01",
+          "before": 134.64071655273438,
+          "after": 134.2
+        },
+        {
+          "series": "Global",
+          "date": "2025-08-01",
+          "before": 138.98846435546875,
+          "after": 139.0
+        },
+        {
+          "series": "Global",
+          "date": "2025-09-01",
+          "before": 125.86952209472656,
+          "after": 124.1
+        },
+        {
+          "series": "Global",
+          "date": "2025-10-01",
+          "before": 153.4799346923828,
+          "after": 154.3
+        },
+        {
+          "series": "Global",
+          "date": "2025-11-01",
+          "before": 103.939208984375,
+          "after": 104.2
+        },
+        {
+          "series": "Global",
+          "date": "2025-12-01",
+          "before": 132.48622131347656,
+          "after": 132.5
+        },
+        {
+          "series": "Global",
+          "date": "2026-01-01",
+          "before": 168.62986755371094,
+          "after": 168.0
+        },
+        {
+          "series": "Global",
+          "date": "2026-02-01",
+          "before": 119.86540985107422,
+          "after": 121.6
+        },
+        {
+          "series": "Global",
+          "date": "2026-03-01",
+          "before": 330.17681884765625,
+          "after": 330.2
+        },
+        {
+          "series": "Global",
+          "date": "2026-04-01",
+          "before": 250.28366088867188,
+          "after": 248.2
+        },
+        {
+          "series": "Global",
+          "date": "2026-05-01",
+          "before": 203.5819854736328,
+          "after": 202.1
+        },
+        {
+          "series": "Global",
+          "date": "2026-06-01",
+          "before": 179.9416961669922,
+          "after": 178.0
+        },
+        {
+          "series": "Global",
+          "date": "2026-07-01",
+          "before": 167.53224182128906,
+          "after": 167.9
+        },
+        {
+          "series": "Global",
+          "date": "2026-08-01",
+          "before": 117.9188461303711,
+          "after": 125.6
+        }
+      ],
+      "status": "CHANGED"
+    },
+    {
+      "id": "oda",
+      "before": {
+        "id": "oda",
+        "title": [
+          "Aide publique au développement / RNB",
+          "Official development assistance / GNI"
+        ],
+        "unit": "%",
+        "source": "OCDE–DAC · archive du site",
+        "url": "https://www.oecd.org/en/data/insights/data-explainers/2026/04/a-historic-decline-in-foreign-aid-preliminary-2025-oda-data.html",
+        "state": "archive",
+        "note": [
+          "Série archivée 2010–2025. L’année 2025 est préliminaire. La généalogie des années précédentes reste à compléter.",
+          "Archived series, 2010–2025. The 2025 value is preliminary; source lineage for earlier years remains incomplete."
+        ],
+        "rows": [
+          {
+            "series": "DAC",
+            "date": "2010-01-01",
+            "value": 0.32
+          },
+          {
+            "series": "DAC",
+            "date": "2011-01-01",
+            "value": 0.31
+          },
+          {
+            "series": "DAC",
+            "date": "2012-01-01",
+            "value": 0.29
+          },
+          {
+            "series": "DAC",
+            "date": "2013-01-01",
+            "value": 0.3
+          },
+          {
+            "series": "DAC",
+            "date": "2014-01-01",
+            "value": 0.29
+          },
+          {
+            "series": "DAC",
+            "date": "2015-01-01",
+            "value": 0.3
+          },
+          {
+            "series": "DAC",
+            "date": "2016-01-01",
+            "value": 0.32
+          },
+          {
+            "series": "DAC",
+            "date": "2017-01-01",
+            "value": 0.31
+          },
+          {
+            "series": "DAC",
+            "date": "2018-01-01",
+            "value": 0.31
+          },
+          {
+            "series": "DAC",
+            "date": "2019-01-01",
+            "value": 0.3
+          },
+          {
+            "series": "DAC",
+            "date": "2020-01-01",
+            "value": 0.32
+          },
+          {
+            "series": "DAC",
+            "date": "2021-01-01",
+            "value": 0.33
+          },
+          {
+            "series": "DAC",
+            "date": "2022-01-01",
+            "value": 0.36
+          },
+          {
+            "series": "DAC",
+            "date": "2023-01-01",
+            "value": 0.37
+          },
+          {
+            "series": "DAC",
+            "date": "2024-01-01",
+            "value": 0.33
+          },
+          {
+            "series": "DAC",
+            "date": "2025-01-01",
+            "value": 0.26
+          }
+        ]
+      },
+      "after": {
+        "id": "oda",
+        "title": [
+          "Aide publique au développement / RNB",
+          "Official development assistance / GNI"
+        ],
+        "unit": "%",
+        "source": "OCDE–DAC · archive du site",
+        "url": "https://www.oecd.org/en/data/insights/data-explainers/2026/04/a-historic-decline-in-foreign-aid-preliminary-2025-oda-data.html",
+        "state": "archive",
+        "note": [
+          "Série archivée 2010–2025. L’année 2025 est préliminaire. La généalogie des années précédentes reste à compléter.",
+          "Archived series, 2010–2025. The 2025 value is preliminary; source lineage for earlier years remains incomplete."
+        ],
+        "rows": [
+          {
+            "series": "DAC",
+            "date": "2010-01-01",
+            "value": 0.32
+          },
+          {
+            "series": "DAC",
+            "date": "2011-01-01",
+            "value": 0.31
+          },
+          {
+            "series": "DAC",
+            "date": "2012-01-01",
+            "value": 0.29
+          },
+          {
+            "series": "DAC",
+            "date": "2013-01-01",
+            "value": 0.3
+          },
+          {
+            "series": "DAC",
+            "date": "2014-01-01",
+            "value": 0.29
+          },
+          {
+            "series": "DAC",
+            "date": "2015-01-01",
+            "value": 0.3
+          },
+          {
+            "series": "DAC",
+            "date": "2016-01-01",
+            "value": 0.32
+          },
+          {
+            "series": "DAC",
+            "date": "2017-01-01",
+            "value": 0.31
+          },
+          {
+            "series": "DAC",
+            "date": "2018-01-01",
+            "value": 0.31
+          },
+          {
+            "series": "DAC",
+            "date": "2019-01-01",
+            "value": 0.3
+          },
+          {
+            "series": "DAC",
+            "date": "2020-01-01",
+            "value": 0.32
+          },
+          {
+            "series": "DAC",
+            "date": "2021-01-01",
+            "value": 0.33
+          },
+          {
+            "series": "DAC",
+            "date": "2022-01-01",
+            "value": 0.36
+          },
+          {
+            "series": "DAC",
+            "date": "2023-01-01",
+            "value": 0.37
+          },
+          {
+            "series": "DAC",
+            "date": "2024-01-01",
+            "value": 0.33
+          },
+          {
+            "series": "DAC",
+            "date": "2025-01-01",
+            "value": 0.26
+          }
+        ]
+      },
+      "comparable_units": true,
+      "metadata_changes": {},
+      "lineage_changed": false,
+      "source_metadata_changed": false,
+      "added": [],
+      "removed": [],
+      "revised": [],
+      "status": "UNCHANGED"
+    },
+    {
+      "id": "sovereign-spreads",
+      "before": {
+        "id": "sovereign-spreads",
+        "title": [
+          "Écarts souverains face à l’Allemagne",
+          "Sovereign spreads against Germany"
+        ],
+        "unit": "bp",
+        "source": "FRED/OECD long-term government bond yields, spread vs Germany",
+        "url": "https://fred.stlouisfed.org/categories/115",
+        "state": "observed",
+        "note": [
+          "Une observation par pays. Les dates diffèrent : avril pour l’Italie, mai pour les autres. Il ne s’agit pas d’un classement à date commune.",
+          "One observation per country. Dates differ: April for Italy, May for the others. This is not a ranking at a common date."
+        ],
+        "rows": [
+          {
+            "series": "France",
+            "date": "2026-05-01",
+            "value": 69.5
+          },
+          {
+            "series": "Greece",
+            "date": "2026-05-01",
+            "value": 70.3
+          },
+          {
+            "series": "Italy",
+            "date": "2026-04-01",
+            "value": 81.7
+          },
+          {
+            "series": "Spain",
+            "date": "2026-05-01",
+            "value": 43.6
+          }
+        ]
+      },
+      "after": {
+        "id": "sovereign-spreads",
+        "title": [
+          "Écarts souverains face à l’Allemagne",
+          "Sovereign spreads against Germany"
+        ],
+        "unit": "bp",
+        "source": "FRED/OECD long-term government bond yields, spread vs Germany",
+        "url": "https://fred.stlouisfed.org/categories/115",
+        "state": "observed",
+        "note": [
+          "Extrait du producteur : août 2026 pour les quatre pays. Les points anciens restent accessibles dans l’édition précédente. Candidat local à vérifier.",
+          "Producer extract: August 2026 for all four countries. Older points remain available in the previous edition. Local candidate for review."
+        ],
+        "rows": [
+          {
+            "series": "France",
+            "date": "2026-08-01",
+            "value": 82.0
+          },
+          {
+            "series": "Greece",
+            "date": "2026-08-01",
+            "value": 69.0
+          },
+          {
+            "series": "Italy",
+            "date": "2026-08-01",
+            "value": 80.6
+          },
+          {
+            "series": "Spain",
+            "date": "2026-08-01",
+            "value": 45.3
+          }
+        ]
+      },
+      "comparable_units": true,
+      "metadata_changes": {
+        "note": {
+          "before": [
+            "Une observation par pays. Les dates diffèrent : avril pour l’Italie, mai pour les autres. Il ne s’agit pas d’un classement à date commune.",
+            "One observation per country. Dates differ: April for Italy, May for the others. This is not a ranking at a common date."
+          ],
+          "after": [
+            "Extrait du producteur : août 2026 pour les quatre pays. Les points anciens restent accessibles dans l’édition précédente. Candidat local à vérifier.",
+            "Producer extract: August 2026 for all four countries. Older points remain available in the previous edition. Local candidate for review."
+          ]
+        }
+      },
+      "lineage_changed": true,
+      "source_metadata_changed": true,
+      "added": [
+        {
+          "series": "France",
+          "date": "2026-08-01",
+          "value": 82.0
+        },
+        {
+          "series": "Greece",
+          "date": "2026-08-01",
+          "value": 69.0
+        },
+        {
+          "series": "Italy",
+          "date": "2026-08-01",
+          "value": 80.6
+        },
+        {
+          "series": "Spain",
+          "date": "2026-08-01",
+          "value": 45.3
+        }
+      ],
+      "removed": [
+        {
+          "series": "France",
+          "date": "2026-05-01",
+          "value": 69.5
+        },
+        {
+          "series": "Greece",
+          "date": "2026-05-01",
+          "value": 70.3
+        },
+        {
+          "series": "Italy",
+          "date": "2026-04-01",
+          "value": 81.7
+        },
+        {
+          "series": "Spain",
+          "date": "2026-05-01",
+          "value": 43.6
+        }
+      ],
+      "revised": [],
+      "status": "CHANGED"
+    },
+    {
+      "id": "us-hy",
+      "before": {
+        "id": "us-hy",
+        "title": [
+          "Crédit américain · haut rendement",
+          "US high-yield credit spread"
+        ],
+        "unit": "pp",
+        "source": "FRED",
+        "url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
+        "state": "archive",
+        "note": [
+          "Point repris de l’instantané du 14 juillet 2026. Pas d’historique public associé dans ce paquet.",
+          "Point retained from the 14 July 2026 snapshot. No associated public history in this package."
+        ],
+        "rows": [
+          {
+            "series": "United States",
+            "date": "2026-07-10",
+            "value": 2.69
+          }
+        ]
+      },
+      "after": {
+        "id": "us-hy",
+        "title": [
+          "Crédit américain · haut rendement",
+          "US high-yield credit spread"
+        ],
+        "unit": "pp",
+        "source": "FRED",
+        "url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
+        "state": "archive",
+        "note": [
+          "Point repris de l’instantané du 14 juillet 2026. Pas d’historique public associé dans ce paquet.",
+          "Point retained from the 14 July 2026 snapshot. No associated public history in this package."
+        ],
+        "rows": [
+          {
+            "series": "United States",
+            "date": "2026-07-10",
+            "value": 2.69
+          }
+        ]
+      },
+      "comparable_units": true,
+      "metadata_changes": {},
+      "lineage_changed": false,
+      "source_metadata_changed": false,
+      "added": [],
+      "removed": [],
+      "revised": [],
+      "status": "UNCHANGED"
+    },
+    {
+      "id": "vix",
+      "before": {
+        "id": "vix",
+        "title": [
+          "Volatilité VIX",
+          "VIX volatility"
+        ],
+        "unit": "index",
+        "source": "FRED",
+        "url": "https://fred.stlouisfed.org/series/VIXCLS",
+        "state": "archive",
+        "note": [
+          "Point repris de l’instantané du 14 juillet 2026. Pas d’historique public associé dans ce paquet.",
+          "Point retained from the 14 July 2026 snapshot. No associated public history in this package."
+        ],
+        "rows": [
+          {
+            "series": "United States",
+            "date": "2026-07-10",
+            "value": 15.0
+          }
+        ]
+      },
+      "after": {
+        "id": "vix",
+        "title": [
+          "Volatilité VIX",
+          "VIX volatility"
+        ],
+        "unit": "index",
+        "source": "FRED",
+        "url": "https://fred.stlouisfed.org/series/VIXCLS",
+        "state": "archive",
+        "note": [
+          "Point repris de l’instantané du 14 juillet 2026. Pas d’historique public associé dans ce paquet.",
+          "Point retained from the 14 July 2026 snapshot. No associated public history in this package."
+        ],
+        "rows": [
+          {
+            "series": "United States",
+            "date": "2026-07-10",
+            "value": 15.0
+          }
+        ]
+      },
+      "comparable_units": true,
+      "metadata_changes": {},
+      "lineage_changed": false,
+      "source_metadata_changed": false,
+      "added": [],
+      "removed": [],
+      "revised": [],
+      "status": "UNCHANGED"
+    },
+    {
+      "id": "yield-curve",
+      "before": {
+        "id": "yield-curve",
+        "title": [
+          "Courbe des taux américaine · 10 ans − 2 ans",
+          "US yield curve · 10-year − 2-year"
+        ],
+        "unit": "pp",
+        "source": "FRED T10Y2Y",
+        "url": "https://fred.stlouisfed.org/series/T10Y2Y",
+        "state": "observed",
+        "note": [
+          "24 observations américaines dans l’extrait publié de juin–juillet 2026. Aucune série nationale ajoutée.",
+          "24 US observations in the published June–July 2026 extract. No additional country series."
+        ],
+        "rows": [
+          {
+            "series": "United States",
+            "date": "2026-06-08",
+            "value": 0.41
+          },
+          {
+            "series": "United States",
+            "date": "2026-06-09",
+            "value": 0.4
+          },
+          {
+            "series": "United States",
+            "date": "2026-06-10",
+            "value": 0.42
+          },
+          {
+            "series": "United States",
+            "date": "2026-06-11",
+            "value": 0.4
+          },
+          {
+            "series": "United States",
+            "date": "2026-06-12",
+            "value": 0.39
+          },
+          {
+            "series": "United States",
+            "date": "2026-06-15",
+            "value": 0.4
+          },
+          {
+            "series": "United States",
+            "date": "2026-06-16",
+            "value": 0.38
+          },
+          {
+            "series": "United States",
+            "date": "2026-06-17",
+            "value": 0.29
+          },
+          {
+            "series": "United States",
+            "date": "2026-06-18",
+            "value": 0.27
+          },
+          {
+            "series": "United States",
+            "date": "2026-06-22",
+            "value": 0.27
+          },
+          {
+            "series": "United States",
+            "date": "2026-06-23",
+            "value": 0.34
+          },
+          {
+            "series": "United States",
+            "date": "2026-06-24",
+            "value": 0.3
+          },
+          {
+            "series": "United States",
+            "date": "2026-06-25",
+            "value": 0.31
+          },
+          {
+            "series": "United States",
+            "date": "2026-06-26",
+            "value": 0.31
+          },
+          {
+            "series": "United States",
+            "date": "2026-06-29",
+            "value": 0.28
+          },
+          {
+            "series": "United States",
+            "date": "2026-06-30",
+            "value": 0.3
+          },
+          {
+            "series": "United States",
+            "date": "2026-07-01",
+            "value": 0.31
+          },
+          {
+            "series": "United States",
+            "date": "2026-07-02",
+            "value": 0.35
+          },
+          {
+            "series": "United States",
+            "date": "2026-07-06",
+            "value": 0.35
+          },
+          {
+            "series": "United States",
+            "date": "2026-07-07",
+            "value": 0.36
+          },
+          {
+            "series": "United States",
+            "date": "2026-07-08",
+            "value": 0.35
+          },
+          {
+            "series": "United States",
+            "date": "2026-07-09",
+            "value": 0.38
+          },
+          {
+            "series": "United States",
+            "date": "2026-07-10",
+            "value": 0.35
+          },
+          {
+            "series": "United States",
+            "date": "2026-07-13",
+            "value": 0.36
+          }
+        ]
+      },
+      "after": {
+        "id": "yield-curve",
+        "title": [
+          "Courbe des taux américaine · 10 ans − 2 ans",
+          "US yield curve · 10-year − 2-year"
+        ],
+        "unit": "pp",
+        "source": "FRED T10Y2Y",
+        "url": "https://fred.stlouisfed.org/series/T10Y2Y",
+        "state": "observed",
+        "note": [
+          "Fenêtre du producteur du 28 août au 1er octobre 2026. Elle ne contient pas les dates de juin–juillet conservées dans l’édition précédente. Candidat local, sans raccordement artificiel.",
+          "Producer window from 28 August to 1 October 2026. It omits the June–July dates retained in the previous edition. Local candidate, without an artificial splice."
+        ],
+        "rows": [
+          {
+            "series": "United States",
+            "date": "2026-08-28",
+            "value": 0.39
+          },
+          {
+            "series": "United States",
+            "date": "2026-08-31",
+            "value": 0.41
+          },
+          {
+            "series": "United States",
+            "date": "2026-09-01",
+            "value": 0.4
+          },
+          {
+            "series": "United States",
+            "date": "2026-09-02",
+            "value": 0.4
+          },
+          {
+            "series": "United States",
+            "date": "2026-09-03",
+            "value": 0.43
+          },
+          {
+            "series": "United States",
+            "date": "2026-09-04",
+            "value": 0.41
+          },
+          {
+            "series": "United States",
+            "date": "2026-09-08",
+            "value": 0.41
+          },
+          {
+            "series": "United States",
+            "date": "2026-09-09",
+            "value": 0.4
+          },
+          {
+            "series": "United States",
+            "date": "2026-09-10",
+            "value": 0.39
+          },
+          {
+            "series": "United States",
+            "date": "2026-09-11",
+            "value": 0.33
+          },
+          {
+            "series": "United States",
+            "date": "2026-09-14",
+            "value": 0.32
+          },
+          {
+            "series": "United States",
+            "date": "2026-09-15",
+            "value": 0.33
+          },
+          {
+            "series": "United States",
+            "date": "2026-09-16",
+            "value": 0.27
+          },
+          {
+            "series": "United States",
+            "date": "2026-09-17",
+            "value": 0.27
+          },
+          {
+            "series": "United States",
+            "date": "2026-09-18",
+            "value": 0.25
+          },
+          {
+            "series": "United States",
+            "date": "2026-09-21",
+            "value": 0.2
+          },
+          {
+            "series": "United States",
+            "date": "2026-09-22",
+            "value": 0.25
+          },
+          {
+            "series": "United States",
+            "date": "2026-09-23",
+            "value": 0.26
+          },
+          {
+            "series": "United States",
+            "date": "2026-09-24",
+            "value": 0.31
+          },
+          {
+            "series": "United States",
+            "date": "2026-09-25",
+            "value": 0.36
+          },
+          {
+            "series": "United States",
+            "date": "2026-09-28",
+            "value": 0.32
+          },
+          {
+            "series": "United States",
+            "date": "2026-09-29",
+            "value": 0.37
+          },
+          {
+            "series": "United States",
+            "date": "2026-09-30",
+            "value": 0.41
+          },
+          {
+            "series": "United States",
+            "date": "2026-10-01",
+            "value": 0.46
+          }
+        ]
+      },
+      "comparable_units": true,
+      "metadata_changes": {
+        "note": {
+          "before": [
+            "24 observations américaines dans l’extrait publié de juin–juillet 2026. Aucune série nationale ajoutée.",
+            "24 US observations in the published June–July 2026 extract. No additional country series."
+          ],
+          "after": [
+            "Fenêtre du producteur du 28 août au 1er octobre 2026. Elle ne contient pas les dates de juin–juillet conservées dans l’édition précédente. Candidat local, sans raccordement artificiel.",
+            "Producer window from 28 August to 1 October 2026. It omits the June–July dates retained in the previous edition. Local candidate, without an artificial splice."
+          ]
+        }
+      },
+      "lineage_changed": true,
+      "source_metadata_changed": true,
+      "added": [
+        {
+          "series": "United States",
+          "date": "2026-08-28",
+          "value": 0.39
+        },
+        {
+          "series": "United States",
+          "date": "2026-08-31",
+          "value": 0.41
+        },
+        {
+          "series": "United States",
+          "date": "2026-09-01",
+          "value": 0.4
+        },
+        {
+          "series": "United States",
+          "date": "2026-09-02",
+          "value": 0.4
+        },
+        {
+          "series": "United States",
+          "date": "2026-09-03",
+          "value": 0.43
+        },
+        {
+          "series": "United States",
+          "date": "2026-09-04",
+          "value": 0.41
+        },
+        {
+          "series": "United States",
+          "date": "2026-09-08",
+          "value": 0.41
+        },
+        {
+          "series": "United States",
+          "date": "2026-09-09",
+          "value": 0.4
+        },
+        {
+          "series": "United States",
+          "date": "2026-09-10",
+          "value": 0.39
+        },
+        {
+          "series": "United States",
+          "date": "2026-09-11",
+          "value": 0.33
+        },
+        {
+          "series": "United States",
+          "date": "2026-09-14",
+          "value": 0.32
+        },
+        {
+          "series": "United States",
+          "date": "2026-09-15",
+          "value": 0.33
+        },
+        {
+          "series": "United States",
+          "date": "2026-09-16",
+          "value": 0.27
+        },
+        {
+          "series": "United States",
+          "date": "2026-09-17",
+          "value": 0.27
+        },
+        {
+          "series": "United States",
+          "date": "2026-09-18",
+          "value": 0.25
+        },
+        {
+          "series": "United States",
+          "date": "2026-09-21",
+          "value": 0.2
+        },
+        {
+          "series": "United States",
+          "date": "2026-09-22",
+          "value": 0.25
+        },
+        {
+          "series": "United States",
+          "date": "2026-09-23",
+          "value": 0.26
+        },
+        {
+          "series": "United States",
+          "date": "2026-09-24",
+          "value": 0.31
+        },
+        {
+          "series": "United States",
+          "date": "2026-09-25",
+          "value": 0.36
+        },
+        {
+          "series": "United States",
+          "date": "2026-09-28",
+          "value": 0.32
+        },
+        {
+          "series": "United States",
+          "date": "2026-09-29",
+          "value": 0.37
+        },
+        {
+          "series": "United States",
+          "date": "2026-09-30",
+          "value": 0.41
+        },
+        {
+          "series": "United States",
+          "date": "2026-10-01",
+          "value": 0.46
+        }
+      ],
+      "removed": [
+        {
+          "series": "United States",
+          "date": "2026-06-08",
+          "value": 0.41
+        },
+        {
+          "series": "United States",
+          "date": "2026-06-09",
+          "value": 0.4
+        },
+        {
+          "series": "United States",
+          "date": "2026-06-10",
+          "value": 0.42
+        },
+        {
+          "series": "United States",
+          "date": "2026-06-11",
+          "value": 0.4
+        },
+        {
+          "series": "United States",
+          "date": "2026-06-12",
+          "value": 0.39
+        },
+        {
+          "series": "United States",
+          "date": "2026-06-15",
+          "value": 0.4
+        },
+        {
+          "series": "United States",
+          "date": "2026-06-16",
+          "value": 0.38
+        },
+        {
+          "series": "United States",
+          "date": "2026-06-17",
+          "value": 0.29
+        },
+        {
+          "series": "United States",
+          "date": "2026-06-18",
+          "value": 0.27
+        },
+        {
+          "series": "United States",
+          "date": "2026-06-22",
+          "value": 0.27
+        },
+        {
+          "series": "United States",
+          "date": "2026-06-23",
+          "value": 0.34
+        },
+        {
+          "series": "United States",
+          "date": "2026-06-24",
+          "value": 0.3
+        },
+        {
+          "series": "United States",
+          "date": "2026-06-25",
+          "value": 0.31
+        },
+        {
+          "series": "United States",
+          "date": "2026-06-26",
+          "value": 0.31
+        },
+        {
+          "series": "United States",
+          "date": "2026-06-29",
+          "value": 0.28
+        },
+        {
+          "series": "United States",
+          "date": "2026-06-30",
+          "value": 0.3
+        },
+        {
+          "series": "United States",
+          "date": "2026-07-01",
+          "value": 0.31
+        },
+        {
+          "series": "United States",
+          "date": "2026-07-02",
+          "value": 0.35
+        },
+        {
+          "series": "United States",
+          "date": "2026-07-06",
+          "value": 0.35
+        },
+        {
+          "series": "United States",
+          "date": "2026-07-07",
+          "value": 0.36
+        },
+        {
+          "series": "United States",
+          "date": "2026-07-08",
+          "value": 0.35
+        },
+        {
+          "series": "United States",
+          "date": "2026-07-09",
+          "value": 0.38
+        },
+        {
+          "series": "United States",
+          "date": "2026-07-10",
+          "value": 0.35
+        },
+        {
+          "series": "United States",
+          "date": "2026-07-13",
+          "value": 0.36
+        }
+      ],
+      "revised": [],
+      "status": "CHANGED"
+    }
+  ],
+  "other_content_preserved": {
+    "style": true,
+    "models": true,
+    "proposals": true,
+    "records": true,
+    "watch": true
+  },
+  "authority": {
+    "scope": "LOCAL_COMPARISON_ONLY",
+    "auto_merge_allowed": false,
+    "publication_authorized": false,
+    "current_run_attested": false,
+    "external_authority": "HUMAN_HOLD"
+  },
+  "limits": [
+    "A producer receipt does not verify source facts or authorize promotion.",
+    "Absent dates are absent from this extract, not necessarily deleted at the provider.",
+    "Value changes can reflect revisions, a different transformation, or an error; this comparison does not decide why.",
+    "No concatenation, interpolation, currency conversion or archived scenario refresh."
+  ]
+}

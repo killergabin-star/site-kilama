@@ -1,0 +1,70 @@
+{
+  "title": {
+    "fr": "Trois stabilisateurs face aux crises — matrice historique",
+    "en": "Three stabilisers through crises — historical matrix"
+  },
+  "headers": [
+    "Crise",
+    "Swaps Fed",
+    "Indépendance Fed",
+    "Alliance atlantique"
+  ],
+  "rows": [
+    [
+      "Choc pétrolier 1973-74",
+      "Dégradé",
+      "Dégradé",
+      "Sous tension"
+    ],
+    [
+      "Tournant Volcker 1979-82",
+      "Sous tension",
+      "Opérationnel",
+      "Opérationnel"
+    ],
+    [
+      "Crise asiatique 1997-98",
+      "Opérationnel",
+      "Opérationnel",
+      "Opérationnel"
+    ],
+    [
+      "Crise financière 2008-09",
+      "Opérationnel",
+      "Opérationnel",
+      "Opérationnel"
+    ],
+    [
+      "COVID-19 2020",
+      "Opérationnel",
+      "Opérationnel",
+      "Sous tension"
+    ],
+    [
+      "Polycrisis Trump 2025-26",
+      "Sous tension",
+      "Sous tension",
+      "Dégradé"
+    ]
+  ],
+  "language": "fr",
+  "status": "archived_qualitative_assessment",
+  "notice": {
+    "fr": "Lecture qualitative conservée de l’ancienne édition. Ces appréciations ne constituent ni des observations chiffrées ni une validation actuelle.",
+    "en": "Retained qualitative reading from the previous edition. These assessments are neither numerical observations nor current validation."
+  },
+  "source_url": "https://erickilama.com/policy/",
+  "captured_at_utc": "2026-10-27T10:58:04.308833+00:00",
+  "source_page_sha256": "7be5d60af98cac007f1a8b4fcaf30e5c1180ed0475cc2d7cafc5e8b2b23c89a0",
+  "source_fragment_sha256": "46511479f909ff968e2eb926c6dc349bec0951074fa47f9f708670d2d6f4b7b6",
+  "target": "/foresight/chart-stabilisateurs-polycrisis/#table-stabilisateurs-1973-2026",
+  "legend": {
+    "labels": [
+      "Opérationnel",
+      "Sous tension",
+      "Dégradé / absent"
+    ],
+    "source_fragment_sha256": "bfad4fc521fa4f4e97443d395086984e8dd3e0d37298acc429876e11a1558800",
+    "source_capture_sha256": "7be5d60af98cac007f1a8b4fcaf30e5c1180ed0475cc2d7cafc5e8b2b23c89a0"
+  }
+}

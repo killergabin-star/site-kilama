@@ -1,0 +1,18 @@
+{
+  "schema": "representation-consumer-receipt/v1",
+  "id": "fsci-cost-composition",
+  "family": "A01",
+  "source_sha256": "74f02c030e895a4a82829fbb3ced2f35be3ff9da725c6fa063ad578154f6e2ae",
+  "outputs": {
+    "data.csv": "b3b26239e186bd23e43ac1e0950b988517a3e28dfbbf62f19a0614dd75dad972",
+    "en.pdf": "85854c0ab4705a38b2fb8d5c10015bfb6f71744699f6191fae7f3a5dc5a0c354",
+    "en.png": "492be6b0047bbb8830d804e9fd0afa82f57254f3ba5fc5b71e0cb57772958eeb",
+    "en.svg": "c5f75471ddc7e25b08bf1654113bfec3c1e386a381f963abf4d0b779199e3b5f",
+    "fr.pdf": "41e7b9a09e57c03f2837507acfaa994b5952b0d9a55a5d1774795b06c071f319",
+    "fr.png": "d8d867dcae2d80a1434be5104fbc12c843863a32823be9c5548f4af97f2c01bb",
+    "fr.svg": "12ed14976b75d6f65a617c51015b630b4d58ab0e2770316ce53266a6aa1b79d5"
+  },
+  "status": "TECHNICAL_REVIEW_ONLY",
+  "scientific_validation": false,
+  "publication_authorized": false
+}

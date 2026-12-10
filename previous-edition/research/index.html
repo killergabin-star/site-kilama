@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+
+<html data-palette="vivid-bloomberg" data-site-layout="complete" lang="fr">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Recherche — Eric Gabin Kilama</title>
+<meta content="Recherche en économie internationale, transmission des chocs, finance du développement et institutions. Articles, manuscrits et sources." name="description"/>
+<meta content="Eric Gabin Kilama" name="author"/>
+<meta content="Recherche" property="og:title"/>
+<meta content="Recherche en économie internationale, transmission des chocs, finance du développement et institutions. Articles, manuscrits et sources." property="og:description"/>
+<meta content="website" property="og:type"/>
+<meta content="https://erickilama.com/research/" property="og:url"/>
+<meta content="https://erickilama.com/portraits/eric-dark_hu_27ea6375feb555ef.jpg" property="og:image"/>
+<meta content="summary" name="twitter:card"/>
+<meta content="https://erickilama.com/portraits/eric-dark_hu_27ea6375feb555ef.jpg" name="twitter:image"/>
+<meta content="fr_FR" property="og:locale"/>
+<link href="https://erickilama.com/research/" hreflang="fr" rel="alternate"/><link href="https://erickilama.com/en/research/" hreflang="en" rel="alternate"/>
+<link href="https://erickilama.com/index.xml" rel="alternate" title="Eric Gabin Kilama — Flux RSS" type="application/rss+xml"/>
+<link as="font" crossorigin="" href="/fonts/source/serif-roman.woff2" rel="preload" type="font/woff2"/>
+<link as="font" crossorigin="" href="/fonts/source/sans-roman.woff2" rel="preload" type="font/woff2"/>
+<link href="https://erickilama.com/research/" rel="canonical"/>
+<link href="/css/tokens.css?v=59fc15167865" rel="stylesheet"/>
+<link href="/css/brand-layer.css?v=7d516ddd8431" rel="stylesheet"/>
+<link href="/css/components.css?v=04e74dc3fb1a" rel="stylesheet"/>
+<link href="/css/grammars/catalog.css?v=32e8241c42a4" rel="stylesheet"/>
+<link href="/css/theme-toggle.css" rel="stylesheet"/>
+<link href="/favicon.svg" rel="icon" type="image/svg+xml"/>
+<link href="/favicon-32x32.png" rel="icon" sizes="32x32" type="image/png"/>
+<link href="/favicon-16x16.png" rel="icon" sizes="16x16" type="image/png"/>
+<link href="/apple-touch-icon.png" rel="apple-touch-icon" sizes="180x180"/>
+<link href="/css/publication-system.css?v=e95024269069" rel="stylesheet"/>
+<script type="text/javascript">
+(function(c,l,a,r,i,t,y){
+    c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+    t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+    y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+})(window, document, "clarity", "script", "w9edchhwok");
+</script>
+<script>
+(function() {
+  'use strict';
+
+  
+  var DOMAIN_PROFILES = {
+    
+    'worldbank.org':      {type: 'institution', org: 'World Bank'},
+    'imf.org':            {type: 'institution', org: 'IMF'},
+    'oecd.org':           {type: 'institution', org: 'OECD'},
+    'afd.fr':             {type: 'institution', org: 'AFD'},
+    'afdb.org':           {type: 'institution', org: 'AfDB'},
+    'undp.org':           {type: 'institution', org: 'UNDP'},
+    'europa.eu':          {type: 'institution', org: 'EU'},
+    'eib.org':            {type: 'institution', org: 'EIB'},
+    'ebrd.com':           {type: 'institution', org: 'EBRD'},
+    'g7germany.de':       {type: 'institution', org: 'G7'},
+    'g7italy.it':         {type: 'institution', org: 'G7'},
+    'elysee.fr':          {type: 'institution', org: 'Elysee'},
+    
+    'diplomatie.gouv.fr': {type: 'gov_fr', org: 'MEAE'},
+    'gouv.fr':            {type: 'gov_fr', org: 'Govt FR'},
+    'defense.gouv.fr':    {type: 'gov_fr', org: 'MinArm'},
+    'economie.gouv.fr':   {type: 'gov_fr', org: 'DG Tresor'},
+    'sgdsn.gouv.fr':      {type: 'gov_fr', org: 'SGDSN'},
+    'assemblee-nationale.fr': {type: 'gov_fr', org: 'AN'},
+    'senat.fr':           {type: 'gov_fr', org: 'Senat'},
+    
+    'bruegel.org':        {type: 'thinktank', org: 'Bruegel'},
+    'piie.com':           {type: 'thinktank', org: 'PIIE'},
+    'ifri.org':           {type: 'thinktank', org: 'IFRI'},
+    'irsem.fr':           {type: 'thinktank', org: 'IRSEM'},
+    'ecfr.eu':            {type: 'thinktank', org: 'ECFR'},
+    'cgdev.org':          {type: 'thinktank', org: 'CGD'},
+    'odi.org':            {type: 'thinktank', org: 'ODI'},
+    'ferdi.fr':           {type: 'thinktank', org: 'FERDI'},
+    'cerdi.uca.fr':       {type: 'thinktank', org: 'CERDI'},
+    'fondapol.org':       {type: 'thinktank', org: 'Fondapol'},
+    'iddri.org':          {type: 'thinktank', org: 'IDDRI'},
+    'iris-france.org':    {type: 'thinktank', org: 'IRIS'},
+    'csis.org':           {type: 'thinktank', org: 'CSIS'},
+    'chathamhouse.org':   {type: 'thinktank', org: 'Chatham House'},
+    
+    'mckinsey.com':       {type: 'consulting', org: 'McKinsey'},
+    'bcg.com':            {type: 'consulting', org: 'BCG'},
+    'deloitte.com':       {type: 'consulting', org: 'Deloitte'},
+    'oliverwyman.com':    {type: 'consulting', org: 'Oliver Wyman'},
+    'rolandberger.com':   {type: 'consulting', org: 'Roland Berger'},
+    
+    'edu':                {type: 'academic', org: 'University'},
+    'ac.uk':              {type: 'academic', org: 'UK University'},
+    'univ-':              {type: 'academic', org: 'FR University'},
+    'cnrs.fr':            {type: 'academic', org: 'CNRS'},
+    'nber.org':           {type: 'academic', org: 'NBER'},
+    'cepr.org':           {type: 'academic', org: 'CEPR'},
+    'ssrn.com':           {type: 'academic', org: 'SSRN'},
+    'repec.org':          {type: 'academic', org: 'RePEc'},
+    
+    'galaxie.enseignementsup-recherche.gouv.fr': {type: 'recruitment', org: 'Galaxie MCF'},
+    'emploi-territorial.fr': {type: 'recruitment', org: 'FPT'},
+    'place-emploi-public.gouv.fr': {type: 'recruitment', org: 'FP Emploi'},
+    
+    'ft.com':             {type: 'media', org: 'Financial Times'},
+    'lemonde.fr':         {type: 'media', org: 'Le Monde'},
+    'economist.com':      {type: 'media', org: 'The Economist'},
+    'bloomberg.com':      {type: 'media', org: 'Bloomberg'},
+    
+    'linkedin.com':       {type: 'social', org: 'LinkedIn'},
+    'twitter.com':        {type: 'social', org: 'X/Twitter'},
+    'x.com':              {type: 'social', org: 'X/Twitter'},
+    't.co':               {type: 'social', org: 'X/Twitter'}
+  };
+
+  function classifyReferrer(ref) {
+    if (!ref) return {type: 'direct', org: 'Direct'};
+    try {
+      var hostname = new URL(ref).hostname.toLowerCase();
+      
+      for (var domain in DOMAIN_PROFILES) {
+        if (hostname === domain || hostname.endsWith('.' + domain)) {
+          return DOMAIN_PROFILES[domain];
+        }
+      }
+      
+      for (var pattern in DOMAIN_PROFILES) {
+        if (hostname.includes(pattern)) {
+          return DOMAIN_PROFILES[pattern];
+        }
+      }
+      
+      if (hostname.includes('google') || hostname.includes('bing') || hostname.includes('duckduckgo')) {
+        return {type: 'search', org: 'Search'};
+      }
+      return {type: 'other', org: hostname};
+    } catch(e) {
+      return {type: 'unknown', org: 'Unknown'};
+    }
+  }
+
+  
+  function getUTM() {
+    var params = new URLSearchParams(window.location.search);
+    return {
+      source:   params.get('utm_source')   || '',
+      medium:   params.get('utm_medium')   || '',
+      campaign: params.get('utm_campaign') || '',
+      content:  params.get('utm_content')  || '',
+      term:     params.get('utm_term')     || ''
+    };
+  }
+
+  
+  var engagement = {
+    startTime: Date.now(),
+    maxScroll: 0,
+    section: document.title,
+    path: window.location.pathname
+  };
+
+  window.addEventListener('scroll', function() {
+    var scrollPct = Math.round(
+      (window.scrollY / (document.documentElement.scrollHeight - window.innerHeight)) * 100
+    );
+    if (scrollPct > engagement.maxScroll) {
+      engagement.maxScroll = scrollPct;
+    }
+  });
+
+  
+  function tagClarity(visitor, utm) {
+    if (typeof clarity !== 'function') return;
+
+    
+    clarity('set', 'visitor_type', visitor.type);
+    clarity('set', 'visitor_org', visitor.org);
+
+    
+    if (utm.source)   clarity('set', 'utm_source', utm.source);
+    if (utm.campaign) clarity('set', 'utm_campaign', utm.campaign);
+    if (utm.medium)   clarity('set', 'utm_medium', utm.medium);
+    if (utm.content)  clarity('set', 'utm_content', utm.content);
+
+    
+    clarity('set', 'page_section', engagement.path.split('/')[1] || 'home');
+  }
+
+  
+  function logVisit(visitor, utm) {
+    try {
+      var visits = JSON.parse(localStorage.getItem('ek_visits') || '[]');
+      visits.push({
+        ts: new Date().toISOString(),
+        path: engagement.path,
+        ref: document.referrer,
+        type: visitor.type,
+        org: visitor.org,
+        utm_source: utm.source,
+        utm_campaign: utm.campaign,
+        scroll: engagement.maxScroll,
+        duration: 0
+      });
+      
+      if (visits.length > 500) visits = visits.slice(-500);
+      localStorage.setItem('ek_visits', JSON.stringify(visits));
+    } catch(e) {   }
+  }
+
+  
+  function sendEngagement() {
+    var duration = Math.round((Date.now() - engagement.startTime) / 1000);
+    if (typeof clarity === 'function') {
+      clarity('set', 'scroll_depth', String(engagement.maxScroll));
+      clarity('set', 'time_on_page', String(duration));
+      if (engagement.maxScroll > 75 && duration > 30) {
+        clarity('set', 'engaged_reader', 'true');
+      }
+    }
+    
+    try {
+      var visits = JSON.parse(localStorage.getItem('ek_visits') || '[]');
+      if (visits.length > 0) {
+        visits[visits.length - 1].duration = duration;
+        visits[visits.length - 1].scroll = engagement.maxScroll;
+        localStorage.setItem('ek_visits', JSON.stringify(visits));
+      }
+    } catch(e) {}
+  }
+
+  
+  document.addEventListener('click', function(e) {
+    var link = e.target.closest('a');
+    if (link && link.href && link.href.match(/\.(pdf|docx|xlsx)$/i)) {
+      if (typeof clarity === 'function') {
+        clarity('set', 'download', link.href.split('/').pop());
+      }
+    }
+  });
+
+  
+  var visitor = classifyReferrer(document.referrer);
+  var utm = getUTM();
+
+  
+  setTimeout(function() {
+    tagClarity(visitor, utm);
+    logVisit(visitor, utm);
+  }, 1500);
+
+  
+  window.addEventListener('beforeunload', sendEngagement);
+  document.addEventListener('visibilitychange', function() {
+    if (document.visibilityState === 'hidden') sendEngagement();
+  });
+
+})();
+</script>
+<link href="/css/editorial-pages.css?v=389da8df1eff" rel="stylesheet"/>
+<link href="/css/reader-shell.css?v=b550a4b71aa5" rel="stylesheet"/>
+<link href="/css/site-continuity.css?v=98c028bb92c2" rel="stylesheet"/>
+<link href="/css/design-studies.css" rel="stylesheet"/>
+</head>
+<body class="">
+<a class="skip-link" href="#main-content">Aller au contenu</a>
+<header class="ek-mast site-header">
+<a class="ek-wordmark" href="/">Eric Kilama<span>Économie · Géopolitique · Prospective</span></a>
+<nav aria-label="Navigation principale" class="ek-primary">
+<div class="ek-nav-item"><a aria-current="page" href="/research/">Recherche</a><details class="ek-nav-group"><summary aria-label="Rubriques : Recherche"></summary><div class="ek-nav-panel"><div class="ek-nav-intro"><a href="/research/">Recherche ↗</a><p>Les questions, les articles et leurs méthodes.</p></div><div class="ek-nav-links"><a href="/research/#publications">Articles publiés</a><a href="/research/#manuscripts">Manuscrits</a><a href="/research/#fields">Questions de recherche</a><a href="/research/#methods">Données et méthodes</a><a href="/figures/?figure=oil-aid-reported-coefficients">Lire les résultats en figures</a></div></div></details></div>
+<div class="ek-nav-item"><a href="/policy/">Policy</a><details class="ek-nav-group"><summary aria-label="Rubriques : Policy"></summary><div class="ek-nav-panel"><div class="ek-nav-intro"><a href="/policy/">Policy ↗</a><p>Entrer par un sujet, suivre un dossier, retrouver un texte.</p></div><div class="ek-nav-links"><a href="/policy/dossiers/puissance/">Puissances et interdépendances</a><a href="/policy/dossiers/entreprises/">Entreprises et chaînes de valeur</a><a href="/policy/dossiers/normes-expertise/">Normes et expertise</a><a href="/policy/dossiers/financement/">Finance et développement</a><a href="/policy/dossiers/energie/">Énergie et ressources</a><a href="/policy/#weekly-figure">Le Graphique de la semaine</a><a href="/policy/catalogue/">Toutes les analyses</a><a href="/reports/">Rapports de fond</a></div></div></details></div>
+<div class="ek-nav-item"><a href="/data/">Données</a><details class="ek-nav-group"><summary aria-label="Rubriques : Données"></summary><div class="ek-nav-panel"><div class="ek-nav-intro"><a href="/data/">Données ↗</a><p>Des chocs aux expositions : explorer les mesures et leur portée.</p></div><div class="ek-nav-links"><a href="/panorama/">Panorama économique</a><a href="/figures/">Données et résultats en figures</a><a href="/data/#questions">Partir d’une question</a><a href="/data/?view=observations">Séries et observations</a><a href="/data/?view=indices&amp;index=gvi">Expositions géoéconomiques</a><a href="/data/?view=indices&amp;index=fsci">Coûts de diversification</a><a href="/data/?view=sources">Sources et méthodes</a><a href="/data/#constructed">Modèles, prototypes et archives</a><a href="/library/">Bibliothèque de données</a><a href="/data/#data-views">Toutes les explorations</a></div></div></details></div>
+<div class="ek-nav-item"><a href="/foresight/">Prospective</a><details class="ek-nav-group"><summary aria-label="Rubriques : Prospective"></summary><div class="ek-nav-panel"><div class="ek-nav-intro"><a href="/foresight/">Prospective ↗</a><p>Futurs possibles, quantification et conditions de décision.</p></div><div class="ek-nav-links"><a href="/foresight/#dossiers">Les dossiers</a><a href="/foresight/dossiers/ormuz/">Ormuz et approvisionnements</a><a href="/foresight/dossiers/polycrisis/">Crises et transmissions</a><a href="/foresight/dossiers/development/">Financement du développement</a><a href="/foresight/#approach">Notre approche</a><a href="/foresight/#revision">Réviser les hypothèses</a></div></div></details></div>
+<div class="ek-nav-item"><a href="/teaching/">Enseignement</a><details class="ek-nav-group"><summary aria-label="Rubriques : Enseignement"></summary><div class="ek-nav-panel"><div class="ek-nav-intro"><a href="/teaching/">Enseignement ↗</a><p>Travailler les mécanismes, les données et le jugement.</p></div><div class="ek-nav-links"><a href="/teaching/#workshops">Ateliers</a><a href="/teaching/#courses">Cours</a><a href="/teaching/#resources">Supports et ressources</a></div></div></details></div>
+<div class="ek-nav-item"><a href="/reports/">Rapports</a><details class="ek-nav-group"><summary aria-label="Rubriques : Rapports"></summary><div class="ek-nav-panel"><div class="ek-nav-intro"><a href="/reports/">Rapports ↗</a><p>Des études au long cours et leurs dossiers de lecture.</p></div><div class="ek-nav-links"><a href="/reports/">Tous les rapports</a><a href="/policy/catalogue/">Notes et policy briefs</a><a href="/research/#publications">Articles de recherche</a></div></div></details></div></nav>
+<div class="ek-language"><span aria-current="true" class="active" lang="fr">FR</span>/ <a class="language" data-language-link="" href="/en/research/" hreflang="en" lang="en" title="Read this page in English">EN</a></div>
+</header>
+<main class="s-page s-research" id="main-content" tabindex="-1">
+<header class="s-intro"><p class="s-kicker">Recherche</p><h1>Quand la géopolitique reconfigure l’économie mondiale</h1><p class="s-lede">Étudier la transmission des chocs, les interdépendances et les transformations institutionnelles. Relier une question économique à des données, une méthode et des résultats dont la portée est explicite.</p>
+<nav aria-label="Recherche" class="s-jumps"><a href="#publications">Articles de recherche</a><a href="#working-papers">Manuscrits</a><a href="#axes">Questions de recherche</a><a href="#methodo">Données et méthodes</a></nav></header>
+<nav aria-label="Toutes les rubriques" class="section-rubrics">
+<span>Rubriques</span><a href="/research/geoeconomie/" hreflang="fr">Géoéconomie &amp; Risques</a><a href="/research/institutions/" hreflang="fr">Institutions &amp; Éco. politique</a><a href="/research/developpement/" hreflang="fr">Financement du développement</a><a href="/research/methodes/" hreflang="fr">Méthodes &amp; Ressources</a><a href="/research/published/" hreflang="fr">Publiées</a><a href="/research/working-papers/" hreflang="fr">Working Papers</a><a href="/research/work-in-progress/" hreflang="fr">Work in Progress</a><a href="/research/datasets/" hreflang="fr">Datasets</a></nav>
+<nav aria-label="Les questions qui traversent les travaux" class="s-field-index"><a data-field="0" href="#research-question-0"><span aria-hidden="true">01</span><strong>Entreprises et chaînes de valeur</strong><p>Comment une tension géopolitique devient-elle une contrainte d’approvisionnement, de débouchés ou de financement  ?</p><b aria-hidden="true">↗</b></a><a data-field="1" href="#research-question-1"><span aria-hidden="true">02</span><strong>Finance du développement</strong><p>Comment l’aide, les prêts et l’investissement public s’articulent-ils aux échanges et aux ressources  ?</p><b aria-hidden="true">↗</b></a><a data-field="2" href="#research-question-2"><span aria-hidden="true">03</span><strong>Institutions et instabilité politique</strong><p>Quelles relations entre les changements politiques, les institutions et les comportements économiques  ?</p><b aria-hidden="true">↗</b></a><a data-field="3" href="#research-question-3"><span aria-hidden="true">04</span><strong>Monnaie, finance et fragmentation</strong><p>Comment les tensions internationales affectent-elles les conditions financières et les choix de politique économique  ?</p><b aria-hidden="true">↗</b></a><a data-field="4" href="#research-question-4"><span aria-hidden="true">05</span><strong>Mesure du risque et prospective</strong><p>Comment documenter un risque et les conditions d’un scénario  ?</p><b aria-hidden="true">↗</b></a></nav>
+<section class="s-section" id="publications"><header class="s-section-head"><h2>Articles de recherche</h2><p>Finance du développement, allocation de l’aide et politique monétaire.</p></header>
+<div class="s-papers">
+<article class="s-paper" data-publication="inflation-targeting" id="publication-inflation-targeting"><div class="s-paper-visual"><figure class="research-card-visual" data-visual-family="research-first-page"><img alt="Première page originale de l’article publié, avec son en-tête de revue." decoding="async" height="1114" loading="lazy" src="/editorial/research/inflation-targeting-first-page.png" width="817"/><figcaption>Première page de l’article publié · identité de la revue conservée.</figcaption></figure><p class="s-year">2020</p></div><div><h3 lang="en"><a href="https://doi.org/10.1016/j.euroecorev.2020.103520">Inflation targeting: Genuine effects or publication selection bias?</a></h3><p class="s-citation">Hippolyte W. Balima, Eric Gabin Kilama, René Tapsoba<br/><em>European Economic Review</em>, 128, 103520</p>
+<details class="s-abstract"><summary>Résumé</summary><p lang="fr">Méta-analyse sur l'efficacité du ciblage d'inflation. Identification via méta-régression et correction du biais de publication sur 113 études primaires.</p></details>
+<a class="s-link" href="https://doi.org/10.1016/j.euroecorev.2020.103520">Consulter chez l’éditeur ↗</a></div></article>
+<article class="s-paper" data-publication="oil-aid-allocation" id="publication-oil-aid-allocation"><div class="s-paper-visual"><figure class="research-card-visual" data-visual-family="research-first-page"><img alt="Première page originale de l’article publié, avec son en-tête de revue." decoding="async" height="1115" loading="lazy" src="/editorial/research/oil-aid-allocation-first-page.png" width="817"/><figcaption>Première page de l’article publié · identité de la revue conservée.</figcaption></figure><p class="s-year">2020</p></div><div><h3 lang="en"><a href="https://doi.org/10.1016/j.jce.2019.10.001">The role of oil in the allocation of foreign aid: The case of the G7 donors</a></h3><p class="s-citation">Cécile Couharde, Fatih Karanfil, Eric Gabin Kilama, Luc Désiré Omgba<br/><em>Journal of Comparative Economics</em>, 48(2), pp. 363-383</p>
+<details class="s-abstract"><summary>Résumé</summary><p lang="fr">Analyse de l'allocation de l'aide publique au développement et du rôle du pétrole dans les décisions des donateurs du G7.</p></details>
+<a class="s-link" href="https://doi.org/10.1016/j.jce.2019.10.001">Consulter chez l’éditeur ↗</a></div></article>
+<article class="s-paper" data-publication="china-emerging-donors" id="publication-china-emerging-donors"><div class="s-paper-visual"><figure class="research-card-visual" data-visual-family="research-first-page"><img alt="Première page originale de l’article publié, avec son en-tête de revue." decoding="async" height="1114" loading="lazy" src="/editorial/research/china-emerging-donors-first-page.png" width="817"/><figcaption>Première page de l’article publié · identité de la revue conservée.</figcaption></figure><p class="s-year">2016</p></div><div><h3 lang="en"><a href="https://doi.org/10.1016/j.chieco.2015.11.010">The influence of China and emerging donors aid allocation: A recipient perspective</a></h3><p class="s-citation">Eric Gabin Kilama<br/><em>China Economic Review</em>, 38, pp. 76-91</p>
+<details class="s-abstract"><summary>Résumé</summary><p lang="fr">Analyse des déterminants de l'aide chinoise en Afrique et de son interaction avec les donateurs traditionnels du point de vue des pays récipiendaires.</p></details>
+<a class="s-link" href="https://doi.org/10.1016/j.chieco.2015.11.010">Consulter chez l’éditeur ↗</a></div></article>
+<article class="s-paper" data-publication="donors-competition-africa" id="publication-donors-competition-africa"><div class="s-paper-visual"><figure class="research-card-visual" data-visual-family="journal-cover"><img alt="Couverture originale du Journal of International Development." decoding="async" height="176" loading="lazy" src="/editorial/research/journal-of-international-development.gif" width="128"/><figcaption>La revue de publication · couverture diffusée dans la notice Ferdi de cet article.</figcaption></figure><p class="s-year">2016</p></div><div><h3 lang="en"><a href="https://doi.org/10.1002/jid.3198">Evidences on Donors Competition in Africa: Traditional Donors versus China?</a></h3><p class="s-citation">Eric Gabin Kilama<br/><em>Journal of International Development</em>, 28, pp. 528-551</p>
+<details class="s-abstract"><summary>Résumé</summary><p lang="fr">Test empirique de la compétition entre donateurs traditionnels et la Chine sur le continent africain à partir de données bilatérales d'aide.</p></details>
+<a class="s-link" href="https://doi.org/10.1002/jid.3198">Consulter chez l’éditeur ↗</a></div></article></div></section>
+<section class="s-section" id="working-papers"><header class="s-section-head"><h2>Manuscrits</h2><p>Institutions, énergie et politiques publiques : travaux en cours.</p></header><div class="s-manuscripts">
+<article data-publication="energy-subsidies-inequalities" id="manuscript-energy-subsidies-inequalities"><p class="s-kicker">Manuscrit · 2026</p><h3 lang="en">Energy Subsidies Policy and Inequalities: Evidences from Panel analysis</h3><p class="s-citation">Eric Gabin Kilama</p><a class="s-link" href="mailto:kilamaericgabin@yahoo.fr?subject=Energy+Subsidies+Policy+and+Inequalities%3A+Evidences+from+Panel+analysis">Se renseigner sur ce manuscrit →</a></article><article data-publication="ffsr-social-spending" id="manuscript-ffsr-social-spending"><p class="s-kicker">Manuscrit · 2026</p><h3 lang="en">Can We Implement the SDGs through Fossil Fuel Subsidy Reform and Taxation: The impact of FFSR on Social Spending</h3><p class="s-citation">Eric Gabin Kilama</p><a class="s-link" href="mailto:kilamaericgabin@yahoo.fr?subject=Can+We+Implement+the+SDGs+through+Fossil+Fuel+Subsidy+Reform+and+Taxation%3A+The+impact+of+FFSR+on+Social+Spending">Se renseigner sur ce manuscrit →</a></article><article data-publication="leader-survival-coups" id="manuscript-leader-survival-coups"><p class="s-kicker">Manuscrit · 2025</p><h3 lang="en">Leader Survival and Political Environment after a Failed Coup</h3><p class="s-citation">Eric Gabin Kilama</p><a class="s-link" href="mailto:kilamaericgabin@yahoo.fr?subject=Leader+Survival+and+Political+Environment+after+a+Failed+Coup">Se renseigner sur ce manuscrit →</a></article><article data-publication="corruption-occupational-choice" id="manuscript-corruption-occupational-choice"><p class="s-kicker">Manuscrit · 2025</p><h3 lang="en">Corruption and occupational choice: Evidence from Sub-Saharan Africa</h3><p class="s-citation">Eric Gabin Kilama, Harouna Sedgo, Eric Djimeu</p><a class="s-link" href="mailto:kilamaericgabin@yahoo.fr?subject=Corruption+and+occupational+choice%3A+Evidence+from+Sub-Saharan+Africa">Se renseigner sur ce manuscrit →</a></article></div></section>
+<section class="s-section" id="axes"><header class="s-section-head"><h2>Les questions qui traversent les travaux</h2></header><div class="s-questions"><article data-field="0" id="research-question-0"><h3>Entreprises et chaînes de valeur</h3><p>Comment une tension géopolitique devient-elle une contrainte d’approvisionnement, de débouchés ou de financement ? Examiner les expositions des entreprises et les canaux de transmission.</p><a class="s-link" href="/policy/dossiers/entreprises/">Lire le dossier Entreprises</a></article><article data-field="1" id="research-question-1"><h3>Finance du développement</h3><p>Comment l’aide, les prêts et l’investissement public s’articulent-ils aux échanges et aux ressources ? Distinguer les instruments financiers et les relations entre donateurs et pays récipiendaires.</p><ul class="s-axis-references"><li><a href="#publication-oil-aid-allocation" lang="en">The role of oil in the allocation of foreign aid: The case of the G7 donors</a></li><li><a href="#publication-donors-competition-africa" lang="en">Evidences on Donors Competition in Africa: Traditional Donors versus China?</a></li></ul><a class="s-link" href="/policy/dossiers/financement/">Lire le dossier Financement</a></article><article data-field="2" id="research-question-2"><h3>Institutions et instabilité politique</h3><p>Quelles relations entre les changements politiques, les institutions et les comportements économiques ? Étudier les mécanismes, les effets différenciés et les conditions d’identification.</p><ul class="s-axis-references"><li><a href="#manuscript-leader-survival-coups" lang="en">Leader Survival and Political Environment after a Failed Coup</a></li><li><a href="#manuscript-corruption-occupational-choice" lang="en">Corruption and occupational choice: Evidence from Sub-Saharan Africa</a></li></ul><a class="s-link" href="#working-papers">Consulter les manuscrits</a></article><article data-field="3" id="research-question-3"><h3>Monnaie, finance et fragmentation</h3><p>Comment les tensions internationales affectent-elles les conditions financières et les choix de politique économique ? Relier les chocs aux bilans, aux prix et aux interdépendances.</p><ul class="s-axis-references"><li><a href="#publication-inflation-targeting" lang="en">Inflation targeting: Genuine effects or publication selection bias?</a></li></ul><a class="s-link" href="/data/">Explorer les séries disponibles</a></article><article data-field="4" id="research-question-4"><h3>Mesure du risque et prospective</h3><p>Comment documenter un risque et les conditions d’un scénario ? Distinguer les observations, les hypothèses et les signaux susceptibles de modifier le diagnostic.</p><a class="s-link" href="/foresight/">Explorer la prospective</a></article></div></section>
+<section class="s-section" id="methodo"><header class="s-section-head"><h2>Du mécanisme à la preuve</h2></header><div class="s-methods" id="methodo-notes"><article><h3>Définir la question</h3><p>Préciser le choc, la population, l’exposition et l’effet que l’on cherche à mesurer.</p></article><article><h3>Documenter la mesure</h3><p>Conserver les sources, les dates, les unités et les étapes de construction des données.</p></article><article><h3>Éprouver l’interprétation</h3><p>Examiner les explications concurrentes, les hypothèses d’identification et les limites de portée.</p></article></div>
+<div class="s-source-note" id="data"><h3>Retrouver les données derrière une figure</h3><p>La page Données donne accès aux séries archivées actuellement disponibles, à leurs observations et à leurs sources. Les dates et les différences de couverture restent visibles.</p><a class="s-link" href="/data/">Ouvrir les données et leurs sources →</a><p class="s-small">Pour les données et le code associés à un article, consulter le lien de l’éditeur ou prendre contact en précisant la référence. Les conditions d’accès dépendent du jeu de données.</p></div></section>
+</main>
+<footer class="ek-foot site-footer"><a class="ek-wordmark" href="/">Eric Kilama</a>
+<nav aria-label="Lectures et informations"><a href="/about/">À propos</a><a href="/policy/catalogue/">Toutes les analyses</a><a href="/library/">Bibliothèque de données</a><a href="/index.xml">RSS</a><a href="mailto:kilamaericgabin@yahoo.fr">Contact</a><a href="/trust/">Authenticité et sécurité</a></nav>
+<p>© 2026 Eric Gabin Kilama</p>
+</footer>
+<script>
+(function() {
+  var header = document.querySelector('.site-header');
+  if (!header) return;
+  window.addEventListener('scroll', function() {
+    header.classList.toggle('scrolled', window.scrollY > 40);
+  });
+})();
+</script>
+<script defer="" src="/js/site-continuity.js"></script>
+<script defer="" src="/js/design-studies.js"></script>
+<script defer="" src="/js/public-document-access.js"></script></body>
+</html>

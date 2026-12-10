@@ -1,0 +1,8 @@
+/* Original CSS from explicit constraints; not recovered Figma solver code. */
+.q-lens-nav{min-inline-size:0;max-inline-size:100%;box-sizing:border-box;inline-size:100%;display:flex;flex-wrap:wrap;align-items:center;gap:1.5rem;overflow-wrap:normal}
+.q-ledger{min-inline-size:0;max-inline-size:100%;box-sizing:border-box;inline-size:100%;display:flex;flex-direction:column;gap:1.25rem;overflow-wrap:normal}
+.q-topic-index{min-inline-size:0;max-inline-size:100%;box-sizing:border-box;inline-size:100%;display:flex;flex-direction:column;gap:0rem;overflow-wrap:normal}
+.q-topic{min-inline-size:0;max-inline-size:100%;box-sizing:border-box;inline-size:100%;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,max(18rem,calc((100% - 2rem)/2))),1fr));gap:2rem;overflow-wrap:normal}
+.q-selected-measure{min-inline-size:0;max-inline-size:100%;box-sizing:border-box;inline-size:100%;overflow-wrap:normal}
+.q-mode-heading{min-inline-size:0;max-inline-size:100%;box-sizing:border-box;inline-size:100%;display:flex;flex-direction:column;gap:0.5rem;overflow-wrap:normal}
+@media(max-width:700px){.q-topic{grid-template-columns:minmax(0,1fr)}}

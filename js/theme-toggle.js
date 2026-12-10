@@ -91,8 +91,10 @@
     propagatePaletteToDescendants(targetPalette);
 
     // Mettre à jour les portraits dual (index + about)
-    var portraits = document.querySelectorAll('.portrait-photo[data-portrait-dual]');
+    var portraits = document.querySelectorAll('.portrait-photo[data-portrait-dual], .portrait-photo[data-portrait-dark]');
     portraits.forEach(function (img) {
+      var modernPath = img.getAttribute('data-portrait-' + scheme);
+      if (modernPath) { img.src = modernPath; img.srcset = img.getAttribute('data-portrait-srcset-' + scheme) || ''; return; }
       var basePath = img.getAttribute('data-portrait-dual');
       if (basePath) {
         img.setAttribute('src', basePath.replace('{scheme}', scheme));

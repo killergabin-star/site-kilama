@@ -30,12 +30,12 @@
 
 .hero-editorial-text .h-display {
   font-family: var(--font-display);
-  font-size: clamp(40px, 5vw, 72px);
+  font-size: clamp(38px, 4.5vw, 64px);
   line-height: 1.05;
   letter-spacing: -0.015em;
   margin: 0 0 32px;
   color: var(--color-text-primary);
-  max-width: 18ch;
+  max-width: 21ch;
 }
 
 .hero-editorial-text .standfirst {
@@ -549,3 +549,35 @@
     justify-content: flex-start;
   }
 }
+
+/* Source-linked publication figure; shared data, explicit light/dark assets. */
+.publication-evidence{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.5fr);gap:48px;align-items:center;padding:64px 0;border-bottom:1px solid var(--color-border-tertiary);}
+.publication-evidence-intro h2{font-family:var(--font-display);font-size:clamp(1.8rem,2.7vw,2.6rem);font-weight:500;line-height:1.14;margin:16px 0 20px;max-width:20ch;}
+.publication-evidence-intro p{color:var(--color-text-secondary);font-size:1rem;line-height:1.65;max-width:46ch;margin-bottom:24px;}
+.publication-evidence-intro .action{display:block;margin-top:12px;}
+.publication-evidence-figure{margin:0;min-width:0;}
+.publication-evidence-vintage{font-family:var(--font-ui);font-size:.75rem;line-height:1.5;color:var(--color-text-secondary);margin-bottom:12px;}
+.publication-chart{display:block;width:100%;height:auto;}
+.publication-chart--light{display:none;}
+[data-palette="bloomberg-light"] .publication-chart--light,[data-palette="editorial-light"] .publication-chart--light{display:block;}
+[data-palette="bloomberg-light"] .publication-chart--dark,[data-palette="editorial-light"] .publication-chart--dark{display:none;}
+.publication-evidence figcaption{font-family:var(--font-ui);font-size:.75rem;line-height:1.6;color:var(--color-text-secondary);padding-top:12px;}
+.publication-evidence figcaption a{color:inherit;text-underline-offset:3px;}
+.publication-evidence-downloads{display:flex;gap:20px;flex-wrap:wrap;margin-top:8px;}
+.publication-evidence a:focus-visible{outline:2px solid var(--brand-primary);outline-offset:4px;}
+@media(max-width:850px){.publication-evidence{grid-template-columns:1fr;gap:28px;padding:40px 0;}.publication-evidence-intro h2{max-width:30ch;}.publication-evidence-intro p{max-width:60ch;}}
+
+.publication-chart img { display: block; width: 100%; height: auto; }
+.publication-mobile-title { display: none; }
+@media (max-width: 600px) {
+  .publication-mobile-title { display: block; margin: .75rem 0; font-size: 1.2rem; }
+  .publication-chart img { aspect-ratio: 4 / 3; }
+}
+
+/* The home promise describes the field; the quiet links reveal its applications. */
+.hero-paths{display:flex;flex-wrap:wrap;gap:10px 24px;margin:26px 0 34px;font:600 15px/1.6 var(--font-ui)}
+.hero-paths a{color:var(--color-text-primary);text-decoration:none;border-bottom:1px solid var(--color-border-secondary);padding:3px 0}
+.hero-paths a:hover{border-color:currentColor}
+.hero-editorial--home .standfirst{font-family:var(--font-ui);font-size:19px;line-height:1.55;margin-bottom:24px}
+.hero-editorial--home .eyebrow{letter-spacing:.045em;line-height:1.7;font-size:12px;max-width:50ch}
+@media(max-width:600px){.hero-editorial--home .h-display{font-size:38px;line-height:1.1}.hero-editorial-actions{gap:18px;flex-wrap:wrap}.hero-paths{gap:12px 20px}}

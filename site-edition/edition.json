@@ -1,0 +1,1392 @@
+{
+  "schema": "site-editorial-edition/v1",
+  "edition": "p42",
+  "norms": {
+    "articles": [
+      {
+        "id": "avenir-audit-assurance-csrd-durabilite",
+        "title": [
+          "L’audit à l’épreuve de la durabilité",
+          "Auditing in the age of sustainability"
+        ],
+        "original_title": "L'audit à l'épreuve de la durabilité : CSRD, données non financières et assurance élargie",
+        "href": "/policy/notes/avenir-audit-assurance-csrd-durabilite/",
+        "date": "2026-07-11",
+        "full_text_language": "fr",
+        "source_status": "staging"
+      },
+      {
+        "id": "avenir-conseil-de-l-expertise-lineaire-a-la-traduction-du-risque",
+        "title": [
+          "L’avenir du conseil",
+          "The future of advisory work"
+        ],
+        "original_title": "L'avenir du conseil : de l'expertise linéaire à la traduction du risque",
+        "href": "/policy/notes/avenir-conseil-de-l-expertise-lineaire-a-la-traduction-du-risque/",
+        "date": "2026-07-11",
+        "full_text_language": "fr",
+        "source_status": "staging"
+      },
+      {
+        "id": "avenir-expertise-comptable-donnee-analyse-valeur",
+        "title": [
+          "L’expertise comptable à l’horizon 2030",
+          "Accountancy towards 2030"
+        ],
+        "original_title": "L'expert-comptable à l'horizon 2030 : de la tenue des comptes à l'analyse de la valeur",
+        "href": "/policy/notes/avenir-expertise-comptable-donnee-analyse-valeur/",
+        "date": "2026-07-11",
+        "full_text_language": "fr",
+        "source_status": "staging"
+      }
+    ],
+    "lenses": [
+      {
+        "id": "standards",
+        "title": [
+          "Qui fait la norme ?",
+          "Who shapes standards?"
+        ],
+        "description": [
+          "IFRS, ISSB, cadres européens : examiner les objectifs, les arbitrages et les conditions de leur articulation dans un environnement fragmenté.",
+          "IFRS, ISSB and European frameworks: examine their objectives, trade-offs and conditions for alignment in a fragmented environment."
+        ],
+        "tags": [
+          "IFRS",
+          "ISSB",
+          "Europe"
+        ],
+        "tags_en": [
+          "IFRS",
+          "ISSB",
+          "Europe"
+        ]
+      },
+      {
+        "id": "assurance",
+        "title": [
+          "Que peut-on vérifier ?",
+          "What can be verified?"
+        ],
+        "description": [
+          "De l’information financière aux données de durabilité : discuter la preuve, la comparabilité et les limites de l’assurance.",
+          "From financial information to sustainability data: examine evidence, comparability and the limits of assurance."
+        ],
+        "tags": [
+          "Audit",
+          "Information",
+          "Durabilité"
+        ],
+        "tags_en": [
+          "Audit",
+          "Information",
+          "Sustainability"
+        ]
+      },
+      {
+        "id": "judgement",
+        "title": [
+          "À quoi sert l’expert ?",
+          "What is the expert’s role?"
+        ],
+        "description": [
+          "IA, automatisation et conseil : comprendre ce qui change dans la production d’information et l’exercice du jugement professionnel.",
+          "AI, automation and advisory work: understand changes in information production and professional judgement."
+        ],
+        "tags": [
+          "IA",
+          "Expertise",
+          "Conseil"
+        ],
+        "tags_en": [
+          "AI",
+          "Expertise",
+          "Advisory"
+        ]
+      }
+    ]
+  },
+  "preview": false,
+  "exposure_archive_review": false,
+  "native_results_review": false,
+  "foresight": {
+    "schema": "foresight-editorial-framework/v1",
+    "label": [
+      "Stratégie prospective quantifiée",
+      "Quantitative strategic foresight"
+    ],
+    "definition": [
+      "Croiser exploration des futurs, économie appliquée et conditions d’action pour examiner des choix robustes, adaptatifs et révisables.",
+      "Bring alternative futures, applied economics and implementation conditions into the same inquiry to examine robust, adaptive and revisable choices."
+    ],
+    "reciprocity": [
+      "Un scénario peut conduire à revoir la structure d’un modèle. Une mesure, une incohérence ou une contrainte d’action peut aussi conduire à revoir le scénario.",
+      "A scenario can require a model’s structure to change. A measurement, inconsistency or implementation constraint can also require the scenario to change."
+    ],
+    "quantification": [
+      "Les chiffres servent à distinguer des mécanismes, comparer des options, établir une borne ou identifier un seuil. Un résultat peut aussi montrer qu’un choix reste inchangé dans le domaine étudié.",
+      "Numbers help distinguish mechanisms, compare options, establish a bound or identify a threshold. A result can also show that a choice remains unchanged within the assessed domain."
+    ],
+    "questions": [
+      {
+        "id": "feasibility",
+        "label": [
+          "Faisabilité",
+          "Feasibility"
+        ],
+        "question": [
+          "L’option reste-t-elle réalisable ?",
+          "Can the option still be implemented?"
+        ],
+        "detail": [
+          "Délais, ressources, autorité et capacités nécessaires.",
+          "Lead times, resources, authority and required capabilities."
+        ]
+      },
+      {
+        "id": "acceptability",
+        "label": [
+          "Acceptabilité",
+          "Acceptability"
+        ],
+        "question": [
+          "Quelles conséquences peut-on accepter ?",
+          "Which consequences can be accepted?"
+        ],
+        "detail": [
+          "Objectifs protégés, contraintes et répartition des effets.",
+          "Protected outcomes, constraints and distribution of effects."
+        ]
+      },
+      {
+        "id": "knowledge",
+        "label": [
+          "Connaissance",
+          "Knowledge"
+        ],
+        "question": [
+          "Qu’est-ce qui permet de conclure ?",
+          "What supports the conclusion?"
+        ],
+        "detail": [
+          "Données, hypothèses, désaccords et inconnues.",
+          "Data, assumptions, disagreement and unknowns."
+        ]
+      }
+    ],
+    "revisions": [
+      {
+        "id": "futures",
+        "tab": [
+          "Le futur envisagé change",
+          "The future being considered changes"
+        ],
+        "condition": [
+          "L’accès à un intrant devient soumis à autorisation.",
+          "Access to an input becomes subject to authorisation."
+        ],
+        "analysis": [
+          "Examiner les droits d’accès et la disponibilité, au-delà du seul prix.",
+          "Examine access rights and availability alongside price."
+        ],
+        "implication": [
+          "Revoir les relations du modèle et les alternatives réellement ouvertes.",
+          "Revisit the model’s relationships and the alternatives actually available."
+        ],
+        "return": [
+          "La contrainte transforme la représentation économique.",
+          "The constraint changes the economic representation."
+        ]
+      },
+      {
+        "id": "measurement",
+        "tab": [
+          "La mesure est précisée",
+          "The measurement is clarified"
+        ],
+        "condition": [
+          "La donnée décrit une production annuelle, pas un stock utilisable.",
+          "The data describe annual production rather than usable inventory."
+        ],
+        "analysis": [
+          "Séparer ce qui est mesuré de ce que l’on cherche à connaître.",
+          "Separate what is measured from what needs to be known."
+        ],
+        "implication": [
+          "Délimiter la conclusion et préciser l’observation nécessaire avant d’engager.",
+          "Bound the conclusion and specify the observation needed before commitment."
+        ],
+        "return": [
+          "La mesure peut faire réviser l’hypothèse ou la question.",
+          "The measurement can change the assumption or the question."
+        ]
+      },
+      {
+        "id": "implementation",
+        "tab": [
+          "La fenêtre d’action se ferme",
+          "The action window narrows"
+        ],
+        "condition": [
+          "La qualification d’un fournisseur prend plus de temps que la fenêtre disponible.",
+          "Supplier qualification takes longer than the available window."
+        ],
+        "analysis": [
+          "Distinguer une option calculée d’une trajectoire encore réalisable.",
+          "Distinguish a calculated option from a path that remains feasible."
+        ],
+        "implication": [
+          "Examiner la préparation, une autre option ou la révision du calendrier.",
+          "Examine preparation, an alternative option or a revised schedule."
+        ],
+        "return": [
+          "Les conditions d’action changent l’information utile à rechercher.",
+          "Implementation conditions change which information is worth seeking."
+        ]
+      }
+    ],
+    "contexts": [
+      {
+        "id": "private",
+        "label": [
+          "Entreprises",
+          "Business"
+        ],
+        "question": [
+          "Quel investissement préparer, quelle option préserver ?",
+          "Which investment should be prepared, which option preserved?"
+        ],
+        "body": [
+          "Relier les dépendances et les trajectoires économiques au capital exposé, aux contrats, aux délais de qualification et à la fenêtre d’investissement.",
+          "Connect dependencies and economic pathways with capital exposure, contracts, qualification lead times and the investment window."
+        ],
+        "fields": [
+          [
+            "Capital et financement",
+            "Chaînes de valeur et capacités",
+            "Concurrence et confidentialité",
+            "Délais, engagement et réversibilité"
+          ],
+          [
+            "Capital and finance",
+            "Value chains and capabilities",
+            "Competition and confidentiality",
+            "Lead times, commitment and reversibility"
+          ]
+        ]
+      },
+      {
+        "id": "public",
+        "label": [
+          "Décision publique",
+          "Public decisions"
+        ],
+        "question": [
+          "Quel service préserver, pour qui et dans quelles conditions ?",
+          "Which service should be protected, for whom and under which conditions?"
+        ],
+        "body": [
+          "Relier les trajectoires aux mandats, aux capacités administratives, aux groupes affectés et aux contraintes qui ne peuvent être compensées par un gain agrégé.",
+          "Connect pathways with mandates, administrative capacity, affected groups and constraints that cannot be offset by an aggregate gain."
+        ],
+        "fields": [
+          [
+            "Mandat et autorité",
+            "Continuité et capacités",
+            "Distribution et parties affectées",
+            "Transparence et redevabilité"
+          ],
+          [
+            "Mandate and authority",
+            "Continuity and capabilities",
+            "Distribution and affected parties",
+            "Transparency and accountability"
+          ]
+        ]
+      }
+    ],
+    "deliverables": [
+      {
+        "label": [
+          "Analyse de situation",
+          "Situation assessment"
+        ],
+        "body": [
+          "Sources datées, hypothèses rivales et questions à approfondir.",
+          "Dated sources, rival assumptions and questions for further inquiry."
+        ]
+      },
+      {
+        "label": [
+          "Étude prospective",
+          "Foresight study"
+        ],
+        "body": [
+          "Futurs alternatifs, mécanismes, mesures, modèles et sensibilités.",
+          "Alternative futures, mechanisms, measurements, models and sensitivities."
+        ]
+      },
+      {
+        "label": [
+          "Rapport de décision",
+          "Decision report"
+        ],
+        "body": [
+          "Options, conditions de mise en œuvre, vulnérabilités et règles de révision.",
+          "Options, implementation conditions, vulnerabilities and revision rules."
+        ]
+      }
+    ],
+    "references": [
+      {
+        "label": "NGFS · Scenario analysis",
+        "url": "https://www.ngfs.net/ngfs-scenarios-portal/use/",
+        "role": [
+          "Distinguer scénarios, données et usages.",
+          "Distinguish scenarios, data and uses."
+        ]
+      },
+      {
+        "label": "RAND · Robust Decision Making",
+        "url": "https://www.rand.org/pubs/tools/TL320/tool/robust-decision-making.html",
+        "role": [
+          "Éprouver les options dans plusieurs futurs.",
+          "Test options across alternative futures."
+        ]
+      },
+      {
+        "label": "Deltares · Adaptive pathways",
+        "url": "https://www.deltares.nl/en/expertise/areas-of-expertise/sea-level-rise/dynamic-adaptive-policy-pathways",
+        "role": [
+          "Relier séquences, seuils et suivi.",
+          "Connect sequences, thresholds and monitoring."
+        ]
+      }
+    ],
+    "evidence_note": [
+      "Cette présentation décrit une démarche de recherche et d’analyse. Les dossiers conservent leurs statuts et leurs limites ; elle ne constitue pas une preuve de supériorité prédictive ou décisionnelle.",
+      "This presentation describes a research and analytical approach. Dossiers retain their status and limits; it does not establish predictive or decision-making superiority."
+    ],
+    "dossier_order": [
+      "ormuz",
+      "development",
+      "polycrisis"
+    ],
+    "featured_dossier": "ormuz",
+    "dossier_themes": {
+      "ormuz": "strategie",
+      "development": "economie",
+      "polycrisis": "strategie"
+    }
+  },
+  "data_workspace": {
+    "schema": "data-workspace-editorial/v1",
+    "groups": [
+      {
+        "id": "risk",
+        "label": [
+          "Risque et incertitude",
+          "Risk and uncertainty"
+        ],
+        "instruments": [
+          "gpr-index",
+          "vix",
+          "us-hy"
+        ]
+      },
+      {
+        "id": "finance",
+        "label": [
+          "Monnaies et financement",
+          "Currencies and finance"
+        ],
+        "instruments": [
+          "yield-curve",
+          "sovereign-spreads",
+          "dollar",
+          "eur-usd"
+        ]
+      },
+      {
+        "id": "economy",
+        "label": [
+          "Énergie et économie réelle",
+          "Energy and the real economy"
+        ],
+        "instruments": [
+          "brent",
+          "g7-growth",
+          "oda"
+        ]
+      }
+    ],
+    "readings": {
+      "gpr-index": {
+        "definition": [
+          "Replacer les épisodes de risque géopolitique dans la série historique des auteurs Caldara–Iacoviello.",
+          "Place episodes of geopolitical risk in the Caldara–Iacoviello historical series."
+        ],
+        "caution": [
+          "Un niveau d’indice ne chiffre pas à lui seul l’effet économique ou la probabilité d’un scénario.",
+          "An index level does not by itself quantify an economic effect or a scenario probability."
+        ]
+      },
+      "yield-curve": {
+        "definition": [
+          "Différence entre les taux du Trésor américain à dix ans et à deux ans. Un écart négatif signifie que le taux long est inférieur au taux court.",
+          "The difference between ten-year and two-year US Treasury yields. A negative spread means the longer yield is below the shorter yield."
+        ],
+        "caution": [
+          "L’écart est une mesure descriptive ; il ne suffit pas à établir une prévision de récession.",
+          "The spread is descriptive; it does not by itself establish a recession forecast."
+        ]
+      },
+      "vix": {
+        "definition": [
+          "Indice VIX de CBOE, observations de clôture. Le lire dans sa propre échelle et dans la durée.",
+          "CBOE VIX index, closing observations. Read it on its own scale and over time."
+        ],
+        "caution": [
+          "La volatilité de marché et le risque géopolitique sont des objets différents.",
+          "Market volatility and geopolitical risk are different objects."
+        ]
+      },
+      "dollar": {
+        "definition": [
+          "Indice nominal large du dollar de la Réserve fédérale ; base janvier 2006 = 100.",
+          "The Federal Reserve’s nominal broad dollar index; January 2006 = 100."
+        ],
+        "caution": [
+          "Un indice multidevise ne se confond pas avec un taux de change bilatéral.",
+          "A multilateral index is different from a bilateral exchange rate."
+        ]
+      },
+      "eur-usd": {
+        "definition": [
+          "Nombre de dollars américains pour un euro. Conserver le sens de cotation dans toute comparaison.",
+          "US dollars per euro. Keep the direction of quotation consistent in every comparison."
+        ],
+        "caution": [
+          "Un mouvement de change ne mesure pas, à lui seul, la compétitivité ou l’exposition d’une entreprise.",
+          "An exchange-rate movement alone does not measure competitiveness or a firm’s exposure."
+        ]
+      },
+      "brent": {
+        "definition": [
+          "Prix observé du Brent Europe en dollars par baril, diffusé par l’EIA et FRED.",
+          "Observed Brent Europe price in US dollars per barrel, distributed by the EIA and FRED."
+        ],
+        "caution": [
+          "Cette série situe un prix ; elle ne représente ni les flux physiques ni les scénarios d’approvisionnement.",
+          "This series locates a price; it represents neither physical flows nor supply scenarios."
+        ]
+      },
+      "oda": {
+        "definition": [
+          "Rapport entre aide publique au développement et revenu national brut, dans l’archive conservée.",
+          "Official development assistance relative to gross national income, in the retained archive."
+        ],
+        "caution": [
+          "Conserver les réserves de l’archive, notamment sur les données préliminaires et la généalogie des années.",
+          "Retain the archive’s caveats, including preliminary observations and the genealogy of the yearly data."
+        ]
+      },
+      "g7-growth": {
+        "definition": [
+          "Comparer les taux de croissance réelle des pays du G7 dans le périmètre de l’archive.",
+          "Compare G7 real growth rates within the scope of the archive."
+        ],
+        "caution": [
+          "Les statuts et limites des valeurs archivées restent ceux de leur source ; cette interface ne les actualise pas.",
+          "Archived values retain their source status and limitations; this interface does not update them."
+        ]
+      },
+      "sovereign-spreads": {
+        "definition": [
+          "Écarts de rendement souverain face à l’Allemagne, exprimés en points de base. L’édition conservée est un instantané.",
+          "Sovereign yield spreads against Germany, in basis points. The retained edition is a snapshot."
+        ],
+        "caution": [
+          "Un instantané ne permet pas de reconstruire une trajectoire ou d’attribuer une cause aux écarts.",
+          "A snapshot does not reconstruct a trajectory or establish the cause of a spread."
+        ]
+      },
+      "us-hy": {
+        "definition": [
+          "Un point de référence pour l’écart de crédit américain à haut rendement, en points de pourcentage.",
+          "A reference observation for the US high-yield credit spread, in percentage points."
+        ],
+        "caution": [
+          "L’archive contient un seul point : aucune trajectoire ne peut en être déduite.",
+          "The archive contains a single observation: no path can be inferred from it."
+        ]
+      }
+    }
+  },
+  "navigation": {
+    "schema": "section-navigation/v1",
+    "entries": [
+      {
+        "id": "research",
+        "href": "/research/",
+        "label": {
+          "fr": "Recherche",
+          "en": "Research"
+        },
+        "description": {
+          "fr": "Les questions, les articles et leurs méthodes.",
+          "en": "Questions, papers and their methods."
+        },
+        "links": [
+          {
+            "href": "/research/#publications",
+            "label": {
+              "fr": "Articles publiés",
+              "en": "Published papers"
+            }
+          },
+          {
+            "href": "/research/#manuscripts",
+            "label": {
+              "fr": "Manuscrits",
+              "en": "Manuscripts"
+            }
+          },
+          {
+            "href": "/research/#fields",
+            "label": {
+              "fr": "Questions de recherche",
+              "en": "Research questions"
+            }
+          },
+          {
+            "href": "/research/#methods",
+            "label": {
+              "fr": "Données et méthodes",
+              "en": "Data and methods"
+            }
+          },
+          {
+            "href": "/figures/?figure=oil-aid-reported-coefficients",
+            "label": {
+              "fr": "Lire les résultats en figures",
+              "en": "Read results in figures"
+            }
+          }
+        ]
+      },
+      {
+        "id": "policy",
+        "href": "/policy/",
+        "label": {
+          "fr": "Policy",
+          "en": "Policy"
+        },
+        "description": {
+          "fr": "Entrer par un sujet, suivre un dossier, retrouver un texte.",
+          "en": "Enter through a topic, follow a dossier, find an analysis."
+        },
+        "links": [
+          {
+            "href": "/policy/dossiers/puissance/",
+            "label": {
+              "fr": "Puissances et interdépendances",
+              "en": "Power and interdependencies"
+            }
+          },
+          {
+            "href": "/policy/dossiers/entreprises/",
+            "label": {
+              "fr": "Entreprises et chaînes de valeur",
+              "en": "Firms and value chains"
+            }
+          },
+          {
+            "href": "/policy/dossiers/normes-expertise/",
+            "label": {
+              "fr": "Normes et expertise",
+              "en": "Standards and expertise"
+            }
+          },
+          {
+            "href": "/policy/dossiers/financement/",
+            "label": {
+              "fr": "Finance et développement",
+              "en": "Finance and development"
+            }
+          },
+          {
+            "href": "/policy/dossiers/energie/",
+            "label": {
+              "fr": "Énergie et ressources",
+              "en": "Energy and resources"
+            }
+          },
+          {
+            "href": "/policy/#weekly-figure",
+            "label": {
+              "fr": "Le Graphique de la semaine",
+              "en": "Chart of the week"
+            }
+          },
+          {
+            "href": "/policy/catalogue/",
+            "label": {
+              "fr": "Toutes les analyses",
+              "en": "All analyses"
+            }
+          },
+          {
+            "href": "/reports/",
+            "label": {
+              "fr": "Rapports de fond",
+              "en": "Long-form reports"
+            }
+          }
+        ]
+      },
+      {
+        "id": "data",
+        "href": "/data/",
+        "label": {
+          "fr": "Données",
+          "en": "Data"
+        },
+        "description": {
+          "fr": "Des chocs aux expositions : explorer les mesures et leur portée.",
+          "en": "From shocks to exposures: explore measures and their scope."
+        },
+        "links": [
+          {
+            "href": "/panorama/",
+            "label": {
+              "fr": "Panorama économique",
+              "en": "Economic panorama"
+            }
+          },
+          {
+            "href": "/figures/",
+            "label": {
+              "fr": "Données et résultats en figures",
+              "en": "Data and results in figures"
+            }
+          },
+          {
+            "href": "/data/#questions",
+            "label": {
+              "fr": "Partir d’une question",
+              "en": "Start with a question"
+            }
+          },
+          {
+            "href": "/data/?view=observations",
+            "label": {
+              "fr": "Séries et observations",
+              "en": "Series and observations"
+            }
+          },
+          {
+            "href": "/data/?view=indices&index=gvi",
+            "label": {
+              "fr": "Expositions géoéconomiques",
+              "en": "Geoeconomic exposures"
+            }
+          },
+          {
+            "href": "/data/?view=indices&index=fsci",
+            "label": {
+              "fr": "Coûts de diversification",
+              "en": "Diversification costs"
+            }
+          },
+          {
+            "href": "/data/?view=sources",
+            "label": {
+              "fr": "Sources et méthodes",
+              "en": "Sources and methods"
+            }
+          },
+          {
+            "href": "/data/#constructed",
+            "label": {
+              "fr": "Modèles, prototypes et archives",
+              "en": "Models, prototypes and archives"
+            }
+          },
+          {
+            "href": "/library/",
+            "label": {
+              "fr": "Bibliothèque de données",
+              "en": "Data library"
+            }
+          },
+          {
+            "href": "/data/#data-views",
+            "label": {
+              "fr": "Toutes les explorations",
+              "en": "All explorers"
+            }
+          }
+        ]
+      },
+      {
+        "id": "foresight",
+        "href": "/foresight/",
+        "label": {
+          "fr": "Prospective",
+          "en": "Foresight"
+        },
+        "description": {
+          "fr": "Futurs possibles, quantification et conditions de décision.",
+          "en": "Alternative futures, quantification and conditions for decisions."
+        },
+        "links": [
+          {
+            "href": "/foresight/#dossiers",
+            "label": {
+              "fr": "Les dossiers",
+              "en": "Dossiers"
+            }
+          },
+          {
+            "href": "/foresight/dossiers/ormuz/",
+            "label": {
+              "fr": "Ormuz et approvisionnements",
+              "en": "Hormuz and supply"
+            }
+          },
+          {
+            "href": "/foresight/dossiers/polycrisis/",
+            "label": {
+              "fr": "Crises et transmissions",
+              "en": "Crises and transmission"
+            }
+          },
+          {
+            "href": "/foresight/dossiers/development/",
+            "label": {
+              "fr": "Financement du développement",
+              "en": "Development finance"
+            }
+          },
+          {
+            "href": "/foresight/#approach",
+            "label": {
+              "fr": "Notre approche",
+              "en": "Our approach"
+            }
+          },
+          {
+            "href": "/foresight/#revision",
+            "label": {
+              "fr": "Réviser les hypothèses",
+              "en": "Revising assumptions"
+            }
+          }
+        ]
+      },
+      {
+        "id": "teaching",
+        "href": "/teaching/",
+        "label": {
+          "fr": "Enseignement",
+          "en": "Teaching"
+        },
+        "description": {
+          "fr": "Travailler les mécanismes, les données et le jugement.",
+          "en": "Work with mechanisms, data and judgement."
+        },
+        "links": [
+          {
+            "href": "/teaching/#workshops",
+            "label": {
+              "fr": "Ateliers",
+              "en": "Workshops"
+            }
+          },
+          {
+            "href": "/teaching/#courses",
+            "label": {
+              "fr": "Cours",
+              "en": "Courses"
+            }
+          },
+          {
+            "href": "/teaching/#resources",
+            "label": {
+              "fr": "Supports et ressources",
+              "en": "Materials and resources"
+            }
+          }
+        ]
+      },
+      {
+        "id": "reports",
+        "href": "/reports/",
+        "label": {
+          "fr": "Rapports",
+          "en": "Reports"
+        },
+        "description": {
+          "fr": "Des études au long cours et leurs dossiers de lecture.",
+          "en": "Long-form studies and their reading dossiers."
+        },
+        "links": [
+          {
+            "href": "/reports/",
+            "label": {
+              "fr": "Tous les rapports",
+              "en": "All reports"
+            }
+          },
+          {
+            "href": "/policy/catalogue/",
+            "label": {
+              "fr": "Notes et policy briefs",
+              "en": "Notes and policy briefs"
+            }
+          },
+          {
+            "href": "/research/#publications",
+            "label": {
+              "fr": "Articles de recherche",
+              "en": "Research papers"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "panorama": {
+    "schema": "economic-panorama/v1",
+    "status": "LOCAL_PROPOSAL_HUMAN_HOLD",
+    "source": "data/quantitative/room.json",
+    "rule": "Consume only explicit public derivatives. No model probabilities, fan_base or fan_trend from legacy room.models.",
+    "questions": [
+      {
+        "id": "shocks",
+        "title": {
+          "fr": "Les tensions se renforcent-elles ?",
+          "en": "Are tensions intensifying?"
+        },
+        "instruments": [
+          "gpr-index",
+          "vix"
+        ],
+        "reading": {
+          "fr": "Deux mesures distinctes : couverture médiatique du risque géopolitique et volatilité implicite des actions américaines.",
+          "en": "Two distinct measures: news coverage of geopolitical risk and implied volatility in US equities."
+        },
+        "business": {
+          "fr": "Point de départ pour examiner les expositions ; ces indices ne mesurent pas le risque propre à chaque entreprise.",
+          "en": "A starting point for examining exposures; these indices do not measure each firm’s own risk."
+        }
+      },
+      {
+        "id": "costs",
+        "title": {
+          "fr": "Quels prix traversent les comptes des entreprises ?",
+          "en": "Which prices feed into company accounts?"
+        },
+        "instruments": [
+          "brent",
+          "eur-usd",
+          "dollar"
+        ],
+        "reading": {
+          "fr": "Pétrole spot, taux de change et dollar large : lire des canaux différents, sans additionner leurs unités.",
+          "en": "Spot oil, the exchange rate and the broad dollar: distinct channels whose units cannot be added."
+        },
+        "business": {
+          "fr": "Achats énergétiques, facturation, couverture de change et marges : le passage à l’entreprise exige ses volumes et contrats.",
+          "en": "Energy purchases, invoicing, currency hedging and margins: firm-level transmission requires volumes and contracts."
+        }
+      },
+      {
+        "id": "finance",
+        "title": {
+          "fr": "Où se resserrent les conditions de financement ?",
+          "en": "Where are financing conditions tightening?"
+        },
+        "instruments": [
+          "yield-curve",
+          "sovereign-spreads",
+          "us-hy"
+        ],
+        "reading": {
+          "fr": "Écart de maturité américain, écarts souverains européens et crédit risqué ne mesurent pas le même objet.",
+          "en": "The US maturity spread, European sovereign spreads and risky credit measure different objects."
+        },
+        "business": {
+          "fr": "Maturité de dette, refinancement et prime de crédit ; conserver instrument, échéance et date de chaque mesure.",
+          "en": "Debt maturity, refinancing and credit premia; retain each instrument, maturity and observation date."
+        }
+      },
+      {
+        "id": "activity",
+        "title": {
+          "fr": "Quelles trajectoires d’activité et de financement du développement ?",
+          "en": "What paths for activity and development finance?"
+        },
+        "instruments": [
+          "g7-growth",
+          "oda"
+        ],
+        "reading": {
+          "fr": "Archives accessibles avec leurs réserves. Ces séries ne constituent pas un diagnostic conjoncturel actualisé.",
+          "en": "Archives remain accessible with their caveats. These series are not an updated assessment of current conditions."
+        },
+        "business": {
+          "fr": "Demande et financement public : la couverture régionale, locale et sectorielle doit être construite depuis des sources dédiées.",
+          "en": "Demand and public financing: regional, local and sectoral coverage requires dedicated sources."
+        }
+      }
+    ],
+    "geographies": [
+      {
+        "id": "all",
+        "title": {
+          "fr": "Toutes les échelles",
+          "en": "All scales"
+        },
+        "instruments": [
+          "gpr-index",
+          "vix",
+          "brent",
+          "eur-usd",
+          "dollar",
+          "yield-curve",
+          "sovereign-spreads",
+          "us-hy",
+          "g7-growth",
+          "oda"
+        ]
+      },
+      {
+        "id": "world",
+        "title": {
+          "fr": "Monde",
+          "en": "World"
+        },
+        "instruments": [
+          "gpr-index",
+          "brent",
+          "dollar",
+          "oda"
+        ]
+      },
+      {
+        "id": "europe",
+        "title": {
+          "fr": "Europe",
+          "en": "Europe"
+        },
+        "instruments": [
+          "eur-usd",
+          "sovereign-spreads",
+          "g7-growth"
+        ],
+        "series": [
+          "Euro / US dollar",
+          "France",
+          "Germany",
+          "Italy",
+          "Greece",
+          "Spain",
+          "United Kingdom"
+        ]
+      },
+      {
+        "id": "us",
+        "title": {
+          "fr": "États-Unis",
+          "en": "United States"
+        },
+        "instruments": [
+          "vix",
+          "dollar",
+          "yield-curve",
+          "us-hy",
+          "g7-growth"
+        ],
+        "series": [
+          "VIX",
+          "United States"
+        ]
+      },
+      {
+        "id": "france",
+        "title": {
+          "fr": "France",
+          "en": "France"
+        },
+        "instruments": [
+          "sovereign-spreads",
+          "g7-growth"
+        ],
+        "series": [
+          "France"
+        ]
+      },
+      {
+        "id": "local",
+        "title": {
+          "fr": "Régions et territoires",
+          "en": "Regions and local areas"
+        },
+        "instruments": [],
+        "gap": {
+          "fr": "Aucune série régionale ou locale admise dans cette édition. Prévoir les identifiants territoriaux, les frontières et les sources propres ; ne pas imputer un indice national.",
+          "en": "No regional or local series has been admitted in this edition. Territorial identifiers, boundaries and dedicated sources are required; do not impute a national index."
+        }
+      }
+    ],
+    "next_inputs": [
+      {
+        "id": "macro",
+        "objects": [
+          "real_activity",
+          "inflation",
+          "employment",
+          "trade"
+        ],
+        "contract": [
+          "geography_id",
+          "frequency",
+          "seasonal_adjustment",
+          "price_basis",
+          "release_date",
+          "vintage",
+          "revision_policy",
+          "source_sha256"
+        ],
+        "status": "INPUT_REQUIRED"
+      },
+      {
+        "id": "exposure",
+        "objects": [
+          "country_sector_exposure",
+          "firm_exposure",
+          "supplier_concentration",
+          "substitution"
+        ],
+        "contract": [
+          "entity_id",
+          "classification",
+          "crosswalk",
+          "denominator",
+          "method_version",
+          "coverage",
+          "source_sha256"
+        ],
+        "status": "PRODUCER_RECONCILIATION_REQUIRED"
+      },
+      {
+        "id": "future",
+        "objects": [
+          "conditional_paths",
+          "transmission_outputs",
+          "sensitivity",
+          "scenario_comparison"
+        ],
+        "contract": [
+          "current_run_sha256",
+          "scenario_id",
+          "assumptions",
+          "baseline",
+          "horizon",
+          "unit",
+          "uncertainty_semantics",
+          "revision_trigger",
+          "scientific_status"
+        ],
+        "status": "CURRENT_RUN_AND_FUTURES_WORKSHOP_REQUIRED"
+      }
+    ],
+    "definitions": {
+      "gpr-index": {
+        "fr": "Indice de risque géopolitique tiré de la couverture médiatique de tensions et d’événements géopolitiques. Une hausse mesure davantage de risque couvert par cet indicateur ; elle ne donne ni une probabilité de guerre ni l’exposition d’une firme.",
+        "en": "A geopolitical risk index derived from news coverage of geopolitical tensions and events. A higher reading indicates more risk captured by the measure; it is neither a probability of war nor a firm’s exposure."
+      },
+      "vix": {
+        "fr": "Mesure des anticipations de volatilité à court terme révélées par les prix d’options sur indices boursiers. Il s’agit d’une mesure de marché, pas d’une probabilité de crise géopolitique.",
+        "en": "A measure of expected near-term volatility conveyed by stock-index option prices. This is a market measure, not a probability of geopolitical crisis."
+      },
+      "yield-curve": {
+        "fr": "Différence entre le rendement du Trésor américain à dix ans et à deux ans. Une valeur négative indique une inversion de cet écart. L’unité est le point de pourcentage, non le point de base.",
+        "en": "The difference between ten-year and two-year US Treasury yields. A negative value indicates an inversion of this spread. The unit is percentage points, not basis points."
+      },
+      "sovereign-spreads": {
+        "fr": "Écart de rendement souverain par rapport à l’Allemagne, exprimé en points de base. Les observations conservées n’ont pas toutes la même date : comparer les dates avant les niveaux.",
+        "en": "Sovereign yield spreads against Germany, expressed in basis points. The preserved observations do not all share a date: compare dates before levels."
+      },
+      "g7-growth": {
+        "fr": "Taux annuel de croissance réelle du PIB des pays du G7. Il s’agit d’une archive ; 2025 reste à revérifier selon la note source. Le 1er janvier est ici un identifiant d’année.",
+        "en": "Annual real GDP growth for G7 countries. This is an archive; 2025 remains to be rechecked according to the source note. The 1 January timestamp identifies a year."
+      },
+      "oda": {
+        "fr": "Aide publique au développement rapportée au revenu national brut du groupe DAC, en pourcentage. Archive conservée ; 2025 est préliminaire et la filiation historique reste à compléter.",
+        "en": "Official development assistance as a percentage of DAC gross national income. Preserved archive; 2025 is preliminary and historical lineage remains incomplete."
+      },
+      "brent": {
+        "fr": "Prix spot du Brent Europe, en dollars américains par baril. La série EIA/FRED n’est pas un prix à terme du Brent ; les deux instruments ne doivent pas être raccordés silencieusement.",
+        "en": "The Brent Europe spot price in US dollars per barrel. This EIA/FRED series is not a Brent futures price; the two instruments must not be silently spliced."
+      },
+      "dollar": {
+        "fr": "Indice nominal large du dollar publié par la Réserve fédérale. Un mouvement de l’indice est différent d’un mouvement bilatéral euro/dollar ; il ne doit pas être présenté comme la même série.",
+        "en": "The Federal Reserve’s nominal broad US dollar index. An index movement differs from a bilateral euro/dollar movement; they are not the same series."
+      },
+      "eur-usd": {
+        "fr": "Dollars américains nécessaires pour un euro. Une hausse signifie une appréciation de l’euro vis-à-vis du dollar dans cette convention de cotation.",
+        "en": "US dollars per euro. An increase means an appreciation of the euro against the dollar under this quotation convention."
+      },
+      "us-hy": {
+        "fr": "Écart de crédit américain à haut rendement conservé dans l’instantané de juillet 2026. Un seul point est disponible dans ce paquet ; aucune tendance ne peut en être déduite.",
+        "en": "A US high-yield credit spread preserved from the July 2026 snapshot. Only one observation is available in this package, so no trend can be inferred."
+      }
+    }
+  },
+  "data_narrative": {
+    "schema": "data-narrative/v1",
+    "groups": [
+      {
+        "id": "power",
+        "label": [
+          "Puissances et fragmentation",
+          "Power and fragmentation"
+        ],
+        "question": [
+          "Comment le risque géopolitique se transmet-il à l’économie ?",
+          "How does geopolitical risk transmit to the economy?"
+        ],
+        "instruments": [
+          "gpr-index",
+          "vix"
+        ],
+        "indices": [],
+        "records": [
+          "gpr-index",
+          "trade-uncertainty",
+          "economic-sentiment",
+          "country-comparison",
+          "dossier-polycrisis",
+          "foresight-gpr",
+          "analysis-0",
+          "analysis-1",
+          "analysis-2"
+        ],
+        "dossier": "puissance"
+      },
+      {
+        "id": "exposure",
+        "label": [
+          "Expositions et chaînes de valeur",
+          "Exposures and value chains"
+        ],
+        "question": [
+          "Où se concentrent les dépendances, et que coûterait leur diversification ?",
+          "Where are dependencies concentrated, and what would diversification cost?"
+        ],
+        "instruments": [],
+        "indices": [
+          "gvi",
+          "chokepoints",
+          "multi-risk-triple-menace",
+          "fsci"
+        ],
+        "records": [
+          "gvi",
+          "chokepoints",
+          "multi-risk-triple-menace",
+          "fsci"
+        ],
+        "dossier": "entreprises"
+      },
+      {
+        "id": "energy",
+        "label": [
+          "Énergie et approvisionnements",
+          "Energy and supply"
+        ],
+        "question": [
+          "Quelles contraintes physiques et quels prix faut-il distinguer ?",
+          "Which physical constraints and prices need to be distinguished?"
+        ],
+        "instruments": [
+          "brent"
+        ],
+        "indices": [],
+        "records": [
+          "dossier-iran-hormuz"
+        ],
+        "dossier": "energie"
+      },
+      {
+        "id": "finance",
+        "label": [
+          "Monnaies, dette et financement",
+          "Currencies, debt and finance"
+        ],
+        "question": [
+          "Comment les conditions financières changent-elles les marges de manœuvre ?",
+          "How do financial conditions change the room for manoeuvre?"
+        ],
+        "instruments": [
+          "dollar",
+          "eur-usd",
+          "yield-curve",
+          "sovereign-spreads",
+          "us-hy"
+        ],
+        "indices": [],
+        "records": [
+          "fiscal-stress",
+          "debt-sustainability",
+          "primary-balance",
+          "interest-growth",
+          "sovereign-spreads",
+          "cds-spreads",
+          "yield-curve"
+        ],
+        "dossier": "financement"
+      },
+      {
+        "id": "development",
+        "label": [
+          "Développement et partenariats",
+          "Development and partnerships"
+        ],
+        "question": [
+          "Comment évoluent les ressources et les trajectoires de développement ?",
+          "How are development resources and pathways changing?"
+        ],
+        "instruments": [
+          "oda",
+          "g7-growth"
+        ],
+        "indices": [],
+        "records": [
+          "dossier-apd-future"
+        ],
+        "dossier": "financement"
+      },
+      {
+        "id": "methods",
+        "label": [
+          "Scénarios et méthodes",
+          "Scenarios and methods"
+        ],
+        "question": [
+          "Distinguer observations, mesures construites et futurs conditionnels.",
+          "Distinguish observations, constructed measures and conditional futures."
+        ],
+        "instruments": [],
+        "indices": [],
+        "records": [
+          "projections",
+          "fpsq-method",
+          "foresight-scenarios",
+          "foresight-fpsq",
+          "foresight-data",
+          "foresight-methodologie",
+          "vigie-signals"
+        ],
+        "dossier": null
+      }
+    ],
+    "firm_level_status": [
+      "Les prototypes affichés portent sur des secteurs et des couples pays-industrie ; ils ne mesurent pas une entreprise individuelle.",
+      "Displayed prototypes cover sectors and country-industry pairs; they do not measure an individual firm."
+    ],
+    "views": [
+      {
+        "route": "library",
+        "label": [
+          "Bibliothèque d’instruments",
+          "Instrument library"
+        ],
+        "role": [
+          "Retrouver les mesures, les ressources et leurs méthodes.",
+          "Find measures, resources and their methods."
+        ]
+      },
+      {
+        "route": "industries",
+        "label": [
+          "Dépendances industrielles",
+          "Industrial dependencies"
+        ],
+        "role": [
+          "Vues des prototypes sectoriels du 29 avril 2026.",
+          "Views of sector prototypes from 29 April 2026."
+        ]
+      },
+      {
+        "route": "atlas",
+        "label": [
+          "Atlas des systèmes",
+          "Systems atlas"
+        ],
+        "role": [
+          "Entrer par un système et retrouver ses documents ; sans score de risque.",
+          "Start with a system and find its documents; no risk score."
+        ]
+      },
+      {
+        "route": "editions",
+        "label": [
+          "Éditions et révisions",
+          "Editions and revisions"
+        ],
+        "role": [
+          "Comparer les millésimes et télécharger leurs données.",
+          "Compare editions and download their data."
+        ]
+      },
+      {
+        "route": "chronicle",
+        "label": [
+          "Chronique Vigie",
+          "Vigie chronicle"
+        ],
+        "role": [
+          "Suivre les observations et documents de l’instantané conservé.",
+          "Follow observations and documents in the retained snapshot."
+        ]
+      },
+      {
+        "route": "observatory",
+        "label": [
+          "Panorama conservé",
+          "Retained panorama"
+        ],
+        "role": [
+          "Les observations datées de l’ancienne édition.",
+          "Dated observations from the earlier edition."
+        ]
+      },
+      {
+        "route": "scenario-map",
+        "label": [
+          "Bifurcations · entrée conservée",
+          "Bifurcations · retained entry"
+        ],
+        "role": [
+          "Ancienne vue conservée ; elle ne constitue pas une nouvelle carte de scénarios.",
+          "A retained earlier view; it is not a new scenario map."
+        ]
+      }
+    ],
+    "qualitative_tables": [
+      {
+        "id": "stabilisateurs-1973-2026",
+        "title": {
+          "fr": "Trois stabilisateurs face aux crises — matrice historique",
+          "en": "Three stabilisers through crises — historical matrix"
+        },
+        "href": "/foresight/chart-stabilisateurs-polycrisis/#table-stabilisateurs-1973-2026",
+        "language": "fr"
+      }
+    ]
+  }
+}

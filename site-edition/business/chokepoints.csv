@@ -1,0 +1,6 @@
+edition,status,code,name_fr,name_en,value,unit,coverage
+2026-04-29,prototype,C27,Éq. électriques,Electrical equipment,144.4,points,published-five-only
+2026-04-29,prototype,C26,Électronique,Electronics,134.2,points,published-five-only
+2026-04-29,prototype,C24,Métallurgie,Basic metals,125.3,points,published-five-only
+2026-04-29,prototype,C30,Aut. transports,Other transport,118.7,points,published-five-only
+2026-04-29,prototype,C20,Chimie,Chemicals,97.2,points,published-five-only

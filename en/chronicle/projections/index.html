@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+
+<html data-palette="vivid-bloomberg" data-site-layout="complete" lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Projections and terminal values · Eric Kilama — Eric Gabin Kilama</title>
+<meta content="Eric Gabin Kilama — Macroéconomiste, Conseiller stratégique, Chercheur" name="description"/>
+<meta content="Eric Gabin Kilama" name="author"/>
+<meta content="Projections and terminal values · Eric Kilama" property="og:title"/>
+<meta content="Eric Gabin Kilama — Macroéconomiste, Conseiller stratégique, Chercheur" property="og:description"/>
+<meta content="website" property="og:type"/>
+<meta content="https://erickilama.com/en/chronicle/projections/" property="og:url"/>
+<meta content="https://erickilama.com/portraits/eric-dark_hu_27ea6375feb555ef.jpg" property="og:image"/>
+<meta content="summary" name="twitter:card"/>
+<meta content="https://erickilama.com/portraits/eric-dark_hu_27ea6375feb555ef.jpg" name="twitter:image"/>
+<meta content="en_GB" property="og:locale"/>
+<link href="https://erickilama.com/chronicle/projections/" hreflang="fr" rel="alternate"/><link href="https://erickilama.com/en/chronicle/projections/" hreflang="en" rel="alternate"/>
+<link href="https://erickilama.com/en/index.xml" rel="alternate" title="Eric Gabin Kilama — RSS feed" type="application/rss+xml"/>
+<link as="font" crossorigin="" href="/fonts/source/serif-roman.woff2" rel="preload" type="font/woff2"/>
+<link as="font" crossorigin="" href="/fonts/source/sans-roman.woff2" rel="preload" type="font/woff2"/>
+<link href="https://erickilama.com/en/chronicle/projections/" rel="canonical"/>
+<link href="/css/tokens.css?v=59fc15167865" rel="stylesheet"/>
+<link href="/css/brand-layer.css?v=7d516ddd8431" rel="stylesheet"/>
+<link href="/css/components.css?v=04e74dc3fb1a" rel="stylesheet"/>
+<link href="/css/grammars/editorial.css?v=7cfd4d2cac56" rel="stylesheet"/>
+<link href="/css/theme-toggle.css" rel="stylesheet"/>
+<link href="/favicon.svg" rel="icon" type="image/svg+xml"/>
+<link href="/favicon-32x32.png" rel="icon" sizes="32x32" type="image/png"/>
+<link href="/favicon-16x16.png" rel="icon" sizes="16x16" type="image/png"/>
+<link href="/apple-touch-icon.png" rel="apple-touch-icon" sizes="180x180"/>
+<link href="/css/publication-system.css?v=e95024269069" rel="stylesheet"/>
+<script type="text/javascript">
+(function(c,l,a,r,i,t,y){
+    c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+    t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+    y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+})(window, document, "clarity", "script", "w9edchhwok");
+</script>
+<script>
+(function() {
+  'use strict';
+
+  
+  var DOMAIN_PROFILES = {
+    
+    'worldbank.org':      {type: 'institution', org: 'World Bank'},
+    'imf.org':            {type: 'institution', org: 'IMF'},
+    'oecd.org':           {type: 'institution', org: 'OECD'},
+    'afd.fr':             {type: 'institution', org: 'AFD'},
+    'afdb.org':           {type: 'institution', org: 'AfDB'},
+    'undp.org':           {type: 'institution', org: 'UNDP'},
+    'europa.eu':          {type: 'institution', org: 'EU'},
+    'eib.org':            {type: 'institution', org: 'EIB'},
+    'ebrd.com':           {type: 'institution', org: 'EBRD'},
+    'g7germany.de':       {type: 'institution', org: 'G7'},
+    'g7italy.it':         {type: 'institution', org: 'G7'},
+    'elysee.fr':          {type: 'institution', org: 'Elysee'},
+    
+    'diplomatie.gouv.fr': {type: 'gov_fr', org: 'MEAE'},
+    'gouv.fr':            {type: 'gov_fr', org: 'Govt FR'},
+    'defense.gouv.fr':    {type: 'gov_fr', org: 'MinArm'},
+    'economie.gouv.fr':   {type: 'gov_fr', org: 'DG Tresor'},
+    'sgdsn.gouv.fr':      {type: 'gov_fr', org: 'SGDSN'},
+    'assemblee-nationale.fr': {type: 'gov_fr', org: 'AN'},
+    'senat.fr':           {type: 'gov_fr', org: 'Senat'},
+    
+    'bruegel.org':        {type: 'thinktank', org: 'Bruegel'},
+    'piie.com':           {type: 'thinktank', org: 'PIIE'},
+    'ifri.org':           {type: 'thinktank', org: 'IFRI'},
+    'irsem.fr':           {type: 'thinktank', org: 'IRSEM'},
+    'ecfr.eu':            {type: 'thinktank', org: 'ECFR'},
+    'cgdev.org':          {type: 'thinktank', org: 'CGD'},
+    'odi.org':            {type: 'thinktank', org: 'ODI'},
+    'ferdi.fr':           {type: 'thinktank', org: 'FERDI'},
+    'cerdi.uca.fr':       {type: 'thinktank', org: 'CERDI'},
+    'fondapol.org':       {type: 'thinktank', org: 'Fondapol'},
+    'iddri.org':          {type: 'thinktank', org: 'IDDRI'},
+    'iris-france.org':    {type: 'thinktank', org: 'IRIS'},
+    'csis.org':           {type: 'thinktank', org: 'CSIS'},
+    'chathamhouse.org':   {type: 'thinktank', org: 'Chatham House'},
+    
+    'mckinsey.com':       {type: 'consulting', org: 'McKinsey'},
+    'bcg.com':            {type: 'consulting', org: 'BCG'},
+    'deloitte.com':       {type: 'consulting', org: 'Deloitte'},
+    'oliverwyman.com':    {type: 'consulting', org: 'Oliver Wyman'},
+    'rolandberger.com':   {type: 'consulting', org: 'Roland Berger'},
+    
+    'edu':                {type: 'academic', org: 'University'},
+    'ac.uk':              {type: 'academic', org: 'UK University'},
+    'univ-':              {type: 'academic', org: 'FR University'},
+    'cnrs.fr':            {type: 'academic', org: 'CNRS'},
+    'nber.org':           {type: 'academic', org: 'NBER'},
+    'cepr.org':           {type: 'academic', org: 'CEPR'},
+    'ssrn.com':           {type: 'academic', org: 'SSRN'},
+    'repec.org':          {type: 'academic', org: 'RePEc'},
+    
+    'galaxie.enseignementsup-recherche.gouv.fr': {type: 'recruitment', org: 'Galaxie MCF'},
+    'emploi-territorial.fr': {type: 'recruitment', org: 'FPT'},
+    'place-emploi-public.gouv.fr': {type: 'recruitment', org: 'FP Emploi'},
+    
+    'ft.com':             {type: 'media', org: 'Financial Times'},
+    'lemonde.fr':         {type: 'media', org: 'Le Monde'},
+    'economist.com':      {type: 'media', org: 'The Economist'},
+    'bloomberg.com':      {type: 'media', org: 'Bloomberg'},
+    
+    'linkedin.com':       {type: 'social', org: 'LinkedIn'},
+    'twitter.com':        {type: 'social', org: 'X/Twitter'},
+    'x.com':              {type: 'social', org: 'X/Twitter'},
+    't.co':               {type: 'social', org: 'X/Twitter'}
+  };
+
+  function classifyReferrer(ref) {
+    if (!ref) return {type: 'direct', org: 'Direct'};
+    try {
+      var hostname = new URL(ref).hostname.toLowerCase();
+      
+      for (var domain in DOMAIN_PROFILES) {
+        if (hostname === domain || hostname.endsWith('.' + domain)) {
+          return DOMAIN_PROFILES[domain];
+        }
+      }
+      
+      for (var pattern in DOMAIN_PROFILES) {
+        if (hostname.includes(pattern)) {
+          return DOMAIN_PROFILES[pattern];
+        }
+      }
+      
+      if (hostname.includes('google') || hostname.includes('bing') || hostname.includes('duckduckgo')) {
+        return {type: 'search', org: 'Search'};
+      }
+      return {type: 'other', org: hostname};
+    } catch(e) {
+      return {type: 'unknown', org: 'Unknown'};
+    }
+  }
+
+  
+  function getUTM() {
+    var params = new URLSearchParams(window.location.search);
+    return {
+      source:   params.get('utm_source')   || '',
+      medium:   params.get('utm_medium')   || '',
+      campaign: params.get('utm_campaign') || '',
+      content:  params.get('utm_content')  || '',
+      term:     params.get('utm_term')     || ''
+    };
+  }
+
+  
+  var engagement = {
+    startTime: Date.now(),
+    maxScroll: 0,
+    section: document.title,
+    path: window.location.pathname
+  };
+
+  window.addEventListener('scroll', function() {
+    var scrollPct = Math.round(
+      (window.scrollY / (document.documentElement.scrollHeight - window.innerHeight)) * 100
+    );
+    if (scrollPct > engagement.maxScroll) {
+      engagement.maxScroll = scrollPct;
+    }
+  });
+
+  
+  function tagClarity(visitor, utm) {
+    if (typeof clarity !== 'function') return;
+
+    
+    clarity('set', 'visitor_type', visitor.type);
+    clarity('set', 'visitor_org', visitor.org);
+
+    
+    if (utm.source)   clarity('set', 'utm_source', utm.source);
+    if (utm.campaign) clarity('set', 'utm_campaign', utm.campaign);
+    if (utm.medium)   clarity('set', 'utm_medium', utm.medium);
+    if (utm.content)  clarity('set', 'utm_content', utm.content);
+
+    
+    clarity('set', 'page_section', engagement.path.split('/')[1] || 'home');
+  }
+
+  
+  function logVisit(visitor, utm) {
+    try {
+      var visits = JSON.parse(localStorage.getItem('ek_visits') || '[]');
+      visits.push({
+        ts: new Date().toISOString(),
+        path: engagement.path,
+        ref: document.referrer,
+        type: visitor.type,
+        org: visitor.org,
+        utm_source: utm.source,
+        utm_campaign: utm.campaign,
+        scroll: engagement.maxScroll,
+        duration: 0
+      });
+      
+      if (visits.length > 500) visits = visits.slice(-500);
+      localStorage.setItem('ek_visits', JSON.stringify(visits));
+    } catch(e) {   }
+  }
+
+  
+  function sendEngagement() {
+    var duration = Math.round((Date.now() - engagement.startTime) / 1000);
+    if (typeof clarity === 'function') {
+      clarity('set', 'scroll_depth', String(engagement.maxScroll));
+      clarity('set', 'time_on_page', String(duration));
+      if (engagement.maxScroll > 75 && duration > 30) {
+        clarity('set', 'engaged_reader', 'true');
+      }
+    }
+    
+    try {
+      var visits = JSON.parse(localStorage.getItem('ek_visits') || '[]');
+      if (visits.length > 0) {
+        visits[visits.length - 1].duration = duration;
+        visits[visits.length - 1].scroll = engagement.maxScroll;
+        localStorage.setItem('ek_visits', JSON.stringify(visits));
+      }
+    } catch(e) {}
+  }
+
+  
+  document.addEventListener('click', function(e) {
+    var link = e.target.closest('a');
+    if (link && link.href && link.href.match(/\.(pdf|docx|xlsx)$/i)) {
+      if (typeof clarity === 'function') {
+        clarity('set', 'download', link.href.split('/').pop());
+      }
+    }
+  });
+
+  
+  var visitor = classifyReferrer(document.referrer);
+  var utm = getUTM();
+
+  
+  setTimeout(function() {
+    tagClarity(visitor, utm);
+    logVisit(visitor, utm);
+  }, 1500);
+
+  
+  window.addEventListener('beforeunload', sendEngagement);
+  document.addEventListener('visibilitychange', function() {
+    if (document.visibilityState === 'hidden') sendEngagement();
+  });
+
+})();
+</script>
+<link href="/css/reader-shell.css?v=b550a4b71aa5" rel="stylesheet"/>
+<link href="/css/site-continuity.css?v=98c028bb92c2" rel="stylesheet"/>
+<link href="/quantitative-assets/style.css" rel="stylesheet"/><link href="/review-assets/reading-corrections.css" rel="stylesheet"/><link href="/css/quantitative-shell.css" rel="stylesheet"/>
+<link href="/css/section-navigation.css" rel="stylesheet"/><script defer="True" src="/js/section-navigation.js?v=75c99e7d357cd1b0"></script></head>
+<body class="quantitative chronicle" data-room="chronicle">
+<a class="skip-link" href="#main-content">Skip to content</a>
+<header class="ek-mast site-header">
+<a class="ek-wordmark" href="/en/">Eric Kilama<span>Economics · Geopolitics · Foresight</span></a>
+<nav aria-label="Main navigation" class="ek-primary">
+<div class="ek-nav-item"><a href="/en/research/">Research</a><details class="ek-nav-group"><summary aria-label="Sections: Research"></summary><div class="ek-nav-panel"><div class="ek-nav-intro"><a href="/en/research/">Research ↗</a><p>Questions, papers and their methods.</p></div><div class="ek-nav-links"><a href="/en/research/#publications">Published papers</a><a href="/en/research/#manuscripts">Manuscripts</a><a href="/en/research/#fields">Research questions</a><a href="/en/research/#methods">Data and methods</a><a href="/en/figures/?figure=oil-aid-reported-coefficients">Read results in figures</a></div></div></details></div>
+<div class="ek-nav-item"><a href="/en/policy/">Policy</a><details class="ek-nav-group"><summary aria-label="Sections: Policy"></summary><div class="ek-nav-panel"><div class="ek-nav-intro"><a href="/en/policy/">Policy ↗</a><p>Enter through a topic, follow a dossier, find an analysis.</p></div><div class="ek-nav-links"><a href="/en/policy/dossiers/puissance/">Power and interdependencies</a><a href="/en/policy/dossiers/entreprises/">Firms and value chains</a><a href="/en/policy/dossiers/normes-expertise/">Standards and expertise</a><a href="/en/policy/dossiers/financement/">Finance and development</a><a href="/en/policy/dossiers/energie/">Energy and resources</a><a href="/en/policy/#weekly-figure">Chart of the week</a><a href="/en/policy/catalogue/">All analyses</a><a href="/en/reports/">Long-form reports</a></div></div></details></div>
+<div class="ek-nav-item"><a href="/en/data/">Data</a><details class="ek-nav-group"><summary aria-label="Sections: Data"></summary><div class="ek-nav-panel"><div class="ek-nav-intro"><a href="/en/data/">Data ↗</a><p>From shocks to exposures: explore measures and their scope.</p></div><div class="ek-nav-links"><a href="/en/panorama/">Economic panorama</a><a href="/en/figures/">Data and results in figures</a><a href="/en/data/#questions">Start with a question</a><a href="/en/data/?view=observations">Series and observations</a><a href="/en/data/?view=indices&amp;index=gvi">Geoeconomic exposures</a><a href="/en/data/?view=indices&amp;index=fsci">Diversification costs</a><a href="/en/data/?view=sources">Sources and methods</a><a href="/en/data/#constructed">Models, prototypes and archives</a><a href="/en/library/">Data library</a><a href="/en/data/#data-views">All explorers</a></div></div></details></div>
+<div class="ek-nav-item"><a href="/en/foresight/">Foresight</a><details class="ek-nav-group"><summary aria-label="Sections: Foresight"></summary><div class="ek-nav-panel"><div class="ek-nav-intro"><a href="/en/foresight/">Foresight ↗</a><p>Alternative futures, quantification and conditions for decisions.</p></div><div class="ek-nav-links"><a href="/en/foresight/#dossiers">Dossiers</a><a href="/en/foresight/dossiers/ormuz/">Hormuz and supply</a><a href="/en/foresight/dossiers/polycrisis/">Crises and transmission</a><a href="/en/foresight/dossiers/development/">Development finance</a><a href="/en/foresight/#approach">Our approach</a><a href="/en/foresight/#revision">Revising assumptions</a></div></div></details></div>
+<div class="ek-nav-item"><a href="/en/teaching/">Teaching</a><details class="ek-nav-group"><summary aria-label="Sections: Teaching"></summary><div class="ek-nav-panel"><div class="ek-nav-intro"><a href="/en/teaching/">Teaching ↗</a><p>Work with mechanisms, data and judgement.</p></div><div class="ek-nav-links"><a href="/en/teaching/#workshops">Workshops</a><a href="/en/teaching/#courses">Courses</a><a href="/en/teaching/#resources">Materials and resources</a></div></div></details></div>
+<div class="ek-nav-item"><a href="/en/reports/">Reports</a><details class="ek-nav-group"><summary aria-label="Sections: Reports"></summary><div class="ek-nav-panel"><div class="ek-nav-intro"><a href="/en/reports/">Reports ↗</a><p>Long-form studies and their reading dossiers.</p></div><div class="ek-nav-links"><a href="/en/reports/">All reports</a><a href="/en/policy/catalogue/">Notes and policy briefs</a><a href="/en/research/#publications">Research papers</a></div></div></details></div></nav>
+<div class="ek-language"><span aria-current="true" class="active" lang="en">EN</span>/ <a class="language" data-language-link="" href="/chronicle/projections/" hreflang="fr" lang="fr" title="Lire cette page en français">FR</a></div>
+</header>
+<main id="main-content" tabindex="-1"><aside class="retained-edition-note">Archived source view · the original dates and context are retained.</aside><a class="back" href="/en/chronicle/?theme=fiscal&amp;kind=scenario#collection">← Back to domain</a><div class="detail-mast"><p class="eyebrow">Public finances / Scenarios</p><h1>Projections and terminal values</h1><p class="state">2026-01 · Archive for review</p></div><div class="detail-grid"><section><div class="record-content" lang="fr"><div class="dashboard-sidebar"><div class="section-label">Active Scenarios</div><div class="scenario-panel"><div class="scenario-badge" style="border-color:var(--sc-cooperative)"><div class="scenario-dot" style="background:var(--sc-cooperative)"></div><div class="scenario-name">Soft Landing</div><div class="scenario-prob">35<span>%</span></div></div><div class="scenario-badge" style="border-color:var(--sc-sq)"><div class="scenario-dot" style="background:var(--sc-sq)"></div><div class="scenario-name">Status Quo</div><div class="scenario-prob">25<span>%</span></div></div><div class="scenario-badge" style="border-color:var(--sc-reform)"><div class="scenario-dot" style="background:var(--sc-reform)"></div><div class="scenario-name">AI Breakout</div><div class="scenario-prob">15<span>%</span></div></div><div class="scenario-badge" style="border-color:var(--sc-fragmentation)"><div class="scenario-dot" style="background:var(--sc-fragmentation)"></div><div class="scenario-name">Stagflation</div><div class="scenario-prob">15<span>%</span></div></div><div class="scenario-badge" style="border-color:var(--sc-crisis)"><div class="scenario-dot" style="background:var(--sc-crisis)"></div><div class="scenario-name">Recession</div><div class="scenario-prob">10<span>%</span></div></div></div><div class="section-label" style="margin-top:32px">Vigie Alerts</div><div class="alert-card medium"><div class="alert-severity">Watch</div><div class="alert-content"><div class="alert-title">US CRE Stress</div><div class="alert-text">Office vacancy rate 22.4%, CMBS spreads widening</div></div></div><div class="alert-card low"><div class="alert-severity">Monitor</div><div class="alert-content"><div class="alert-title">EMDE Debt Rollover</div><div class="alert-text">$1.2T maturing H2 2026, 3 countries at elevated risk</div></div></div></div><div class="dashboard-main"><div class="chart-frame"><div class="chart-accent-line"></div><h3 class="chart-title">GDP Growth Projections, Advanced Economies</h3><p class="chart-subtitle">2025–2035, 5 scenarios with MC uncertainty bands (p10–p90)</p><div class="toggle-bar"><button class="toggle-btn active" onclick="setToggle(this)">Graph</button>
+<button class="toggle-btn" onclick="setToggle(this)">Table</button>
+<button class="toggle-btn" onclick="setToggle(this)">Export</button></div><div class="fan-legend"><div class="fan-legend-item"><div class="fan-legend-swatch" style="background:rgba(68,119,170,.15)"></div>p10–p90</div><div class="fan-legend-item"><div class="fan-legend-swatch" style="background:rgba(68,119,170,.35)"></div>p25–p75</div><div class="fan-legend-item"><div class="fan-legend-swatch" style="background:var(--sc-cooperative);height:3px;width:24px"></div>Median</div><div class="fan-legend-item"><div class="fan-legend-swatch" style="background:var(--sc-reform);height:2px;width:24px;border:1px dashed var(--sc-reform)"></div>Reform</div><div class="fan-legend-item"><div class="fan-legend-swatch" style="background:var(--sc-crisis);height:2px;width:24px;border:1px dashed var(--sc-crisis)"></div>Crisis</div></div><div class="chart-slot"><svg height="300" viewbox="0 0 700 300" width="100%"><polygon fill="rgba(68,119,170,0.12)" points="50,220 113,210 176,195 239,180 302,165 365,155 428,145 491,135 554,130 617,125 680,120 680,200 617,190 554,185 491,180 428,175 365,170 302,165 239,160 176,155 113,150 50,155"></polygon><polygon fill="rgba(68,119,170,0.25)" points="50,200 113,190 176,178 239,168 302,158 365,150 428,142 491,136 554,132 617,128 680,124 680,180 617,175 554,170 491,166 428,162 365,158 302,155 239,150 176,145 113,140 50,145"></polygon><polyline fill="none" points="50,172 113,165 176,160 239,155 302,150 365,148 428,145 491,142 554,140 617,138 680,136" stroke="#47A" stroke-width="2.5"></polyline><polyline fill="none" points="50,172 113,162 176,152 239,140 302,130 365,122 428,115 491,108 554,102 617,98 680,95" stroke="#283" stroke-dasharray="6,3" stroke-width="1.5"></polyline><polyline fill="none" points="50,172 113,175 176,185 239,195 302,200 365,210 428,215 491,218 554,216 617,212 680,208" stroke="#A37" stroke-dasharray="6,3" stroke-width="1.5"></polyline><text fill="#666" font-family="Inter" font-size="10" x="50" y="250">2025</text><text fill="#666" font-family="Inter" font-size="10" x="176" y="250">2027</text><text fill="#666" font-family="Inter" font-size="10" x="302" y="250">2029</text><text fill="#666" font-family="Inter" font-size="10" x="428" y="250">2031</text><text fill="#666" font-family="Inter" font-size="10" x="554" y="250">2033</text><text fill="#666" font-family="Inter" font-size="10" x="670" y="250">2035</text><text fill="#666" font-family="Inter" font-size="10" text-anchor="end" x="30" y="100">4%</text><text fill="#666" font-family="Inter" font-size="10" text-anchor="end" x="30" y="150">2%</text><text fill="#666" font-family="Inter" font-size="10" text-anchor="end" x="30" y="200">0%</text><line stroke="rgba(255,255,255,0.08)" stroke-width=".5" x1="50" x2="680" y1="100" y2="100"></line><line stroke="rgba(255,255,255,0.08)" stroke-width=".5" x1="50" x2="680" y1="150" y2="150"></line><line stroke="rgba(255,255,255,0.08)" stroke-width=".5" x1="50" x2="680" y1="200" y2="200"></line><line stroke="rgba(255,255,255,0.15)" stroke-width="1" x1="50" x2="680" y1="235" y2="235"></line></svg></div><p class="chart-source">Source: FPSQ/Vigie, Monte Carlo (500 draws), calibrated on IMF WEO Jan 2026</p><p class="chart-note">Note: Shaded areas represent p10–p90 and p25–p75 uncertainty bands around the SQ median</p></div><div class="section-label">Scenario Comparison — Terminal Values (2035)</div><div class="comparison-grid"><div class="chart-frame"><h3 class="chart-title" style="font-size:16px">GDP Growth</h3><div class="chart-slot" style="min-height:160px"><svg height="140" viewbox="0 0 300 140" width="100%"><rect fill="var(--sc-cooperative)" height="100" rx="1" width="45" x="20" y="20"></rect><rect fill="var(--sc-sq)" height="80" rx="1" width="45" x="75" y="40"></rect><rect fill="var(--sc-reform)" height="110" rx="1" width="45" x="130" y="10"></rect><rect fill="var(--sc-fragmentation)" height="60" rx="1" width="45" x="185" y="60"></rect><rect fill="var(--sc-crisis)" height="30" rx="1" width="45" x="240" y="90"></rect><text fill="#666" font-family="Inter" font-size="8" text-anchor="middle" x="42" y="135">SL</text><text fill="#666" font-family="Inter" font-size="8" text-anchor="middle" x="97" y="135">SQ</text><text fill="#666" font-family="Inter" font-size="8" text-anchor="middle" x="152" y="135">AI</text><text fill="#666" font-family="Inter" font-size="8" text-anchor="middle" x="207" y="135">Stag</text><text fill="#666" font-family="Inter" font-size="8" text-anchor="middle" x="262" y="135">Rec</text></svg></div></div><div class="chart-frame"><h3 class="chart-title" style="font-size:16px">Inflation</h3><div class="chart-slot" style="min-height:160px"><svg height="140" viewbox="0 0 300 140" width="100%"><rect fill="var(--sc-cooperative)" height="60" rx="1" width="45" x="20" y="60"></rect><rect fill="var(--sc-sq)" height="70" rx="1" width="45" x="75" y="50"></rect><rect fill="var(--sc-reform)" height="55" rx="1" width="45" x="130" y="65"></rect><rect fill="var(--sc-fragmentation)" height="105" rx="1" width="45" x="185" y="15"></rect><rect fill="var(--sc-crisis)" height="50" rx="1" width="45" x="240" y="70"></rect><text fill="#666" font-family="Inter" font-size="8" text-anchor="middle" x="42" y="135">SL</text><text fill="#666" font-family="Inter" font-size="8" text-anchor="middle" x="97" y="135">SQ</text><text fill="#666" font-family="Inter" font-size="8" text-anchor="middle" x="152" y="135">AI</text><text fill="#666" font-family="Inter" font-size="8" text-anchor="middle" x="207" y="135">Stag</text><text fill="#666" font-family="Inter" font-size="8" text-anchor="middle" x="262" y="135">Rec</text></svg></div></div><div class="chart-frame"><h3 class="chart-title" style="font-size:16px">Sovereign Spread (EMDE)</h3><div class="chart-slot" style="min-height:160px"><svg height="140" viewbox="0 0 300 140" width="100%"><rect fill="var(--sc-cooperative)" height="55" rx="1" width="45" x="20" y="65"></rect><rect fill="var(--sc-sq)" height="70" rx="1" width="45" x="75" y="50"></rect><rect fill="var(--sc-reform)" height="50" rx="1" width="45" x="130" y="70"></rect><rect fill="var(--sc-fragmentation)" height="95" rx="1" width="45" x="185" y="25"></rect><rect fill="var(--sc-crisis)" height="110" rx="1" width="45" x="240" y="10"></rect><text fill="#666" font-family="Inter" font-size="8" text-anchor="middle" x="42" y="135">SL</text><text fill="#666" font-family="Inter" font-size="8" text-anchor="middle" x="97" y="135">SQ</text><text fill="#666" font-family="Inter" font-size="8" text-anchor="middle" x="152" y="135">AI</text><text fill="#666" font-family="Inter" font-size="8" text-anchor="middle" x="207" y="135">Stag</text><text fill="#666" font-family="Inter" font-size="8" text-anchor="middle" x="262" y="135">Rec</text></svg></div></div><div class="chart-frame"><h3 class="chart-title" style="font-size:16px">Debt / GDP</h3><div class="chart-slot" style="min-height:160px"><svg height="140" viewbox="0 0 300 140" width="100%"><rect fill="var(--sc-cooperative)" height="70" rx="1" width="45" x="20" y="50"></rect><rect fill="var(--sc-sq)" height="80" rx="1" width="45" x="75" y="40"></rect><rect fill="var(--sc-reform)" height="65" rx="1" width="45" x="130" y="55"></rect><rect fill="var(--sc-fragmentation)" height="100" rx="1" width="45" x="185" y="20"></rect><rect fill="var(--sc-crisis)" height="115" rx="1" width="45" x="240" y="5"></rect><text fill="#666" font-family="Inter" font-size="8" text-anchor="middle" x="42" y="135">SL</text><text fill="#666" font-family="Inter" font-size="8" text-anchor="middle" x="97" y="135">SQ</text><text fill="#666" font-family="Inter" font-size="8" text-anchor="middle" x="152" y="135">AI</text><text fill="#666" font-family="Inter" font-size="8" text-anchor="middle" x="207" y="135">Stag</text><text fill="#666" font-family="Inter" font-size="8" text-anchor="middle" x="262" y="135">Rec</text></svg></div></div></div><div class="table-frame"><div class="toggle-bar"><button class="toggle-btn active" onclick="setToggle(this)">Table</button>
+<button class="toggle-btn" onclick="setToggle(this)">Graph</button>
+<button class="toggle-btn" onclick="setToggle(this)">Export</button></div><h3 class="table-title">Terminal Values by Scenario (2035)</h3><table class="data-table"><thead><tr><th>Variable</th><th class="num">Soft Landing</th><th class="num">Status Quo</th><th class="num">AI Breakout</th><th class="num">Stagflation</th><th class="num">Recession</th></tr></thead><tbody><tr><td>GDP Growth (AE)</td><td class="num"><span class="pos">2.8%</span></td><td class="num">2.1%</td><td class="num"><span class="pos">3.4%</span></td><td class="num"><span class="neg">1.2%</span></td><td class="num"><span class="neg">0.4%</span></td></tr><tr><td>GDP Growth (EMDE)</td><td class="num"><span class="pos">4.5%</span></td><td class="num">3.8%</td><td class="num"><span class="pos">5.1%</span></td><td class="num"><span class="neg">2.4%</span></td><td class="num"><span class="neg">1.1%</span></td></tr><tr><td>Inflation (AE)</td><td class="num">2.2%</td><td class="num">2.5%</td><td class="num">2.0%</td><td class="num"><span class="neg">4.8%</span></td><td class="num">1.8%</td></tr><tr><td>Sovereign Spread (EMDE, bp)</td><td class="num"><span class="pos">280</span></td><td class="num">320</td><td class="num"><span class="pos">250</span></td><td class="num"><span class="neg">520</span></td><td class="num"><span class="neg">680</span></td></tr><tr><td>Debt/GDP (AE)</td><td class="num">108%</td><td class="num">115%</td><td class="num"><span class="pos">102%</span></td><td class="num"><span class="neg">128%</span></td><td class="num"><span class="neg">142%</span></td></tr><tr><td>ODA/GNI</td><td class="num">0.35%</td><td class="num">0.33%</td><td class="num"><span class="pos">0.38%</span></td><td class="num"><span class="neg">0.28%</span></td><td class="num"><span class="neg">0.25%</span></td></tr><tr><td>Financial Stress Index</td><td class="num"><span class="pos">35</span></td><td class="num">42</td><td class="num"><span class="pos">30</span></td><td class="num"><span class="neg">65</span></td><td class="num"><span class="neg">78</span></td></tr></tbody></table><p class="table-note">Source: FPSQ/Vigie. Green = favorable vs SQ; Red = unfavorable. MC(500), calibrated Jan 2026.</p></div></div></div><a class="primary" href="/archive/data/#archive-projections">Open archived charts and functions ↗</a></section><aside class="provenance"><h2>Coverage and provenance</h2><p>January2026 is the claimed calibration month, not an exact publication date. All fan bands, four terminal charts and seven-variable table retained.</p><p>Historical content retained in its original language. Prototype or simulation: no new validation.</p><details><summary>Production lineage</summary><p>Inline SVG and terminal table; MC(500)/calibration claim not independently established</p></details></aside></div><section class="related"><h2>Continue in this domain</h2><div class="collection"><a class="object" data-date="2026-03-26" data-kind="simulation" data-object="fiscal-stress" data-search="fiscal-stress Fiscal Stress Index Fiscal Stress Index" data-theme="fiscal" href="/en/chronicle/fiscal-stress/"><span class="type">Simulations</span><strong>Fiscal Stress Index</strong><span class="state">Simulation · 2026-03-26</span><span aria-hidden="true" class="arrow">↗</span></a><a class="object" data-date="2026-03-26" data-kind="simulation" data-object="debt-sustainability" data-search="debt-sustainability Debt Sustainability Score Debt Sustainability Score" data-theme="fiscal" href="/en/chronicle/debt-sustainability/"><span class="type">Simulations</span><strong>Debt Sustainability Score</strong><span class="state">Simulation · 2026-03-26</span><span aria-hidden="true" class="arrow">↗</span></a><a class="object" data-date="2026-03-26" data-kind="simulation" data-object="primary-balance" data-search="primary-balance Primary Balance Gap Primary Balance Gap" data-theme="fiscal" href="/en/chronicle/primary-balance/"><span class="type">Simulations</span><strong>Primary Balance Gap</strong><span class="state">Simulation · 2026-03-26</span><span aria-hidden="true" class="arrow">↗</span></a><a class="object" data-date="2026-03-26" data-kind="simulation" data-object="interest-growth" data-search="interest-growth Interest-Growth Differential (r-g) Interest-Growth Differential (r-g)" data-theme="fiscal" href="/en/chronicle/interest-growth/"><span class="type">Simulations</span><strong>Interest-Growth Differential (r-g)</strong><span class="state">Simulation · 2026-03-26</span><span aria-hidden="true" class="arrow">↗</span></a><a class="object" data-date="2026-04-29" data-kind="method" data-object="fpsq-method" data-search="fpsq-method Méthode des indicateurs FPSQ FPSQ indicator methodology" data-theme="fiscal" href="/en/chronicle/fpsq-method/"><span class="type">Methods</span><strong>FPSQ indicator methodology</strong><span class="state">Archive for review · 2026-04-29</span><span aria-hidden="true" class="arrow">↗</span></a><a class="object" data-date="2026-07-14" data-kind="scenario" data-object="foresight-gpr" data-search="foresight-gpr Spreads souverains vs Bund Sovereign spreads vs Bund" data-theme="fiscal" href="/en/chronicle/foresight-gpr/"><span class="type">Scenarios</span><strong>Sovereign spreads vs Bund</strong><span class="state">Archive for review · 2026-07-14</span><span aria-hidden="true" class="arrow">↗</span></a><a class="object" data-date="2026-07-14" data-kind="observed" data-object="foresight-fpsq" data-search="foresight-fpsq Croissance G7 et suivi fiscal G7 growth and fiscal monitoring" data-theme="fiscal" href="/en/chronicle/foresight-fpsq/"><span class="type">Observations</span><strong>G7 growth and fiscal monitoring</strong><span class="state">Dated snapshot · 2026-07-14</span><span aria-hidden="true" class="arrow">↗</span></a></div></section></main><script id="catalogue" type="application/json">[{"id": "multi-risk-triple-menace", "theme": "industry", "kind": "constructed", "date": "2026-04-29", "title": "Multi-Risk / Triple Threat"}, {"id": "fsci", "theme": "industry", "kind": "constructed", "date": "2026-04-29", "title": "Friend-Shoring Cost Index"}, {"id": "gvi", "theme": "industry", "kind": "constructed", "date": "2026-04-29", "title": "Geopolitical Vulnerability Index"}, {"id": "chokepoints", "theme": "industry", "kind": "constructed", "date": "2026-04-29", "title": "Supply-chain chokepoints"}, {"id": "fiscal-stress", "theme": "fiscal", "kind": "simulation", "date": "2026-03-26", "title": "Fiscal Stress Index"}, {"id": "debt-sustainability", "theme": "fiscal", "kind": "simulation", "date": "2026-03-26", "title": "Debt Sustainability Score"}, {"id": "primary-balance", "theme": "fiscal", "kind": "simulation", "date": "2026-03-26", "title": "Primary Balance Gap"}, {"id": "interest-growth", "theme": "fiscal", "kind": "simulation", "date": "2026-03-26", "title": "Interest-Growth Differential (r-g)"}, {"id": "sovereign-spreads", "theme": "markets", "kind": "observed", "date": "2026-05-01", "title": "Sovereign Spreads vs. Bund"}, {"id": "cds-spreads", "theme": "markets", "kind": "simulation", "date": "2026-03-26", "title": "CDS Spreads (5Y)"}, {"id": "yield-curve", "theme": "markets", "kind": "observed", "date": "2026-07-13", "title": "Yield Curve Slope (10Y-2Y)"}, {"id": "gpr-index", "theme": "geopolitics", "kind": "observed", "date": "2026-06-01", "title": "Geopolitical Risk Index"}, {"id": "trade-uncertainty", "theme": "geopolitics", "kind": "simulation", "date": "2026-03-26", "title": "Trade Policy Uncertainty"}, {"id": "economic-sentiment", "theme": "geopolitics", "kind": "simulation", "date": "2026-03-26", "title": "Economic Sentiment (GDELT)"}, {"id": "projections", "theme": "fiscal", "kind": "scenario", "date": "2026-01", "title": "Projections and terminal values"}, {"id": "country-comparison", "theme": "markets", "kind": "simulation", "date": "2026-03-26", "title": "Country comparison"}, {"id": "fpsq-method", "theme": "fiscal", "kind": "method", "date": "2026-04-29", "title": "FPSQ indicator methodology"}, {"id": "dossier-polycrisis", "theme": "geopolitics", "kind": "dossier", "date": "2026-07-14", "title": "Polycrisis"}, {"id": "dossier-iran-hormuz", "theme": "energy", "kind": "dossier", "date": "2026-07-14", "title": "Iran–Hormuz"}, {"id": "dossier-apd-future", "theme": "development", "kind": "dossier", "date": "2026-07-14", "title": "Future of development aid"}, {"id": "foresight-scenarios", "theme": "geopolitics", "kind": "scenario", "date": "2026-07-14", "title": "Macroeconomic scenarios"}, {"id": "foresight-gpr", "theme": "fiscal", "kind": "scenario", "date": "2026-07-14", "title": "Sovereign spreads vs Bund"}, {"id": "foresight-fpsq", "theme": "fiscal", "kind": "observed", "date": "2026-07-14", "title": "G7 growth and fiscal monitoring"}, {"id": "foresight-data", "theme": "markets", "kind": "observed", "date": "2026-07-14", "title": "Market and development-aid observations"}, {"id": "foresight-methodologie", "theme": "geopolitics", "kind": "method", "date": "2026-07-14", "title": "Foresight methodology"}, {"id": "watch-0", "theme": "institutions", "kind": "watch", "date": "2026-04-30", "title": "Monetary policy decisions"}, {"id": "watch-1", "theme": "institutions", "kind": "watch", "date": "2026-05-15", "title": "Economic Bulletin Issue 3, 2026"}, {"id": "watch-2", "theme": "institutions", "kind": "watch", "date": "2026-04-28", "title": "Commodity Markets Outlook, April 2026"}, {"id": "watch-3", "theme": "institutions", "kind": "watch", "date": "2026-04-22", "title": "Investment funds' de facto currency risk exposure"}, {"id": "watch-4", "theme": "institutions", "kind": "watch", "date": "2026-04-29", "title": "Shifting forces behind RMB internationalization"}, {"id": "analysis-0", "theme": "geopolitics", "kind": "analysis", "date": "2026-04", "title": "La convergence des crises : anatomie d'une polycrise"}, {"id": "analysis-1", "theme": "energy", "kind": "analysis", "date": "2026-04", "title": "Iran-Ormuz : scénarios d'éscalade et impact sur le Brent"}, {"id": "analysis-2", "theme": "development", "kind": "analysis", "date": "2026-04", "title": "Le déclin de l'APD du G7 : trajectoires et arbitrages"}, {"id": "vigie-signals", "theme": "markets", "kind": "simulation", "date": "2026-04-29", "title": "Vigie signals and alerts"}]</script>
+<footer class="ek-foot site-footer"><a class="ek-wordmark" href="/en/">Eric Kilama</a>
+<nav aria-label="Further reading and information"><a href="/en/about/">About</a><a href="/en/policy/catalogue/">All analyses</a><a href="/en/library/">Data library</a><a href="/en/index.xml">RSS</a><a href="mailto:kilamaericgabin@yahoo.fr">Contact</a><a href="/trust/">Authenticity and security · FR</a></nav>
+<p>© 2026 Eric Gabin Kilama</p>
+</footer>
+<script>
+(function() {
+  var header = document.querySelector('.site-header');
+  if (!header) return;
+  window.addEventListener('scroll', function() {
+    header.classList.toggle('scrolled', window.scrollY > 40);
+  });
+})();
+</script>
+<script defer="" src="/quantitative-assets/source-explorer.js"></script><script defer="" src="/quantitative-assets/app.js"></script>
+<script defer="" src="/js/site-continuity.js"></script>
+<script defer="" src="/js/public-document-access.js"></script></body>
+</html>

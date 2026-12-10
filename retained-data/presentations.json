@@ -1,0 +1,77 @@
+{
+  "schema": "retained-public-surfaces/v1",
+  "entries": [
+    {
+      "title": "Recherche",
+      "route": "/archive/presentation-20261027/research/",
+      "current": "/research/",
+      "label": "Axes, méthodes et données · présentation conservée",
+      "label_en": "Research programme, methods and datasets",
+      "source_fragment_sha256": "0607576350f2f4c5ce158c5102264433bf6e332650edd6be906239137ea6c8df",
+      "source_capture_sha256": "7830a12f83b68c401431432f40a9aff4988599508d40bdf16b56ff901775dd45",
+      "source_url": "https://erickilama.com/research/",
+      "git_blob": "bcab28f844a441a7ca6ff90227e6f6342eccbb2e",
+      "captured_at": "2026-10-27",
+      "omitted_image_locators": []
+    },
+    {
+      "title": "Parcours et interventions",
+      "route": "/archive/presentation-20261027/about/",
+      "current": "/about/",
+      "label": "Parcours et interventions · archive",
+      "label_en": "Background and presentations",
+      "source_fragment_sha256": "e81f369290f5c5acf13915390e27af211a5e0895e340f376393976b78e6fd93f",
+      "source_capture_sha256": "af02f22768c1c143880af728f29a678680792d6141950aa84bf2c11805a91c1b",
+      "source_url": "https://erickilama.com/about/",
+      "git_blob": "4d4b191991320a9f283b93d573942c39015e3d99",
+      "captured_at": "2026-10-27",
+      "omitted_image_locators": []
+    },
+    {
+      "title": "Accueil et dossier G7",
+      "route": "/archive/presentation-20261027/home/",
+      "current": "/",
+      "label": "Ancienne présentation et dossier G7",
+      "label_en": "Previous presentation and G7 dossier",
+      "source_fragment_sha256": "c02eec78718e7c766cedfad12575ef60cdef26b0a9016dcccc751cc42ab84311",
+      "source_capture_sha256": "a70b2297253a5256502eb1db8d2b83abf139ebe484cbe6944c1146925b214cd8",
+      "source_url": "https://erickilama.com/",
+      "git_blob": "90173eb43dbd7b5dfa73943a32fac67dadc494b6",
+      "captured_at": "2026-10-27",
+      "omitted_image_locators": [
+        "/thumbnails/policy/covers/notes-semi-conducteurs-dependance-qu-aucun-bilan-ne-montre.png",
+        "/thumbnails/policy/covers/notes-noter-exposition-geoeconomique-entreprise-methode.png",
+        "/thumbnails/policy/covers/notes-entreprise-europeenne-choc-energetique-ormuz-gnl.png"
+      ]
+    },
+    {
+      "title": "Ancienne entrée anglaise · texte français",
+      "route": "/archive/presentation-20261027/home-en/",
+      "current": "/",
+      "label": "Ancienne entrée anglaise · texte français",
+      "label_en": "Previous English entry, French content",
+      "source_fragment_sha256": "b912791405fa320b64eef611ba4a0cfc15fe18502a3117be73342e460325f1cd",
+      "source_capture_sha256": "24025a1d90ac3d15ff17c49d1fc6ad70d966e5cb3906c4dc3f078d3eedf2deb0",
+      "source_url": "https://erickilama.com/en/",
+      "git_blob": "1047ee32fc78ec837ddf2fb1c31c19afff6085a3",
+      "captured_at": "2026-10-27",
+      "omitted_image_locators": []
+    },
+    {
+      "title": "L’aide en crise d’identité · édition originale de 2024",
+      "route": "/archive/presentation-20261027/aide-crise-identite-2024/",
+      "current": "/policy/notes/aide-crise-identite/",
+      "label": "Édition originale de 2024 · archive",
+      "label_en": "Original 2024 French edition",
+      "kind": "historical_article",
+      "notice": "Édition originale publiée en 2024, conservée pour la traçabilité. Des chiffres, des références et certaines affirmations ont depuis été corrigés ou retirés dans l’édition révisée. Ce texte historique ne représente pas l’état actuel de l’analyse.",
+      "discovery_selector": ".pub-editions",
+      "source_fragment_sha256": "16e21025b688ee23f3f45d6b6dd5e996bbcca089d0466935c9bbcb926c58465b",
+      "source_capture_sha256": "cbd9b35426ae26328a098a8bacc7f8fd87df0c7938f8adac970c7a3cb7015dc8",
+      "source_url": "https://erickilama.com/policy/notes/aide-crise-identite/",
+      "git_blob": "e53b0e3e6ae1b7b4bc48f4e78f5fc92048c95084",
+      "captured_at": "2026-10-27",
+      "omitted_image_locators": []
+    }
+  ]
+}

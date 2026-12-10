@@ -1,0 +1,18 @@
+{
+  "schema": "representation-consumer-receipt/v1",
+  "id": "gpr-vix-monthly",
+  "family": "A06",
+  "source_sha256": "1a6ce79e9b1642708a0bd040240f8f8b33b005dbeaf8e4ba3067b2b7e3240501",
+  "outputs": {
+    "data.csv": "81484a8692dd2f7e6a38065d9d25ec4b3dc10441fbcd88e86b4dcafa96a3b9df",
+    "en.pdf": "3ba057fd3a73572fdfa0a15d1ba13b2a055e88d7ea2eea41d9548f3f91a5d58a",
+    "en.png": "88682c32d58f418489c887a91f506263b8922e56c06b942c32ebc676610eb6ee",
+    "en.svg": "ac852251803738e6d47585b7f8ebea77706733f034e051fa580fce0d043b644d",
+    "fr.pdf": "837bda9aa196ecdecf25d634469e8376963137f783b5c9f7b01641cb73387a57",
+    "fr.png": "7ad3d80f9e6c829d4d90c827f89e56e82d48da025190efcd708c5b595ed5f511",
+    "fr.svg": "865c505aeac748288c840ca512e098980f2414a98fc7e9019326d48e4ab7b3ef"
+  },
+  "status": "TECHNICAL_REVIEW_ONLY",
+  "scientific_validation": false,
+  "publication_authorized": false
+}

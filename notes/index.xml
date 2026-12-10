@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Notes on Eric Gabin Kilama</title>
+    <link>https://erickilama.com/notes/</link>
+    <description>Recent content in Notes on Eric Gabin Kilama</description>
+    <generator>Hugo</generator>
+    <language>fr</language>
+    <copyright>&amp;copy; {year} Eric Gabin Kilama</copyright>
+    <atom:link href="https://erickilama.com/notes/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Iran-Ormuz : scénarios d&#39;éscalade et impact sur le Brent</title>
+      <link>https://erickilama.com/notes/iran-ormuz-brent/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://erickilama.com/notes/iran-ormuz-brent/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>La convergence des crises : anatomie d&#39;une polycrise</title>
+      <link>https://erickilama.com/notes/polycrisis-g7-convergence/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://erickilama.com/notes/polycrisis-g7-convergence/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Le déclin de l&#39;APD du G7 : trajectoires et arbitrages</title>
+      <link>https://erickilama.com/notes/apd-g7-decline/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://erickilama.com/notes/apd-g7-decline/</guid>
+      <description></description>
+    </item>
+  </channel>
+</rss>

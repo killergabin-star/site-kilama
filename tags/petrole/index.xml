@@ -1,1 +1,34 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Petrole on Eric Gabin Kilama</title><link>https://erickilama.com/tags/petrole/</link><description>Recent content in Petrole on Eric Gabin Kilama</description><generator>Hugo</generator><language>fr</language><copyright>&amp;copy; {year} Eric Gabin Kilama</copyright><lastBuildDate>Sun, 29 Mar 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://erickilama.com/tags/petrole/index.xml" rel="self" type="application/rss+xml"/><item><title>Iran J+29 : trois lectures d'une pause prolongée</title><link>https://erickilama.com/policy/notes/iran-pause-trois-lectures/</link><pubDate>Sun, 29 Mar 2026 00:00:00 +0000</pubDate><guid>https://erickilama.com/policy/notes/iran-pause-trois-lectures/</guid><description>Note analytique, 29 mars 2026</description></item><item><title>Reconfiguration des flux énergétiques post-Ormuz : l'avantage structurel chinois</title><link>https://erickilama.com/policy/briefs/reconfiguration-energetique-ormuz/</link><pubDate>Sun, 29 Mar 2026 00:00:00 +0000</pubDate><guid>https://erickilama.com/policy/briefs/reconfiguration-energetique-ormuz/</guid><description>Étude analytique, 29 mars 2026</description></item><item><title>Ormuz fermé : anatomie du premier choc pétrolier du XXIe siècle</title><link>https://erickilama.com/policy/notes/ormuz-choc-petrolier-xxi/</link><pubDate>Tue, 10 Mar 2026 00:00:00 +0000</pubDate><guid>https://erickilama.com/policy/notes/ormuz-choc-petrolier-xxi/</guid><description>Eric Kilama | Note analytique, 10 mars 2026</description></item></channel></rss>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Petrole on Eric Gabin Kilama</title>
+    <link>https://erickilama.com/tags/petrole/</link>
+    <description>Recent content in Petrole on Eric Gabin Kilama</description>
+    <generator>Hugo</generator>
+    <language>fr</language>
+    <copyright>&amp;copy; {year} Eric Gabin Kilama</copyright>
+    <lastBuildDate>Sun, 29 Mar 2026 00:00:00 +0000</lastBuildDate>
+    <atom:link href="https://erickilama.com/tags/petrole/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Iran J&#43;29 : trois lectures d&#39;une pause prolongée</title>
+      <link>https://erickilama.com/policy/notes/iran-pause-trois-lectures/</link>
+      <pubDate>Sun, 29 Mar 2026 00:00:00 +0000</pubDate>
+      <guid>https://erickilama.com/policy/notes/iran-pause-trois-lectures/</guid>
+      <description>Note analytique, 29 mars 2026</description>
+    </item>
+    <item>
+      <title>Reconfiguration des flux énergétiques post-Ormuz : l&#39;avantage structurel chinois</title>
+      <link>https://erickilama.com/policy/briefs/reconfiguration-energetique-ormuz/</link>
+      <pubDate>Sun, 29 Mar 2026 00:00:00 +0000</pubDate>
+      <guid>https://erickilama.com/policy/briefs/reconfiguration-energetique-ormuz/</guid>
+      <description>Le blocage d’Ormuz ne frappe pas tous les importateurs de la même façon. L’étude suit la redistribution des flux et des rentes énergétiques, entre avantage chinois, vulnérabilité européenne et contraintes du Sud global.</description>
+    </item>
+    <item>
+      <title>Ormuz fermé : anatomie du premier choc pétrolier du XXIe siècle</title>
+      <link>https://erickilama.com/policy/notes/ormuz-choc-petrolier-xxi/</link>
+      <pubDate>Tue, 10 Mar 2026 00:00:00 +0000</pubDate>
+      <guid>https://erickilama.com/policy/notes/ormuz-choc-petrolier-xxi/</guid>
+      <description>La fermeture d’Ormuz combine contrainte physique, sélection géopolitique des flux et incertitude sur la durée du choc. L’analyse suit leurs effets différenciés sur les importateurs, les prix et les réponses économiques.</description>
+    </item>
+  </channel>
+</rss>

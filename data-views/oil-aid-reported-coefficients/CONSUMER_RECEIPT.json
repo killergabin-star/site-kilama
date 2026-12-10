@@ -1,0 +1,18 @@
+{
+  "schema": "representation-consumer-receipt/v1",
+  "id": "oil-aid-reported-coefficients",
+  "family": "R14",
+  "source_sha256": "86e7bae2bf8801d867ccc70a08012307c77858709bad04f850cac68efc1e1304",
+  "outputs": {
+    "data.csv": "dce6c2add4466da4bbd59fdc2d68a4b3c8f6a74bb53c3b2a9d182788257c6639",
+    "en.pdf": "64396a6f9def84db0fdb1c5b1d63e1251424fb5c583cbd1029f03dc46d389d30",
+    "en.png": "7634990460ee3c08abad2fb2244da84c95b4ef7e4240b96338beb7b1c76982fc",
+    "en.svg": "ee8a677e09962550e1aa18b31ef17f8b694c437d9297157efb12a9aab20f4d00",
+    "fr.pdf": "0823957a38a4113262d91250c53693a8db6c5bc5eb1b533fea2b66c59eab80b8",
+    "fr.png": "69ade932f352f6ca4a579b1f9abf50ab7ddcf6975ff8433483cbdfd679bc98c4",
+    "fr.svg": "9496e7e76ffa2ad34df1bf3246313ca683bb23883213912376fec9452821b876"
+  },
+  "status": "TECHNICAL_REVIEW_ONLY",
+  "scientific_validation": false,
+  "publication_authorized": false
+}

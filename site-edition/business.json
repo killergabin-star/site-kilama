@@ -1,0 +1,774 @@
+{
+  "schema": "business-indices-visual-edition/v1",
+  "items": [
+    {
+      "name": [
+        "Multi-Risk",
+        "Multi-Risk"
+      ],
+      "question": [
+        "Quels secteurs cumulent les vulnérabilités ?",
+        "Which sectors face overlapping vulnerabilities?"
+      ],
+      "method": [
+        "La notice historique décrit sept dimensions et trois présences dans le quintile supérieur. Le script retrouvé emploie six familles de risque et trois présences au top10 : méthode à rapprocher avant usage décisionnel.",
+        "The historical notice describes seven dimensions and three top-quintile memberships. The recovered script uses six risk families and three top-ten memberships: reconcile methods before decision use."
+      ],
+      "id": "multi-risk-triple-menace",
+      "status": "prototype",
+      "edition": "2026-04-29",
+      "measure_kind": "score",
+      "unit": [
+        "points",
+        "points"
+      ],
+      "source_file_sha256": "9191584e7be6ee72fe5a11d41b730ca81f3a6bc51886fdd3385b78cd746e8be8",
+      "source_record": {
+        "slug": "multi-risk-triple-menace",
+        "label": "Indicateur 1",
+        "title": "Multi-Risk / Triple Menace",
+        "status": "Prototype",
+        "question": "Quels secteurs cumulent simultanément vulnérabilité géopolitique, coût de friend-shoring, chokepoints logistiques, minerais critiques et risque africain ?",
+        "dataset": "Données internes — méthodologie et sources sur demande",
+        "coverage": "28 secteurs industriels européens",
+        "method": "Score composite sur 7 dimensions : GVI, FSCI, Chokepoints, SIS, CMNI, AMAI et GASRI. Un secteur est en triple menace s'il se situe dans le quintile supérieur sur au moins 3 dimensions.",
+        "top_metric": "11",
+        "top_metric_label": "secteurs en triple menace sur 28",
+        "secondary_metric": "65,4",
+        "secondary_metric_label": "score le plus élevé (éq. électriques)",
+        "positioning": "Cartographie opérationnelle pour prioriser les secteurs à auditer.",
+        "top_rows": [
+          {
+            "rank": 1,
+            "sector": "C27",
+            "name": "Éq. électriques",
+            "score": "65,4",
+            "signal": "Triple menace"
+          },
+          {
+            "rank": 2,
+            "sector": "C26",
+            "name": "Électronique",
+            "score": "59,3",
+            "signal": "Triple menace"
+          },
+          {
+            "rank": 3,
+            "sector": "C24",
+            "name": "Métallurgie",
+            "score": "49,2",
+            "signal": "Triple menace"
+          },
+          {
+            "rank": 4,
+            "sector": "C29",
+            "name": "Automobile",
+            "score": "47,2",
+            "signal": "Triple menace"
+          },
+          {
+            "rank": 5,
+            "sector": "C28",
+            "name": "Machines",
+            "score": "40,9",
+            "signal": "Triple menace"
+          }
+        ]
+      },
+      "coverage": "published-five-only",
+      "lineage_status": "original-producer-located-archive-reconciliation-pending",
+      "rows": [
+        {
+          "id": "C27",
+          "code": "C27",
+          "sector": "C27",
+          "name": [
+            "Éq. électriques",
+            "Electrical equipment"
+          ],
+          "value": 65.4,
+          "display_original": "65,4",
+          "signal": [
+            "Triple menace",
+            "Triple threat"
+          ],
+          "geography": "EU",
+          "level": "eu-sector"
+        },
+        {
+          "id": "C26",
+          "code": "C26",
+          "sector": "C26",
+          "name": [
+            "Électronique",
+            "Electronics"
+          ],
+          "value": 59.3,
+          "display_original": "59,3",
+          "signal": [
+            "Triple menace",
+            "Triple threat"
+          ],
+          "geography": "EU",
+          "level": "eu-sector"
+        },
+        {
+          "id": "C24",
+          "code": "C24",
+          "sector": "C24",
+          "name": [
+            "Métallurgie",
+            "Basic metals"
+          ],
+          "value": 49.2,
+          "display_original": "49,2",
+          "signal": [
+            "Triple menace",
+            "Triple threat"
+          ],
+          "geography": "EU",
+          "level": "eu-sector"
+        },
+        {
+          "id": "C29",
+          "code": "C29",
+          "sector": "C29",
+          "name": [
+            "Automobile",
+            "Motor vehicles"
+          ],
+          "value": 47.2,
+          "display_original": "47,2",
+          "signal": [
+            "Triple menace",
+            "Triple threat"
+          ],
+          "geography": "EU",
+          "level": "eu-sector"
+        },
+        {
+          "id": "C28",
+          "code": "C28",
+          "sector": "C28",
+          "name": [
+            "Machines",
+            "Machinery"
+          ],
+          "value": 40.9,
+          "display_original": "40,9",
+          "signal": [
+            "Triple menace",
+            "Triple threat"
+          ],
+          "geography": "EU",
+          "level": "eu-sector"
+        }
+      ],
+      "reading": {
+        "role": [
+          "Croiser les vulnérabilités",
+          "Combine vulnerabilities"
+        ],
+        "use": [
+          "Repérer les secteurs que plusieurs dimensions du prototype placent simultanément sous tension.",
+          "Identify sectors placed under pressure by several dimensions of the prototype at once."
+        ],
+        "boundary": [
+          "Le cumul de dimensions n’est ni une probabilité de crise, ni une addition de pertes économiques.",
+          "Overlapping dimensions are neither a crisis probability nor a sum of economic losses."
+        ],
+        "next": [
+          "Revenir à chaque composante et à sa méthode avant de hiérarchiser les actions.",
+          "Return to each component and its method before prioritising actions."
+        ]
+      },
+      "area_encoding": {
+        "allowed": false,
+        "reason": "non-additive score; equal-area sector cards only"
+      }
+    },
+    {
+      "name": [
+        "FSCI · Coût du friend-shoring",
+        "FSCI · Friend-shoring costs"
+      ],
+      "question": [
+        "Où se concentrent les surcoûts ?",
+        "Where do diversification costs concentrate?"
+      ],
+      "method": [
+        "Surcoût simulé combinant prix des intrants, logistique, tarifs, coûts de changement et multiplicateur PME. Les surfaces représentent les montants, pas les scores FSCI.",
+        "Simulated cost combining input prices, logistics, tariffs, switching costs and an SME multiplier. Areas represent costs, not FSCI scores."
+      ],
+      "id": "fsci",
+      "status": "prototype",
+      "edition": "2026-04-29",
+      "measure_kind": "simulated_cost",
+      "unit": [
+        "Md€",
+        "€bn"
+      ],
+      "source_file_sha256": "9191584e7be6ee72fe5a11d41b730ca81f3a6bc51886fdd3385b78cd746e8be8",
+      "source_record": {
+        "slug": "fsci",
+        "label": "Indicateur 2",
+        "title": "FSCI — Friend-Shoring Cost Index",
+        "status": "Prototype",
+        "question": "Combien coûterait la diversification géopolitique des chaînes de valeur européennes ?",
+        "dataset": "Données internes — méthodologie et sources sur demande",
+        "coverage": "756 couples pays-industrie (27 UE × 28 secteurs)",
+        "method": "Indice de surcoût combinant différentiel de prix des inputs, logistique, tarifs, switching costs et multiplicateur PME.",
+        "top_metric": "168,8 Md€",
+        "top_metric_label": "surcoût agrégé simulé",
+        "secondary_metric": "~1 % du PIB UE",
+        "secondary_metric_label": "soit 6,3 % des importations extra-UE",
+        "positioning": "Ordre de grandeur du surcoût de diversification. Raffinage, alimentation et électronique concentrent 40 % de l'impact. L'Allemagne, la France, l'Italie et l'Espagne portent 47 % du coût ; l'Europe de l'Est, 18 %.",
+        "top_rows": [
+          {
+            "rank": 1,
+            "sector": "DEU C19",
+            "name": "Raffinage Allemagne",
+            "score": "10,7 Md€",
+            "signal": "FSCI 12,3"
+          },
+          {
+            "rank": 2,
+            "sector": "ITA C19",
+            "name": "Raffinage Italie",
+            "score": "6,3 Md€",
+            "signal": "FSCI 13,2"
+          },
+          {
+            "rank": 3,
+            "sector": "FRA C19",
+            "name": "Raffinage France",
+            "score": "5,0 Md€",
+            "signal": "FSCI 11,4"
+          },
+          {
+            "rank": 4,
+            "sector": "C26",
+            "name": "Électronique (UE)",
+            "score": "9,2 Md€",
+            "signal": "FSCI moyen 10,0"
+          },
+          {
+            "rank": 5,
+            "sector": "C10T12",
+            "name": "Alimentation (UE)",
+            "score": "14,4 Md€",
+            "signal": "FSCI moyen 3,3"
+          }
+        ]
+      },
+      "coverage": "published-five-only",
+      "lineage_status": "original-producer-located-archive-reconciliation-pending",
+      "rows": [
+        {
+          "id": "DEU-C19",
+          "code": "DEU C19",
+          "sector": "C19",
+          "name": [
+            "Raffinage Allemagne",
+            "Refining · Germany"
+          ],
+          "value": 10.7,
+          "display_original": "10,7 Md€",
+          "signal": [
+            "FSCI 12,3",
+            "FSCI 12.3"
+          ],
+          "geography": "DEU",
+          "level": "country-sector"
+        },
+        {
+          "id": "ITA-C19",
+          "code": "ITA C19",
+          "sector": "C19",
+          "name": [
+            "Raffinage Italie",
+            "Refining · Italy"
+          ],
+          "value": 6.3,
+          "display_original": "6,3 Md€",
+          "signal": [
+            "FSCI 13,2",
+            "FSCI 13.2"
+          ],
+          "geography": "ITA",
+          "level": "country-sector"
+        },
+        {
+          "id": "FRA-C19",
+          "code": "FRA C19",
+          "sector": "C19",
+          "name": [
+            "Raffinage France",
+            "Refining · France"
+          ],
+          "value": 5.0,
+          "display_original": "5,0 Md€",
+          "signal": [
+            "FSCI 11,4",
+            "FSCI 11.4"
+          ],
+          "geography": "FRA",
+          "level": "country-sector"
+        },
+        {
+          "id": "C26",
+          "code": "C26",
+          "sector": "C26",
+          "name": [
+            "Électronique (UE)",
+            "Electronics · EU"
+          ],
+          "value": 9.2,
+          "display_original": "9,2 Md€",
+          "signal": [
+            "FSCI moyen 10,0",
+            "FSCI mean 10.0"
+          ],
+          "geography": "EU",
+          "level": "eu-sector"
+        },
+        {
+          "id": "C10T12",
+          "code": "C10T12",
+          "sector": "C10T12",
+          "name": [
+            "Alimentation (UE)",
+            "Food · EU"
+          ],
+          "value": 14.4,
+          "display_original": "14,4 Md€",
+          "signal": [
+            "FSCI moyen 3,3",
+            "FSCI mean 3.3"
+          ],
+          "geography": "EU",
+          "level": "eu-sector"
+        }
+      ],
+      "reading": {
+        "role": [
+          "Éprouver une diversification",
+          "Examine diversification"
+        ],
+        "use": [
+          "Comparer les surcoûts simulés des postes publiés pour poser les conditions d’un arbitrage d’approvisionnement.",
+          "Compare simulated costs in the published entries to frame a supply diversification trade-off."
+        ],
+        "boundary": [
+          "La surface partage le total des cinq postes affichés ; elle ne répartit pas le coût total de l’industrie européenne.",
+          "Areas divide the total of the five displayed entries; they do not partition the total cost for European industry."
+        ],
+        "next": [
+          "Examiner prix des intrants, logistique, tarifs et coûts de changement avec les hypothèses du producteur.",
+          "Examine input prices, logistics, tariffs and switching costs with the producer’s assumptions."
+        ]
+      },
+      "area_encoding": {
+        "allowed": true,
+        "basis": "five published disjoint identifiers",
+        "denominator": "sum of these five published cost entries only",
+        "selection_total": 45.6,
+        "exhaustive": false,
+        "mixed_aggregation": true,
+        "underlying_model_verified": false
+      }
+    },
+    {
+      "name": [
+        "GVI · Vulnérabilité géopolitique",
+        "GVI · Geopolitical vulnerability"
+      ],
+      "question": [
+        "Quels secteurs sont les plus exposés ?",
+        "Which sectors are most exposed?"
+      ],
+      "method": [
+        "Score composite : dépendance aux importations, concentration des fournisseurs, distance géopolitique, intrants stratégiques et multiplicateur PME.",
+        "Composite score: import dependence, supplier concentration, geopolitical distance, strategic inputs and an SME multiplier."
+      ],
+      "id": "gvi",
+      "status": "prototype",
+      "edition": "2026-04-29",
+      "measure_kind": "score",
+      "unit": [
+        "points",
+        "points"
+      ],
+      "source_file_sha256": "9191584e7be6ee72fe5a11d41b730ca81f3a6bc51886fdd3385b78cd746e8be8",
+      "source_record": {
+        "slug": "gvi",
+        "label": "Indicateur 3",
+        "title": "GVI — Geopolitical Vulnerability Index",
+        "status": "Prototype",
+        "question": "Quels secteurs industriels européens sont les plus exposés aux chocs géopolitiques ?",
+        "dataset": "Données internes — méthodologie et sources sur demande",
+        "coverage": "756 couples pays-industrie (27 UE × 28 secteurs)",
+        "method": "Score composite sur 5 dimensions : dépendance aux importations, concentration géographique des fournisseurs, distance géopolitique, inputs stratégiques (CRM Act), multiplicateur PME.",
+        "top_metric": "62,9",
+        "top_metric_label": "GVI maximal (électronique, Irlande)",
+        "secondary_metric": "5",
+        "secondary_metric_label": "dimensions de vulnérabilité",
+        "positioning": "Score de vulnérabilité sectorielle aux chocs géopolitiques. Sources : OECD TiVA, Caldara-Iacoviello GPR, Eurostat SBS, EU CRM Act 2024.",
+        "top_rows": [
+          {
+            "rank": 1,
+            "sector": "C26",
+            "name": "Électronique",
+            "score": "56,0",
+            "signal": "Concentration Asie"
+          },
+          {
+            "rank": 2,
+            "sector": "C27",
+            "name": "Éq. électriques",
+            "score": "53,3",
+            "signal": "Inputs stratégiques"
+          },
+          {
+            "rank": 3,
+            "sector": "C24",
+            "name": "Métallurgie",
+            "score": "49,7",
+            "signal": "Dépendance import"
+          },
+          {
+            "rank": 4,
+            "sector": "C19",
+            "name": "Raffinage",
+            "score": "47,8",
+            "signal": "Distance géopolitique"
+          },
+          {
+            "rank": 5,
+            "sector": "C20",
+            "name": "Chimie",
+            "score": "42,1",
+            "signal": "Concentration fournisseurs"
+          }
+        ]
+      },
+      "coverage": "published-five-only",
+      "lineage_status": "original-producer-located-archive-reconciliation-pending",
+      "rows": [
+        {
+          "id": "C26",
+          "code": "C26",
+          "sector": "C26",
+          "name": [
+            "Électronique",
+            "Electronics"
+          ],
+          "value": 56.0,
+          "display_original": "56,0",
+          "signal": [
+            "Concentration Asie",
+            "Asian concentration"
+          ],
+          "geography": "EU",
+          "level": "eu-sector"
+        },
+        {
+          "id": "C27",
+          "code": "C27",
+          "sector": "C27",
+          "name": [
+            "Éq. électriques",
+            "Electrical equipment"
+          ],
+          "value": 53.3,
+          "display_original": "53,3",
+          "signal": [
+            "Inputs stratégiques",
+            "Strategic inputs"
+          ],
+          "geography": "EU",
+          "level": "eu-sector"
+        },
+        {
+          "id": "C24",
+          "code": "C24",
+          "sector": "C24",
+          "name": [
+            "Métallurgie",
+            "Basic metals"
+          ],
+          "value": 49.7,
+          "display_original": "49,7",
+          "signal": [
+            "Dépendance import",
+            "Import dependence"
+          ],
+          "geography": "EU",
+          "level": "eu-sector"
+        },
+        {
+          "id": "C19",
+          "code": "C19",
+          "sector": "C19",
+          "name": [
+            "Raffinage",
+            "Refining"
+          ],
+          "value": 47.8,
+          "display_original": "47,8",
+          "signal": [
+            "Distance géopolitique",
+            "Geopolitical distance"
+          ],
+          "geography": "EU",
+          "level": "eu-sector"
+        },
+        {
+          "id": "C20",
+          "code": "C20",
+          "sector": "C20",
+          "name": [
+            "Chimie",
+            "Chemicals"
+          ],
+          "value": 42.1,
+          "display_original": "42,1",
+          "signal": [
+            "Concentration fournisseurs",
+            "Supplier concentration"
+          ],
+          "geography": "EU",
+          "level": "eu-sector"
+        }
+      ],
+      "reading": {
+        "role": [
+          "Repérer une dépendance",
+          "Identify a dependency"
+        ],
+        "use": [
+          "Identifier les secteurs où la concentration des fournisseurs et les intrants stratégiques appellent une enquête plus fine.",
+          "Identify sectors where supplier concentration and strategic inputs call for closer investigation."
+        ],
+        "boundary": [
+          "Un score sectoriel ne mesure ni la volatilité dans le temps, ni l’exposition d’une firme donnée.",
+          "A sector score measures neither time volatility nor the exposure of an individual firm."
+        ],
+        "next": [
+          "Examiner ensuite les points d’étranglement et les possibilités de diversification.",
+          "Then examine bottlenecks and diversification options."
+        ]
+      },
+      "area_encoding": {
+        "allowed": false,
+        "reason": "non-additive score; equal-area sector cards only"
+      }
+    },
+    {
+      "name": [
+        "Chokepoints · Points d’étranglement",
+        "Chokepoints · Supply bottlenecks"
+      ],
+      "question": [
+        "Où se concentrent les dépendances critiques ?",
+        "Where do critical dependencies concentrate?"
+      ],
+      "method": [
+        "Score combinant concentration des fournisseurs, centralité du réseau interindustriel, risque géopolitique et criticité des matières premières.",
+        "Score combining supplier concentration, input-output network centrality, geopolitical risk and critical raw materials."
+      ],
+      "id": "chokepoints",
+      "status": "prototype",
+      "edition": "2026-04-29",
+      "measure_kind": "score",
+      "unit": [
+        "points",
+        "points"
+      ],
+      "source_file_sha256": "9191584e7be6ee72fe5a11d41b730ca81f3a6bc51886fdd3385b78cd746e8be8",
+      "source_record": {
+        "slug": "chokepoints",
+        "label": "Indicateur 4",
+        "title": "Chokepoints — Goulots d'étranglement",
+        "status": "Prototype",
+        "question": "Où se situent les goulots d'étranglement dans les chaînes d'approvisionnement européennes ?",
+        "dataset": "Données internes — méthodologie et sources sur demande",
+        "coverage": "28 secteurs × produits HS-6 stratégiques",
+        "method": "Score de concentration et de criticité combinant HHI fournisseurs, centralité dans le réseau I-O, risque géopolitique pondéré et criticité CRM Act.",
+        "top_metric": "144,4",
+        "top_metric_label": "score chokepoint max (éq. électriques)",
+        "secondary_metric": "14",
+        "secondary_metric_label": "secteurs avec chokepoints critiques",
+        "positioning": "Cartographie des produits et secteurs où la concentration des fournisseurs crée un risque de rupture. Sources : EU CRM Act, IEA, USGS, OECD TiVA.",
+        "top_rows": [
+          {
+            "rank": 1,
+            "sector": "C27",
+            "name": "Éq. électriques",
+            "score": "144,4",
+            "signal": "Terres rares, aimants"
+          },
+          {
+            "rank": 2,
+            "sector": "C26",
+            "name": "Électronique",
+            "score": "134,2",
+            "signal": "Semi-conducteurs"
+          },
+          {
+            "rank": 3,
+            "sector": "C24",
+            "name": "Métallurgie",
+            "score": "125,3",
+            "signal": "Nickel, cobalt"
+          },
+          {
+            "rank": 4,
+            "sector": "C30",
+            "name": "Aut. transports",
+            "score": "118,7",
+            "signal": "Titane, lithium"
+          },
+          {
+            "rank": 5,
+            "sector": "C20",
+            "name": "Chimie",
+            "score": "97,2",
+            "signal": "Catalyseurs, phosphates"
+          }
+        ]
+      },
+      "coverage": "published-five-only",
+      "lineage_status": "original-producer-located-archive-reconciliation-pending",
+      "rows": [
+        {
+          "id": "C27",
+          "code": "C27",
+          "sector": "C27",
+          "name": [
+            "Éq. électriques",
+            "Electrical equipment"
+          ],
+          "value": 144.4,
+          "display_original": "144,4",
+          "signal": [
+            "Terres rares, aimants",
+            "Rare earths, magnets"
+          ],
+          "geography": "EU",
+          "level": "eu-sector"
+        },
+        {
+          "id": "C26",
+          "code": "C26",
+          "sector": "C26",
+          "name": [
+            "Électronique",
+            "Electronics"
+          ],
+          "value": 134.2,
+          "display_original": "134,2",
+          "signal": [
+            "Semi-conducteurs",
+            "Semiconductors"
+          ],
+          "geography": "EU",
+          "level": "eu-sector"
+        },
+        {
+          "id": "C24",
+          "code": "C24",
+          "sector": "C24",
+          "name": [
+            "Métallurgie",
+            "Basic metals"
+          ],
+          "value": 125.3,
+          "display_original": "125,3",
+          "signal": [
+            "Nickel, cobalt",
+            "Nickel, cobalt"
+          ],
+          "geography": "EU",
+          "level": "eu-sector"
+        },
+        {
+          "id": "C30",
+          "code": "C30",
+          "sector": "C30",
+          "name": [
+            "Aut. transports",
+            "Other transport"
+          ],
+          "value": 118.7,
+          "display_original": "118,7",
+          "signal": [
+            "Titane, lithium",
+            "Titanium, lithium"
+          ],
+          "geography": "EU",
+          "level": "eu-sector"
+        },
+        {
+          "id": "C20",
+          "code": "C20",
+          "sector": "C20",
+          "name": [
+            "Chimie",
+            "Chemicals"
+          ],
+          "value": 97.2,
+          "display_original": "97,2",
+          "signal": [
+            "Catalyseurs, phosphates",
+            "Catalysts, phosphates"
+          ],
+          "geography": "EU",
+          "level": "eu-sector"
+        }
+      ],
+      "reading": {
+        "role": [
+          "Localiser une contrainte",
+          "Locate a constraint"
+        ],
+        "use": [
+          "Croiser concentration des fournisseurs, réseau interindustriel et criticité des matières premières pour choisir où approfondir.",
+          "Combine supplier concentration, the input-output network and material criticality to choose where to investigate further."
+        ],
+        "boundary": [
+          "Le score ne décrit pas à lui seul un détroit, une usine ou le volume qu’une fermeture interromprait.",
+          "The score alone does not describe a strait, a plant or the volume a closure would interrupt."
+        ],
+        "next": [
+          "Rattacher le diagnostic à des flux, des stocks et des capacités réellement documentés.",
+          "Connect the diagnosis to documented flows, stocks and capacities."
+        ]
+      },
+      "area_encoding": {
+        "allowed": false,
+        "reason": "non-additive score; equal-area sector cards only"
+      }
+    }
+  ],
+  "source": "operational_indicators.yaml",
+  "source_sha256": "9191584e7be6ee72fe5a11d41b730ca81f3a6bc51886fdd3385b78cd746e8be8",
+  "chart_engine": "shared-publication-renderer",
+  "chart_engine_sha256": "e8e4e3cf970ab26fafd8e32db85a01f0ace212d1ab66972aca5c42edf972cb4f",
+  "palette": [
+    "#1976D2",
+    "#00ACC1",
+    "#8E24AA",
+    "#43A047",
+    "#FB8C00",
+    "#FDD835",
+    "#E53935",
+    "#D81B60",
+    "#29B6F6",
+    "#7CB342",
+    "#424242",
+    "#C62828"
+  ],
+  "scientific_validation": false,
+  "future_contract": "/site-edition/business-input-contract.json"
+}

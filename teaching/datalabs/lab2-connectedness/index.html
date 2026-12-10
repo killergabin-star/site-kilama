@@ -1,15 +1,16 @@
 <!DOCTYPE html>
-<html lang="en">
+
+<html data-site-layout="complete" lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>GeoRisk Data Lab 2 — Financial Connectedness & Spillovers | Eric Kilama Teaching Lab</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&family=Playfair+Display:ital,wght@1,400;1,700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
-  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.7/dist/chart.umd.min.js"></script>
-  <script src="https://cdn.jsdelivr.net/npm/chartjs-plugin-annotation@3.0.1/dist/chartjs-plugin-annotation.min.js"></script>
-  <style>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>GeoRisk Data Lab 2 — Financial Connectedness &amp; Spillovers | Eric Kilama Teaching Lab</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500;700&amp;family=Playfair+Display:ital,wght@1,400;1,700&amp;family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.7/dist/chart.umd.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/chartjs-plugin-annotation@3.0.1/dist/chartjs-plugin-annotation.min.js"></script>
+<style>
     :root {
       --navy: #1B2A4A;
       --blue-fpsq: #2C5F8A;
@@ -813,480 +814,426 @@
       margin: 0;
     }
   </style>
-</head>
-<body>
-
+<link href="/css/site-continuity.css" rel="stylesheet"/><link href="/css/section-navigation.css" rel="stylesheet"/><script defer="True" src="/js/section-navigation.js?v=75c99e7d357cd1b0"></script></head>
+<body data-tool-surface="teaching"><a class="skip-link" href="#tool-content">Aller au contenu</a><header class="mast ek-mast"><a class="wordmark ek-wordmark" href="/">Eric Kilama<span>Économie · Géopolitique · Prospective</span></a><nav aria-label="Navigation principale" class="ek-primary"><div class="ek-nav-item"><a href="/research/">Recherche</a><details class="ek-nav-group"><summary aria-label="Rubriques : Recherche"></summary><div class="ek-nav-panel"><div class="ek-nav-intro"><a href="/research/">Recherche ↗</a><p>Les questions, les articles et leurs méthodes.</p></div><div class="ek-nav-links"><a href="/research/#publications">Articles publiés</a><a href="/research/#manuscripts">Manuscrits</a><a href="/research/#fields">Questions de recherche</a><a href="/research/#methods">Données et méthodes</a><a href="/figures/?figure=oil-aid-reported-coefficients">Lire les résultats en figures</a></div></div></details></div><div class="ek-nav-item"><a href="/policy/">Policy</a><details class="ek-nav-group"><summary aria-label="Rubriques : Policy"></summary><div class="ek-nav-panel"><div class="ek-nav-intro"><a href="/policy/">Policy ↗</a><p>Entrer par un sujet, suivre un dossier, retrouver un texte.</p></div><div class="ek-nav-links"><a href="/policy/dossiers/puissance/">Puissances et interdépendances</a><a href="/policy/dossiers/entreprises/">Entreprises et chaînes de valeur</a><a href="/policy/dossiers/normes-expertise/">Normes et expertise</a><a href="/policy/dossiers/financement/">Finance et développement</a><a href="/policy/dossiers/energie/">Énergie et ressources</a><a href="/policy/#weekly-figure">Le Graphique de la semaine</a><a href="/policy/catalogue/">Toutes les analyses</a><a href="/reports/">Rapports de fond</a></div></div></details></div><div class="ek-nav-item"><a href="/data/">Données</a><details class="ek-nav-group"><summary aria-label="Rubriques : Données"></summary><div class="ek-nav-panel"><div class="ek-nav-intro"><a href="/data/">Données ↗</a><p>Des chocs aux expositions : explorer les mesures et leur portée.</p></div><div class="ek-nav-links"><a href="/panorama/">Panorama économique</a><a href="/figures/">Données et résultats en figures</a><a href="/data/#questions">Partir d’une question</a><a href="/data/?view=observations">Séries et observations</a><a href="/data/?view=indices&amp;index=gvi">Expositions géoéconomiques</a><a href="/data/?view=indices&amp;index=fsci">Coûts de diversification</a><a href="/data/?view=sources">Sources et méthodes</a><a href="/data/#constructed">Modèles, prototypes et archives</a><a href="/library/">Bibliothèque de données</a><a href="/data/#data-views">Toutes les explorations</a></div></div></details></div><div class="ek-nav-item"><a href="/foresight/">Prospective</a><details class="ek-nav-group"><summary aria-label="Rubriques : Prospective"></summary><div class="ek-nav-panel"><div class="ek-nav-intro"><a href="/foresight/">Prospective ↗</a><p>Futurs possibles, quantification et conditions de décision.</p></div><div class="ek-nav-links"><a href="/foresight/#dossiers">Les dossiers</a><a href="/foresight/dossiers/ormuz/">Ormuz et approvisionnements</a><a href="/foresight/dossiers/polycrisis/">Crises et transmissions</a><a href="/foresight/dossiers/development/">Financement du développement</a><a href="/foresight/#approach">Notre approche</a><a href="/foresight/#revision">Réviser les hypothèses</a></div></div></details></div><div class="ek-nav-item"><a aria-current="page" href="/teaching/">Enseignement</a><details class="ek-nav-group"><summary aria-label="Rubriques : Enseignement"></summary><div class="ek-nav-panel"><div class="ek-nav-intro"><a href="/teaching/">Enseignement ↗</a><p>Travailler les mécanismes, les données et le jugement.</p></div><div class="ek-nav-links"><a href="/teaching/#workshops">Ateliers</a><a href="/teaching/#courses">Cours</a><a href="/teaching/#resources">Supports et ressources</a></div></div></details></div><div class="ek-nav-item"><a href="/reports/">Rapports</a><details class="ek-nav-group"><summary aria-label="Rubriques : Rapports"></summary><div class="ek-nav-panel"><div class="ek-nav-intro"><a href="/reports/">Rapports ↗</a><p>Des études au long cours et leurs dossiers de lecture.</p></div><div class="ek-nav-links"><a href="/reports/">Tous les rapports</a><a href="/policy/catalogue/">Notes et policy briefs</a><a href="/research/#publications">Articles de recherche</a></div></div></details></div></nav><a class="language" href="/en/teaching/" lang="en" title="English teaching index; this workshop is in French">EN</a></header>
 <!-- ═══════════════════════════════════════ HEADER ═══════════════════════════════════════ -->
-<header class="lab-header">
-  <div class="lab-brand">
-    <span class="lab-logo">GeoRisk Data Lab</span>
-    <span class="lab-title">Financial Connectedness &amp; Spillovers</span>
-    <span class="lab-tag">Lab 2</span>
-  </div>
-  <a href="/teaching/" class="lab-back">&larr; Teaching Lab</a>
-</header>
-
 <!-- ═══════════════════════════════════════ MAIN ═══════════════════════════════════════ -->
-<main class="lab-main">
-
-  <!-- INTRO PANEL -->
-  <div class="panel panel-padded panel-gold-left" style="margin-bottom: 28px;">
-    <div class="eyebrow">Diebold-Yilmaz Framework</div>
-    <h1>Measuring Financial Connectedness &amp; Spillovers</h1>
-    <p class="standfirst">
+<main class="lab-main" id="tool-content">
+<!-- INTRO PANEL -->
+<div class="panel panel-padded panel-gold-left" style="margin-bottom: 28px;">
+<div class="eyebrow">Diebold-Yilmaz Framework</div>
+<h1>Measuring Financial Connectedness &amp; Spillovers</h1>
+<p class="standfirst">
       How do shocks propagate across financial markets? This lab introduces the
       Diebold-Yilmaz connectedness framework: a VAR-based decomposition that
       quantifies who transmits risk, who absorbs it, and how the network
       tightens during crises.
     </p>
-    <div class="learning-contract">
-      <div class="contract-step">
-        <span>Phase 1</span>
-        <small>Theory &amp; methodology</small>
-      </div>
-      <div class="contract-step">
-        <span>Phase 2</span>
-        <small>Data exploration</small>
-      </div>
-      <div class="contract-step">
-        <span>Phase 3</span>
-        <small>Connectedness exercise</small>
-      </div>
-      <div class="contract-step">
-        <span>Phase 4</span>
-        <small>Network visualization</small>
-      </div>
-      <div class="contract-step">
-        <span>Phase 5</span>
-        <small>Results &amp; export</small>
-      </div>
-    </div>
-    <p style="margin:18px 0 0;font-family:'JetBrains Mono',monospace;font-size:12px;color:var(--text-secondary);">Dur&eacute;e indicative : 40&ndash;50 min (10 min th&eacute;orie, 10 min donn&eacute;es, 15 min exercice connectedness, 10 min r&eacute;seau, 5 min export).</p>
-  </div>
-
-  <!-- PHASE NAVIGATION -->
-  <nav class="phase-nav" id="phaseNav">
-    <button class="phase-btn active" onclick="showPhase(1)">1 &middot; Theory</button>
-    <button class="phase-btn" onclick="showPhase(2)">2 &middot; Data</button>
-    <button class="phase-btn" onclick="showPhase(3)">3 &middot; Connectedness</button>
-    <button class="phase-btn" onclick="showPhase(4)">4 &middot; Network</button>
-    <button class="phase-btn" onclick="showPhase(5)">5 &middot; Results</button>
-  </nav>
-
-
-  <!-- ═══════════════ PHASE 1: THEORY ═══════════════ -->
-  <section class="phase-content active" id="phase1">
-
-    <div class="panel panel-padded">
-      <h2>The Connectedness Framework</h2>
-      <div class="prose">
-        <p>
+<div class="learning-contract">
+<div class="contract-step">
+<span>Phase 1</span>
+<small>Theory &amp; methodology</small>
+</div>
+<div class="contract-step">
+<span>Phase 2</span>
+<small>Data exploration</small>
+</div>
+<div class="contract-step">
+<span>Phase 3</span>
+<small>Connectedness exercise</small>
+</div>
+<div class="contract-step">
+<span>Phase 4</span>
+<small>Network visualization</small>
+</div>
+<div class="contract-step">
+<span>Phase 5</span>
+<small>Results &amp; export</small>
+</div>
+</div>
+<p style="margin:18px 0 0;font-family:'JetBrains Mono',monospace;font-size:12px;color:var(--text-secondary);">Durée indicative : 40–50 min (10 min théorie, 10 min données, 15 min exercice connectedness, 10 min réseau, 5 min export).</p>
+</div>
+<!-- PHASE NAVIGATION -->
+<nav class="phase-nav" id="phaseNav">
+<button class="phase-btn active" onclick="showPhase(1)">1 · Theory</button>
+<button class="phase-btn" onclick="showPhase(2)">2 · Data</button>
+<button class="phase-btn" onclick="showPhase(3)">3 · Connectedness</button>
+<button class="phase-btn" onclick="showPhase(4)">4 · Network</button>
+<button class="phase-btn" onclick="showPhase(5)">5 · Results</button>
+</nav>
+<!-- ═══════════════ PHASE 1: THEORY ═══════════════ -->
+<section class="phase-content active" id="phase1">
+<div class="panel panel-padded">
+<h2>The Connectedness Framework</h2>
+<div class="prose">
+<p>
           The Diebold-Yilmaz (DY) connectedness framework, introduced across three landmark papers
           (2009, 2012, 2014), provides a unified approach to measuring spillovers between financial
           variables. The method builds on Generalized Variance Decompositions from Vector
           Autoregressions (VAR), following the identification-free approach of Pesaran &amp; Shin (1998).
         </p>
-        <p>
+<p>
           The core idea: estimate a VAR for a system of <em>N</em> financial variables, then compute
           the share of each variable's forecast error variance that is attributable to shocks
           originating in other variables. These shares, organized in a matrix, reveal the
           <strong>direction</strong>, <strong>intensity</strong>, and <strong>network structure</strong>
           of cross-market spillovers.
         </p>
-      </div>
-
-      <div class="citation-block">
-        <blockquote>
+</div>
+<div class="citation-block">
+<blockquote>
           "In a globalizing world it is important to understand the nature and
           degree of connectedness of a system. [...] We characterize connectedness
           based on variance decomposition networks."
         </blockquote>
-        <cite>Diebold &amp; Yilmaz (2014), Journal of Econometrics</cite>
-      </div>
-    </div>
-
-    <div class="two-col-grid">
-      <div class="panel panel-padded panel-blue-left">
-        <h3>Step 1: Estimate a VAR</h3>
-        <div class="prose" style="max-width: none;">
-          <p>
+<cite>Diebold &amp; Yilmaz (2014), Journal of Econometrics</cite>
+</div>
+</div>
+<div class="two-col-grid">
+<div class="panel panel-padded panel-blue-left">
+<h3>Step 1: Estimate a VAR</h3>
+<div class="prose" style="max-width: none;">
+<p>
             Fit a VAR(<em>p</em>) model to a system of <em>N</em> variables. The generalized
             impulse response (Pesaran-Shin) approach avoids the ordering dependence of Cholesky
             decompositions, making results robust to variable ordering.
           </p>
-        </div>
-        <div class="math-block">
-          <span class="var">x</span><span class="sub">t</span> =
-          <span class="var">&Phi;</span><span class="sub">1</span><span class="var">x</span><span class="sub">t-1</span> +
-          <span class="var">&Phi;</span><span class="sub">2</span><span class="var">x</span><span class="sub">t-2</span> +
+</div>
+<div class="math-block">
+<span class="var">x</span><span class="sub">t</span> =
+          <span class="var">Φ</span><span class="sub">1</span><span class="var">x</span><span class="sub">t-1</span> +
+          <span class="var">Φ</span><span class="sub">2</span><span class="var">x</span><span class="sub">t-2</span> +
           ... +
-          <span class="var">&Phi;</span><span class="sub">p</span><span class="var">x</span><span class="sub">t-p</span> +
-          <span class="var">&epsilon;</span><span class="sub">t</span>
-        </div>
-      </div>
-
-      <div class="panel panel-padded panel-blue-left">
-        <h3>Step 2: Variance Decomposition</h3>
-        <div class="prose" style="max-width: none;">
-          <p>
+          <span class="var">Φ</span><span class="sub">p</span><span class="var">x</span><span class="sub">t-p</span> +
+          <span class="var">ε</span><span class="sub">t</span>
+</div>
+</div>
+<div class="panel panel-padded panel-blue-left">
+<h3>Step 2: Variance Decomposition</h3>
+<div class="prose" style="max-width: none;">
+<p>
             Compute the <em>H</em>-step-ahead generalized FEVD. The element
             <span class="mono">C<sub>ij</sub></span> is the share of the <em>H</em>-step forecast
             error variance of variable <em>i</em> attributable to shocks from variable <em>j</em>.
             Rows are normalized to sum to 100%.
           </p>
-        </div>
-        <div class="math-block">
-          <span class="var">C</span><span class="sub">ij</span><span class="sup">H</span> =
-          (&sigma;<span class="sub">jj</span><span class="sup">-1</span>
-          &sum;<span class="sub">h=0</span><span class="sup">H</span>
-          (<span class="var">e</span><span class="sub">i</span>&prime;
+</div>
+<div class="math-block">
+<span class="var">C</span><span class="sub">ij</span><span class="sup">H</span> =
+          (σ<span class="sub">jj</span><span class="sup">-1</span>
+          ∑<span class="sub">h=0</span><span class="sup">H</span>
+          (<span class="var">e</span><span class="sub">i</span>′
           <span class="var">A</span><span class="sub">h</span>
-          <span class="var">&Sigma;</span> <span class="var">e</span><span class="sub">j</span>)<span class="sup">2</span>) /
-          &sum;<span class="sub">h=0</span><span class="sup">H</span>
-          (<span class="var">e</span><span class="sub">i</span>&prime;
+<span class="var">Σ</span> <span class="var">e</span><span class="sub">j</span>)<span class="sup">2</span>) /
+          ∑<span class="sub">h=0</span><span class="sup">H</span>
+          (<span class="var">e</span><span class="sub">i</span>′
           <span class="var">A</span><span class="sub">h</span>
-          <span class="var">&Sigma;</span> <span class="var">A</span><span class="sub">h</span>&prime;
+<span class="var">Σ</span> <span class="var">A</span><span class="sub">h</span>′
           <span class="var">e</span><span class="sub">i</span>)
         </div>
-      </div>
-    </div>
-
-    <div class="panel panel-padded">
-      <h3>Key Connectedness Measures</h3>
-      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 14px;">
-        <div class="concept-card">
-          <h4>Total Connectedness Index (TCI)</h4>
-          <p>Average off-diagonal FEVD share. Captures system-wide interconnectedness. Rises sharply during crises.</p>
-        </div>
-        <div class="concept-card">
-          <h4>FROM Connectedness</h4>
-          <p>Row sum of off-diagonal elements: how much of variable <em>i</em>'s forecast error variance comes from shocks in all other variables.</p>
-        </div>
-        <div class="concept-card">
-          <h4>TO Connectedness</h4>
-          <p>Column sum of off-diagonal elements: how much variable <em>j</em> contributes to forecast error variance of all other variables.</p>
-        </div>
-        <div class="concept-card">
-          <h4>NET Connectedness</h4>
-          <p>TO minus FROM. Positive = net transmitter of shocks. Negative = net receiver. Identifies systemic risk sources.</p>
-        </div>
-      </div>
-
-      <div class="math-block" style="margin-top: 18px;">
-        <strong>TCI</strong> = (1/<span class="var">N</span>) &times;
-        &sum;<span class="sub">i&ne;j</span>
-        <span class="var">C</span><span class="sub">ij</span><span class="sup">H</span>
-        &nbsp;&nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;&nbsp;
+</div>
+</div>
+<div class="panel panel-padded">
+<h3>Key Connectedness Measures</h3>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 14px;">
+<div class="concept-card">
+<h4>Total Connectedness Index (TCI)</h4>
+<p>Average off-diagonal FEVD share. Captures system-wide interconnectedness. Rises sharply during crises.</p>
+</div>
+<div class="concept-card">
+<h4>FROM Connectedness</h4>
+<p>Row sum of off-diagonal elements: how much of variable <em>i</em>'s forecast error variance comes from shocks in all other variables.</p>
+</div>
+<div class="concept-card">
+<h4>TO Connectedness</h4>
+<p>Column sum of off-diagonal elements: how much variable <em>j</em> contributes to forecast error variance of all other variables.</p>
+</div>
+<div class="concept-card">
+<h4>NET Connectedness</h4>
+<p>TO minus FROM. Positive = net transmitter of shocks. Negative = net receiver. Identifies systemic risk sources.</p>
+</div>
+</div>
+<div class="math-block" style="margin-top: 18px;">
+<strong>TCI</strong> = (1/<span class="var">N</span>) ×
+        ∑<span class="sub">i≠j</span>
+<span class="var">C</span><span class="sub">ij</span><span class="sup">H</span>
+            |    
         <strong>NET</strong><span class="sub">i</span> =
-        <strong>TO</strong><span class="sub">i</span> &minus; <strong>FROM</strong><span class="sub">i</span>
-      </div>
-    </div>
-
-    <div class="panel panel-padded" style="background: var(--ivory);">
-      <h3>References</h3>
-      <ul class="ref-list">
-        <li>Diebold, F.X. &amp; Yilmaz, K. (2009). "Measuring Financial Asset Return and Volatility Spillovers, with Application to Global Equity Markets." <em>Economic Journal</em>, 119(534), 158-171.</li>
-        <li>Diebold, F.X. &amp; Yilmaz, K. (2012). "Better to Give than to Receive: Predictive Directional Measurement of Volatility Spillovers." <em>International Journal of Forecasting</em>, 28(1), 57-66.</li>
-        <li>Diebold, F.X. &amp; Yilmaz, K. (2014). "On the Network Topology of Variance Decompositions: Measuring the Connectedness of Financial Firms." <em>Journal of Econometrics</em>, 182(1), 119-134.</li>
-        <li>Pesaran, M.H. &amp; Shin, Y. (1998). "Generalized Impulse Response Analysis in Linear Multivariate Models." <em>Economics Letters</em>, 58(1), 17-29.</li>
-      </ul>
-    </div>
-
-    <div class="btn-group">
-      <button class="btn-primary" onclick="showPhase(2)">Continue to Phase 2: Data &rarr;</button>
-    </div>
-  </section>
-
-
-  <!-- ═══════════════ PHASE 2: DATA EXPLORATION ═══════════════ -->
-  <section class="phase-content" id="phase2">
-
-    <div class="panel panel-padded">
-      <div class="eyebrow">Six Macro-Financial Variables &middot; Jan 2006 &ndash; Dec 2024</div>
-      <h2>Data Exploration</h2>
-      <div class="prose">
-        <p>
+        <strong>TO</strong><span class="sub">i</span> − <strong>FROM</strong><span class="sub">i</span>
+</div>
+</div>
+<div class="panel panel-padded" style="background: var(--ivory);">
+<h3>References</h3>
+<ul class="ref-list">
+<li>Diebold, F.X. &amp; Yilmaz, K. (2009). "Measuring Financial Asset Return and Volatility Spillovers, with Application to Global Equity Markets." <em>Economic Journal</em>, 119(534), 158-171.</li>
+<li>Diebold, F.X. &amp; Yilmaz, K. (2012). "Better to Give than to Receive: Predictive Directional Measurement of Volatility Spillovers." <em>International Journal of Forecasting</em>, 28(1), 57-66.</li>
+<li>Diebold, F.X. &amp; Yilmaz, K. (2014). "On the Network Topology of Variance Decompositions: Measuring the Connectedness of Financial Firms." <em>Journal of Econometrics</em>, 182(1), 119-134.</li>
+<li>Pesaran, M.H. &amp; Shin, Y. (1998). "Generalized Impulse Response Analysis in Linear Multivariate Models." <em>Economics Letters</em>, 58(1), 17-29.</li>
+</ul>
+</div>
+<div class="btn-group">
+<button class="btn-primary" onclick="showPhase(2)">Continue to Phase 2: Data →</button>
+</div>
+</section>
+<!-- ═══════════════ PHASE 2: DATA EXPLORATION ═══════════════ -->
+<section class="phase-content" id="phase2">
+<div class="panel panel-padded">
+<div class="eyebrow">Six Macro-Financial Variables · Jan 2006 – Dec 2024</div>
+<h2>Data Exploration</h2>
+<div class="prose">
+<p>
           We work with monthly data on six key macro-financial variables that capture distinct
           channels of risk transmission: equity volatility, exchange rates, bond yields,
           commodities, safe havens, and emerging market credit.
         </p>
-      </div>
-
-      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 10px; margin: 18px 0;">
-        <div class="concept-card">
-          <h4>VIX</h4>
-          <p>S&amp;P 500 implied volatility. Fear gauge.</p>
-        </div>
-        <div class="concept-card">
-          <h4>EUR/USD Vol</h4>
-          <p>3-month implied volatility on EUR/USD.</p>
-        </div>
-        <div class="concept-card">
-          <h4>US 10Y</h4>
-          <p>Treasury yield. Safe-haven benchmark.</p>
-        </div>
-        <div class="concept-card">
-          <h4>Oil (WTI)</h4>
-          <p>Crude oil price, USD/barrel.</p>
-        </div>
-        <div class="concept-card">
-          <h4>Gold</h4>
-          <p>Safe-haven asset. USD/oz.</p>
-        </div>
-        <div class="concept-card">
-          <h4>EMBI Spread</h4>
-          <p>EM sovereign spread. Credit risk proxy.</p>
-        </div>
-      </div>
-    </div>
-
-    <!-- TIME SERIES CHART -->
-    <div class="chart-card">
-      <h3>Normalized Time Series (z-scores)</h3>
-      <p class="chart-subtitle">Click variable chips to toggle visibility. All series standardized to facilitate comparison.</p>
-      <div class="toggle-row" id="seriesToggle"></div>
-      <div class="chart-wrap" style="height: 380px;">
-        <canvas id="timeSeriesChart"></canvas>
-      </div>
-    </div>
-
-    <!-- CORRELATION HEATMAP -->
-    <div class="panel panel-padded">
-      <h3>Full-Sample Correlation Matrix (2006-2024)</h3>
-      <p class="chart-subtitle">Color intensity encodes correlation magnitude. Blue = positive, red = negative.</p>
-      <div class="conn-table-wrap">
-        <table class="corr-table" id="corrTable"></table>
-      </div>
-      <div class="info-block">
-        <strong>Key observation:</strong> VIX and EMBI spread are strongly positively correlated
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 10px; margin: 18px 0;">
+<div class="concept-card">
+<h4>VIX</h4>
+<p>S&amp;P 500 implied volatility. Fear gauge.</p>
+</div>
+<div class="concept-card">
+<h4>EUR/USD Vol</h4>
+<p>3-month implied volatility on EUR/USD.</p>
+</div>
+<div class="concept-card">
+<h4>US 10Y</h4>
+<p>Treasury yield. Safe-haven benchmark.</p>
+</div>
+<div class="concept-card">
+<h4>Oil (WTI)</h4>
+<p>Crude oil price, USD/barrel.</p>
+</div>
+<div class="concept-card">
+<h4>Gold</h4>
+<p>Safe-haven asset. USD/oz.</p>
+</div>
+<div class="concept-card">
+<h4>EMBI Spread</h4>
+<p>EM sovereign spread. Credit risk proxy.</p>
+</div>
+</div>
+</div>
+<!-- TIME SERIES CHART -->
+<div class="chart-card">
+<h3>Normalized Time Series (z-scores)</h3>
+<p class="chart-subtitle">Click variable chips to toggle visibility. All series standardized to facilitate comparison.</p>
+<div class="toggle-row" id="seriesToggle"></div>
+<div class="chart-wrap" style="height: 380px;">
+<canvas id="timeSeriesChart"></canvas>
+</div>
+</div>
+<!-- CORRELATION HEATMAP -->
+<div class="panel panel-padded">
+<h3>Full-Sample Correlation Matrix (2006-2024)</h3>
+<p class="chart-subtitle">Color intensity encodes correlation magnitude. Blue = positive, red = negative.</p>
+<div class="conn-table-wrap">
+<table class="corr-table" id="corrTable"></table>
+</div>
+<div class="info-block">
+<strong>Key observation:</strong> VIX and EMBI spread are strongly positively correlated
         (risk-on/risk-off co-movement), while both are negatively correlated with oil and equity-linked assets.
         Gold shows mixed correlations, confirming its role as a partial hedge.
       </div>
-    </div>
-
-    <div class="btn-group">
-      <button class="btn-secondary" onclick="showPhase(1)">&larr; Phase 1</button>
-      <button class="btn-primary" onclick="showPhase(3)">Continue to Phase 3: Connectedness &rarr;</button>
-    </div>
-  </section>
-
-
-  <!-- ═══════════════ PHASE 3: CONNECTEDNESS EXERCISE ═══════════════ -->
-  <section class="phase-content" id="phase3">
-
-    <div class="score-bar">
-      <span class="score-label">Score</span>
-      <span class="score-value" id="scoreDisplay">0 / 4</span>
-      <div class="score-fill-track">
-        <div class="score-fill-bar" id="scoreFill" style="width: 0%;"></div>
-      </div>
-    </div>
-
-    <div class="panel panel-padded">
-      <div class="eyebrow">Connectedness Matrix Analysis</div>
-      <h2>Explore Connectedness Across Regimes</h2>
-      <div class="prose">
-        <p>
+</div>
+<div class="btn-group">
+<button class="btn-secondary" onclick="showPhase(1)">← Phase 1</button>
+<button class="btn-primary" onclick="showPhase(3)">Continue to Phase 3: Connectedness →</button>
+</div>
+</section>
+<!-- ═══════════════ PHASE 3: CONNECTEDNESS EXERCISE ═══════════════ -->
+<section class="phase-content" id="phase3">
+<div class="score-bar">
+<span class="score-label">Score</span>
+<span class="score-value" id="scoreDisplay">0 / 4</span>
+<div class="score-fill-track">
+<div class="score-fill-bar" id="scoreFill" style="width: 0%;"></div>
+</div>
+</div>
+<div class="panel panel-padded">
+<div class="eyebrow">Connectedness Matrix Analysis</div>
+<h2>Explore Connectedness Across Regimes</h2>
+<div class="prose">
+<p>
           The connectedness matrix below shows <em>H</em>=10 step-ahead generalized FEVD results
           for a VAR(2) estimated on the six variables. Select a period to see how
           the structure of spillovers changes between tranquil and crisis times.
         </p>
-      </div>
-
-      <div style="display: flex; align-items: center; gap: 14px; margin: 18px 0;">
-        <label style="font-family: 'JetBrains Mono', monospace; font-size: 11px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--text-secondary);">Period:</label>
-        <select class="period-select" id="periodSelect" onchange="renderConnMatrix()">
-          <option value="preGFC">Pre-GFC (2006-2007)</option>
-          <option value="gfc">GFC (2008-2009)</option>
-          <option value="ukraine" selected>Post-Ukraine (2022-2023)</option>
-        </select>
-      </div>
-    </div>
-
-    <!-- CONNECTEDNESS MATRIX -->
-    <div class="panel panel-padded">
-      <h3>Connectedness Matrix <span id="matrixPeriodLabel" class="mono" style="color: var(--blue-fpsq); font-size: 13px;">(2022-2023)</span></h3>
-      <p class="chart-subtitle">Diagonal = own variance share. Off-diagonal = cross-variable spillovers. FROM = row total (excl. own). TO = column total (excl. own).</p>
-      <div class="conn-table-wrap">
-        <table class="conn-table" id="connMatrix"></table>
-      </div>
-      <div style="display: flex; gap: 16px; align-items: center; margin-top: 10px;">
-        <div class="eyebrow" style="margin: 0;">Total Connectedness Index:</div>
-        <span id="tciValue" style="font-family: 'JetBrains Mono', monospace; font-size: 28px; font-weight: 700; color: var(--navy);">--</span>
-      </div>
-    </div>
-
-    <!-- ROLLING TCI CHART -->
-    <div class="chart-card">
-      <h3>Rolling Total Connectedness Index</h3>
-      <p class="chart-subtitle">60-month rolling window. Grey bands mark major crisis episodes.</p>
-      <div class="chart-wrap" style="height: 340px;">
-        <canvas id="tciChart"></canvas>
-      </div>
-    </div>
-
-    <!-- DIRECTIONAL CHART -->
-    <div class="chart-card">
-      <h3>Directional Connectedness: NET Transmitters vs Receivers</h3>
-      <p class="chart-subtitle">NET = TO - FROM. Positive bars = net shock transmitters. Negative = net receivers. Select period above to update.</p>
-      <div class="chart-wrap" style="height: 300px;">
-        <canvas id="netChart"></canvas>
-      </div>
-    </div>
-
-    <!-- QUIZ -->
-    <div class="panel panel-padded">
-      <h3>Comprehension Check</h3>
-
-      <div class="quiz-block" id="quiz1">
-        <h4>Q1. During the GFC, which variable is the biggest NET transmitter of shocks?</h4>
-        <button class="quiz-option" onclick="checkQuiz('quiz1', this, false)">Oil (WTI)</button>
-        <button class="quiz-option" onclick="checkQuiz('quiz1', this, true)">VIX</button>
-        <button class="quiz-option" onclick="checkQuiz('quiz1', this, false)">Gold</button>
-        <button class="quiz-option" onclick="checkQuiz('quiz1', this, false)">US 10Y</button>
-        <div class="quiz-feedback" id="quiz1-fb"></div>
-      </div>
-
-      <div class="quiz-block" id="quiz2">
-        <h4>Q2. How does the Total Connectedness Index behave during crises?</h4>
-        <button class="quiz-option" onclick="checkQuiz('quiz2', this, false)">It decreases as markets decouple</button>
-        <button class="quiz-option" onclick="checkQuiz('quiz2', this, true)">It increases sharply as spillovers intensify</button>
-        <button class="quiz-option" onclick="checkQuiz('quiz2', this, false)">It remains stable due to diversification</button>
-        <button class="quiz-option" onclick="checkQuiz('quiz2', this, false)">It oscillates without a clear pattern</button>
-        <div class="quiz-feedback" id="quiz2-fb"></div>
-      </div>
-
-      <div class="quiz-block" id="quiz3">
-        <h4>Q3. During the post-Ukraine period (2022-2023), which pair shows the strongest bilateral connectedness?</h4>
-        <button class="quiz-option" onclick="checkQuiz('quiz3', this, false)">Gold &harr; US 10Y</button>
-        <button class="quiz-option" onclick="checkQuiz('quiz3', this, false)">EUR/USD Vol &harr; Gold</button>
-        <button class="quiz-option" onclick="checkQuiz('quiz3', this, true)">VIX &harr; EMBI Spread</button>
-        <button class="quiz-option" onclick="checkQuiz('quiz3', this, false)">Oil &harr; EUR/USD Vol</button>
-        <div class="quiz-feedback" id="quiz3-fb"></div>
-      </div>
-
-      <div class="quiz-block" id="quiz4">
-        <h4>Q4. What does a negative NET connectedness value for Gold typically indicate?</h4>
-        <button class="quiz-option" onclick="checkQuiz('quiz4', this, false)">Gold is a systemic risk amplifier</button>
-        <button class="quiz-option" onclick="checkQuiz('quiz4', this, false)">Gold transmits more shocks than it receives</button>
-        <button class="quiz-option" onclick="checkQuiz('quiz4', this, true)">Gold absorbs shocks from other markets (safe-haven effect)</button>
-        <button class="quiz-option" onclick="checkQuiz('quiz4', this, false)">Gold is disconnected from the financial system</button>
-        <div class="quiz-feedback" id="quiz4-fb"></div>
-      </div>
-    </div>
-
-    <div class="btn-group">
-      <button class="btn-secondary" onclick="showPhase(2)">&larr; Phase 2</button>
-      <button class="btn-primary" onclick="showPhase(4)">Continue to Phase 4: Network &rarr;</button>
-    </div>
-  </section>
-
-
-  <!-- ═══════════════ PHASE 4: NETWORK VISUALIZATION ═══════════════ -->
-  <section class="phase-content" id="phase4">
-
-    <div class="panel panel-padded">
-      <div class="eyebrow">Spillover Network Topology</div>
-      <h2>Connectedness Network</h2>
-      <div class="prose">
-        <p>
+</div>
+<div style="display: flex; align-items: center; gap: 14px; margin: 18px 0;">
+<label style="font-family: 'JetBrains Mono', monospace; font-size: 11px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--text-secondary);">Period:</label>
+<select class="period-select" id="periodSelect" onchange="renderConnMatrix()">
+<option value="preGFC">Pre-GFC (2006-2007)</option>
+<option value="gfc">GFC (2008-2009)</option>
+<option selected="" value="ukraine">Post-Ukraine (2022-2023)</option>
+</select>
+</div>
+</div>
+<!-- CONNECTEDNESS MATRIX -->
+<div class="panel panel-padded">
+<h3>Connectedness Matrix <span class="mono" id="matrixPeriodLabel" style="color: var(--blue-fpsq); font-size: 13px;">(2022-2023)</span></h3>
+<p class="chart-subtitle">Diagonal = own variance share. Off-diagonal = cross-variable spillovers. FROM = row total (excl. own). TO = column total (excl. own).</p>
+<div class="conn-table-wrap">
+<table class="conn-table" id="connMatrix"></table>
+</div>
+<div style="display: flex; gap: 16px; align-items: center; margin-top: 10px;">
+<div class="eyebrow" style="margin: 0;">Total Connectedness Index:</div>
+<span id="tciValue" style="font-family: 'JetBrains Mono', monospace; font-size: 28px; font-weight: 700; color: var(--navy);">--</span>
+</div>
+</div>
+<!-- ROLLING TCI CHART -->
+<div class="chart-card">
+<h3>Rolling Total Connectedness Index</h3>
+<p class="chart-subtitle">60-month rolling window. Grey bands mark major crisis episodes.</p>
+<div class="chart-wrap" style="height: 340px;">
+<canvas id="tciChart"></canvas>
+</div>
+</div>
+<!-- DIRECTIONAL CHART -->
+<div class="chart-card">
+<h3>Directional Connectedness: NET Transmitters vs Receivers</h3>
+<p class="chart-subtitle">NET = TO - FROM. Positive bars = net shock transmitters. Negative = net receivers. Select period above to update.</p>
+<div class="chart-wrap" style="height: 300px;">
+<canvas id="netChart"></canvas>
+</div>
+</div>
+<!-- QUIZ -->
+<div class="panel panel-padded">
+<h3>Comprehension Check</h3>
+<div class="quiz-block" id="quiz1">
+<h4>Q1. During the GFC, which variable is the biggest NET transmitter of shocks?</h4>
+<button class="quiz-option" onclick="checkQuiz('quiz1', this, false)">Oil (WTI)</button>
+<button class="quiz-option" onclick="checkQuiz('quiz1', this, true)">VIX</button>
+<button class="quiz-option" onclick="checkQuiz('quiz1', this, false)">Gold</button>
+<button class="quiz-option" onclick="checkQuiz('quiz1', this, false)">US 10Y</button>
+<div class="quiz-feedback" id="quiz1-fb"></div>
+</div>
+<div class="quiz-block" id="quiz2">
+<h4>Q2. How does the Total Connectedness Index behave during crises?</h4>
+<button class="quiz-option" onclick="checkQuiz('quiz2', this, false)">It decreases as markets decouple</button>
+<button class="quiz-option" onclick="checkQuiz('quiz2', this, true)">It increases sharply as spillovers intensify</button>
+<button class="quiz-option" onclick="checkQuiz('quiz2', this, false)">It remains stable due to diversification</button>
+<button class="quiz-option" onclick="checkQuiz('quiz2', this, false)">It oscillates without a clear pattern</button>
+<div class="quiz-feedback" id="quiz2-fb"></div>
+</div>
+<div class="quiz-block" id="quiz3">
+<h4>Q3. During the post-Ukraine period (2022-2023), which pair shows the strongest bilateral connectedness?</h4>
+<button class="quiz-option" onclick="checkQuiz('quiz3', this, false)">Gold ↔ US 10Y</button>
+<button class="quiz-option" onclick="checkQuiz('quiz3', this, false)">EUR/USD Vol ↔ Gold</button>
+<button class="quiz-option" onclick="checkQuiz('quiz3', this, true)">VIX ↔ EMBI Spread</button>
+<button class="quiz-option" onclick="checkQuiz('quiz3', this, false)">Oil ↔ EUR/USD Vol</button>
+<div class="quiz-feedback" id="quiz3-fb"></div>
+</div>
+<div class="quiz-block" id="quiz4">
+<h4>Q4. What does a negative NET connectedness value for Gold typically indicate?</h4>
+<button class="quiz-option" onclick="checkQuiz('quiz4', this, false)">Gold is a systemic risk amplifier</button>
+<button class="quiz-option" onclick="checkQuiz('quiz4', this, false)">Gold transmits more shocks than it receives</button>
+<button class="quiz-option" onclick="checkQuiz('quiz4', this, true)">Gold absorbs shocks from other markets (safe-haven effect)</button>
+<button class="quiz-option" onclick="checkQuiz('quiz4', this, false)">Gold is disconnected from the financial system</button>
+<div class="quiz-feedback" id="quiz4-fb"></div>
+</div>
+</div>
+<div class="btn-group">
+<button class="btn-secondary" onclick="showPhase(2)">← Phase 2</button>
+<button class="btn-primary" onclick="showPhase(4)">Continue to Phase 4: Network →</button>
+</div>
+</section>
+<!-- ═══════════════ PHASE 4: NETWORK VISUALIZATION ═══════════════ -->
+<section class="phase-content" id="phase4">
+<div class="panel panel-padded">
+<div class="eyebrow">Spillover Network Topology</div>
+<h2>Connectedness Network</h2>
+<div class="prose">
+<p>
           The network below arranges the six variables as nodes. Edge thickness is proportional
           to the pairwise connectedness (bidirectional average). Node color indicates whether the
           variable is a <strong style="color: var(--red-analytical);">net transmitter</strong>
           (red) or <strong style="color: var(--blue-fpsq);">net receiver</strong> (blue) of shocks
           in the selected period. Node size reflects the magnitude of net connectedness.
         </p>
-        <p>
+<p>
           Switch between periods to observe how the network tightens during crises:
           edges thicken, the system becomes more densely connected, and shock transmission
           roles shift.
         </p>
-      </div>
-
-      <div style="display: flex; align-items: center; gap: 14px; margin: 18px 0;">
-        <label style="font-family: 'JetBrains Mono', monospace; font-size: 11px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--text-secondary);">Period:</label>
-        <select class="period-select" id="networkPeriodSelect" onchange="renderNetwork()">
-          <option value="preGFC">Pre-GFC (2006-2007)</option>
-          <option value="gfc">GFC (2008-2009)</option>
-          <option value="ukraine" selected>Post-Ukraine (2022-2023)</option>
-        </select>
-      </div>
-    </div>
-
-    <div class="panel panel-padded">
-      <div class="network-container" id="networkContainer">
-        <svg id="networkSvg" viewBox="0 0 560 560"></svg>
-      </div>
-      <div class="net-legend">
-        <span><span class="net-legend-dot" style="background: var(--red-analytical);"></span>Net transmitter (TO &gt; FROM)</span>
-        <span><span class="net-legend-dot" style="background: var(--blue-fpsq);"></span>Net receiver (FROM &gt; TO)</span>
-        <span style="font-family: 'JetBrains Mono', monospace; font-size: 11px;">Edge width = pairwise spillover</span>
-      </div>
-    </div>
-
-    <!-- COMPARISON TABLE -->
-    <div class="panel panel-padded">
-      <h3>Cross-Period Comparison</h3>
-      <p class="chart-subtitle">How key metrics shift across regimes.</p>
-      <div class="conn-table-wrap">
-        <table class="summary-table" id="comparisonTable">
-          <thead>
-            <tr>
-              <th>Metric</th>
-              <th>Pre-GFC</th>
-              <th>GFC</th>
-              <th>Post-Ukraine</th>
-            </tr>
-          </thead>
-          <tbody id="comparisonBody"></tbody>
-        </table>
-      </div>
-    </div>
-
-    <div class="btn-group">
-      <button class="btn-secondary" onclick="showPhase(3)">&larr; Phase 3</button>
-      <button class="btn-primary" onclick="showPhase(5)">Continue to Phase 5: Results &rarr;</button>
-    </div>
-  </section>
-
-
-  <!-- ═══════════════ PHASE 5: RESULTS & EXPORT ═══════════════ -->
-  <section class="phase-content" id="phase5">
-
-    <div class="panel panel-padded panel-gold-left">
-      <div class="eyebrow">Summary of Findings</div>
-      <h2>What Have We Learned?</h2>
-      <div class="prose">
-        <p>
-          <strong>1. Connectedness is time-varying and regime-dependent.</strong>
+</div>
+<div style="display: flex; align-items: center; gap: 14px; margin: 18px 0;">
+<label style="font-family: 'JetBrains Mono', monospace; font-size: 11px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--text-secondary);">Period:</label>
+<select class="period-select" id="networkPeriodSelect" onchange="renderNetwork()">
+<option value="preGFC">Pre-GFC (2006-2007)</option>
+<option value="gfc">GFC (2008-2009)</option>
+<option selected="" value="ukraine">Post-Ukraine (2022-2023)</option>
+</select>
+</div>
+</div>
+<div class="panel panel-padded">
+<div class="network-container" id="networkContainer">
+<svg id="networkSvg" viewbox="0 0 560 560"></svg>
+</div>
+<div class="net-legend">
+<span><span class="net-legend-dot" style="background: var(--red-analytical);"></span>Net transmitter (TO &gt; FROM)</span>
+<span><span class="net-legend-dot" style="background: var(--blue-fpsq);"></span>Net receiver (FROM &gt; TO)</span>
+<span style="font-family: 'JetBrains Mono', monospace; font-size: 11px;">Edge width = pairwise spillover</span>
+</div>
+</div>
+<!-- COMPARISON TABLE -->
+<div class="panel panel-padded">
+<h3>Cross-Period Comparison</h3>
+<p class="chart-subtitle">How key metrics shift across regimes.</p>
+<div class="conn-table-wrap">
+<table class="summary-table" id="comparisonTable">
+<thead>
+<tr>
+<th>Metric</th>
+<th>Pre-GFC</th>
+<th>GFC</th>
+<th>Post-Ukraine</th>
+</tr>
+</thead>
+<tbody id="comparisonBody"></tbody>
+</table>
+</div>
+</div>
+<div class="btn-group">
+<button class="btn-secondary" onclick="showPhase(3)">← Phase 3</button>
+<button class="btn-primary" onclick="showPhase(5)">Continue to Phase 5: Results →</button>
+</div>
+</section>
+<!-- ═══════════════ PHASE 5: RESULTS & EXPORT ═══════════════ -->
+<section class="phase-content" id="phase5">
+<div class="panel panel-padded panel-gold-left">
+<div class="eyebrow">Summary of Findings</div>
+<h2>What Have We Learned?</h2>
+<div class="prose">
+<p>
+<strong>1. Connectedness is time-varying and regime-dependent.</strong>
           The Total Connectedness Index rises from roughly 38% in tranquil periods to above 68%
           during crises. Financial markets become substantially more interconnected when stress
           materializes, reflecting contagion channels, portfolio rebalancing, and flight-to-quality flows.
         </p>
-        <p>
-          <strong>2. VIX is the dominant net transmitter.</strong>
+<p>
+<strong>2. VIX is the dominant net transmitter.</strong>
           Equity volatility consistently transmits the most shocks to other variables, especially
           during the GFC when VIX net connectedness peaked. This confirms VIX as a barometer
           of systemic risk propagation, not just domestic equity fear.
         </p>
-        <p>
-          <strong>3. Gold and US Treasuries act as shock absorbers.</strong>
+<p>
+<strong>3. Gold and US Treasuries act as shock absorbers.</strong>
           Both show negative net connectedness during crisis periods, absorbing shocks rather
           than propagating them. This is the quantitative fingerprint of the safe-haven effect.
         </p>
-        <p>
-          <strong>4. The post-2022 regime differs from the GFC.</strong>
+<p>
+<strong>4. The post-2022 regime differs from the GFC.</strong>
           Post-Ukraine connectedness is elevated but structurally different: oil becomes a stronger
           transmitter (energy shock channel), and EMBI spreads show heightened sensitivity to VIX,
           reflecting the commodity-EM nexus.
         </p>
-      </div>
-    </div>
-
-    <div class="panel panel-padded">
-      <h3>Comparison with Published Results</h3>
-      <div class="prose">
-        <p>
+</div>
+</div>
+<div class="panel panel-padded">
+<h3>Comparison with Published Results</h3>
+<div class="prose">
+<p>
           Our findings align closely with the canonical results from Diebold &amp; Yilmaz (2012):
           TCI spikes during the GFC (their estimate: ~65% for equity markets), directional
           measures identify equity volatility as the dominant transmitter, and the network
@@ -1295,58 +1242,45 @@
           consistent with recent applications of the framework to geopolitical risk
           (Caldara &amp; Iacoviello, 2022).
         </p>
-      </div>
-    </div>
-
-    <div class="panel panel-padded">
-      <h3>Your Score</h3>
-      <div class="score-bar">
-        <span class="score-label">Final Score</span>
-        <span class="score-value" id="finalScoreDisplay">0 / 4</span>
-        <div class="score-fill-track">
-          <div class="score-fill-bar" id="finalScoreFill" style="width: 0%;"></div>
-        </div>
-      </div>
-      <div id="scoreSummaryText" class="prose" style="margin-top: 12px;"></div>
-    </div>
-
-    <div class="panel panel-padded">
-      <h3>Export &amp; Resources</h3>
-      <div class="btn-group">
-        <button class="btn-primary" onclick="exportMarkdown()">Export Markdown Report</button>
-        <button class="btn-gold" onclick="downloadRScript()">Download R Script</button>
-      </div>
-      <div class="info-block" style="margin-top: 18px;">
+</div>
+</div>
+<div class="panel panel-padded">
+<h3>Your Score</h3>
+<div class="score-bar">
+<span class="score-label">Final Score</span>
+<span class="score-value" id="finalScoreDisplay">0 / 4</span>
+<div class="score-fill-track">
+<div class="score-fill-bar" id="finalScoreFill" style="width: 0%;"></div>
+</div>
+</div>
+<div class="prose" id="scoreSummaryText" style="margin-top: 12px;"></div>
+</div>
+<div class="panel panel-padded">
+<h3>Export &amp; Resources</h3>
+<div class="btn-group">
+<button class="btn-primary" onclick="exportMarkdown()">Export Markdown Report</button>
+<button class="btn-gold" onclick="downloadRScript()">Download R Script</button>
+</div>
+<div class="info-block" style="margin-top: 18px;">
         The R script uses the <code>ConnectednessApproach</code> and <code>vars</code>
         packages to replicate the analysis with actual data from FRED, Yahoo Finance, and J.P. Morgan.
       </div>
-    </div>
-
-    <div class="panel panel-padded" style="background: var(--ivory);">
-      <h3>References</h3>
-      <ul class="ref-list">
-        <li>Diebold, F.X. &amp; Yilmaz, K. (2009). "Measuring Financial Asset Return and Volatility Spillovers, with Application to Global Equity Markets." <em>Economic Journal</em>, 119(534), 158-171.</li>
-        <li>Diebold, F.X. &amp; Yilmaz, K. (2012). "Better to Give than to Receive: Predictive Directional Measurement of Volatility Spillovers." <em>International Journal of Forecasting</em>, 28(1), 57-66.</li>
-        <li>Diebold, F.X. &amp; Yilmaz, K. (2014). "On the Network Topology of Variance Decompositions: Measuring the Connectedness of Financial Firms." <em>Journal of Econometrics</em>, 182(1), 119-134.</li>
-        <li>Pesaran, M.H. &amp; Shin, Y. (1998). "Generalized Impulse Response Analysis in Linear Multivariate Models." <em>Economics Letters</em>, 58(1), 17-29.</li>
-      </ul>
-    </div>
-
-    <div class="btn-group">
-      <button class="btn-secondary" onclick="showPhase(4)">&larr; Phase 4</button>
-    </div>
-  </section>
-
+</div>
+<div class="panel panel-padded" style="background: var(--ivory);">
+<h3>References</h3>
+<ul class="ref-list">
+<li>Diebold, F.X. &amp; Yilmaz, K. (2009). "Measuring Financial Asset Return and Volatility Spillovers, with Application to Global Equity Markets." <em>Economic Journal</em>, 119(534), 158-171.</li>
+<li>Diebold, F.X. &amp; Yilmaz, K. (2012). "Better to Give than to Receive: Predictive Directional Measurement of Volatility Spillovers." <em>International Journal of Forecasting</em>, 28(1), 57-66.</li>
+<li>Diebold, F.X. &amp; Yilmaz, K. (2014). "On the Network Topology of Variance Decompositions: Measuring the Connectedness of Financial Firms." <em>Journal of Econometrics</em>, 182(1), 119-134.</li>
+<li>Pesaran, M.H. &amp; Shin, Y. (1998). "Generalized Impulse Response Analysis in Linear Multivariate Models." <em>Economics Letters</em>, 58(1), 17-29.</li>
+</ul>
+</div>
+<div class="btn-group">
+<button class="btn-secondary" onclick="showPhase(4)">← Phase 4</button>
+</div>
+</section>
 </main>
-
 <!-- ═══════════════════════════════════════ FOOTER ═══════════════════════════════════════ -->
-<footer class="lab-footer">
-  Eric Gabin Kilama &middot; FERDI &middot; CERDI &nbsp;|&nbsp;
-  GeoRisk Data Lab 2 &mdash; Financial Connectedness &amp; Spillovers &nbsp;|&nbsp;
-  <a href="/teaching/">Teaching Lab</a>
-</footer>
-
-
 <!-- ═══════════════════════════════════════ JAVASCRIPT ═══════════════════════════════════════ -->
 <script>
 /* ========================================================================
@@ -2331,6 +2265,5 @@ cat("           Pesaran & Shin (1998)\\n")
    ======================================================================== */
 // Phase 1 is shown by default, no chart init needed.
 </script>
-
-</body>
+<footer class="foot ek-foot"><a class="wordmark ek-wordmark" href="/">Eric Kilama</a><nav aria-label="Lectures et informations"><a href="/about/">À propos</a><a href="/policy/catalogue/">Toutes les analyses</a><a href="/library/">Bibliothèque de données</a><a href="/index.xml">RSS</a><a href="mailto:kilamaericgabin@yahoo.fr">Contact</a><a href="/trust/">Authenticité</a></nav><p>© 2026 Eric Gabin Kilama</p></footer><script defer="" src="/js/public-document-access.js"></script></body>
 </html>

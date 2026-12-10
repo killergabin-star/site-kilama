@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="273.6pt" height="244.8pt" viewBox="0 0 273.6 244.8" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <title>La demande électrique des centres de données pourrait plus que doubler</title>
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:title>La demande électrique des centres de données pourrait plus que doubler</dc:title>
+    <dc:date>2026-09-30T00:28:54.068908</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.8, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 244.8 
+L 273.6 244.8 
+L 273.6 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="line2d_1">
+    <path d="M 4.104 200.226 
+L 4.104 83.9868 
+" clip-path="url(#pc5665e416c)" style="fill: none; stroke: #dce0e5; stroke-width: 0.5; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_2">
+    <path d="M 124.114909 200.226 
+L 124.114909 83.9868 
+" clip-path="url(#pc5665e416c)" style="fill: none; stroke: #dce0e5; stroke-width: 0.5; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_3">
+    <path d="M 244.125818 200.226 
+L 244.125818 83.9868 
+" clip-path="url(#pc5665e416c)" style="fill: none; stroke: #dce0e5; stroke-width: 0.5; stroke-linecap: square"/>
+   </g>
+   <g id="patch_2">
+    <path d="M 4.104 80.4525 
+L 103.713055 80.4525 
+L 103.713055 60.8175 
+L 4.104 60.8175 
+z
+" clip-path="url(#pc5665e416c)" style="fill: #1f8fd6; stroke: #1f8fd6; stroke-width: 1.4; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 4.104 178.6275 
+L 230.924618 178.6275 
+L 230.924618 158.9925 
+L 4.104 158.9925 
+z
+" clip-path="url(#pc5665e416c)" style="fill: #1f8fd6; fill-opacity: 0.22; stroke: #1f8fd6; stroke-width: 1.4; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="font-size: 11.5px; font-family: 'EK Sans'; text-anchor: start; fill: #20232a" x="4.104" y="46.2863" transform="rotate(-0 4.104 46.2863)">2024 · estimation</text>
+   </g>
+   <g id="text_2">
+    <text style="font-weight: 600; font-size: 13px; font-family: 'EK Sans'; text-anchor: start; fill: #20232a" x="109.233556" y="73.962187" transform="rotate(-0 109.233556 73.962187)">415</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 11.5px; font-family: 'EK Sans'; text-anchor: start; fill: #20232a" x="4.104" y="144.322941" transform="rotate(-0 4.104 144.322941)">2030 · projection, scénario central</text>
+   </g>
+   <g id="text_4">
+    <text style="font-weight: 600; font-size: 13px; font-family: 'EK Sans'; text-anchor: start; fill: #20232a" x="236.44512" y="172.137187" transform="rotate(-0 236.44512 172.137187)">945</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 10px; font-family: 'EK Sans'; text-anchor: start; fill: #555b64" x="4.104" y="215.985712" transform="rotate(-0 4.104 215.985712)">0</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 10px; font-family: 'EK Sans'; text-anchor: middle; fill: #555b64" x="124.114909" y="215.985712" transform="rotate(-0 124.114909 215.985712)">500</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 10px; font-family: 'EK Sans'; text-anchor: middle; fill: #555b64" x="244.125818" y="215.985712" transform="rotate(-0 244.125818 215.985712)">1 000</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pc5665e416c">
+   <rect x="4.104" y="19.584" width="264.024" height="188.496"/>
+  </clipPath>
+ </defs>
+</svg>

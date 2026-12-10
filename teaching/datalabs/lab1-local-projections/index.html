@@ -1,15 +1,16 @@
 <!DOCTYPE html>
-<html lang="en">
+
+<html data-site-layout="complete" lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>GeoRisk Data Lab 1 — Local Projections & Geopolitical Shocks | Eric Kilama Teaching Lab</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&family=Playfair+Display:ital,wght@1,700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
-  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.7/dist/chart.umd.min.js"></script>
-  <script src="https://cdn.jsdelivr.net/npm/chartjs-plugin-annotation@3.1.0/dist/chartjs-plugin-annotation.min.js"></script>
-  <style>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>GeoRisk Data Lab 1 — Local Projections &amp; Geopolitical Shocks | Eric Kilama Teaching Lab</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500;700&amp;family=Playfair+Display:ital,wght@1,700&amp;family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.7/dist/chart.umd.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/chartjs-plugin-annotation@3.1.0/dist/chartjs-plugin-annotation.min.js"></script>
+<style>
     :root {
       --navy: #1B2A4A;
       --blue-fpsq: #2C5F8A;
@@ -658,433 +659,362 @@
       .footer-inner { flex-direction: column; }
     }
   </style>
-</head>
-<body>
-  <!-- ════════════ HEADER ════════════ -->
-  <header class="lab-header">
-    <div class="lab-brand">
-      <span class="lab-logo">Data Labs</span>
-      <span class="lab-title">Local Projections &amp; Geopolitical Shocks</span>
-      <span class="lab-tag">Lab 1</span>
-    </div>
-    <a class="lab-back" href="/teaching/">&larr; Teaching Lab</a>
-  </header>
-
-  <main class="lab-main">
-    <!-- ════════════ HERO ════════════ -->
-    <section class="hero-grid">
-      <div class="panel panel-accent intro-panel">
-        <div class="eyebrow">Explore &middot; Estimate &middot; Interpret &middot; Export</div>
-        <h1>GeoRisk Data Lab&nbsp;1</h1>
-        <p class="standfirst">
-          This interactive lab teaches you Local Projections (Jord&agrave; 2005) using real Geopolitical Risk data (Caldara &amp; Iacoviello 2022). You will explore the GPR Index, understand the LP estimator, interpret impulse response functions, and produce an analysis report&mdash;all in the browser.
+<link href="/css/site-continuity.css" rel="stylesheet"/><link href="/css/section-navigation.css" rel="stylesheet"/><script defer="True" src="/js/section-navigation.js?v=75c99e7d357cd1b0"></script></head>
+<body data-tool-surface="teaching"><a class="skip-link" href="#tool-content">Aller au contenu</a><header class="mast ek-mast"><a class="wordmark ek-wordmark" href="/">Eric Kilama<span>Économie · Géopolitique · Prospective</span></a><nav aria-label="Navigation principale" class="ek-primary"><div class="ek-nav-item"><a href="/research/">Recherche</a><details class="ek-nav-group"><summary aria-label="Rubriques : Recherche"></summary><div class="ek-nav-panel"><div class="ek-nav-intro"><a href="/research/">Recherche ↗</a><p>Les questions, les articles et leurs méthodes.</p></div><div class="ek-nav-links"><a href="/research/#publications">Articles publiés</a><a href="/research/#manuscripts">Manuscrits</a><a href="/research/#fields">Questions de recherche</a><a href="/research/#methods">Données et méthodes</a><a href="/figures/?figure=oil-aid-reported-coefficients">Lire les résultats en figures</a></div></div></details></div><div class="ek-nav-item"><a href="/policy/">Policy</a><details class="ek-nav-group"><summary aria-label="Rubriques : Policy"></summary><div class="ek-nav-panel"><div class="ek-nav-intro"><a href="/policy/">Policy ↗</a><p>Entrer par un sujet, suivre un dossier, retrouver un texte.</p></div><div class="ek-nav-links"><a href="/policy/dossiers/puissance/">Puissances et interdépendances</a><a href="/policy/dossiers/entreprises/">Entreprises et chaînes de valeur</a><a href="/policy/dossiers/normes-expertise/">Normes et expertise</a><a href="/policy/dossiers/financement/">Finance et développement</a><a href="/policy/dossiers/energie/">Énergie et ressources</a><a href="/policy/#weekly-figure">Le Graphique de la semaine</a><a href="/policy/catalogue/">Toutes les analyses</a><a href="/reports/">Rapports de fond</a></div></div></details></div><div class="ek-nav-item"><a href="/data/">Données</a><details class="ek-nav-group"><summary aria-label="Rubriques : Données"></summary><div class="ek-nav-panel"><div class="ek-nav-intro"><a href="/data/">Données ↗</a><p>Des chocs aux expositions : explorer les mesures et leur portée.</p></div><div class="ek-nav-links"><a href="/panorama/">Panorama économique</a><a href="/figures/">Données et résultats en figures</a><a href="/data/#questions">Partir d’une question</a><a href="/data/?view=observations">Séries et observations</a><a href="/data/?view=indices&amp;index=gvi">Expositions géoéconomiques</a><a href="/data/?view=indices&amp;index=fsci">Coûts de diversification</a><a href="/data/?view=sources">Sources et méthodes</a><a href="/data/#constructed">Modèles, prototypes et archives</a><a href="/library/">Bibliothèque de données</a><a href="/data/#data-views">Toutes les explorations</a></div></div></details></div><div class="ek-nav-item"><a href="/foresight/">Prospective</a><details class="ek-nav-group"><summary aria-label="Rubriques : Prospective"></summary><div class="ek-nav-panel"><div class="ek-nav-intro"><a href="/foresight/">Prospective ↗</a><p>Futurs possibles, quantification et conditions de décision.</p></div><div class="ek-nav-links"><a href="/foresight/#dossiers">Les dossiers</a><a href="/foresight/dossiers/ormuz/">Ormuz et approvisionnements</a><a href="/foresight/dossiers/polycrisis/">Crises et transmissions</a><a href="/foresight/dossiers/development/">Financement du développement</a><a href="/foresight/#approach">Notre approche</a><a href="/foresight/#revision">Réviser les hypothèses</a></div></div></details></div><div class="ek-nav-item"><a aria-current="page" href="/teaching/">Enseignement</a><details class="ek-nav-group"><summary aria-label="Rubriques : Enseignement"></summary><div class="ek-nav-panel"><div class="ek-nav-intro"><a href="/teaching/">Enseignement ↗</a><p>Travailler les mécanismes, les données et le jugement.</p></div><div class="ek-nav-links"><a href="/teaching/#workshops">Ateliers</a><a href="/teaching/#courses">Cours</a><a href="/teaching/#resources">Supports et ressources</a></div></div></details></div><div class="ek-nav-item"><a href="/reports/">Rapports</a><details class="ek-nav-group"><summary aria-label="Rubriques : Rapports"></summary><div class="ek-nav-panel"><div class="ek-nav-intro"><a href="/reports/">Rapports ↗</a><p>Des études au long cours et leurs dossiers de lecture.</p></div><div class="ek-nav-links"><a href="/reports/">Tous les rapports</a><a href="/policy/catalogue/">Notes et policy briefs</a><a href="/research/#publications">Articles de recherche</a></div></div></details></div></nav><a class="language" href="/en/teaching/" lang="en" title="English teaching index; this workshop is in French">EN</a></header>
+<!-- ════════════ HEADER ════════════ -->
+<main class="lab-main" id="tool-content">
+<!-- ════════════ HERO ════════════ -->
+<section class="hero-grid">
+<div class="panel panel-accent intro-panel">
+<div class="eyebrow">Explore · Estimate · Interpret · Export</div>
+<h1>GeoRisk Data Lab 1</h1>
+<p class="standfirst">
+          This interactive lab teaches you Local Projections (Jordà 2005) using real Geopolitical Risk data (Caldara &amp; Iacoviello 2022). You will explore the GPR Index, understand the LP estimator, interpret impulse response functions, and produce an analysis report—all in the browser.
         </p>
-        <div class="learning-contract">
-          <div class="contract-step"><span>1. Context</span><small>The paper, the method, the key equation.</small></div>
-          <div class="contract-step"><span>2. Explore</span><small>Interactive GPR data with event annotations.</small></div>
-          <div class="contract-step"><span>3. Estimate</span><small>LP impulse responses on financial variables.</small></div>
-          <div class="contract-step"><span>4. Export</span><small>Summary, scoring, Markdown &amp; R script.</small></div>
-        </div>
-      </div>
-
-      <aside class="panel status-panel">
-        <div class="status-grid">
-          <div class="status-item">
-            <span class="status-label">Current Phase</span>
-            <span class="status-value" id="status-phase">1 / 4</span>
-          </div>
-          <div class="status-item">
-            <span class="status-label">Quiz Score</span>
-            <span class="status-value" id="status-score">0 / 0</span>
-          </div>
-          <div class="status-item">
-            <span class="status-label">Progress</span>
-            <span class="status-value" id="status-progress">0%</span>
-          </div>
-        </div>
-        <div class="status-item">
-          <span class="status-label">Dur&eacute;e indicative</span>
-          <span class="status-value">30&ndash;45 min</span>
-        </div>
-        <p class="status-copy">
+<div class="learning-contract">
+<div class="contract-step"><span>1. Context</span><small>The paper, the method, the key equation.</small></div>
+<div class="contract-step"><span>2. Explore</span><small>Interactive GPR data with event annotations.</small></div>
+<div class="contract-step"><span>3. Estimate</span><small>LP impulse responses on financial variables.</small></div>
+<div class="contract-step"><span>4. Export</span><small>Summary, scoring, Markdown &amp; R script.</small></div>
+</div>
+</div>
+<aside class="panel status-panel">
+<div class="status-grid">
+<div class="status-item">
+<span class="status-label">Current Phase</span>
+<span class="status-value" id="status-phase">1 / 4</span>
+</div>
+<div class="status-item">
+<span class="status-label">Quiz Score</span>
+<span class="status-value" id="status-score">0 / 0</span>
+</div>
+<div class="status-item">
+<span class="status-label">Progress</span>
+<span class="status-value" id="status-progress">0%</span>
+</div>
+</div>
+<div class="status-item">
+<span class="status-label">Durée indicative</span>
+<span class="status-value">30–45 min</span>
+</div>
+<p class="status-copy">
           Pre-computed estimates based on the published literature. No server needed: everything runs in your browser.
         </p>
-      </aside>
-    </section>
-
-    <!-- ════════════ PHASE NAV ════════════ -->
-    <nav class="phase-nav" id="phase-nav">
-      <button class="phase-btn active" data-phase="1">Phase 1 &mdash; Context</button>
-      <button class="phase-btn" data-phase="2">Phase 2 &mdash; Data Exploration</button>
-      <button class="phase-btn" data-phase="3">Phase 3 &mdash; Estimation</button>
-      <button class="phase-btn" data-phase="4">Phase 4 &mdash; Results &amp; Export</button>
-    </nav>
-
-    <!-- ══════════════════════════════════════════════════════════ -->
-    <!-- PHASE 1: CONTEXT                                          -->
-    <!-- ══════════════════════════════════════════════════════════ -->
-    <div class="phase-section active" id="phase-1">
-
-      <div class="panel content-panel">
-        <div class="eyebrow">The Paper</div>
-        <h2>Caldara &amp; Iacoviello (2022): Measuring Geopolitical Risk</h2>
-        <p class="serif-body">
-          Published in the <em>American Economic Review</em> 112(4), pp. 1194&ndash;1225, this paper constructs a monthly index of geopolitical risk (GPR) by counting the share of newspaper articles in major outlets that discuss geopolitical threats and events. The index covers 1900 to the present and decomposes into two sub-indices:
+</aside>
+</section>
+<!-- ════════════ PHASE NAV ════════════ -->
+<nav class="phase-nav" id="phase-nav">
+<button class="phase-btn active" data-phase="1">Phase 1 — Context</button>
+<button class="phase-btn" data-phase="2">Phase 2 — Data Exploration</button>
+<button class="phase-btn" data-phase="3">Phase 3 — Estimation</button>
+<button class="phase-btn" data-phase="4">Phase 4 — Results &amp; Export</button>
+</nav>
+<!-- ══════════════════════════════════════════════════════════ -->
+<!-- PHASE 1: CONTEXT                                          -->
+<!-- ══════════════════════════════════════════════════════════ -->
+<div class="phase-section active" id="phase-1">
+<div class="panel content-panel">
+<div class="eyebrow">The Paper</div>
+<h2>Caldara &amp; Iacoviello (2022): Measuring Geopolitical Risk</h2>
+<p class="serif-body">
+          Published in the <em>American Economic Review</em> 112(4), pp. 1194–1225, this paper constructs a monthly index of geopolitical risk (GPR) by counting the share of newspaper articles in major outlets that discuss geopolitical threats and events. The index covers 1900 to the present and decomposes into two sub-indices:
         </p>
-        <div class="concept-grid">
-          <div class="concept-card">
-            <strong>GPR Threats (GPRT)</strong>
-            <p>Articles mentioning risks of war, terrorism, geopolitical tensions&mdash;capturing <em>ex ante</em> uncertainty about future adverse events.</p>
-          </div>
-          <div class="concept-card">
-            <strong>GPR Acts (GPRA)</strong>
-            <p>Articles reporting actual geopolitical events: military actions, terrorist attacks, escalations&mdash;measuring <em>realized</em> geopolitical shocks.</p>
-          </div>
-        </div>
-        <p class="serif-body">
+<div class="concept-grid">
+<div class="concept-card">
+<strong>GPR Threats (GPRT)</strong>
+<p>Articles mentioning risks of war, terrorism, geopolitical tensions—capturing <em>ex ante</em> uncertainty about future adverse events.</p>
+</div>
+<div class="concept-card">
+<strong>GPR Acts (GPRA)</strong>
+<p>Articles reporting actual geopolitical events: military actions, terrorist attacks, escalations—measuring <em>realized</em> geopolitical shocks.</p>
+</div>
+</div>
+<p class="serif-body">
           The key finding: an increase in the GPR index causes a decline in investment, employment, and stock market returns, while raising oil prices and capital flows toward safe-haven economies. The effect is economically significant and robust across identification strategies.
         </p>
-      </div>
-
-      <div class="panel content-panel">
-        <div class="eyebrow">The Method</div>
-        <h2>Local Projections (Jord&agrave; 2005)</h2>
-        <p class="serif-body">
-          Introduced in <em>Econometrica</em> 73(1), pp.&nbsp;161&ndash;182, Local Projections (LPs) offer a flexible, robust alternative to Vector Autoregressions (VARs) for estimating impulse response functions (IRFs). The core idea is remarkably simple:
+</div>
+<div class="panel content-panel">
+<div class="eyebrow">The Method</div>
+<h2>Local Projections (Jordà 2005)</h2>
+<p class="serif-body">
+          Introduced in <em>Econometrica</em> 73(1), pp. 161–182, Local Projections (LPs) offer a flexible, robust alternative to Vector Autoregressions (VARs) for estimating impulse response functions (IRFs). The core idea is remarkably simple:
         </p>
-
-        <div class="citation-block">
-          &ldquo;Instead of iterating a VAR forward, estimate a separate regression for each horizon h. Each regression is just OLS.&rdquo; &mdash; Jord&agrave; (2005)
+<div class="citation-block">
+          “Instead of iterating a VAR forward, estimate a separate regression for each horizon h. Each regression is just OLS.” — Jordà (2005)
         </div>
-
-        <div class="equation-block">
-          y<sub>t+h</sub> = &alpha;<sub>h</sub> + &beta;<sub>h</sub> &middot; GPR<sub>t</sub> + &Gamma;<sub>h</sub> &middot; X<sub>t</sub> + &epsilon;<sub>t+h</sub> &nbsp;&nbsp;&nbsp; for h = 0, 1, 2, &hellip;, H
+<div class="equation-block">
+          y<sub>t+h</sub> = α<sub>h</sub> + β<sub>h</sub> · GPR<sub>t</sub> + Γ<sub>h</sub> · X<sub>t</sub> + ε<sub>t+h</sub>     for h = 0, 1, 2, …, H
         </div>
-
-        <p class="serif-body">
-          The sequence of coefficients {&beta;<sub>0</sub>, &beta;<sub>1</sub>, &hellip;, &beta;<sub>H</sub>} traces out the impulse response function. At each horizon <em>h</em>, you run a different OLS regression where the dependent variable is <em>y</em> shifted forward by <em>h</em> periods. The shock variable (GPR<sub>t</sub>) stays at date <em>t</em>.
+<p class="serif-body">
+          The sequence of coefficients {β<sub>0</sub>, β<sub>1</sub>, …, β<sub>H</sub>} traces out the impulse response function. At each horizon <em>h</em>, you run a different OLS regression where the dependent variable is <em>y</em> shifted forward by <em>h</em> periods. The shock variable (GPR<sub>t</sub>) stays at date <em>t</em>.
         </p>
-
-        <div class="concept-grid">
-          <div class="concept-card">
-            <strong>Why not a VAR?</strong>
-            <p>VARs impose the same dynamic structure at every horizon. LPs are robust to misspecification of the lag structure, naturally handle nonlinearities, and provide direct standard errors.</p>
-          </div>
-          <div class="concept-card">
-            <strong>Controls X<sub>t</sub></strong>
-            <p>Typically include lags of the dependent variable, lags of GPR, and other macro controls (interest rates, oil prices, VIX) to isolate the causal effect of the geopolitical shock.</p>
-          </div>
-          <div class="concept-card">
-            <strong>Inference</strong>
-            <p>Standard errors must be corrected for serial correlation in the residuals (Newey-West HAC), since the projection residuals at horizon h &gt; 0 are mechanically autocorrelated.</p>
-          </div>
-          <div class="concept-card">
-            <strong>Identification</strong>
-            <p>The GPR index captures exogenous variation in geopolitical risk because it is constructed from newspaper text, not from economic data. This provides a narrative identification strategy.</p>
-          </div>
-        </div>
-      </div>
-
-      <div class="panel content-panel" style="border-left: 4px solid var(--green);">
-        <div class="eyebrow">Key References</div>
-        <ul class="serif-body" style="padding-left: 20px; margin-bottom: 0;">
-          <li><strong>Jord&agrave;, &Ograve;.</strong> (2005). &ldquo;Estimation and Inference of Impulse Responses by Local Projections.&rdquo; <em>American Economic Review</em>, 95(1), 161&ndash;182.</li>
-          <li style="margin-top:8px;"><strong>Caldara, D. &amp; Iacoviello, M.</strong> (2022). &ldquo;Measuring Geopolitical Risk.&rdquo; <em>American Economic Review</em>, 112(4), 1194&ndash;1225.</li>
-          <li style="margin-top:8px;"><strong>Bloom, N.</strong> (2009). &ldquo;The Impact of Uncertainty Shocks.&rdquo; <em>Econometrica</em>, 77(3), 623&ndash;685.</li>
-          <li style="margin-top:8px;"><strong>Ramey, V.A.</strong> (2016). &ldquo;Macroeconomic Shocks and Their Propagation.&rdquo; <em>Handbook of Macroeconomics</em>, Vol. 2.</li>
-        </ul>
-      </div>
-
-      <div style="text-align: right; margin-top: 10px;">
-        <button class="primary-btn" onclick="goToPhase(2)">Proceed to Data Exploration &rarr;</button>
-      </div>
-    </div>
-
-    <!-- ══════════════════════════════════════════════════════════ -->
-    <!-- PHASE 2: DATA EXPLORATION                                 -->
-    <!-- ══════════════════════════════════════════════════════════ -->
-    <div class="phase-section" id="phase-2">
-
-      <div class="panel content-panel">
-        <div class="eyebrow">Interactive Data</div>
-        <h2>GPR Index: January 2000 &ndash; December 2024</h2>
-        <p class="serif-body">
+<div class="concept-grid">
+<div class="concept-card">
+<strong>Why not a VAR?</strong>
+<p>VARs impose the same dynamic structure at every horizon. LPs are robust to misspecification of the lag structure, naturally handle nonlinearities, and provide direct standard errors.</p>
+</div>
+<div class="concept-card">
+<strong>Controls X<sub>t</sub></strong>
+<p>Typically include lags of the dependent variable, lags of GPR, and other macro controls (interest rates, oil prices, VIX) to isolate the causal effect of the geopolitical shock.</p>
+</div>
+<div class="concept-card">
+<strong>Inference</strong>
+<p>Standard errors must be corrected for serial correlation in the residuals (Newey-West HAC), since the projection residuals at horizon h &gt; 0 are mechanically autocorrelated.</p>
+</div>
+<div class="concept-card">
+<strong>Identification</strong>
+<p>The GPR index captures exogenous variation in geopolitical risk because it is constructed from newspaper text, not from economic data. This provides a narrative identification strategy.</p>
+</div>
+</div>
+</div>
+<div class="panel content-panel" style="border-left: 4px solid var(--green);">
+<div class="eyebrow">Key References</div>
+<ul class="serif-body" style="padding-left: 20px; margin-bottom: 0;">
+<li><strong>Jordà, Ò.</strong> (2005). “Estimation and Inference of Impulse Responses by Local Projections.” <em>American Economic Review</em>, 95(1), 161–182.</li>
+<li style="margin-top:8px;"><strong>Caldara, D. &amp; Iacoviello, M.</strong> (2022). “Measuring Geopolitical Risk.” <em>American Economic Review</em>, 112(4), 1194–1225.</li>
+<li style="margin-top:8px;"><strong>Bloom, N.</strong> (2009). “The Impact of Uncertainty Shocks.” <em>Econometrica</em>, 77(3), 623–685.</li>
+<li style="margin-top:8px;"><strong>Ramey, V.A.</strong> (2016). “Macroeconomic Shocks and Their Propagation.” <em>Handbook of Macroeconomics</em>, Vol. 2.</li>
+</ul>
+</div>
+<div style="text-align: right; margin-top: 10px;">
+<button class="primary-btn" onclick="goToPhase(2)">Proceed to Data Exploration →</button>
+</div>
+</div>
+<!-- ══════════════════════════════════════════════════════════ -->
+<!-- PHASE 2: DATA EXPLORATION                                 -->
+<!-- ══════════════════════════════════════════════════════════ -->
+<div class="phase-section" id="phase-2">
+<div class="panel content-panel">
+<div class="eyebrow">Interactive Data</div>
+<h2>GPR Index: January 2000 – December 2024</h2>
+<p class="serif-body">
           The chart below plots the monthly Geopolitical Risk Index (global) alongside its two components: Threats and Acts. Toggle the series to compare them. Click on any annotated event marker to see details about the geopolitical spike.
         </p>
-
-        <div class="chart-controls" id="gpr-controls">
-          <button class="toggle-btn active" data-series="gpr" onclick="toggleSeries('gpr')">GPR (Global)</button>
-          <button class="toggle-btn" data-series="gprt" onclick="toggleSeries('gprt')">GPR Threats</button>
-          <button class="toggle-btn" data-series="gpra" onclick="toggleSeries('gpra')">GPR Acts</button>
-        </div>
-
-        <div class="chart-container" style="height: 380px;">
-          <canvas id="gpr-chart"></canvas>
-        </div>
-
-        <div class="event-card" id="event-card">
-          <div class="event-name" id="event-name"></div>
-          <div class="event-detail" id="event-detail"></div>
-          <div class="event-meta" id="event-meta"></div>
-        </div>
-
-        <p class="serif-body" style="margin-top: 16px;">
-          <strong>Observations.</strong> The GPR index captures distinct geopolitical regimes. The post-9/11 period (2001&ndash;2003) shows persistently elevated threat levels. The 2022 spike following Russia&rsquo;s invasion of Ukraine is the largest since the Iraq War. Notice how Threats and Acts often diverge: a buildup of threats does not always culminate in acts (e.g., North Korea 2017), while some events arrive with little warning in the threat index.
+<div class="chart-controls" id="gpr-controls">
+<button class="toggle-btn active" data-series="gpr" onclick="toggleSeries('gpr')">GPR (Global)</button>
+<button class="toggle-btn" data-series="gprt" onclick="toggleSeries('gprt')">GPR Threats</button>
+<button class="toggle-btn" data-series="gpra" onclick="toggleSeries('gpra')">GPR Acts</button>
+</div>
+<div class="chart-container" style="height: 380px;">
+<canvas id="gpr-chart"></canvas>
+</div>
+<div class="event-card" id="event-card">
+<div class="event-name" id="event-name"></div>
+<div class="event-detail" id="event-detail"></div>
+<div class="event-meta" id="event-meta"></div>
+</div>
+<p class="serif-body" style="margin-top: 16px;">
+<strong>Observations.</strong> The GPR index captures distinct geopolitical regimes. The post-9/11 period (2001–2003) shows persistently elevated threat levels. The 2022 spike following Russia’s invasion of Ukraine is the largest since the Iraq War. Notice how Threats and Acts often diverge: a buildup of threats does not always culminate in acts (e.g., North Korea 2017), while some events arrive with little warning in the threat index.
         </p>
-      </div>
-
-      <div class="panel content-panel">
-        <div class="eyebrow">Descriptive Statistics</div>
-        <h2>Summary Statistics &amp; Distribution</h2>
-
-        <div class="results-grid">
-          <div class="result-card">
-            <div class="result-label">Mean GPR (2000&ndash;2024)</div>
-            <div class="result-value" id="stat-mean">&mdash;</div>
-          </div>
-          <div class="result-card">
-            <div class="result-label">Standard Deviation</div>
-            <div class="result-value" id="stat-sd">&mdash;</div>
-          </div>
-          <div class="result-card">
-            <div class="result-label">Maximum (month)</div>
-            <div class="result-value" id="stat-max">&mdash;</div>
-          </div>
-          <div class="result-card">
-            <div class="result-label">Skewness</div>
-            <div class="result-value" id="stat-skew">&mdash;</div>
-          </div>
-        </div>
-
-        <div class="chart-container" style="height: 260px;">
-          <canvas id="histogram-chart"></canvas>
-        </div>
-      </div>
-
-      <div style="display: flex; justify-content: space-between; margin-top: 10px;">
-        <button class="secondary-btn" onclick="goToPhase(1)">&larr; Back to Context</button>
-        <button class="primary-btn" onclick="goToPhase(3)">Proceed to Estimation &rarr;</button>
-      </div>
-    </div>
-
-    <!-- ══════════════════════════════════════════════════════════ -->
-    <!-- PHASE 3: ESTIMATION EXERCISE                              -->
-    <!-- ══════════════════════════════════════════════════════════ -->
-    <div class="phase-section" id="phase-3">
-
-      <div class="panel content-panel">
-        <div class="eyebrow">Local Projection Results</div>
-        <h2>Impulse Response Functions: GPR &rarr; Financial Variables</h2>
-        <p class="serif-body">
-          Below are pre-computed LP estimates of the effect of a one-standard-deviation GPR shock on four financial variables, at horizons h&nbsp;=&nbsp;0 to 12 months. Select a dependent variable to display its IRF with 68% and 90% confidence bands (Newey-West HAC standard errors). Controls include 4 lags of the dependent variable, 4 lags of GPR, the federal funds rate, and the log of oil prices.
+</div>
+<div class="panel content-panel">
+<div class="eyebrow">Descriptive Statistics</div>
+<h2>Summary Statistics &amp; Distribution</h2>
+<div class="results-grid">
+<div class="result-card">
+<div class="result-label">Mean GPR (2000–2024)</div>
+<div class="result-value" id="stat-mean">—</div>
+</div>
+<div class="result-card">
+<div class="result-label">Standard Deviation</div>
+<div class="result-value" id="stat-sd">—</div>
+</div>
+<div class="result-card">
+<div class="result-label">Maximum (month)</div>
+<div class="result-value" id="stat-max">—</div>
+</div>
+<div class="result-card">
+<div class="result-label">Skewness</div>
+<div class="result-value" id="stat-skew">—</div>
+</div>
+</div>
+<div class="chart-container" style="height: 260px;">
+<canvas id="histogram-chart"></canvas>
+</div>
+</div>
+<div style="display: flex; justify-content: space-between; margin-top: 10px;">
+<button class="secondary-btn" onclick="goToPhase(1)">← Back to Context</button>
+<button class="primary-btn" onclick="goToPhase(3)">Proceed to Estimation →</button>
+</div>
+</div>
+<!-- ══════════════════════════════════════════════════════════ -->
+<!-- PHASE 3: ESTIMATION EXERCISE                              -->
+<!-- ══════════════════════════════════════════════════════════ -->
+<div class="phase-section" id="phase-3">
+<div class="panel content-panel">
+<div class="eyebrow">Local Projection Results</div>
+<h2>Impulse Response Functions: GPR → Financial Variables</h2>
+<p class="serif-body">
+          Below are pre-computed LP estimates of the effect of a one-standard-deviation GPR shock on four financial variables, at horizons h = 0 to 12 months. Select a dependent variable to display its IRF with 68% and 90% confidence bands (Newey-West HAC standard errors). Controls include 4 lags of the dependent variable, 4 lags of GPR, the federal funds rate, and the log of oil prices.
         </p>
-
-        <div class="irf-selector" id="irf-selector">
-          <button class="irf-option active" data-var="sp500" onclick="selectIRF('sp500')">
-            <b>S&amp;P 500 Returns</b>
-            <small>Monthly log-returns on the S&amp;P 500 index. Expected: negative on impact, partial reversion.</small>
-          </button>
-          <button class="irf-option" data-var="vix" onclick="selectIRF('vix')">
-            <b>VIX Change</b>
-            <small>Month-over-month change in the CBOE Volatility Index. Expected: positive spike, fast decay.</small>
-          </button>
-          <button class="irf-option" data-var="oil" onclick="selectIRF('oil')">
-            <b>Oil Price Change</b>
-            <small>Monthly log-change in WTI crude oil. Expected: positive on impact, ambiguous persistence.</small>
-          </button>
-          <button class="irf-option" data-var="eurusd" onclick="selectIRF('eurusd')">
-            <b>EUR/USD Change</b>
-            <small>Monthly log-change in EUR/USD exchange rate. Expected: negative (safe-haven USD appreciation).</small>
-          </button>
-        </div>
-
-        <div class="chart-container" style="height: 360px;">
-          <canvas id="irf-chart"></canvas>
-        </div>
-
-        <p class="serif-body" id="irf-narrative" style="margin-top: 12px;">
-          <!-- Dynamic narrative inserted by JS -->
-        </p>
-      </div>
-
-      <!-- ── Quiz Section ── -->
-      <div class="panel content-panel">
-        <div class="eyebrow">Comprehension Check</div>
-        <h2>Interpret the Impulse Responses</h2>
-        <p class="serif-body">
+<div class="irf-selector" id="irf-selector">
+<button class="irf-option active" data-var="sp500" onclick="selectIRF('sp500')">
+<b>S&amp;P 500 Returns</b>
+<small>Monthly log-returns on the S&amp;P 500 index. Expected: negative on impact, partial reversion.</small>
+</button>
+<button class="irf-option" data-var="vix" onclick="selectIRF('vix')">
+<b>VIX Change</b>
+<small>Month-over-month change in the CBOE Volatility Index. Expected: positive spike, fast decay.</small>
+</button>
+<button class="irf-option" data-var="oil" onclick="selectIRF('oil')">
+<b>Oil Price Change</b>
+<small>Monthly log-change in WTI crude oil. Expected: positive on impact, ambiguous persistence.</small>
+</button>
+<button class="irf-option" data-var="eurusd" onclick="selectIRF('eurusd')">
+<b>EUR/USD Change</b>
+<small>Monthly log-change in EUR/USD exchange rate. Expected: negative (safe-haven USD appreciation).</small>
+</button>
+</div>
+<div class="chart-container" style="height: 360px;">
+<canvas id="irf-chart"></canvas>
+</div>
+<p class="serif-body" id="irf-narrative" style="margin-top: 12px;">
+<!-- Dynamic narrative inserted by JS -->
+</p>
+</div>
+<!-- ── Quiz Section ── -->
+<div class="panel content-panel">
+<div class="eyebrow">Comprehension Check</div>
+<h2>Interpret the Impulse Responses</h2>
+<p class="serif-body">
           Answer the following questions based on the IRFs displayed above. Your score is tracked in the status panel.
         </p>
-
-        <div class="quiz-block" id="quiz-1">
-          <div class="quiz-question">Q1. For the S&amp;P 500, at what horizon is the negative effect of a GPR shock largest?</div>
-          <div class="quiz-options">
-            <button class="quiz-opt" onclick="answerQuiz(1, 0)">h = 0 (contemporaneous)</button>
-            <button class="quiz-opt" onclick="answerQuiz(1, 1)">h = 1 (one month after)</button>
-            <button class="quiz-opt" onclick="answerQuiz(1, 2)">h = 6 (six months after)</button>
-            <button class="quiz-opt" onclick="answerQuiz(1, 3)">h = 12 (one year after)</button>
-          </div>
-          <div class="quiz-feedback" id="quiz-1-fb"></div>
-        </div>
-
-        <div class="quiz-block" id="quiz-2">
-          <div class="quiz-question">Q2. Does the VIX response to a GPR shock persist beyond 3 months?</div>
-          <div class="quiz-options">
-            <button class="quiz-opt" onclick="answerQuiz(2, 0)">Yes, the VIX remains elevated for at least 6 months.</button>
-            <button class="quiz-opt" onclick="answerQuiz(2, 1)">No, the effect dissipates within 2&ndash;3 months and is no longer significant.</button>
-            <button class="quiz-opt" onclick="answerQuiz(2, 2)">The VIX shows a permanent level shift after a GPR shock.</button>
-          </div>
-          <div class="quiz-feedback" id="quiz-2-fb"></div>
-        </div>
-
-        <div class="quiz-block" id="quiz-3">
-          <div class="quiz-question">Q3. Why do Local Projections use separate OLS regressions at each horizon instead of iterating a VAR?</div>
-          <div class="quiz-options">
-            <button class="quiz-opt" onclick="answerQuiz(3, 0)">LPs are computationally faster than VARs.</button>
-            <button class="quiz-opt" onclick="answerQuiz(3, 1)">LPs are robust to misspecification of the dynamic model; VAR iteration compounds specification errors across horizons.</button>
-            <button class="quiz-opt" onclick="answerQuiz(3, 2)">LPs can only be estimated with GPR data, not other macro variables.</button>
-          </div>
-          <div class="quiz-feedback" id="quiz-3-fb"></div>
-        </div>
-
-        <div class="quiz-block" id="quiz-4">
-          <div class="quiz-question">Q4. The EUR/USD response to a GPR shock is negative. What does this mean economically?</div>
-          <div class="quiz-options">
-            <button class="quiz-opt" onclick="answerQuiz(4, 0)">European exports become more competitive after a geopolitical shock.</button>
-            <button class="quiz-opt" onclick="answerQuiz(4, 1)">The US dollar appreciates against the euro, consistent with safe-haven capital flows toward USD-denominated assets.</button>
-            <button class="quiz-opt" onclick="answerQuiz(4, 2)">The European Central Bank raises interest rates in response to geopolitical risk.</button>
-          </div>
-          <div class="quiz-feedback" id="quiz-4-fb"></div>
-        </div>
-
-        <div class="quiz-block" id="quiz-5">
-          <div class="quiz-question">Q5. The oil price response is positive on impact but the 90% confidence band includes zero by h&nbsp;=&nbsp;4. What is the correct interpretation?</div>
-          <div class="quiz-options">
-            <button class="quiz-opt" onclick="answerQuiz(5, 0)">Oil prices are unaffected by geopolitical risk.</button>
-            <button class="quiz-opt" onclick="answerQuiz(5, 1)">There is a statistically significant short-run increase in oil prices, but the effect is not statistically distinguishable from zero at longer horizons. The transitory nature likely reflects supply-disruption fears that dissipate.</button>
-            <button class="quiz-opt" onclick="answerQuiz(5, 2)">The confidence bands are too wide because the sample is too small.</button>
-          </div>
-          <div class="quiz-feedback" id="quiz-5-fb"></div>
-        </div>
-
-        <div class="score-badge" id="quiz-score-badge">
+<div class="quiz-block" id="quiz-1">
+<div class="quiz-question">Q1. For the S&amp;P 500, at what horizon is the negative effect of a GPR shock largest?</div>
+<div class="quiz-options">
+<button class="quiz-opt" onclick="answerQuiz(1, 0)">h = 0 (contemporaneous)</button>
+<button class="quiz-opt" onclick="answerQuiz(1, 1)">h = 1 (one month after)</button>
+<button class="quiz-opt" onclick="answerQuiz(1, 2)">h = 6 (six months after)</button>
+<button class="quiz-opt" onclick="answerQuiz(1, 3)">h = 12 (one year after)</button>
+</div>
+<div class="quiz-feedback" id="quiz-1-fb"></div>
+</div>
+<div class="quiz-block" id="quiz-2">
+<div class="quiz-question">Q2. Does the VIX response to a GPR shock persist beyond 3 months?</div>
+<div class="quiz-options">
+<button class="quiz-opt" onclick="answerQuiz(2, 0)">Yes, the VIX remains elevated for at least 6 months.</button>
+<button class="quiz-opt" onclick="answerQuiz(2, 1)">No, the effect dissipates within 2–3 months and is no longer significant.</button>
+<button class="quiz-opt" onclick="answerQuiz(2, 2)">The VIX shows a permanent level shift after a GPR shock.</button>
+</div>
+<div class="quiz-feedback" id="quiz-2-fb"></div>
+</div>
+<div class="quiz-block" id="quiz-3">
+<div class="quiz-question">Q3. Why do Local Projections use separate OLS regressions at each horizon instead of iterating a VAR?</div>
+<div class="quiz-options">
+<button class="quiz-opt" onclick="answerQuiz(3, 0)">LPs are computationally faster than VARs.</button>
+<button class="quiz-opt" onclick="answerQuiz(3, 1)">LPs are robust to misspecification of the dynamic model; VAR iteration compounds specification errors across horizons.</button>
+<button class="quiz-opt" onclick="answerQuiz(3, 2)">LPs can only be estimated with GPR data, not other macro variables.</button>
+</div>
+<div class="quiz-feedback" id="quiz-3-fb"></div>
+</div>
+<div class="quiz-block" id="quiz-4">
+<div class="quiz-question">Q4. The EUR/USD response to a GPR shock is negative. What does this mean economically?</div>
+<div class="quiz-options">
+<button class="quiz-opt" onclick="answerQuiz(4, 0)">European exports become more competitive after a geopolitical shock.</button>
+<button class="quiz-opt" onclick="answerQuiz(4, 1)">The US dollar appreciates against the euro, consistent with safe-haven capital flows toward USD-denominated assets.</button>
+<button class="quiz-opt" onclick="answerQuiz(4, 2)">The European Central Bank raises interest rates in response to geopolitical risk.</button>
+</div>
+<div class="quiz-feedback" id="quiz-4-fb"></div>
+</div>
+<div class="quiz-block" id="quiz-5">
+<div class="quiz-question">Q5. The oil price response is positive on impact but the 90% confidence band includes zero by h = 4. What is the correct interpretation?</div>
+<div class="quiz-options">
+<button class="quiz-opt" onclick="answerQuiz(5, 0)">Oil prices are unaffected by geopolitical risk.</button>
+<button class="quiz-opt" onclick="answerQuiz(5, 1)">There is a statistically significant short-run increase in oil prices, but the effect is not statistically distinguishable from zero at longer horizons. The transitory nature likely reflects supply-disruption fears that dissipate.</button>
+<button class="quiz-opt" onclick="answerQuiz(5, 2)">The confidence bands are too wide because the sample is too small.</button>
+</div>
+<div class="quiz-feedback" id="quiz-5-fb"></div>
+</div>
+<div class="score-badge" id="quiz-score-badge">
           Score: <span id="quiz-score-display">0 / 5</span>
-        </div>
-      </div>
-
-      <div style="display: flex; justify-content: space-between; margin-top: 10px;">
-        <button class="secondary-btn" onclick="goToPhase(2)">&larr; Back to Data</button>
-        <button class="primary-btn" onclick="goToPhase(4)">Proceed to Results &rarr;</button>
-      </div>
-    </div>
-
-    <!-- ══════════════════════════════════════════════════════════ -->
-    <!-- PHASE 4: RESULTS & EXPORT                                 -->
-    <!-- ══════════════════════════════════════════════════════════ -->
-    <div class="phase-section" id="phase-4">
-
-      <div class="panel content-panel">
-        <div class="eyebrow">Summary of Findings</div>
-        <h2>What We Learned</h2>
-
-        <p class="serif-body">
-          Using Local Projections on monthly data (2000&ndash;2024), we estimated the dynamic causal effect of geopolitical risk shocks on four financial variables. The results are broadly consistent with Caldara &amp; Iacoviello (2022):
+</div>
+</div>
+<div style="display: flex; justify-content: space-between; margin-top: 10px;">
+<button class="secondary-btn" onclick="goToPhase(2)">← Back to Data</button>
+<button class="primary-btn" onclick="goToPhase(4)">Proceed to Results →</button>
+</div>
+</div>
+<!-- ══════════════════════════════════════════════════════════ -->
+<!-- PHASE 4: RESULTS & EXPORT                                 -->
+<!-- ══════════════════════════════════════════════════════════ -->
+<div class="phase-section" id="phase-4">
+<div class="panel content-panel">
+<div class="eyebrow">Summary of Findings</div>
+<h2>What We Learned</h2>
+<p class="serif-body">
+          Using Local Projections on monthly data (2000–2024), we estimated the dynamic causal effect of geopolitical risk shocks on four financial variables. The results are broadly consistent with Caldara &amp; Iacoviello (2022):
         </p>
-
-        <div class="results-grid" id="findings-grid">
-          <div class="result-card">
-            <div class="result-label">S&amp;P 500</div>
-            <div class="result-value">Negative on impact (&beta;<sub>0</sub>&nbsp;&asymp;&nbsp;&minus;1.2%), partial reversion by h&nbsp;=&nbsp;6. Significant at 90% for h&nbsp;&le;&nbsp;3.</div>
-          </div>
-          <div class="result-card">
-            <div class="result-label">VIX</div>
-            <div class="result-value">Sharp spike (+2.8 pts on impact), rapid decay. Insignificant after h&nbsp;=&nbsp;3. Classic uncertainty shock pattern (Bloom 2009).</div>
-          </div>
-          <div class="result-card">
-            <div class="result-label">Oil Price</div>
-            <div class="result-value">Positive on impact (+1.8%), transitory. Reflects supply-disruption fears rather than persistent demand effects.</div>
-          </div>
-          <div class="result-card">
-            <div class="result-label">EUR/USD</div>
-            <div class="result-value">Negative (&minus;0.6%), persistent for ~4 months. Consistent with safe-haven flows to USD assets.</div>
-          </div>
+<div class="results-grid" id="findings-grid">
+<div class="result-card">
+<div class="result-label">S&amp;P 500</div>
+<div class="result-value">Negative on impact (β<sub>0</sub> ≈ −1.2%), partial reversion by h = 6. Significant at 90% for h ≤ 3.</div>
+</div>
+<div class="result-card">
+<div class="result-label">VIX</div>
+<div class="result-value">Sharp spike (+2.8 pts on impact), rapid decay. Insignificant after h = 3. Classic uncertainty shock pattern (Bloom 2009).</div>
+</div>
+<div class="result-card">
+<div class="result-label">Oil Price</div>
+<div class="result-value">Positive on impact (+1.8%), transitory. Reflects supply-disruption fears rather than persistent demand effects.</div>
+</div>
+<div class="result-card">
+<div class="result-label">EUR/USD</div>
+<div class="result-value">Negative (−0.6%), persistent for ~4 months. Consistent with safe-haven flows to USD assets.</div>
+</div>
+</div>
+<div class="citation-block">
+          “Geopolitical risk shocks cause statistically significant declines in investment, increases in uncertainty, and reallocation toward safe-haven assets.” — Caldara &amp; Iacoviello (2022, p. 1196)
         </div>
-
-        <div class="citation-block">
-          &ldquo;Geopolitical risk shocks cause statistically significant declines in investment, increases in uncertainty, and reallocation toward safe-haven assets.&rdquo; &mdash; Caldara &amp; Iacoviello (2022, p.&nbsp;1196)
-        </div>
-      </div>
-
-      <div class="panel content-panel">
-        <div class="eyebrow">Your Performance</div>
-        <h2>Lab Score</h2>
-
-        <div class="results-grid">
-          <div class="result-card">
-            <div class="result-label">Quiz Score</div>
-            <div class="result-value" id="final-quiz-score">0 / 5</div>
-          </div>
-          <div class="result-card">
-            <div class="result-label">Phases Completed</div>
-            <div class="result-value" id="final-phases">0 / 4</div>
-          </div>
-        </div>
-
-        <p class="serif-body" id="final-assessment">Complete all phases and quiz questions to receive your assessment.</p>
-      </div>
-
-      <div class="panel content-panel">
-        <div class="eyebrow">Export</div>
-        <h2>Markdown Report</h2>
-        <p class="serif-body">
+</div>
+<div class="panel content-panel">
+<div class="eyebrow">Your Performance</div>
+<h2>Lab Score</h2>
+<div class="results-grid">
+<div class="result-card">
+<div class="result-label">Quiz Score</div>
+<div class="result-value" id="final-quiz-score">0 / 5</div>
+</div>
+<div class="result-card">
+<div class="result-label">Phases Completed</div>
+<div class="result-value" id="final-phases">0 / 4</div>
+</div>
+</div>
+<p class="serif-body" id="final-assessment">Complete all phases and quiz questions to receive your assessment.</p>
+</div>
+<div class="panel content-panel">
+<div class="eyebrow">Export</div>
+<h2>Markdown Report</h2>
+<p class="serif-body">
           Click the button below to generate a Markdown report summarizing your lab session. You can copy it to your clipboard or download it as a file.
         </p>
-        <div style="display:flex; gap: 10px; margin-bottom: 14px;">
-          <button class="primary-btn" onclick="generateReport()">Generate Report</button>
-          <button class="secondary-btn" onclick="copyReport()">Copy to Clipboard</button>
-          <button class="secondary-btn" onclick="downloadReport()">Download .md</button>
-        </div>
-        <div class="export-area" id="report-area">Report will appear here after generation.</div>
-      </div>
-
-      <div class="panel content-panel">
-        <div class="eyebrow">Replication</div>
-        <h2>R Script</h2>
-        <p class="serif-body">
+<div style="display:flex; gap: 10px; margin-bottom: 14px;">
+<button class="primary-btn" onclick="generateReport()">Generate Report</button>
+<button class="secondary-btn" onclick="copyReport()">Copy to Clipboard</button>
+<button class="secondary-btn" onclick="downloadReport()">Download .md</button>
+</div>
+<div class="export-area" id="report-area">Report will appear here after generation.</div>
+</div>
+<div class="panel content-panel">
+<div class="eyebrow">Replication</div>
+<h2>R Script</h2>
+<p class="serif-body">
           The following R script replicates the Local Projection exercise using the <code>lpirfs</code> package and actual GPR data. Download it and run it in RStudio.
         </p>
-        <div style="display:flex; gap: 10px; margin-bottom: 14px;">
-          <button class="primary-btn" onclick="downloadRScript()">Download R Script</button>
-        </div>
-        <div class="export-area" id="r-script-area" style="max-height: 300px;"></div>
-      </div>
-
-      <div style="text-align: left; margin-top: 10px;">
-        <button class="secondary-btn" onclick="goToPhase(3)">&larr; Back to Estimation</button>
-      </div>
-    </div>
-
-  </main>
-
-  <!-- ════════════ FOOTER ════════════ -->
-  <footer class="lab-footer">
-    <div class="footer-inner">
-      <div>
-        <strong>Eric Gabin Kilama</strong> &middot; FERDI &middot; CERDI<br>
-        GeoRisk Data Lab 1 &mdash; Local Projections &amp; Geopolitical Shocks<br>
-        <span style="font-size:11px; opacity:0.7;">Pre-computed estimates for pedagogical purposes. Not investment advice.</span>
-      </div>
-      <div class="footer-refs">
-        <a href="/teaching/">Teaching Lab</a>
-        <a href="/teaching/geosim/">GeoSim</a>
-        <a href="/teaching/decision-brief/">Decision Brief</a>
-      </div>
-    </div>
-  </footer>
-
-  <!-- ════════════════════════════════════════════════════════════ -->
-  <!-- JAVASCRIPT                                                   -->
-  <!-- ════════════════════════════════════════════════════════════ -->
-  <script>
+<div style="display:flex; gap: 10px; margin-bottom: 14px;">
+<button class="primary-btn" onclick="downloadRScript()">Download R Script</button>
+</div>
+<div class="export-area" id="r-script-area" style="max-height: 300px;"></div>
+</div>
+<div style="text-align: left; margin-top: 10px;">
+<button class="secondary-btn" onclick="goToPhase(3)">← Back to Estimation</button>
+</div>
+</div>
+</main>
+<!-- ════════════ FOOTER ════════════ -->
+<!-- ════════════════════════════════════════════════════════════ -->
+<!-- JAVASCRIPT                                                   -->
+<!-- ════════════════════════════════════════════════════════════ -->
+<script>
   (function() {
     "use strict";
 
@@ -1991,5 +1921,5 @@ cat("the estimation and plotting sections to replicate the lab.\\n")`;
 
   })();
   </script>
-</body>
+<footer class="foot ek-foot"><a class="wordmark ek-wordmark" href="/">Eric Kilama</a><nav aria-label="Lectures et informations"><a href="/about/">À propos</a><a href="/policy/catalogue/">Toutes les analyses</a><a href="/library/">Bibliothèque de données</a><a href="/index.xml">RSS</a><a href="mailto:kilamaericgabin@yahoo.fr">Contact</a><a href="/trust/">Authenticité</a><a href="/teaching/geosim/">GeoSim</a><a href="/teaching/decision-brief/">Decision Brief</a></nav><p>© 2026 Eric Gabin Kilama</p></footer><script defer="" src="/js/public-document-access.js"></script></body>
 </html>

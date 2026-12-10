@@ -1,0 +1,140 @@
+{
+  "family_decision": "Source Serif 4 + Source Sans 3",
+  "scope": "Site, SVG charts and publication composition",
+  "sources": [
+    {
+      "url": "https://raw.githubusercontent.com/adobe-fonts/source-serif/80d3f8894c09c937bebfa9011247d2e1c79fd6f4/LICENSE.md",
+      "file": "source-serif-LICENSE.md",
+      "sha256": "c21d7293d87b6d7ab1d0229a2f55b77f33a7613a6a4e66f6693d68d7d8d09464"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/adobe-fonts/source-sans/87b37a2daaed80fcb8e8ccb0085c4d72ddade12e/LICENSE.md",
+      "file": "source-sans-LICENSE.md",
+      "sha256": "56af9b9c6715597e458284a474dc118a50a4150e9d547c70f7b4a33c3e6a9328"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/adobe-fonts/source-serif/80d3f8894c09c937bebfa9011247d2e1c79fd6f4/VAR/SourceSerif4Variable-Roman.ttf",
+      "file": "serif-roman-variable.ttf",
+      "sha256": "14d360ee1b76655da9276628b229e11671bc1f5d1083636144db6677d452cf55"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/adobe-fonts/source-serif/80d3f8894c09c937bebfa9011247d2e1c79fd6f4/VAR/SourceSerif4Variable-Italic.ttf",
+      "file": "serif-italic-variable.ttf",
+      "sha256": "6a059a64838978d54e8fab71ed86b0d82e948c0e12b2664d0c15166326dcff82"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/adobe-fonts/source-sans/87b37a2daaed80fcb8e8ccb0085c4d72ddade12e/VF/SourceSans3VF-Upright.ttf",
+      "file": "sans-roman-variable.ttf",
+      "sha256": "1147db9a3f0edd4956068de77930148acce2742dd76d57f7239b2b1c687ac63f"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/adobe-fonts/source-sans/87b37a2daaed80fcb8e8ccb0085c4d72ddade12e/VF/SourceSans3VF-Italic.ttf",
+      "file": "sans-italic-variable.ttf",
+      "sha256": "c34791f4f889af43d84e2f84ebeb02e6eed07058aca21e6729d26e6436d18965"
+    }
+  ],
+  "artifacts": [
+    {
+      "file": "metrics.json",
+      "bytes": 16276,
+      "sha256": "97b4a8c258634ecc8ca3cc41a328339cdb244df264b712ac4e08f014aba919d9"
+    },
+    {
+      "file": "sans-italic-regular.ttf",
+      "bytes": 240232,
+      "sha256": "6e1f5c89463b278f2e6a1262777e305f97155275c45709d049478e4a3cfc242b"
+    },
+    {
+      "file": "sans-italic-semibold.ttf",
+      "bytes": 240140,
+      "sha256": "c7e603e808351a8f4b6657631d1735b5bc9f56affdd1508d16aa226c86d437c6"
+    },
+    {
+      "file": "sans-italic-variable.ttf",
+      "bytes": 395500,
+      "sha256": "c34791f4f889af43d84e2f84ebeb02e6eed07058aca21e6729d26e6436d18965"
+    },
+    {
+      "file": "sans-italic.woff2",
+      "bytes": 71976,
+      "sha256": "981dbb22d624aa484314344b72657990b1aecd7d08eaf5da750c3ea29475430a"
+    },
+    {
+      "file": "sans-roman-regular.ttf",
+      "bytes": 379408,
+      "sha256": "01ce5f86dae6d9dec4c8a3f4562a7cc5387010e5f7436a4345793c4ec6827bec"
+    },
+    {
+      "file": "sans-roman-semibold.ttf",
+      "bytes": 379272,
+      "sha256": "089fdfdc6658e9e5104b04ca7e3a422859a2630a3607e477f9a4677637535b35"
+    },
+    {
+      "file": "sans-roman-variable.ttf",
+      "bytes": 646540,
+      "sha256": "1147db9a3f0edd4956068de77930148acce2742dd76d57f7239b2b1c687ac63f"
+    },
+    {
+      "file": "sans-roman.woff2",
+      "bytes": 89644,
+      "sha256": "e056cddcfbca3207f2046845b3c61679cc6f1253519b3b00637487b9762f858f"
+    },
+    {
+      "file": "serif-italic-regular.ttf",
+      "bytes": 213112,
+      "sha256": "a57c54c171d1460f5a5d3c4ee17b43408464d3dbb1e7b42d14b106f645db050d"
+    },
+    {
+      "file": "serif-italic-semibold.ttf",
+      "bytes": 213304,
+      "sha256": "95f8214f463e82dd87444d26da617a5fb55e96787ca091fe1ff15711fae2ac55"
+    },
+    {
+      "file": "serif-italic-variable.ttf",
+      "bytes": 850036,
+      "sha256": "6a059a64838978d54e8fab71ed86b0d82e948c0e12b2664d0c15166326dcff82"
+    },
+    {
+      "file": "serif-italic.woff2",
+      "bytes": 256984,
+      "sha256": "90603645ebe2e366fb6ed73d24292ae4aa50763b053454b64752be95022a54df"
+    },
+    {
+      "file": "serif-roman-regular.ttf",
+      "bytes": 341180,
+      "sha256": "6e7aa7f3061772ca8645712d260472868009c0317a0f23de5b294c4ed3436f12"
+    },
+    {
+      "file": "serif-roman-semibold.ttf",
+      "bytes": 341324,
+      "sha256": "a09a5e21c56d68dadc12745aaf5204bc43f9c79f7e3d00e84cf7f2be48a92ae6"
+    },
+    {
+      "file": "serif-roman-variable.ttf",
+      "bytes": 1204208,
+      "sha256": "14d360ee1b76655da9276628b229e11671bc1f5d1083636144db6677d452cf55"
+    },
+    {
+      "file": "serif-roman.woff2",
+      "bytes": 297768,
+      "sha256": "89401b7b3972f486fe721b1978a3ef845e328240089b0b6e0852834b5c3edfd8"
+    },
+    {
+      "file": "source-sans-LICENSE.md",
+      "bytes": 4486,
+      "sha256": "56af9b9c6715597e458284a474dc118a50a4150e9d547c70f7b4a33c3e6a9328"
+    },
+    {
+      "file": "source-serif-LICENSE.md",
+      "bytes": 4491,
+      "sha256": "c21d7293d87b6d7ab1d0229a2f55b77f33a7613a6a4e66f6693d68d7d8d09464"
+    }
+  ],
+  "source-serif_commit": "80d3f8894c09c937bebfa9011247d2e1c79fd6f4",
+  "source-sans_commit": "87b37a2daaed80fcb8e8ccb0085c4d72ddade12e",
+  "derivative_names": {
+    "EK Serif": "Source Serif 4, Latin/Greek subset, optical size retained",
+    "EK Sans": "Source Sans 3, Latin/Greek subset"
+  },
+  "reserved_name_handling": "Modified web subsets and instantiated TTFs use new internal family names EK Serif / EK Sans. Original downloaded fonts and OFL notices retained."
+}

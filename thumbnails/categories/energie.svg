@@ -1,14 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 225" width="400" height="225">
-  <rect width="400" height="225" fill="#15151A" />
-  <rect x="0" y="0" width="400" height="2.5" fill="#FB923C" opacity="0.6"/>
-
-  <polyline points="165,62 185,107 168,107 198,168" fill="none" stroke="#FB923C" stroke-width="2.5" opacity="0.3" stroke-linejoin="round"/>
-  <circle cx="255" cy="112" r="32" fill="none" stroke="#FB923C" stroke-width="0.8" opacity="0.15"/>
-  <circle cx="255" cy="112" r="18" fill="none" stroke="#FB923C" stroke-width="1" opacity="0.2"/>
-  <circle cx="255" cy="112" r="4" fill="#FB923C" opacity="0.2"/>
-  <rect x="18" y="17" width="10" height="4" fill="#FB923C" opacity="0.7"/>
-  <text x="34" y="21" font-family="Inter, sans-serif" font-size="7.5" font-weight="700"
-        fill="#FB923C" letter-spacing="0.10em" opacity="0.8">ÉNERGIE</text>
-  <text x="18" y="212" font-family="Inter, sans-serif" font-size="6.5"
-        fill="#71717A" letter-spacing="0.04em">Transition · pétrole · nucléaire</text>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" aria-hidden="true" focusable="false"><rect width="640" height="360" fill="#285953"/><g fill="none" stroke="#ede9df" stroke-opacity=".14" stroke-width="1.5"><path d="M-90 390L285-60M35 430L410-20M160 470L535 20M285 510L660 60"/><circle cx="500" cy="150" r="110"/><circle cx="500" cy="150" r="155"/></g><path d="M42 270H74" stroke="#ef5366" stroke-width="5"/><text x="42" y="305" fill="#f6f4f0" font-family="Arial, sans-serif" font-size="18" letter-spacing="2">ÉNERGIE &amp; CLIMAT</text><text x="42" y="52" fill="#f6f4f0" font-family="Georgia,serif" font-style="italic" font-size="28">Vigie</text></svg>

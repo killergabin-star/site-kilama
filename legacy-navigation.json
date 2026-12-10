@@ -1,0 +1,141 @@
+{
+  "schema": "legacy-navigation/v1",
+  "routes": {
+    "/research/": {
+      "axes": "/research/#fields",
+      "data": "/research/#methods",
+      "methodo": "/research/#methods",
+      "methodo-notes": "/research/#methods",
+      "working-papers": "/research/#manuscripts",
+      "publications": "/research/#publications"
+    },
+    "/en/research/": {
+      "axes": "/en/research/#fields",
+      "data": "/en/research/#methods",
+      "methodo": "/en/research/#methods",
+      "methodo-notes": "/en/research/#methods",
+      "working-papers": "/en/research/#manuscripts",
+      "publications": "/en/research/#publications"
+    },
+    "/data/": {
+      "operational-indicators": "/data/#constructed"
+    },
+    "/en/data/": {
+      "operational-indicators": "/en/data/#constructed"
+    },
+    "/policy/": {
+      "business": "/policy/dossiers/entreprises/",
+      "catalogue": "/policy/catalogue/",
+      "debats": "/policy/catalogue/",
+      "dossier": "/policy/dossiers/",
+      "dossier-evian": "/policy/dossiers/puissance/",
+      "rapports": "/reports/"
+    },
+    "/en/policy/": {
+      "business": "/en/policy/dossiers/entreprises/",
+      "catalogue": "/en/policy/catalogue/",
+      "debats": "/en/policy/catalogue/",
+      "dossier": "/en/policy/dossiers/",
+      "dossier-evian": "/en/policy/dossiers/puissance/",
+      "rapports": "/en/reports/"
+    },
+    "/foresight/": {
+      "analyses": "/foresight/#dossiers",
+      "dashboards": "/foresight/#dossiers",
+      "data": "/archive/foresight/#data",
+      "gpr": "/archive/foresight/#gpr",
+      "institutional-watch": "/data/#sources",
+      "methodologie": "/foresight/#approach",
+      "overview": "/archive/foresight/#overview",
+      "scenarios": "/archive/foresight/#scenarios"
+    },
+    "/en/foresight/": {
+      "analyses": "/en/foresight/#dossiers",
+      "dashboards": "/en/foresight/#dossiers",
+      "data": "/archive/foresight/#data",
+      "gpr": "/archive/foresight/#gpr",
+      "institutional-watch": "/en/data/#sources",
+      "methodologie": "/en/foresight/#approach",
+      "overview": "/archive/foresight/#overview",
+      "scenarios": "/archive/foresight/#scenarios"
+    },
+    "/teaching/": {
+      "officer": "/teaching/#professional"
+    },
+    "/en/teaching/": {
+      "officer": "/en/teaching/#professional"
+    },
+    "/research/datasets/": {
+      "axes": "/research/#fields",
+      "data": "/research/#methods",
+      "methodo": "/research/#methods",
+      "methodo-notes": "/research/#methods",
+      "working-papers": "/research/#manuscripts",
+      "publications": "/research/#publications"
+    },
+    "/research/developpement/": {
+      "axes": "/research/#fields",
+      "data": "/research/#methods",
+      "methodo": "/research/#methods",
+      "methodo-notes": "/research/#methods",
+      "working-papers": "/research/#manuscripts",
+      "publications": "/research/#publications"
+    },
+    "/research/geoeconomie/": {
+      "axes": "/research/#fields",
+      "data": "/research/#methods",
+      "methodo": "/research/#methods",
+      "methodo-notes": "/research/#methods",
+      "working-papers": "/research/#manuscripts",
+      "publications": "/research/#publications"
+    },
+    "/research/institutions/": {
+      "axes": "/research/#fields",
+      "data": "/research/#methods",
+      "methodo": "/research/#methods",
+      "methodo-notes": "/research/#methods",
+      "working-papers": "/research/#manuscripts",
+      "publications": "/research/#publications"
+    },
+    "/research/methodes/": {
+      "axes": "/research/#fields",
+      "data": "/research/#methods",
+      "methodo": "/research/#methods",
+      "methodo-notes": "/research/#methods",
+      "working-papers": "/research/#manuscripts",
+      "publications": "/research/#publications"
+    },
+    "/research/publications/": {
+      "axes": "/research/#fields",
+      "data": "/research/#methods",
+      "methodo": "/research/#methods",
+      "methodo-notes": "/research/#methods",
+      "working-papers": "/research/#manuscripts",
+      "publications": "/research/#publications"
+    },
+    "/research/published/": {
+      "axes": "/research/#fields",
+      "data": "/research/#methods",
+      "methodo": "/research/#methods",
+      "methodo-notes": "/research/#methods",
+      "working-papers": "/research/#manuscripts",
+      "publications": "/research/#publications"
+    },
+    "/research/work-in-progress/": {
+      "axes": "/research/#fields",
+      "data": "/research/#methods",
+      "methodo": "/research/#methods",
+      "methodo-notes": "/research/#methods",
+      "working-papers": "/research/#manuscripts",
+      "publications": "/research/#publications"
+    },
+    "/research/working-papers/": {
+      "axes": "/research/#fields",
+      "data": "/research/#methods",
+      "methodo": "/research/#methods",
+      "methodo-notes": "/research/#methods",
+      "working-papers": "/research/#manuscripts",
+      "publications": "/research/#publications"
+    }
+  }
+}

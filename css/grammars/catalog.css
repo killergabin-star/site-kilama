@@ -167,7 +167,7 @@
    Multi-couleur Bloomberg (cyan / violet / mint) sur les em. */
 
 .research-hero {
-  padding: 96px 40px 72px;
+  padding: 60px 40px 44px;
   border-bottom: 1px solid var(--color-border-secondary);
 }
 
@@ -182,7 +182,7 @@
 
 .research-hero-title {
   font-family: var(--font-display);
-  font-size: clamp(44px, 6vw, 84px);
+  font-size: clamp(38px, 4.6vw, 62px);
   line-height: 1.04;
   letter-spacing: -0.018em;
   font-weight: 400;
@@ -215,7 +215,7 @@
 
 @media (max-width: 760px) {
   .research-hero {
-    padding: 64px 24px 48px;
+    padding: 40px 24px 36px;
   }
   .research-hero-title {
     font-size: clamp(38px, 9vw, 56px);
@@ -644,3 +644,5 @@
 [data-palette="bloomberg-light"] .research-hero .eyebrow {
   color: var(--brand-primary);
 }
+
+.research-abstract summary{cursor:pointer;font:500 12px/1.5 var(--font-ui);margin:16px 0}.research-abstract p{margin:16px 0}

@@ -1,0 +1,41 @@
+/* Shared site identity around the distinct quantitative workspace. */
+.quantitative { --font-sans: 'EK Sans', 'Source Sans 3', Arial, sans-serif; }
+.quantitative .site-header,
+.quantitative .mobile-menu { color: #182d3a; background: #fafbf9; }
+.quantitative .site-header { position: relative; inset: auto; }
+.quantitative .site-header.scrolled { position: relative; }
+.quantitative .site-header-inner { max-width: 1440px; }
+.quantitative .site-header a { color: #182d3a; }
+.quantitative .wordmark { font-family: var(--font-sans); font-size: 14px; }
+.quantitative .wordmark-mark { color: #007971; }
+.quantitative .site-header button { border: 0; padding: 0; }
+.quantitative .theme-toggle { display: none; }
+.quantitative .main-nav { align-items: center; }
+.quantitative .main-nav a,
+.quantitative .lang-switch { font: 600 12px/1.4 var(--font-sans); }
+.quantitative .burger-line { background: #182d3a; }
+.quantitative .mobile-menu a { color: #182d3a; }
+.quantitative .site-footer { display: block; background: #fafbf9; color: #182d3a; }
+.quantitative .site-footer p { margin: 0 0 .6rem; }
+.quantitative-fallback { max-width: 1200px; padding: 2.5rem 1.5rem; margin: auto; }
+.quantitative-fallback h1 { margin: .5rem 0 1rem; }
+.quantitative-fallback h2 { margin: 2rem 0 1rem; }
+.quantitative-fallback h3 { margin: 1.5rem 0 .5rem; }
+.quantitative-fallback h4 { margin: 1rem 0 .3rem; }
+.quantitative-fallback article { border-top: 1px solid #b8c4ca; padding: 1rem 0; }
+.quantitative-fallback table { min-width: 640px; }
+.quantitative-fallback td:last-child { white-space: nowrap; }
+@media (max-width: 768px) {
+  .quantitative .site-header-inner { padding: .9rem 1rem; }
+  .quantitative .wordmark { font-size: 12px; }
+  .quantitative-fallback { padding: 1.5rem 1rem; }
+}
+@media print {
+  .quantitative .site-header { display: none; }
+  .quantitative-fallback { padding: 0; }
+}
+
+/* Quantitative entry headings retain their own reading register. */
+.quantitative.data h1, .quantitative.observatory h1 { font-family: 'EK Sans', Arial, sans-serif; }
+.retained-edition-note { padding: .8rem 1.2rem; border-bottom: 1px solid #b8c4ca; font-size: 13px; line-height: 1.5; background: #fafbf9; color: #182d3a; }
+.retained-edition-note a { margin-left: .6rem; text-decoration: underline; }

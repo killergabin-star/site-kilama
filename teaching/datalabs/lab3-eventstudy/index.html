@@ -1,14 +1,15 @@
 <!DOCTYPE html>
-<html lang="en">
+
+<html data-site-layout="complete" lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>GeoRisk Data Lab 3 — Event Study &amp; Difference-in-Differences | Eric Kilama Teaching Lab</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&family=Playfair+Display:ital,wght@1,700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
-  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.7/dist/chart.umd.min.js"></script>
-  <style>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>GeoRisk Data Lab 3 — Event Study &amp; Difference-in-Differences | Eric Kilama Teaching Lab</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500;700&amp;family=Playfair+Display:ital,wght@1,700&amp;family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.7/dist/chart.umd.min.js"></script>
+<style>
     :root {
       --navy: #1B2A4A;
       --blue-fpsq: #2C5F8A;
@@ -481,617 +482,556 @@
       .phase-header { padding: 16px 18px; }
     }
   </style>
-</head>
-<body>
-
-  <!-- HEADER -->
-  <header class="lab-header">
-    <div class="lab-brand">
-      <span class="lab-logo">GeoRisk Data Lab</span>
-      <span class="lab-title">Lab 3 — Event Study &amp; Difference-in-Differences</span>
-      <span class="lab-tag">Interactive</span>
-    </div>
-    <a href="/teaching/" class="lab-back">Back to Teaching</a>
-  </header>
-
-  <main class="lab-main">
-
-    <!-- ============================================================= -->
-    <!-- HERO -->
-    <!-- ============================================================= -->
-    <div class="hero-grid">
-      <div class="panel panel-gold">
-        <div class="panel-body">
-          <div class="eyebrow">GeoRisk Data Lab 3</div>
-          <h1>Event Study and Difference-in-Differences</h1>
-          <p class="standfirst">
+<link href="/css/site-continuity.css" rel="stylesheet"/><link href="/css/section-navigation.css" rel="stylesheet"/><script defer="True" src="/js/section-navigation.js?v=75c99e7d357cd1b0"></script></head>
+<body data-tool-surface="teaching"><a class="skip-link" href="#tool-content">Aller au contenu</a><header class="mast ek-mast"><a class="wordmark ek-wordmark" href="/">Eric Kilama<span>Économie · Géopolitique · Prospective</span></a><nav aria-label="Navigation principale" class="ek-primary"><div class="ek-nav-item"><a href="/research/">Recherche</a><details class="ek-nav-group"><summary aria-label="Rubriques : Recherche"></summary><div class="ek-nav-panel"><div class="ek-nav-intro"><a href="/research/">Recherche ↗</a><p>Les questions, les articles et leurs méthodes.</p></div><div class="ek-nav-links"><a href="/research/#publications">Articles publiés</a><a href="/research/#manuscripts">Manuscrits</a><a href="/research/#fields">Questions de recherche</a><a href="/research/#methods">Données et méthodes</a><a href="/figures/?figure=oil-aid-reported-coefficients">Lire les résultats en figures</a></div></div></details></div><div class="ek-nav-item"><a href="/policy/">Policy</a><details class="ek-nav-group"><summary aria-label="Rubriques : Policy"></summary><div class="ek-nav-panel"><div class="ek-nav-intro"><a href="/policy/">Policy ↗</a><p>Entrer par un sujet, suivre un dossier, retrouver un texte.</p></div><div class="ek-nav-links"><a href="/policy/dossiers/puissance/">Puissances et interdépendances</a><a href="/policy/dossiers/entreprises/">Entreprises et chaînes de valeur</a><a href="/policy/dossiers/normes-expertise/">Normes et expertise</a><a href="/policy/dossiers/financement/">Finance et développement</a><a href="/policy/dossiers/energie/">Énergie et ressources</a><a href="/policy/#weekly-figure">Le Graphique de la semaine</a><a href="/policy/catalogue/">Toutes les analyses</a><a href="/reports/">Rapports de fond</a></div></div></details></div><div class="ek-nav-item"><a href="/data/">Données</a><details class="ek-nav-group"><summary aria-label="Rubriques : Données"></summary><div class="ek-nav-panel"><div class="ek-nav-intro"><a href="/data/">Données ↗</a><p>Des chocs aux expositions : explorer les mesures et leur portée.</p></div><div class="ek-nav-links"><a href="/panorama/">Panorama économique</a><a href="/figures/">Données et résultats en figures</a><a href="/data/#questions">Partir d’une question</a><a href="/data/?view=observations">Séries et observations</a><a href="/data/?view=indices&amp;index=gvi">Expositions géoéconomiques</a><a href="/data/?view=indices&amp;index=fsci">Coûts de diversification</a><a href="/data/?view=sources">Sources et méthodes</a><a href="/data/#constructed">Modèles, prototypes et archives</a><a href="/library/">Bibliothèque de données</a><a href="/data/#data-views">Toutes les explorations</a></div></div></details></div><div class="ek-nav-item"><a href="/foresight/">Prospective</a><details class="ek-nav-group"><summary aria-label="Rubriques : Prospective"></summary><div class="ek-nav-panel"><div class="ek-nav-intro"><a href="/foresight/">Prospective ↗</a><p>Futurs possibles, quantification et conditions de décision.</p></div><div class="ek-nav-links"><a href="/foresight/#dossiers">Les dossiers</a><a href="/foresight/dossiers/ormuz/">Ormuz et approvisionnements</a><a href="/foresight/dossiers/polycrisis/">Crises et transmissions</a><a href="/foresight/dossiers/development/">Financement du développement</a><a href="/foresight/#approach">Notre approche</a><a href="/foresight/#revision">Réviser les hypothèses</a></div></div></details></div><div class="ek-nav-item"><a aria-current="page" href="/teaching/">Enseignement</a><details class="ek-nav-group"><summary aria-label="Rubriques : Enseignement"></summary><div class="ek-nav-panel"><div class="ek-nav-intro"><a href="/teaching/">Enseignement ↗</a><p>Travailler les mécanismes, les données et le jugement.</p></div><div class="ek-nav-links"><a href="/teaching/#workshops">Ateliers</a><a href="/teaching/#courses">Cours</a><a href="/teaching/#resources">Supports et ressources</a></div></div></details></div><div class="ek-nav-item"><a href="/reports/">Rapports</a><details class="ek-nav-group"><summary aria-label="Rubriques : Rapports"></summary><div class="ek-nav-panel"><div class="ek-nav-intro"><a href="/reports/">Rapports ↗</a><p>Des études au long cours et leurs dossiers de lecture.</p></div><div class="ek-nav-links"><a href="/reports/">Tous les rapports</a><a href="/policy/catalogue/">Notes et policy briefs</a><a href="/research/#publications">Articles de recherche</a></div></div></details></div></nav><a class="language" href="/en/teaching/" lang="en" title="English teaching index; this workshop is in French">EN</a></header>
+<!-- HEADER -->
+<main class="lab-main" id="tool-content">
+<!-- ============================================================= -->
+<!-- HERO -->
+<!-- ============================================================= -->
+<div class="hero-grid">
+<div class="panel panel-gold">
+<div class="panel-body">
+<div class="eyebrow">GeoRisk Data Lab 3</div>
+<h1>Event Study and Difference-in-Differences</h1>
+<p class="standfirst">
             From naive two-way fixed effects to modern heterogeneity-robust estimators.
             This lab walks you through the evolution of DiD methodology using simulated
             firm-level data on the 2022 Russia sanctions shock across European economies.
           </p>
-          <div class="learning-contract">
-            <div class="contract-step">
-              <span>Phase 1</span>
-              <small>Theory &amp; evolution of DiD</small>
-            </div>
-            <div class="contract-step">
-              <span>Phase 2</span>
-              <small>Data exploration</small>
-            </div>
-            <div class="contract-step">
-              <span>Phase 3</span>
-              <small>Estimation exercise</small>
-            </div>
-            <div class="contract-step">
-              <span>Phase 4</span>
-              <small>Diagnostics</small>
-            </div>
-            <div class="contract-step">
-              <span>Phase 5</span>
-              <small>Results &amp; export</small>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <div class="panel" style="display:flex;flex-direction:column;justify-content:space-between;padding:24px;">
-        <div>
-          <div style="display:grid;gap:12px;">
-            <div style="border-bottom:1px solid var(--border-light);padding-bottom:12px;">
-              <span style="display:block;color:var(--text-secondary);font-family:'JetBrains Mono',monospace;font-size:10px;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;margin-bottom:4px;">Firms</span>
-              <span style="display:block;color:var(--navy);font-family:'JetBrains Mono',monospace;font-size:26px;font-weight:700;line-height:1;">200</span>
-            </div>
-            <div style="border-bottom:1px solid var(--border-light);padding-bottom:12px;">
-              <span style="display:block;color:var(--text-secondary);font-family:'JetBrains Mono',monospace;font-size:10px;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;margin-bottom:4px;">Quarters</span>
-              <span style="display:block;color:var(--navy);font-family:'JetBrains Mono',monospace;font-size:26px;font-weight:700;line-height:1;">16</span>
-            </div>
-            <div style="border-bottom:1px solid var(--border-light);padding-bottom:12px;">
-              <span style="display:block;color:var(--text-secondary);font-family:'JetBrains Mono',monospace;font-size:10px;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;margin-bottom:4px;">Treatment Groups</span>
-              <span style="display:block;color:var(--navy);font-family:'JetBrains Mono',monospace;font-size:26px;font-weight:700;line-height:1;">4 + ctrl</span>
-            </div>
-            <div>
-              <span style="display:block;color:var(--text-secondary);font-family:'JetBrains Mono',monospace;font-size:10px;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;margin-bottom:4px;">Method</span>
-              <span style="display:block;color:var(--navy);font-family:'JetBrains Mono',monospace;font-size:26px;font-weight:700;line-height:1;">DiD</span>
-            </div>
-          </div>
-        </div>
-        <p style="color:var(--text-secondary);font-family:'Source Serif 4',Georgia,serif;font-size:14px;line-height:1.55;margin:18px 0 0;">
+<div class="learning-contract">
+<div class="contract-step">
+<span>Phase 1</span>
+<small>Theory &amp; evolution of DiD</small>
+</div>
+<div class="contract-step">
+<span>Phase 2</span>
+<small>Data exploration</small>
+</div>
+<div class="contract-step">
+<span>Phase 3</span>
+<small>Estimation exercise</small>
+</div>
+<div class="contract-step">
+<span>Phase 4</span>
+<small>Diagnostics</small>
+</div>
+<div class="contract-step">
+<span>Phase 5</span>
+<small>Results &amp; export</small>
+</div>
+</div>
+</div>
+</div>
+<div class="panel" style="display:flex;flex-direction:column;justify-content:space-between;padding:24px;">
+<div>
+<div style="display:grid;gap:12px;">
+<div style="border-bottom:1px solid var(--border-light);padding-bottom:12px;">
+<span style="display:block;color:var(--text-secondary);font-family:'JetBrains Mono',monospace;font-size:10px;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;margin-bottom:4px;">Firms</span>
+<span style="display:block;color:var(--navy);font-family:'JetBrains Mono',monospace;font-size:26px;font-weight:700;line-height:1;">200</span>
+</div>
+<div style="border-bottom:1px solid var(--border-light);padding-bottom:12px;">
+<span style="display:block;color:var(--text-secondary);font-family:'JetBrains Mono',monospace;font-size:10px;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;margin-bottom:4px;">Quarters</span>
+<span style="display:block;color:var(--navy);font-family:'JetBrains Mono',monospace;font-size:26px;font-weight:700;line-height:1;">16</span>
+</div>
+<div style="border-bottom:1px solid var(--border-light);padding-bottom:12px;">
+<span style="display:block;color:var(--text-secondary);font-family:'JetBrains Mono',monospace;font-size:10px;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;margin-bottom:4px;">Treatment Groups</span>
+<span style="display:block;color:var(--navy);font-family:'JetBrains Mono',monospace;font-size:26px;font-weight:700;line-height:1;">4 + ctrl</span>
+</div>
+<div>
+<span style="display:block;color:var(--text-secondary);font-family:'JetBrains Mono',monospace;font-size:10px;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;margin-bottom:4px;">Method</span>
+<span style="display:block;color:var(--navy);font-family:'JetBrains Mono',monospace;font-size:26px;font-weight:700;line-height:1;">DiD</span>
+</div>
+</div>
+</div>
+<p style="color:var(--text-secondary);font-family:'Source Serif 4',Georgia,serif;font-size:14px;line-height:1.55;margin:18px 0 0;">
           Staggered treatment across four EU countries. Pre-computed TWFE and Callaway-Sant'Anna estimates for comparison.
         </p>
-        <p style="margin:12px 0 0;font-family:'JetBrains Mono',monospace;font-size:11px;color:var(--text-secondary);">Dur&eacute;e indicative : 45&ndash;60 min</p>
-      </div>
-    </div>
-
-    <!-- ============================================================= -->
-    <!-- PHASE 1: CONTEXT & THEORY -->
-    <!-- ============================================================= -->
-    <div class="panel panel-blue">
-      <div class="phase-header">
-        <div class="phase-number">1</div>
-        <h2 class="phase-title">Context &amp; Theory</h2>
-      </div>
-      <div class="panel-body">
-        <div class="serif-body">
-          <h3>The Evolution of Difference-in-Differences</h3>
-          <p>
+<p style="margin:12px 0 0;font-family:'JetBrains Mono',monospace;font-size:11px;color:var(--text-secondary);">Durée indicative : 45–60 min</p>
+</div>
+</div>
+<!-- ============================================================= -->
+<!-- PHASE 1: CONTEXT & THEORY -->
+<!-- ============================================================= -->
+<div class="panel panel-blue">
+<div class="phase-header">
+<div class="phase-number">1</div>
+<h2 class="phase-title">Context &amp; Theory</h2>
+</div>
+<div class="panel-body">
+<div class="serif-body">
+<h3>The Evolution of Difference-in-Differences</h3>
+<p>
             The difference-in-differences (DiD) estimator compares outcomes before and after
-            treatment between treated and control units. For decades, the <strong>classical 2&times;2 design</strong>
+            treatment between treated and control units. For decades, the <strong>classical 2×2 design</strong>
             (two groups, two periods) was the workhorse of policy evaluation. Applied researchers
             extended this framework to panel settings via <strong>two-way fixed effects (TWFE)</strong> regressions
             with unit and time fixed effects.
           </p>
-          <p>
+<p>
             However, a revolution in econometric methodology since 2020 has revealed that TWFE can
             produce severely biased estimates when treatment is <strong>staggered</strong> across groups
             and treatment effects are <strong>heterogeneous</strong> over time or across groups. The core
             problem: TWFE implicitly uses already-treated units as controls, and with heterogeneous
             effects, this contaminates the estimates with "negative weights."
           </p>
-
-          <div class="citation">
-            "The key insight is that TWFE regressions implicitly compute many different 2&times;2 DD
+<div class="citation">
+            "The key insight is that TWFE regressions implicitly compute many different 2×2 DD
             comparisons, some of which use already-treated units as controls."
-            <br><small style="font-family:Inter,sans-serif;font-style:normal;font-weight:400;font-size:12px;color:var(--text-secondary);">
-            &mdash; Goodman-Bacon (2021), Journal of Econometrics</small>
-          </div>
-
-          <h3>The Modern Toolkit</h3>
-          <p>
+            <br/><small style="font-family:Inter,sans-serif;font-style:normal;font-weight:400;font-size:12px;color:var(--text-secondary);">
+            — Goodman-Bacon (2021), Journal of Econometrics</small>
+</div>
+<h3>The Modern Toolkit</h3>
+<p>
             Several estimators now address these problems. This lab focuses on:
           </p>
-          <ul>
-            <li><strong>Callaway &amp; Sant'Anna (2021)</strong>: estimates group-time average treatment effects on the treated (ATT(g,t)), comparing each treated cohort to never-treated or not-yet-treated units.</li>
-            <li><strong>Sun &amp; Abraham (2021)</strong>: interaction-weighted estimator that decomposes TWFE into cohort-specific effects and reweights them.</li>
-            <li><strong>de Chaisemartin &amp; D'Haultfoeuille (2020)</strong>: demonstrates that TWFE weights can be negative, proposes the DID_M estimator.</li>
-          </ul>
-
-          <h3>The Key Equation</h3>
-          <div class="equation-box">
-            Y<sub>it</sub> = &alpha;<sub>i</sub> + &lambda;<sub>t</sub> + &Sigma;<sub>k</sub> &beta;<sub>k</sub> &middot; D<sup>k</sup><sub>it</sub> + &epsilon;<sub>it</sub>
-          </div>
-          <p>
-            where <span class="mono">&alpha;<sub>i</sub></span> are unit fixed effects,
-            <span class="mono">&lambda;<sub>t</sub></span> are time fixed effects, and
+<ul>
+<li><strong>Callaway &amp; Sant'Anna (2021)</strong>: estimates group-time average treatment effects on the treated (ATT(g,t)), comparing each treated cohort to never-treated or not-yet-treated units.</li>
+<li><strong>Sun &amp; Abraham (2021)</strong>: interaction-weighted estimator that decomposes TWFE into cohort-specific effects and reweights them.</li>
+<li><strong>de Chaisemartin &amp; D'Haultfoeuille (2020)</strong>: demonstrates that TWFE weights can be negative, proposes the DID_M estimator.</li>
+</ul>
+<h3>The Key Equation</h3>
+<div class="equation-box">
+            Y<sub>it</sub> = α<sub>i</sub> + λ<sub>t</sub> + Σ<sub>k</sub> β<sub>k</sub> · D<sup>k</sup><sub>it</sub> + ε<sub>it</sub>
+</div>
+<p>
+            where <span class="mono">α<sub>i</sub></span> are unit fixed effects,
+            <span class="mono">λ<sub>t</sub></span> are time fixed effects, and
             <span class="mono">D<sup>k</sup><sub>it</sub></span> are relative-time indicators
-            (k periods from treatment). The coefficients <span class="mono">&beta;<sub>k</sub></span>
-            trace out the <strong>dynamic treatment effects</strong> &mdash; but only if the estimator
+            (k periods from treatment). The coefficients <span class="mono">β<sub>k</sub></span>
+            trace out the <strong>dynamic treatment effects</strong> — but only if the estimator
             handles staggered timing correctly.
           </p>
-
-          <h3>Parallel Trends and Pre-Trends Testing</h3>
-          <p>
+<h3>Parallel Trends and Pre-Trends Testing</h3>
+<p>
             The identifying assumption is <strong>parallel trends</strong>: absent treatment, the treated
             and control groups would have followed the same trajectory. We test this indirectly by
-            examining the pre-treatment coefficients <span class="mono">&beta;<sub>k</sub></span> for k&lt;0.
+            examining the pre-treatment coefficients <span class="mono">β<sub>k</sub></span> for k&lt;0.
             If they are jointly zero, we gain confidence in the assumption. But as
-            <strong>Roth (2022)</strong> warns, pre-trends tests have low power &mdash; failure to reject
+            <strong>Roth (2022)</strong> warns, pre-trends tests have low power — failure to reject
             does not prove parallel trends.
           </p>
-
-          <h3>Application Context</h3>
-          <p>
+<h3>Application Context</h3>
+<p>
             This lab uses <strong>simulated</strong> firm-level data modeled on European firms exposed to
             the 2022 Russia sanctions regime. Treatment is staggered by country due to different
             exposure channels:
           </p>
-          <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px;margin:14px 0;">
-            <div style="background:var(--ivory);padding:12px;border-top:2px solid var(--navy);">
-              <span class="pill pill-pl">Poland</span>
-              <span class="mono" style="font-size:12px;">Q1 2022 &mdash; border &amp; security</span>
-            </div>
-            <div style="background:var(--ivory);padding:12px;border-top:2px solid var(--navy);">
-              <span class="pill pill-de">Germany</span>
-              <span class="mono" style="font-size:12px;">Q2 2022 &mdash; energy dependence</span>
-            </div>
-            <div style="background:var(--ivory);padding:12px;border-top:2px solid var(--navy);">
-              <span class="pill pill-fr">France</span>
-              <span class="mono" style="font-size:12px;">Q3 2022 &mdash; luxury export ban</span>
-            </div>
-            <div style="background:var(--ivory);padding:12px;border-top:2px solid var(--navy);">
-              <span class="pill pill-it">Italy</span>
-              <span class="mono" style="font-size:12px;">Q3 2022 &mdash; trade disruption</span>
-            </div>
-          </div>
-        </div>
-
-        <!-- REFERENCES -->
-        <div style="margin-top:24px;">
-          <div class="eyebrow">Key References</div>
-          <ul class="ref-list">
-            <li>Roth, J., Sant'Anna, P.H.C., Bilinski, A. &amp; Poe, J. (2023). "What's Trending in Difference-in-Differences? A Synthesis of the Recent Econometrics Literature." <span class="ref-journal">Journal of Econometrics</span>, 235(2), 2218-2244.</li>
-            <li>Callaway, B. &amp; Sant'Anna, P.H.C. (2021). "Difference-in-Differences with Multiple Time Periods." <span class="ref-journal">Journal of Econometrics</span>, 225(2), 200-230.</li>
-            <li>Sun, L. &amp; Abraham, S. (2021). "Estimating Dynamic Treatment Effects in Event Studies with Heterogeneous Treatment Effects." <span class="ref-journal">Journal of Econometrics</span>, 225(2), 175-199.</li>
-            <li>de Chaisemartin, C. &amp; D'Haultfoeuille, X. (2020). "Two-Way Fixed Effects Estimators with Heterogeneous Treatment Effects." <span class="ref-journal">American Economic Review</span>, 110(9), 2964-2996.</li>
-            <li>Goodman-Bacon, A. (2021). "Difference-in-Differences with Variation in Treatment Timing." <span class="ref-journal">Journal of Econometrics</span>, 225(2), 254-277.</li>
-            <li>Rambachan, A. &amp; Roth, J. (2023). "A More Credible Approach to Parallel Trends." <span class="ref-journal">Review of Economic Studies</span>, 90(5), 2555-2591.</li>
-          </ul>
-        </div>
-      </div>
-    </div>
-
-    <!-- ============================================================= -->
-    <!-- PHASE 2: DATA EXPLORATION -->
-    <!-- ============================================================= -->
-    <div class="panel panel-blue">
-      <div class="phase-header">
-        <div class="phase-number">2</div>
-        <h2 class="phase-title">Data Exploration</h2>
-      </div>
-      <div class="panel-body">
-        <div class="serif-body">
-          <p>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px;margin:14px 0;">
+<div style="background:var(--ivory);padding:12px;border-top:2px solid var(--navy);">
+<span class="pill pill-pl">Poland</span>
+<span class="mono" style="font-size:12px;">Q1 2022 — border &amp; security</span>
+</div>
+<div style="background:var(--ivory);padding:12px;border-top:2px solid var(--navy);">
+<span class="pill pill-de">Germany</span>
+<span class="mono" style="font-size:12px;">Q2 2022 — energy dependence</span>
+</div>
+<div style="background:var(--ivory);padding:12px;border-top:2px solid var(--navy);">
+<span class="pill pill-fr">France</span>
+<span class="mono" style="font-size:12px;">Q3 2022 — luxury export ban</span>
+</div>
+<div style="background:var(--ivory);padding:12px;border-top:2px solid var(--navy);">
+<span class="pill pill-it">Italy</span>
+<span class="mono" style="font-size:12px;">Q3 2022 — trade disruption</span>
+</div>
+</div>
+</div>
+<!-- REFERENCES -->
+<div style="margin-top:24px;">
+<div class="eyebrow">Key References</div>
+<ul class="ref-list">
+<li>Roth, J., Sant'Anna, P.H.C., Bilinski, A. &amp; Poe, J. (2023). "What's Trending in Difference-in-Differences? A Synthesis of the Recent Econometrics Literature." <span class="ref-journal">Journal of Econometrics</span>, 235(2), 2218-2244.</li>
+<li>Callaway, B. &amp; Sant'Anna, P.H.C. (2021). "Difference-in-Differences with Multiple Time Periods." <span class="ref-journal">Journal of Econometrics</span>, 225(2), 200-230.</li>
+<li>Sun, L. &amp; Abraham, S. (2021). "Estimating Dynamic Treatment Effects in Event Studies with Heterogeneous Treatment Effects." <span class="ref-journal">Journal of Econometrics</span>, 225(2), 175-199.</li>
+<li>de Chaisemartin, C. &amp; D'Haultfoeuille, X. (2020). "Two-Way Fixed Effects Estimators with Heterogeneous Treatment Effects." <span class="ref-journal">American Economic Review</span>, 110(9), 2964-2996.</li>
+<li>Goodman-Bacon, A. (2021). "Difference-in-Differences with Variation in Treatment Timing." <span class="ref-journal">Journal of Econometrics</span>, 225(2), 254-277.</li>
+<li>Rambachan, A. &amp; Roth, J. (2023). "A More Credible Approach to Parallel Trends." <span class="ref-journal">Review of Economic Studies</span>, 90(5), 2555-2591.</li>
+</ul>
+</div>
+</div>
+</div>
+<!-- ============================================================= -->
+<!-- PHASE 2: DATA EXPLORATION -->
+<!-- ============================================================= -->
+<div class="panel panel-blue">
+<div class="phase-header">
+<div class="phase-number">2</div>
+<h2 class="phase-title">Data Exploration</h2>
+</div>
+<div class="panel-body">
+<div class="serif-body">
+<p>
             The dataset contains 200 firms across 4 EU countries (50 per country) plus 40 control firms
             (low Russia exposure, not treated). Outcome: revenue growth index (base = 100 at Q4 2021).
             Time: Q1 2020 to Q4 2023 (16 quarters).
           </p>
-        </div>
-
-        <div class="controls-row">
-          <button class="btn-outline btn-small btn-active" id="view-group" onclick="setDataView('group')">By Treatment Group</button>
-          <button class="btn-outline btn-small" id="view-country" onclick="setDataView('country')">By Country</button>
-          <button class="btn-outline btn-small" id="view-firms" onclick="setDataView('firms')">Individual Firms (10 random)</button>
-          <button class="btn-outline btn-small" id="view-reshuffle" onclick="reshuffleFirms()" style="display:none;">Reshuffle Firms</button>
-        </div>
-
-        <div class="chart-container chart-container-tall">
-          <canvas id="chart-data"></canvas>
-        </div>
-
-        <div class="answer-box">
-          <details>
-            <summary>Observation Guide</summary>
-            <div class="answer-content">
-              <p><strong>What to look for:</strong></p>
-              <ul>
-                <li>In the "By Treatment Group" view, treated and control groups track each other closely before 2022. The divergence begins at staggered dates.</li>
-                <li>In the "By Country" view, notice that Poland drops earlier (Q1 2022) while France and Italy drop later (Q3 2022). Germany is in between (Q2 2022).</li>
-                <li>In the "Individual Firms" view, observe the heterogeneity. Some treated firms decline sharply; others are barely affected. This heterogeneity is what causes TWFE to fail.</li>
-              </ul>
-            </div>
-          </details>
-        </div>
-      </div>
-    </div>
-
-    <!-- ============================================================= -->
-    <!-- PHASE 3: ESTIMATION EXERCISE -->
-    <!-- ============================================================= -->
-    <div class="panel panel-blue">
-      <div class="phase-header">
-        <div class="phase-number">3</div>
-        <h2 class="phase-title">Estimation Exercise</h2>
-      </div>
-
-      <!-- STEP 3a: NAIVE TWFE -->
-      <div class="panel-body" style="border-bottom:1px solid var(--border-light);">
-        <div class="eyebrow">Step 3a &mdash; Naive TWFE Event Study</div>
-        <div class="serif-body">
-          <p>
+</div>
+<div class="controls-row">
+<button class="btn-outline btn-small btn-active" id="view-group" onclick="setDataView('group')">By Treatment Group</button>
+<button class="btn-outline btn-small" id="view-country" onclick="setDataView('country')">By Country</button>
+<button class="btn-outline btn-small" id="view-firms" onclick="setDataView('firms')">Individual Firms (10 random)</button>
+<button class="btn-outline btn-small" id="view-reshuffle" onclick="reshuffleFirms()" style="display:none;">Reshuffle Firms</button>
+</div>
+<div class="chart-container chart-container-tall">
+<canvas id="chart-data"></canvas>
+</div>
+<div class="answer-box">
+<details>
+<summary>Observation Guide</summary>
+<div class="answer-content">
+<p><strong>What to look for:</strong></p>
+<ul>
+<li>In the "By Treatment Group" view, treated and control groups track each other closely before 2022. The divergence begins at staggered dates.</li>
+<li>In the "By Country" view, notice that Poland drops earlier (Q1 2022) while France and Italy drop later (Q3 2022). Germany is in between (Q2 2022).</li>
+<li>In the "Individual Firms" view, observe the heterogeneity. Some treated firms decline sharply; others are barely affected. This heterogeneity is what causes TWFE to fail.</li>
+</ul>
+</div>
+</details>
+</div>
+</div>
+</div>
+<!-- ============================================================= -->
+<!-- PHASE 3: ESTIMATION EXERCISE -->
+<!-- ============================================================= -->
+<div class="panel panel-blue">
+<div class="phase-header">
+<div class="phase-number">3</div>
+<h2 class="phase-title">Estimation Exercise</h2>
+</div>
+<!-- STEP 3a: NAIVE TWFE -->
+<div class="panel-body" style="border-bottom:1px solid var(--border-light);">
+<div class="eyebrow">Step 3a — Naive TWFE Event Study</div>
+<div class="serif-body">
+<p>
             We begin with the standard approach: regress the revenue index on unit fixed effects, time
-            fixed effects, and a set of relative-time dummies. The reference period is k=&minus;1
+            fixed effects, and a set of relative-time dummies. The reference period is k=−1
             (one quarter before treatment).
           </p>
-        </div>
-
-        <div class="chart-container">
-          <canvas id="chart-twfe"></canvas>
-        </div>
-
-        <div class="panel panel-red" style="margin:16px 0;">
-          <div class="panel-body" style="padding:18px 22px;">
-            <h3 style="color:var(--red-analytical);margin-bottom:8px;">The Problem</h3>
-            <div class="serif-body">
-              <p>
-                Notice the <strong>non-zero pre-trend coefficients</strong> at k=&minus;3 and k=&minus;2.
-                This apparent "pre-trend violation" is not real &mdash; it is an artifact of TWFE using
+</div>
+<div class="chart-container">
+<canvas id="chart-twfe"></canvas>
+</div>
+<div class="panel panel-red" style="margin:16px 0;">
+<div class="panel-body" style="padding:18px 22px;">
+<h3 style="color:var(--red-analytical);margin-bottom:8px;">The Problem</h3>
+<div class="serif-body">
+<p>
+                Notice the <strong>non-zero pre-trend coefficients</strong> at k=−3 and k=−2.
+                This apparent "pre-trend violation" is not real — it is an artifact of TWFE using
                 already-treated units (e.g., Poland) as controls when estimating effects for later-treated
                 units (France, Italy). With heterogeneous effects, this contaminates the pre-period estimates.
               </p>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <!-- STEP 3b: CS CORRECTION -->
-      <div class="panel-body" style="border-bottom:1px solid var(--border-light);">
-        <div class="eyebrow">Step 3b &mdash; Callaway &amp; Sant'Anna Correction</div>
-        <div class="serif-body">
-          <p>
+</div>
+</div>
+</div>
+</div>
+<!-- STEP 3b: CS CORRECTION -->
+<div class="panel-body" style="border-bottom:1px solid var(--border-light);">
+<div class="eyebrow">Step 3b — Callaway &amp; Sant'Anna Correction</div>
+<div class="serif-body">
+<p>
             The Callaway &amp; Sant'Anna (2021) estimator computes group-time ATTs, comparing each
             cohort to the not-yet-treated or never-treated group. This avoids the contamination problem.
             Toggle between the two estimators to see the difference.
           </p>
-        </div>
-
-        <div class="controls-row">
-          <button class="btn-outline btn-small btn-active" id="btn-overlay-both" onclick="setEstView('both')">Overlay Both</button>
-          <button class="btn-outline btn-small" id="btn-overlay-twfe" onclick="setEstView('twfe')">TWFE Only</button>
-          <button class="btn-outline btn-small" id="btn-overlay-cs" onclick="setEstView('cs')">CS Only</button>
-        </div>
-
-        <div class="chart-container chart-container-tall">
-          <canvas id="chart-compare"></canvas>
-        </div>
-
-        <div class="answer-box">
-          <details>
-            <summary>Why do the pre-trends differ?</summary>
-            <div class="answer-content">
-              <p>
+</div>
+<div class="controls-row">
+<button class="btn-outline btn-small btn-active" id="btn-overlay-both" onclick="setEstView('both')">Overlay Both</button>
+<button class="btn-outline btn-small" id="btn-overlay-twfe" onclick="setEstView('twfe')">TWFE Only</button>
+<button class="btn-outline btn-small" id="btn-overlay-cs" onclick="setEstView('cs')">CS Only</button>
+</div>
+<div class="chart-container chart-container-tall">
+<canvas id="chart-compare"></canvas>
+</div>
+<div class="answer-box">
+<details>
+<summary>Why do the pre-trends differ?</summary>
+<div class="answer-content">
+<p>
                 The TWFE pre-trends are contaminated because the regression uses already-treated units
                 as implicit controls. When Poland is treated in Q1 2022, it enters the "control" comparison
                 for Germany (treated Q2 2022) in subsequent periods. If Poland's treatment effect is
                 heterogeneous, this leaks into Germany's pre-trend estimates.
               </p>
-              <p>
+<p>
                 The CS estimator avoids this by only comparing each cohort to clean controls
                 (never-treated or not-yet-treated), yielding pre-trend estimates that are essentially zero.
               </p>
-            </div>
-          </details>
-        </div>
-
-        <div class="answer-box">
-          <details>
-            <summary>Which estimator would you trust?</summary>
-            <div class="answer-content">
-              <p>
+</div>
+</details>
+</div>
+<div class="answer-box">
+<details>
+<summary>Which estimator would you trust?</summary>
+<div class="answer-content">
+<p>
                 The CS estimator. It correctly identifies the parallel trends assumption as holding
                 (clean pre-trends) and produces uncontaminated treatment effect estimates. The TWFE
                 estimator creates a false impression of pre-trend violation and underestimates the
                 treatment effect due to negative weighting of already-treated comparisons.
               </p>
-            </div>
-          </details>
-        </div>
-      </div>
-
-      <!-- STEP 3c: AGGREGATION -->
-      <div class="panel-body">
-        <div class="eyebrow">Step 3c &mdash; Aggregation Schemes</div>
-        <div class="serif-body">
-          <p>
+</div>
+</details>
+</div>
+</div>
+<!-- STEP 3c: AGGREGATION -->
+<div class="panel-body">
+<div class="eyebrow">Step 3c — Aggregation Schemes</div>
+<div class="serif-body">
+<p>
             The group-time ATTs can be aggregated in different ways. Each scheme answers a
             different question. Select an aggregation to see how results change.
           </p>
-        </div>
-
-        <div class="controls-row">
-          <button class="btn-outline btn-small btn-active" id="agg-simple" onclick="setAggregation('simple')">Simple (equal weight)</button>
-          <button class="btn-outline btn-small" id="agg-group" onclick="setAggregation('group')">By Treatment Group</button>
-          <button class="btn-outline btn-small" id="agg-calendar" onclick="setAggregation('calendar')">Calendar Time</button>
-        </div>
-
-        <div class="chart-container">
-          <canvas id="chart-agg"></canvas>
-        </div>
-
-        <div class="answer-box">
-          <details>
-            <summary>Understanding the aggregation schemes</summary>
-            <div class="answer-content">
-              <p><strong>Simple:</strong> equal weight on each group-time ATT. Answers: "What is the average effect across all treated units and post-treatment periods?"</p>
-              <p><strong>By group:</strong> averages within each cohort first, then across cohorts. Answers: "What is the average effect for each treatment cohort?"</p>
-              <p><strong>Calendar time:</strong> averages across groups within each calendar period. Answers: "What was the average effect at each point in time?"</p>
-            </div>
-          </details>
-        </div>
-      </div>
-    </div>
-
-    <!-- ============================================================= -->
-    <!-- PHASE 4: DIAGNOSTICS -->
-    <!-- ============================================================= -->
-    <div class="panel panel-blue">
-      <div class="phase-header">
-        <div class="phase-number">4</div>
-        <h2 class="phase-title">Diagnostics</h2>
-      </div>
-
-      <!-- PRE-TRENDS TEST -->
-      <div class="panel-body" style="border-bottom:1px solid var(--border-light);">
-        <div class="eyebrow">Pre-Trends Test</div>
-        <div class="serif-body">
-          <p>
-            A formal Wald test of the joint null H<sub>0</sub>: &beta;<sub>k</sub> = 0 for all k &lt; 0.
+</div>
+<div class="controls-row">
+<button class="btn-outline btn-small btn-active" id="agg-simple" onclick="setAggregation('simple')">Simple (equal weight)</button>
+<button class="btn-outline btn-small" id="agg-group" onclick="setAggregation('group')">By Treatment Group</button>
+<button class="btn-outline btn-small" id="agg-calendar" onclick="setAggregation('calendar')">Calendar Time</button>
+</div>
+<div class="chart-container">
+<canvas id="chart-agg"></canvas>
+</div>
+<div class="answer-box">
+<details>
+<summary>Understanding the aggregation schemes</summary>
+<div class="answer-content">
+<p><strong>Simple:</strong> equal weight on each group-time ATT. Answers: "What is the average effect across all treated units and post-treatment periods?"</p>
+<p><strong>By group:</strong> averages within each cohort first, then across cohorts. Answers: "What is the average effect for each treatment cohort?"</p>
+<p><strong>Calendar time:</strong> averages across groups within each calendar period. Answers: "What was the average effect at each point in time?"</p>
+</div>
+</details>
+</div>
+</div>
+</div>
+<!-- ============================================================= -->
+<!-- PHASE 4: DIAGNOSTICS -->
+<!-- ============================================================= -->
+<div class="panel panel-blue">
+<div class="phase-header">
+<div class="phase-number">4</div>
+<h2 class="phase-title">Diagnostics</h2>
+</div>
+<!-- PRE-TRENDS TEST -->
+<div class="panel-body" style="border-bottom:1px solid var(--border-light);">
+<div class="eyebrow">Pre-Trends Test</div>
+<div class="serif-body">
+<p>
+            A formal Wald test of the joint null H<sub>0</sub>: β<sub>k</sub> = 0 for all k &lt; 0.
             Under TWFE, the test rejects (artificially). Under CS, it fails to reject, consistent
             with parallel trends holding.
           </p>
-        </div>
-
-        <div class="two-col" style="margin:16px 0;">
-          <div style="background:var(--ivory);padding:16px;border-top:2px solid var(--red-analytical);">
-            <div class="eyebrow" style="color:var(--red-analytical);">TWFE Pre-Trends Test</div>
-            <div class="mono">
-              F-stat = <strong>4.28</strong><br>
-              p-value = <strong style="color:var(--red-analytical);">0.006</strong><br>
-              <span style="color:var(--red-analytical);font-weight:700;">REJECTS H<sub>0</sub></span> at 5%
+</div>
+<div class="two-col" style="margin:16px 0;">
+<div style="background:var(--ivory);padding:16px;border-top:2px solid var(--red-analytical);">
+<div class="eyebrow" style="color:var(--red-analytical);">TWFE Pre-Trends Test</div>
+<div class="mono">
+              F-stat = <strong>4.28</strong><br/>
+              p-value = <strong style="color:var(--red-analytical);">0.006</strong><br/>
+<span style="color:var(--red-analytical);font-weight:700;">REJECTS H<sub>0</sub></span> at 5%
             </div>
-          </div>
-          <div style="background:var(--ivory);padding:16px;border-top:2px solid var(--green);">
-            <div class="eyebrow" style="color:var(--green);">CS Pre-Trends Test</div>
-            <div class="mono">
-              F-stat = <strong>0.42</strong><br>
-              p-value = <strong style="color:var(--green);">0.738</strong><br>
-              <span style="color:var(--green);font-weight:700;">FAILS TO REJECT H<sub>0</sub></span> at 5%
+</div>
+<div style="background:var(--ivory);padding:16px;border-top:2px solid var(--green);">
+<div class="eyebrow" style="color:var(--green);">CS Pre-Trends Test</div>
+<div class="mono">
+              F-stat = <strong>0.42</strong><br/>
+              p-value = <strong style="color:var(--green);">0.738</strong><br/>
+<span style="color:var(--green);font-weight:700;">FAILS TO REJECT H<sub>0</sub></span> at 5%
             </div>
-          </div>
-        </div>
-
-        <div class="serif-body">
-          <p>
+</div>
+</div>
+<div class="serif-body">
+<p>
             The TWFE rejection is a <strong>false alarm</strong> driven by contamination, not by actual
             pre-existing differential trends. This is one of the most important lessons of the modern
             DiD literature.
           </p>
-        </div>
-      </div>
-
-      <!-- SENSITIVITY ANALYSIS -->
-      <div class="panel-body" style="border-bottom:1px solid var(--border-light);">
-        <div class="eyebrow">Sensitivity Analysis &mdash; Rambachan &amp; Roth (2023)</div>
-        <div class="serif-body">
-          <p>
+</div>
+</div>
+<!-- SENSITIVITY ANALYSIS -->
+<div class="panel-body" style="border-bottom:1px solid var(--border-light);">
+<div class="eyebrow">Sensitivity Analysis — Rambachan &amp; Roth (2023)</div>
+<div class="serif-body">
+<p>
             Even if pre-trends tests pass, parallel trends could still be violated. Rambachan &amp; Roth
             (2023) propose "honest" confidence intervals that allow for deviations from parallel trends.
             The key parameter <strong>M</strong> bounds the maximum slope change in the pre-trend
             violation between consecutive periods. As M increases, the confidence set widens.
           </p>
-        </div>
-
-        <div class="slider-group">
-          <label>M (maximum pre-trend violation slope): <span class="slider-value" id="m-value">0.00</span></label>
-          <input type="range" id="m-slider" min="0" max="50" value="0" step="1" oninput="updateSensitivity(this.value)">
-        </div>
-
-        <div class="chart-container">
-          <canvas id="chart-sensitivity"></canvas>
-        </div>
-
-        <div class="answer-box">
-          <details>
-            <summary>At what value of M does the result lose significance?</summary>
-            <div class="answer-content">
-              <p>
+</div>
+<div class="slider-group">
+<label>M (maximum pre-trend violation slope): <span class="slider-value" id="m-value">0.00</span></label>
+<input id="m-slider" max="50" min="0" oninput="updateSensitivity(this.value)" step="1" type="range" value="0"/>
+</div>
+<div class="chart-container">
+<canvas id="chart-sensitivity"></canvas>
+</div>
+<div class="answer-box">
+<details>
+<summary>At what value of M does the result lose significance?</summary>
+<div class="answer-content">
+<p>
                 The average treatment effect on the treated loses significance (confidence interval
                 crosses zero) at approximately <strong>M = 0.030</strong>. This means that if we
                 believe the pre-trend violation slope could be as large as 3 index points per quarter,
                 we can no longer rule out a zero effect. Since our CS pre-trends are essentially zero,
-                this is a fairly large violation to entertain &mdash; the result is reasonably robust.
+                this is a fairly large violation to entertain — the result is reasonably robust.
               </p>
-            </div>
-          </details>
-        </div>
-      </div>
-
-      <!-- BACON DECOMPOSITION -->
-      <div class="panel-body">
-        <div class="eyebrow">Bacon Decomposition</div>
-        <div class="serif-body">
-          <p>
+</div>
+</details>
+</div>
+</div>
+<!-- BACON DECOMPOSITION -->
+<div class="panel-body">
+<div class="eyebrow">Bacon Decomposition</div>
+<div class="serif-body">
+<p>
             Goodman-Bacon (2021) shows that the TWFE DiD estimator is a weighted average of all
-            possible 2&times;2 DiD comparisons. Some comparisons are "clean" (treated vs. never-treated),
+            possible 2×2 DiD comparisons. Some comparisons are "clean" (treated vs. never-treated),
             while others are "bad" (earlier-treated vs. later-treated, or vice versa). The chart below
             shows the decomposition.
           </p>
-        </div>
-
-        <div class="two-col" style="margin:16px 0;">
-          <div>
-            <div class="chart-container" style="height:320px;">
-              <canvas id="chart-bacon-bar"></canvas>
-            </div>
-          </div>
-          <div>
-            <div class="chart-container" style="height:320px;">
-              <canvas id="chart-bacon-scatter"></canvas>
-            </div>
-          </div>
-        </div>
-
-        <div class="serif-body">
-          <p>
+</div>
+<div class="two-col" style="margin:16px 0;">
+<div>
+<div class="chart-container" style="height:320px;">
+<canvas id="chart-bacon-bar"></canvas>
+</div>
+</div>
+<div>
+<div class="chart-container" style="height:320px;">
+<canvas id="chart-bacon-scatter"></canvas>
+</div>
+</div>
+</div>
+<div class="serif-body">
+<p>
             The "bad" comparisons (using already-treated as controls) carry <strong>28%</strong> of the
             total weight but produce attenuated or wrong-sign estimates. This is why the TWFE estimate
             is biased toward zero relative to the CS estimate.
           </p>
-        </div>
-
-        <div class="answer-box">
-          <details>
-            <summary>Why do "bad" comparisons matter?</summary>
-            <div class="answer-content">
-              <p>
+</div>
+<div class="answer-box">
+<details>
+<summary>Why do "bad" comparisons matter?</summary>
+<div class="answer-content">
+<p>
                 When an already-treated unit is used as a control, its post-treatment trajectory
                 already includes the treatment effect. If the treatment effect grows over time
                 (dynamic effects), the "control" is itself changing, leading to an underestimate
                 of the true effect. If treatment effects are heterogeneous across cohorts, the
-                bias can go in either direction &mdash; including producing negative weights on
+                bias can go in either direction — including producing negative weights on
                 some group-time ATTs.
               </p>
-            </div>
-          </details>
-        </div>
-      </div>
-    </div>
-
-    <!-- ============================================================= -->
-    <!-- PHASE 5: RESULTS & EXPORT -->
-    <!-- ============================================================= -->
-    <div class="panel panel-green">
-      <div class="phase-header">
-        <div class="phase-number">5</div>
-        <h2 class="phase-title">Results &amp; Export</h2>
-      </div>
-      <div class="panel-body">
-
-        <div class="eyebrow">Summary Table</div>
-        <table class="results-table">
-          <thead>
-            <tr>
-              <th>Estimator</th>
-              <th>ATT</th>
-              <th>SE</th>
-              <th>95% CI</th>
-              <th>Pre-Trends F</th>
-              <th>Verdict</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr>
-              <td><span class="pill pill-twfe">TWFE</span></td>
-              <td class="sig">&minus;5.83</td>
-              <td>1.41</td>
-              <td>[&minus;8.60, &minus;3.06]</td>
-              <td class="sig">4.28 (p=0.006)</td>
-              <td style="color:var(--red-analytical);font-weight:700;">Contaminated</td>
-            </tr>
-            <tr>
-              <td><span class="pill pill-cs">CS</span></td>
-              <td class="sig">&minus;8.72</td>
-              <td>1.28</td>
-              <td>[&minus;11.23, &minus;6.21]</td>
-              <td class="ns">0.42 (p=0.738)</td>
-              <td style="color:var(--green);font-weight:700;">Preferred</td>
-            </tr>
-            <tr>
-              <td style="font-weight:600;">CS by group:</td>
-              <td colspan="5"></td>
-            </tr>
-            <tr>
-              <td style="padding-left:28px;"><span class="pill pill-pl">Poland</span> Q1 2022</td>
-              <td class="sig">&minus;12.34</td>
-              <td>2.15</td>
-              <td>[&minus;16.55, &minus;8.13]</td>
-              <td colspan="2" style="color:var(--text-secondary);">Largest effect</td>
-            </tr>
-            <tr>
-              <td style="padding-left:28px;"><span class="pill pill-de">Germany</span> Q2 2022</td>
-              <td class="sig">&minus;9.61</td>
-              <td>1.87</td>
-              <td>[&minus;13.28, &minus;5.94]</td>
-              <td colspan="2" style="color:var(--text-secondary);">Energy channel</td>
-            </tr>
-            <tr>
-              <td style="padding-left:28px;"><span class="pill pill-fr">France</span> Q3 2022</td>
-              <td class="sig">&minus;6.28</td>
-              <td>1.52</td>
-              <td>[&minus;9.26, &minus;3.30]</td>
-              <td colspan="2" style="color:var(--text-secondary);">Export channel</td>
-            </tr>
-            <tr>
-              <td style="padding-left:28px;"><span class="pill pill-it">Italy</span> Q3 2022</td>
-              <td class="sig">&minus;7.15</td>
-              <td>1.63</td>
-              <td>[&minus;10.35, &minus;3.95]</td>
-              <td colspan="2" style="color:var(--text-secondary);">Trade channel</td>
-            </tr>
-          </tbody>
-        </table>
-
-        <div class="panel panel-gold" style="margin:24px 0;">
-          <div class="panel-body" style="padding:20px 24px;">
-            <h3>Key Takeaway</h3>
-            <div class="serif-body">
-              <p>
-                TWFE underestimates the true sanctions effect by approximately 33% (ATT = &minus;5.83 vs.
-                &minus;8.72) due to contamination from using already-treated units as controls. The modern
+</div>
+</details>
+</div>
+</div>
+</div>
+<!-- ============================================================= -->
+<!-- PHASE 5: RESULTS & EXPORT -->
+<!-- ============================================================= -->
+<div class="panel panel-green">
+<div class="phase-header">
+<div class="phase-number">5</div>
+<h2 class="phase-title">Results &amp; Export</h2>
+</div>
+<div class="panel-body">
+<div class="eyebrow">Summary Table</div>
+<table class="results-table">
+<thead>
+<tr>
+<th>Estimator</th>
+<th>ATT</th>
+<th>SE</th>
+<th>95% CI</th>
+<th>Pre-Trends F</th>
+<th>Verdict</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><span class="pill pill-twfe">TWFE</span></td>
+<td class="sig">−5.83</td>
+<td>1.41</td>
+<td>[−8.60, −3.06]</td>
+<td class="sig">4.28 (p=0.006)</td>
+<td style="color:var(--red-analytical);font-weight:700;">Contaminated</td>
+</tr>
+<tr>
+<td><span class="pill pill-cs">CS</span></td>
+<td class="sig">−8.72</td>
+<td>1.28</td>
+<td>[−11.23, −6.21]</td>
+<td class="ns">0.42 (p=0.738)</td>
+<td style="color:var(--green);font-weight:700;">Preferred</td>
+</tr>
+<tr>
+<td style="font-weight:600;">CS by group:</td>
+<td colspan="5"></td>
+</tr>
+<tr>
+<td style="padding-left:28px;"><span class="pill pill-pl">Poland</span> Q1 2022</td>
+<td class="sig">−12.34</td>
+<td>2.15</td>
+<td>[−16.55, −8.13]</td>
+<td colspan="2" style="color:var(--text-secondary);">Largest effect</td>
+</tr>
+<tr>
+<td style="padding-left:28px;"><span class="pill pill-de">Germany</span> Q2 2022</td>
+<td class="sig">−9.61</td>
+<td>1.87</td>
+<td>[−13.28, −5.94]</td>
+<td colspan="2" style="color:var(--text-secondary);">Energy channel</td>
+</tr>
+<tr>
+<td style="padding-left:28px;"><span class="pill pill-fr">France</span> Q3 2022</td>
+<td class="sig">−6.28</td>
+<td>1.52</td>
+<td>[−9.26, −3.30]</td>
+<td colspan="2" style="color:var(--text-secondary);">Export channel</td>
+</tr>
+<tr>
+<td style="padding-left:28px;"><span class="pill pill-it">Italy</span> Q3 2022</td>
+<td class="sig">−7.15</td>
+<td>1.63</td>
+<td>[−10.35, −3.95]</td>
+<td colspan="2" style="color:var(--text-secondary);">Trade channel</td>
+</tr>
+</tbody>
+</table>
+<div class="panel panel-gold" style="margin:24px 0;">
+<div class="panel-body" style="padding:20px 24px;">
+<h3>Key Takeaway</h3>
+<div class="serif-body">
+<p>
+                TWFE underestimates the true sanctions effect by approximately 33% (ATT = −5.83 vs.
+                −8.72) due to contamination from using already-treated units as controls. The modern
                 CS estimator reveals clean pre-trends and a larger, more precisely estimated effect.
                 With staggered treatment and heterogeneous effects, always use a heterogeneity-robust
                 estimator.
               </p>
-            </div>
-          </div>
-        </div>
-
-        <div class="controls-row" style="margin-top:24px;">
-          <button class="btn-gold" onclick="exportMarkdown()">Export Markdown Report</button>
-          <button class="btn-outline" onclick="exportRScript()">Download R Script Template</button>
-        </div>
-
-        <div id="export-area" style="display:none;margin-top:16px;">
-          <textarea id="export-text" style="width:100%;height:300px;font-family:'JetBrains Mono',monospace;font-size:12px;padding:14px;border:1px solid var(--border-strong);background:var(--ivory);color:var(--anthracite);resize:vertical;"></textarea>
-          <div class="controls-row" style="margin-top:8px;">
-            <button class="btn-small btn" onclick="copyExport()">Copy to Clipboard</button>
-            <button class="btn-small btn-outline" onclick="document.getElementById('export-area').style.display='none';">Close</button>
-          </div>
-        </div>
-
-      </div>
-    </div>
-
-  </main>
-
-  <!-- FOOTER -->
-  <footer class="lab-footer">
-    <strong>Eric Gabin Kilama</strong> &middot; FERDI &middot; CERDI &middot;
-    GeoRisk Data Lab Series &middot; erickilama.com
-  </footer>
-
-  <!-- ============================================================= -->
-  <!-- JAVASCRIPT -->
-  <!-- ============================================================= -->
-  <script>
+</div>
+</div>
+</div>
+<div class="controls-row" style="margin-top:24px;">
+<button class="btn-gold" onclick="exportMarkdown()">Export Markdown Report</button>
+<button class="btn-outline" onclick="exportRScript()">Download R Script Template</button>
+</div>
+<div id="export-area" style="display:none;margin-top:16px;">
+<textarea id="export-text" style="width:100%;height:300px;font-family:'JetBrains Mono',monospace;font-size:12px;padding:14px;border:1px solid var(--border-strong);background:var(--ivory);color:var(--anthracite);resize:vertical;"></textarea>
+<div class="controls-row" style="margin-top:8px;">
+<button class="btn-small btn" onclick="copyExport()">Copy to Clipboard</button>
+<button class="btn-small btn-outline" onclick="document.getElementById('export-area').style.display='none';">Close</button>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- FOOTER -->
+<!-- ============================================================= -->
+<!-- JAVASCRIPT -->
+<!-- ============================================================= -->
+<script>
   (function() {
     "use strict";
 
@@ -1775,5 +1715,5 @@ ggplot(bacon) +
     initBaconCharts();
   })();
   </script>
-</body>
+<footer class="foot ek-foot"><a class="wordmark ek-wordmark" href="/">Eric Kilama</a><nav aria-label="Lectures et informations"><a href="/about/">À propos</a><a href="/policy/catalogue/">Toutes les analyses</a><a href="/library/">Bibliothèque de données</a><a href="/index.xml">RSS</a><a href="mailto:kilamaericgabin@yahoo.fr">Contact</a><a href="/trust/">Authenticité</a></nav><p>© 2026 Eric Gabin Kilama</p></footer><script defer="" src="/js/public-document-access.js"></script></body>
 </html>

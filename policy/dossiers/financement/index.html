@@ -1,0 +1,600 @@
+<!DOCTYPE html>
+
+<html data-palette="vivid-editorial" data-site-layout="complete" lang="fr">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Finance internationale et développement — Eric Gabin Kilama</title>
+<meta content="Aide, dette et institutions financières : comprendre comment les ressources et les conditions de financement évoluent avec l’ordre international." name="description"/>
+<meta content="Eric Gabin Kilama" name="author"/>
+<meta content="Finance internationale et développement" property="og:title"/>
+<meta content="Aide, dette et institutions financières : comprendre comment les ressources et les conditions de financement évoluent avec l’ordre international." property="og:description"/>
+<meta content="website" property="og:type"/>
+<meta content="https://erickilama.com/policy/dossiers/financement/" property="og:url"/>
+<meta content="https://erickilama.com/portraits/eric-dark_hu_27ea6375feb555ef.jpg" property="og:image"/>
+<meta content="summary" name="twitter:card"/>
+<meta content="https://erickilama.com/portraits/eric-dark_hu_27ea6375feb555ef.jpg" name="twitter:image"/>
+<meta content="fr_FR" property="og:locale"/>
+<link href="https://erickilama.com/policy/dossiers/financement/" hreflang="fr" rel="alternate"/><link href="https://erickilama.com/en/policy/dossiers/financement/" hreflang="en" rel="alternate"/>
+<link href="https://erickilama.com/index.xml" rel="alternate" title="Eric Gabin Kilama — Flux RSS" type="application/rss+xml"/>
+<link as="font" crossorigin="" href="/fonts/source/serif-roman.woff2" rel="preload" type="font/woff2"/>
+<link as="font" crossorigin="" href="/fonts/source/sans-roman.woff2" rel="preload" type="font/woff2"/>
+<link href="https://erickilama.com/policy/dossiers/financement/" rel="canonical"/>
+<link href="/css/tokens.css?v=59fc15167865" rel="stylesheet"/>
+<link href="/css/brand-layer.css?v=7d516ddd8431" rel="stylesheet"/>
+<link href="/css/components.css?v=04e74dc3fb1a" rel="stylesheet"/>
+<link href="/css/grammars/editorial.css?v=7cfd4d2cac56" rel="stylesheet"/>
+<link href="/css/theme-toggle.css" rel="stylesheet"/>
+<link href="/favicon.svg" rel="icon" type="image/svg+xml"/>
+<link href="/favicon-32x32.png" rel="icon" sizes="32x32" type="image/png"/>
+<link href="/favicon-16x16.png" rel="icon" sizes="16x16" type="image/png"/>
+<link href="/apple-touch-icon.png" rel="apple-touch-icon" sizes="180x180"/>
+<link href="/css/publication-system.css?v=e95024269069" rel="stylesheet"/>
+<script type="text/javascript">
+(function(c,l,a,r,i,t,y){
+    c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+    t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+    y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+})(window, document, "clarity", "script", "w9edchhwok");
+</script>
+<script>
+(function() {
+  'use strict';
+
+  
+  var DOMAIN_PROFILES = {
+    
+    'worldbank.org':      {type: 'institution', org: 'World Bank'},
+    'imf.org':            {type: 'institution', org: 'IMF'},
+    'oecd.org':           {type: 'institution', org: 'OECD'},
+    'afd.fr':             {type: 'institution', org: 'AFD'},
+    'afdb.org':           {type: 'institution', org: 'AfDB'},
+    'undp.org':           {type: 'institution', org: 'UNDP'},
+    'europa.eu':          {type: 'institution', org: 'EU'},
+    'eib.org':            {type: 'institution', org: 'EIB'},
+    'ebrd.com':           {type: 'institution', org: 'EBRD'},
+    'g7germany.de':       {type: 'institution', org: 'G7'},
+    'g7italy.it':         {type: 'institution', org: 'G7'},
+    'elysee.fr':          {type: 'institution', org: 'Elysee'},
+    
+    'diplomatie.gouv.fr': {type: 'gov_fr', org: 'MEAE'},
+    'gouv.fr':            {type: 'gov_fr', org: 'Govt FR'},
+    'defense.gouv.fr':    {type: 'gov_fr', org: 'MinArm'},
+    'economie.gouv.fr':   {type: 'gov_fr', org: 'DG Tresor'},
+    'sgdsn.gouv.fr':      {type: 'gov_fr', org: 'SGDSN'},
+    'assemblee-nationale.fr': {type: 'gov_fr', org: 'AN'},
+    'senat.fr':           {type: 'gov_fr', org: 'Senat'},
+    
+    'bruegel.org':        {type: 'thinktank', org: 'Bruegel'},
+    'piie.com':           {type: 'thinktank', org: 'PIIE'},
+    'ifri.org':           {type: 'thinktank', org: 'IFRI'},
+    'irsem.fr':           {type: 'thinktank', org: 'IRSEM'},
+    'ecfr.eu':            {type: 'thinktank', org: 'ECFR'},
+    'cgdev.org':          {type: 'thinktank', org: 'CGD'},
+    'odi.org':            {type: 'thinktank', org: 'ODI'},
+    'ferdi.fr':           {type: 'thinktank', org: 'FERDI'},
+    'cerdi.uca.fr':       {type: 'thinktank', org: 'CERDI'},
+    'fondapol.org':       {type: 'thinktank', org: 'Fondapol'},
+    'iddri.org':          {type: 'thinktank', org: 'IDDRI'},
+    'iris-france.org':    {type: 'thinktank', org: 'IRIS'},
+    'csis.org':           {type: 'thinktank', org: 'CSIS'},
+    'chathamhouse.org':   {type: 'thinktank', org: 'Chatham House'},
+    
+    'mckinsey.com':       {type: 'consulting', org: 'McKinsey'},
+    'bcg.com':            {type: 'consulting', org: 'BCG'},
+    'deloitte.com':       {type: 'consulting', org: 'Deloitte'},
+    'oliverwyman.com':    {type: 'consulting', org: 'Oliver Wyman'},
+    'rolandberger.com':   {type: 'consulting', org: 'Roland Berger'},
+    
+    'edu':                {type: 'academic', org: 'University'},
+    'ac.uk':              {type: 'academic', org: 'UK University'},
+    'univ-':              {type: 'academic', org: 'FR University'},
+    'cnrs.fr':            {type: 'academic', org: 'CNRS'},
+    'nber.org':           {type: 'academic', org: 'NBER'},
+    'cepr.org':           {type: 'academic', org: 'CEPR'},
+    'ssrn.com':           {type: 'academic', org: 'SSRN'},
+    'repec.org':          {type: 'academic', org: 'RePEc'},
+    
+    'galaxie.enseignementsup-recherche.gouv.fr': {type: 'recruitment', org: 'Galaxie MCF'},
+    'emploi-territorial.fr': {type: 'recruitment', org: 'FPT'},
+    'place-emploi-public.gouv.fr': {type: 'recruitment', org: 'FP Emploi'},
+    
+    'ft.com':             {type: 'media', org: 'Financial Times'},
+    'lemonde.fr':         {type: 'media', org: 'Le Monde'},
+    'economist.com':      {type: 'media', org: 'The Economist'},
+    'bloomberg.com':      {type: 'media', org: 'Bloomberg'},
+    
+    'linkedin.com':       {type: 'social', org: 'LinkedIn'},
+    'twitter.com':        {type: 'social', org: 'X/Twitter'},
+    'x.com':              {type: 'social', org: 'X/Twitter'},
+    't.co':               {type: 'social', org: 'X/Twitter'}
+  };
+
+  function classifyReferrer(ref) {
+    if (!ref) return {type: 'direct', org: 'Direct'};
+    try {
+      var hostname = new URL(ref).hostname.toLowerCase();
+      
+      for (var domain in DOMAIN_PROFILES) {
+        if (hostname === domain || hostname.endsWith('.' + domain)) {
+          return DOMAIN_PROFILES[domain];
+        }
+      }
+      
+      for (var pattern in DOMAIN_PROFILES) {
+        if (hostname.includes(pattern)) {
+          return DOMAIN_PROFILES[pattern];
+        }
+      }
+      
+      if (hostname.includes('google') || hostname.includes('bing') || hostname.includes('duckduckgo')) {
+        return {type: 'search', org: 'Search'};
+      }
+      return {type: 'other', org: hostname};
+    } catch(e) {
+      return {type: 'unknown', org: 'Unknown'};
+    }
+  }
+
+  
+  function getUTM() {
+    var params = new URLSearchParams(window.location.search);
+    return {
+      source:   params.get('utm_source')   || '',
+      medium:   params.get('utm_medium')   || '',
+      campaign: params.get('utm_campaign') || '',
+      content:  params.get('utm_content')  || '',
+      term:     params.get('utm_term')     || ''
+    };
+  }
+
+  
+  var engagement = {
+    startTime: Date.now(),
+    maxScroll: 0,
+    section: document.title,
+    path: window.location.pathname
+  };
+
+  window.addEventListener('scroll', function() {
+    var scrollPct = Math.round(
+      (window.scrollY / (document.documentElement.scrollHeight - window.innerHeight)) * 100
+    );
+    if (scrollPct > engagement.maxScroll) {
+      engagement.maxScroll = scrollPct;
+    }
+  });
+
+  
+  function tagClarity(visitor, utm) {
+    if (typeof clarity !== 'function') return;
+
+    
+    clarity('set', 'visitor_type', visitor.type);
+    clarity('set', 'visitor_org', visitor.org);
+
+    
+    if (utm.source)   clarity('set', 'utm_source', utm.source);
+    if (utm.campaign) clarity('set', 'utm_campaign', utm.campaign);
+    if (utm.medium)   clarity('set', 'utm_medium', utm.medium);
+    if (utm.content)  clarity('set', 'utm_content', utm.content);
+
+    
+    clarity('set', 'page_section', engagement.path.split('/')[1] || 'home');
+  }
+
+  
+  function logVisit(visitor, utm) {
+    try {
+      var visits = JSON.parse(localStorage.getItem('ek_visits') || '[]');
+      visits.push({
+        ts: new Date().toISOString(),
+        path: engagement.path,
+        ref: document.referrer,
+        type: visitor.type,
+        org: visitor.org,
+        utm_source: utm.source,
+        utm_campaign: utm.campaign,
+        scroll: engagement.maxScroll,
+        duration: 0
+      });
+      
+      if (visits.length > 500) visits = visits.slice(-500);
+      localStorage.setItem('ek_visits', JSON.stringify(visits));
+    } catch(e) {   }
+  }
+
+  
+  function sendEngagement() {
+    var duration = Math.round((Date.now() - engagement.startTime) / 1000);
+    if (typeof clarity === 'function') {
+      clarity('set', 'scroll_depth', String(engagement.maxScroll));
+      clarity('set', 'time_on_page', String(duration));
+      if (engagement.maxScroll > 75 && duration > 30) {
+        clarity('set', 'engaged_reader', 'true');
+      }
+    }
+    
+    try {
+      var visits = JSON.parse(localStorage.getItem('ek_visits') || '[]');
+      if (visits.length > 0) {
+        visits[visits.length - 1].duration = duration;
+        visits[visits.length - 1].scroll = engagement.maxScroll;
+        localStorage.setItem('ek_visits', JSON.stringify(visits));
+      }
+    } catch(e) {}
+  }
+
+  
+  document.addEventListener('click', function(e) {
+    var link = e.target.closest('a');
+    if (link && link.href && link.href.match(/\.(pdf|docx|xlsx)$/i)) {
+      if (typeof clarity === 'function') {
+        clarity('set', 'download', link.href.split('/').pop());
+      }
+    }
+  });
+
+  
+  var visitor = classifyReferrer(document.referrer);
+  var utm = getUTM();
+
+  
+  setTimeout(function() {
+    tagClarity(visitor, utm);
+    logVisit(visitor, utm);
+  }, 1500);
+
+  
+  window.addEventListener('beforeunload', sendEngagement);
+  document.addEventListener('visibilitychange', function() {
+    if (document.visibilityState === 'hidden') sendEngagement();
+  });
+
+})();
+</script>
+<link href="/css/editorial-composition.css?v=0847b6b408ed" rel="stylesheet"/>
+<link href="/css/editorial-dossiers.css?v=3d8b5579e98b" rel="stylesheet"/>
+<link href="/css/reader-shell.css?v=b550a4b71aa5" rel="stylesheet"/>
+<link href="/css/site-continuity.css?v=98c028bb92c2" rel="stylesheet"/>
+<link href="/css/section-navigation.css" rel="stylesheet"/><script defer="True" src="/js/section-navigation.js?v=75c99e7d357cd1b0"></script></head>
+<body class="">
+<a class="skip-link" href="#main-content">Aller au contenu</a>
+<header class="ek-mast site-header">
+<a class="ek-wordmark" href="/">Eric Kilama<span>Économie · Géopolitique · Prospective</span></a>
+<nav aria-label="Navigation principale" class="ek-primary">
+<div class="ek-nav-item"><a href="/research/">Recherche</a><details class="ek-nav-group"><summary aria-label="Rubriques : Recherche"></summary><div class="ek-nav-panel"><div class="ek-nav-intro"><a href="/research/">Recherche ↗</a><p>Les questions, les articles et leurs méthodes.</p></div><div class="ek-nav-links"><a href="/research/#publications">Articles publiés</a><a href="/research/#manuscripts">Manuscrits</a><a href="/research/#fields">Questions de recherche</a><a href="/research/#methods">Données et méthodes</a><a href="/figures/?figure=oil-aid-reported-coefficients">Lire les résultats en figures</a></div></div></details></div>
+<div class="ek-nav-item"><a aria-current="page" href="/policy/">Policy</a><details class="ek-nav-group"><summary aria-label="Rubriques : Policy"></summary><div class="ek-nav-panel"><div class="ek-nav-intro"><a href="/policy/">Policy ↗</a><p>Entrer par un sujet, suivre un dossier, retrouver un texte.</p></div><div class="ek-nav-links"><a href="/policy/dossiers/puissance/">Puissances et interdépendances</a><a href="/policy/dossiers/entreprises/">Entreprises et chaînes de valeur</a><a href="/policy/dossiers/normes-expertise/">Normes et expertise</a><a href="/policy/dossiers/financement/">Finance et développement</a><a href="/policy/dossiers/energie/">Énergie et ressources</a><a href="/policy/#weekly-figure">Le Graphique de la semaine</a><a href="/policy/catalogue/">Toutes les analyses</a><a href="/reports/">Rapports de fond</a></div></div></details></div>
+<div class="ek-nav-item"><a href="/data/">Données</a><details class="ek-nav-group"><summary aria-label="Rubriques : Données"></summary><div class="ek-nav-panel"><div class="ek-nav-intro"><a href="/data/">Données ↗</a><p>Des chocs aux expositions : explorer les mesures et leur portée.</p></div><div class="ek-nav-links"><a href="/panorama/">Panorama économique</a><a href="/figures/">Données et résultats en figures</a><a href="/data/#questions">Partir d’une question</a><a href="/data/?view=observations">Séries et observations</a><a href="/data/?view=indices&amp;index=gvi">Expositions géoéconomiques</a><a href="/data/?view=indices&amp;index=fsci">Coûts de diversification</a><a href="/data/?view=sources">Sources et méthodes</a><a href="/data/#constructed">Modèles, prototypes et archives</a><a href="/library/">Bibliothèque de données</a><a href="/data/#data-views">Toutes les explorations</a></div></div></details></div>
+<div class="ek-nav-item"><a href="/foresight/">Prospective</a><details class="ek-nav-group"><summary aria-label="Rubriques : Prospective"></summary><div class="ek-nav-panel"><div class="ek-nav-intro"><a href="/foresight/">Prospective ↗</a><p>Futurs possibles, quantification et conditions de décision.</p></div><div class="ek-nav-links"><a href="/foresight/#dossiers">Les dossiers</a><a href="/foresight/dossiers/ormuz/">Ormuz et approvisionnements</a><a href="/foresight/dossiers/polycrisis/">Crises et transmissions</a><a href="/foresight/dossiers/development/">Financement du développement</a><a href="/foresight/#approach">Notre approche</a><a href="/foresight/#revision">Réviser les hypothèses</a></div></div></details></div>
+<div class="ek-nav-item"><a href="/teaching/">Enseignement</a><details class="ek-nav-group"><summary aria-label="Rubriques : Enseignement"></summary><div class="ek-nav-panel"><div class="ek-nav-intro"><a href="/teaching/">Enseignement ↗</a><p>Travailler les mécanismes, les données et le jugement.</p></div><div class="ek-nav-links"><a href="/teaching/#workshops">Ateliers</a><a href="/teaching/#courses">Cours</a><a href="/teaching/#resources">Supports et ressources</a></div></div></details></div>
+<div class="ek-nav-item"><a href="/reports/">Rapports</a><details class="ek-nav-group"><summary aria-label="Rubriques : Rapports"></summary><div class="ek-nav-panel"><div class="ek-nav-intro"><a href="/reports/">Rapports ↗</a><p>Des études au long cours et leurs dossiers de lecture.</p></div><div class="ek-nav-links"><a href="/reports/">Tous les rapports</a><a href="/policy/catalogue/">Notes et policy briefs</a><a href="/research/#publications">Articles de recherche</a></div></div></details></div></nav>
+<div class="ek-language"><span aria-current="true" class="active" lang="fr">FR</span>/ <a class="language" data-language-link="" href="/en/policy/dossiers/financement/" hreflang="en" lang="en" title="Read this page in English">EN</a></div>
+</header>
+<main class="publication-hub d-page" data-dossier="financement" id="main-content" tabindex="-1"><nav aria-label="Policy" class="pub-breadcrumb"><a href="/policy/">Policy</a> / <a href="/policy/dossiers/">Dossiers</a></nav>
+<header class="d-masthead"><div><p class="d-eyebrow">Dossier</p><h1>Finance internationale et développement</h1></div><div><p class="d-central-question">Qui finance le développement, et à quelles conditions ?</p><p class="d-deck">Aide, dette et institutions financières : comprendre comment les ressources et les conditions de financement évoluent avec l’ordre international.</p></div></header>
+<nav aria-label="Dossier" class="d-nav"><a href="#lectures">Pour entrer dans le sujet</a><a href="#mecanismes">Explorer les sujets</a><a href="#parcours">Recherche, données, prospective</a></nav>
+<section class="d-readings" id="lectures"><h2 class="d-heading">Pour entrer dans le sujet</h2><div class="d-selection">
+<article class="d-reading d-reading--lead"><p class="d-eyebrow">Note analytique</p><h3 lang="fr"><a href="/policy/notes/gopinath-pettis-deficit-courant/" hreflang="fr">Gopinath contre Pettis : le déficit courant américain est-il un choix ou une contrainte structurelle ?</a></h3><a aria-hidden="true" class="d-art" href="/policy/notes/gopinath-pettis-deficit-courant/" tabindex="-1"><img alt="" decoding="async" height="720" src="/editorial/illustrations/catalogue/notes-gopinath-pettis-deficit-courant_hu_7c0c999cd1903f97.webp" width="1280"/></a><p class="d-article-deck" lang="fr">La mi-mars 2026 a vu émerger sur la plateforme X un échange intellectuel inhabituel entre deux figures majeures de l'économie internationale. Gita Gopinath, première directrice générale adjointe du Fonds monétaire international, a qualifié …</p><p class="pub-meta"><time datetime="2026-03-31">2026-03-31</time> · 14 min de lecture</p><a class="pub-link" href="/policy/notes/gopinath-pettis-deficit-courant/" hreflang="fr">Lire l’analyse →</a></article>
+<article class="d-reading"><p class="d-eyebrow">Note analytique</p><h3 lang="fr"><a href="/policy/notes/privilege-dollar-regime-confiance/" hreflang="fr">Le privilège exorbitant du dollar : un acquis permanent ou un régime sous condition de confiance ?</a></h3><a aria-hidden="true" class="d-art" href="/policy/notes/privilege-dollar-regime-confiance/" tabindex="-1"><img alt="" decoding="async" height="720" src="/editorial/illustrations/dollar-confidence-v1_hu_b48363cedb6895aa.webp" width="1280"/></a><p class="d-article-deck" lang="fr">Le privilège exorbitant du dollar est mieux compris comme un régime que comme une constante : il tient tant que la crédibilité des institutions américaines n'est pas mise en doute, et peut se dégrader de façon non linéaire si elle l'est. …</p><p class="pub-meta"><time datetime="2026-06-13">2026-06-13</time> · 21 min de lecture</p><a class="pub-link" href="/policy/notes/privilege-dollar-regime-confiance/" hreflang="fr">Lire l’analyse →</a></article>
+<article class="d-reading"><p class="d-eyebrow">Note analytique</p><h3 lang="fr"><a href="/policy/notes/aide-crise-identite/" hreflang="fr">L'industrie de l'aide est en crise d'identité</a></h3><a aria-hidden="true" class="d-art" href="/policy/notes/aide-crise-identite/" tabindex="-1"><img alt="" decoding="async" height="720" src="/editorial/illustrations/catalogue/notes-aide-crise-identite_hu_16adbae670a58956.webp" width="1280"/></a><p class="d-article-deck" lang="fr">Conflits, changement climatique, dette et rivalités géopolitiques mettent l’industrie de l’aide à l’épreuve. Sa crise est existentielle autant que financière.</p><p class="pub-meta"><time datetime="2024-06-15">2024-06-15</time> · 8 min de lecture</p><a class="pub-link" href="/policy/notes/aide-crise-identite/" hreflang="fr">Lire l’analyse →</a></article></div></section>
+<section aria-labelledby="d-topics-title" class="d-topics" id="mecanismes"><header class="d-topics-heading"><p class="d-eyebrow">Le dossier, par sujets</p><h2 class="d-heading" id="d-topics-title">Les circuits du financement international</h2></header>
+<nav aria-label="Sujets du dossier" class="d-topic-index"><a href="#sujet-monnaies">Dollar, déséquilibres et souveraineté monétaire <span aria-hidden="true">↓</span></a><a href="#sujet-aide">L’aide et ses arbitrages <span aria-hidden="true">↓</span></a><a href="#sujet-institutions">Dette, banques de développement et réforme <span aria-hidden="true">↓</span></a><a href="#sujet-gouvernance">Sommets, coalitions et trajectoires africaines <span aria-hidden="true">↓</span></a></nav>
+<section aria-labelledby="sujet-titre-monnaies" class="d-topic" id="sujet-monnaies"><header><h3 id="sujet-titre-monnaies">Dollar, déséquilibres et souveraineté monétaire</h3><p>Comprendre qui finance qui, sous quelles conditions et avec quelle marge d’autonomie.</p></header><div class="d-topic-contents"><article class="d-topic-article" data-publication="/policy/notes/privilege-dollar-regime-confiance/">
+<a aria-hidden="true" class="d-topic-visual" href="/policy/notes/privilege-dollar-regime-confiance/" tabindex="-1"><img alt="" decoding="async" height="720" loading="lazy" src="/editorial/illustrations/dollar-confidence-v1_hu_b48363cedb6895aa.webp" width="1280"/></a>
+<div><p class="pub-kicker">Note analytique</p>
+<h4 lang="fr"><a href="/policy/notes/privilege-dollar-regime-confiance/" hreflang="fr">Le privilège exorbitant du dollar : un acquis permanent ou un régime sous condition de confiance ?</a></h4>
+<p class="d-topic-deck" lang="fr">Le privilège exorbitant du dollar est mieux compris comme un régime que comme une constante : il tient tant que la crédibilité des institutions américaines n'est pas mise en doute, …</p>
+<p class="pub-meta"><time datetime="2026-06-13">2026-06-13</time> · 21 min</p></div>
+</article>
+<article class="d-topic-article" data-publication="/policy/notes/dedollarisation-africaine-yuan/">
+<a aria-hidden="true" class="d-topic-visual" href="/policy/notes/dedollarisation-africaine-yuan/" tabindex="-1"><img alt="" decoding="async" height="853" loading="lazy" src="/editorial/illustrations/yuan-new-anchor-same-obligation-v1_hu_88e9ff6d1a161889.webp" width="1280"/></a>
+<div><p class="pub-kicker">Note analytique</p>
+<h4 lang="fr"><a href="/policy/notes/dedollarisation-africaine-yuan/" hreflang="fr">Dédollarisation africaine : quand Pékin restructure par la dette</a></h4>
+<p class="d-topic-deck" lang="fr">Pékin construit, pays par pays, une zone d'influence monétaire en Afrique qui modifie les rapports de force sans confrontation frontale avec le système dollar. Le Kenya a converti …</p>
+<p class="pub-meta"><time datetime="2026-05-15">2026-05-15</time> · 15 min</p></div>
+</article>
+<article class="d-topic-article" data-publication="/policy/notes/gopinath-pettis-deficit-courant/">
+<a aria-hidden="true" class="d-topic-visual" href="/policy/notes/gopinath-pettis-deficit-courant/" tabindex="-1"><img alt="" decoding="async" height="720" loading="lazy" src="/editorial/illustrations/catalogue/notes-gopinath-pettis-deficit-courant_hu_7c0c999cd1903f97.webp" width="1280"/></a>
+<div><p class="pub-kicker">Note analytique</p>
+<h4 lang="fr"><a href="/policy/notes/gopinath-pettis-deficit-courant/" hreflang="fr">Gopinath contre Pettis : le déficit courant américain est-il un choix ou une contrainte structurelle ?</a></h4>
+<p class="d-topic-deck" lang="fr">La mi-mars 2026 a vu émerger sur la plateforme X un échange intellectuel inhabituel entre deux figures majeures de l'économie internationale. Gita Gopinath, première directrice …</p>
+<p class="pub-meta"><time datetime="2026-03-31">2026-03-31</time> · 14 min</p></div>
+</article>
+<article class="d-topic-article" data-publication="/policy/debates/gopinath-pettis-dollar-deficit/">
+<a aria-hidden="true" class="d-topic-visual" href="/policy/debates/gopinath-pettis-dollar-deficit/" tabindex="-1"><img alt="" decoding="async" height="720" loading="lazy" src="/editorial/illustrations/catalogue/debates-gopinath-pettis-dollar-deficit_hu_107948e84c4e2843.webp" width="1280"/></a>
+<div><p class="pub-kicker">Controverse</p>
+<h4 lang="fr"><a href="/policy/debates/gopinath-pettis-dollar-deficit/" hreflang="fr">Controverse : Le dollar condamne-t-il l'Amérique au déficit ? Gopinath, Pettis, et ce que la littérature dit vraiment</a></h4>
+<p class="d-topic-deck" lang="fr">Le 23 mars 2026, Pan Gongsheng, gouverneur de la Banque populaire de Chine, prend la parole au China Development Forum : « les principaux pays déficitaires sont les mêmes qu'il y a …</p>
+<p class="pub-meta"><time datetime="2026-03-31">2026-03-31</time> · 17 min</p></div>
+</article>
+</div></section>
+<section aria-labelledby="sujet-titre-aide" class="d-topic" id="sujet-aide"><header><h3 id="sujet-titre-aide">L’aide et ses arbitrages</h3><p>Distinguer l’évolution des ressources, leur allocation et les priorités des donateurs.</p></header><div class="d-topic-contents"><article class="d-topic-article" data-publication="/policy/reports/apd-rapport-g7-financement-developpement/">
+<a aria-hidden="true" class="d-topic-visual" href="/policy/reports/apd-rapport-g7-financement-developpement/" tabindex="-1"><span aria-label="Couverture de lecture Vigie : Aide ou partenariat ? Refonder la finance du développement à l'épreuve des faits" class="vigie-cover vigie-cover--economie" data-visual-family="vigie-report" role="img">
+<span aria-hidden="true" class="vigie-cover-motif"><svg fill="none" viewbox="0 0 400 560"><g stroke="currentColor" stroke-width="1.2"><path d="M-30 220Q140 80 450 270M-30 275Q140 135 450 325M-30 330Q140 190 450 380M-30 385Q140 245 450 435"></path></g></svg></span>
+<span aria-hidden="true" class="vigie-cover-ghost">02</span>
+<span aria-hidden="true" class="vigie-cover-top"><span class="vigie-wordmark">Vigie<span class="vigie-sign"><i></i><b></b></span></span><span class="vigie-collection">Développement<small>Collection 02</small></span></span>
+<span aria-hidden="true" class="vigie-cover-copy"><span class="vigie-cover-kind"><i></i>Rapport</span><span class="vigie-cover-title">Aide ou partenariat ? Refonder la finance du développement à l'épreuve des faits</span><span class="vigie-cover-date">2026</span></span>
+<span aria-hidden="true" class="vigie-cover-footer"><span>Eric Gabin Kilama</span><span>erickilama.com</span></span>
+</span>
+</a>
+<div><p class="pub-kicker">Rapport · Version publique en ligne</p>
+<h4 lang="fr"><a href="/policy/reports/apd-rapport-g7-financement-developpement/" hreflang="fr">Aide ou partenariat ? Refonder la finance du développement à l'épreuve des faits</a></h4>
+<p class="d-topic-deck" lang="fr">Rapport long de référence pour la présidence française du G7 2026. En 2025, l'aide publique au développement a subi sa plus forte chute jamais enregistrée (−23,1 %). Le débat …</p>
+<p class="pub-meta"><time datetime="2026-06-15">2026-06-15</time> · 2 min</p></div>
+</article>
+<article class="d-topic-article" data-publication="/policy/notes/northern-donor-update-2026/">
+<a aria-hidden="true" class="d-topic-visual" href="/policy/notes/northern-donor-update-2026/" tabindex="-1"><img alt="" decoding="async" height="720" loading="lazy" src="/editorial/illustrations/catalogue/notes-northern-donor-update-2026_hu_f1eb52e9a2ebb95e.webp" width="1280"/></a>
+<div><p class="pub-kicker">Note analytique</p>
+<h4 lang="fr"><a href="/policy/notes/northern-donor-update-2026/" hreflang="fr">Le donateur du Nord en 2026 : entre retrait américain et quête d'un nouveau mandat</a></h4>
+<p class="d-topic-deck" lang="fr">En septembre 2024, cette note posait une question que beaucoup jugeaient prématurée : un donateur du Nord a-t-il encore sa place au XXIe siècle ? Dix-huit mois plus tard, la …</p>
+<p class="pub-meta"><time datetime="2026-03-31">2026-03-31</time> · 8 min</p></div>
+</article>
+<article class="d-topic-article" data-publication="/policy/notes/aide-crise-identite-update-2026/">
+<a aria-hidden="true" class="d-topic-visual" href="/policy/notes/aide-crise-identite-update-2026/" tabindex="-1"><img alt="" decoding="async" height="720" loading="lazy" src="/editorial/illustrations/catalogue/notes-aide-crise-identite-update-2026_hu_327017321d3cd49e.webp" width="1280"/></a>
+<div><p class="pub-kicker">Note analytique</p>
+<h4 lang="fr"><a href="/policy/notes/aide-crise-identite-update-2026/" hreflang="fr">La crise d'identité de l'aide : ce que 2025-2026 a confirmé et aggravé</a></h4>
+<p class="d-topic-deck" lang="fr">En juin 2024, cette note diagnostiquait une crise existentielle de l'industrie de l'aide au développement, sous l'effet conjugué de la géopolitisation des flux, du cercle vicieux …</p>
+<p class="pub-meta"><time datetime="2026-03-31">2026-03-31</time> · 8 min</p></div>
+</article>
+<article class="d-topic-article" data-publication="/policy/briefs/apd-g7-spring-meetings/">
+<a aria-hidden="true" class="d-topic-visual" href="/policy/briefs/apd-g7-spring-meetings/" tabindex="-1"><img alt="" decoding="async" height="720" loading="lazy" src="/editorial/illustrations/catalogue/briefs-apd-g7-spring-meetings_hu_b8ceb8c1204cfaa0.webp" width="1280"/></a>
+<div><p class="pub-kicker">Policy brief</p>
+<h4 lang="fr"><a href="/policy/briefs/apd-g7-spring-meetings/" hreflang="fr">Development Finance at a Crossroads: What the G7 Must Do Before Évian</a></h4>
+<p class="d-topic-deck" lang="fr">*Based on the report "Au-delà du consensus : vulnérabilités et angles morts du nouvel agenda du financement du développement"*</p>
+<p class="pub-meta"><time datetime="2026-03-29">2026-03-29</time> · 14 min</p></div>
+</article>
+<details class="d-topic-archives"><summary>Les autres analyses de ce sujet</summary><article class="d-topic-article" data-publication="/policy/reports/apd-g7-executive-summary-v4/">
+<a aria-hidden="true" class="d-topic-visual" href="/policy/reports/apd-g7-executive-summary-v4/" tabindex="-1"><span aria-label="Couverture de lecture Vigie : Au-delà du consensus : vulnérabilités et angles morts du nouvel agenda du financement du développement" class="vigie-cover vigie-cover--economie" data-visual-family="vigie-report" role="img">
+<span aria-hidden="true" class="vigie-cover-motif"><svg fill="none" viewbox="0 0 400 560"><g stroke="currentColor" stroke-width="1.2"><path d="M-30 220Q140 80 450 270M-30 275Q140 135 450 325M-30 330Q140 190 450 380M-30 385Q140 245 450 435"></path></g></svg></span>
+<span aria-hidden="true" class="vigie-cover-ghost">02</span>
+<span aria-hidden="true" class="vigie-cover-top"><span class="vigie-wordmark">Vigie<span class="vigie-sign"><i></i><b></b></span></span><span class="vigie-collection">Développement<small>Collection 02</small></span></span>
+<span aria-hidden="true" class="vigie-cover-copy"><span class="vigie-cover-kind"><i></i>Rapport</span><span class="vigie-cover-title">Au-delà du consensus : vulnérabilités et angles morts du nouvel agenda du financement du développement</span><span class="vigie-cover-date">2026</span></span>
+<span aria-hidden="true" class="vigie-cover-footer"><span>Eric Gabin Kilama</span><span>erickilama.com</span></span>
+</span>
+</a>
+<div><p class="pub-kicker">Rapport</p>
+<h4 lang="fr"><a href="/policy/reports/apd-g7-executive-summary-v4/" hreflang="fr">Au-delà du consensus : vulnérabilités et angles morts du nouvel agenda du financement du développement</a></h4>
+<p class="d-topic-deck" lang="fr">Quatre décennies de programmes de développement, des centaines de milliards d'APD déboursées, des réformes institutionnelles successives — et pourtant, à chaque choc systémique …</p>
+<p class="pub-meta"><time datetime="2026-03-29">2026-03-29</time> · 16 min</p></div>
+</article>
+<article class="d-topic-article" data-publication="/policy/notes/apd-defense-reallocation/">
+<a aria-hidden="true" class="d-topic-visual" href="/policy/notes/apd-defense-reallocation/" tabindex="-1"><img alt="" decoding="async" height="720" loading="lazy" src="/editorial/illustrations/catalogue/notes-apd-defense-reallocation_hu_c0ad92646a55215.webp" width="1280"/></a>
+<div><p class="pub-kicker">Note analytique</p>
+<h4 lang="fr"><a href="/policy/notes/apd-defense-reallocation/" hreflang="fr">APD, défense et géopolitique : qui paie la réallocation ?</a></h4>
+<p class="d-topic-deck" lang="fr">L'aide publique au développement des pays du CAD a diminué de 7,1 % en termes réels en 2024, s'établissant à 212,1 milliards de dollars, soit 0,33 % du RNB combiné. Le recul est …</p>
+<p class="pub-meta"><time datetime="2026-03-24">2026-03-24</time> · 14 min</p></div>
+</article>
+<article class="d-topic-article" data-publication="/policy/notes/northern-donor/">
+<a aria-hidden="true" class="d-topic-visual" href="/policy/notes/northern-donor/" tabindex="-1"><img alt="" decoding="async" height="720" loading="lazy" src="/editorial/illustrations/catalogue/notes-northern-donor_hu_11cc097e78f7e6ff.webp" width="1280"/></a>
+<div><p class="pub-kicker">Note analytique</p>
+<h4 lang="fr"><a href="/policy/notes/northern-donor/" hreflang="fr">Un donateur du Nord a-t-il encore sa place au XXIe siècle ?</a></h4>
+<p class="d-topic-deck" lang="fr">L’architecture de l’aide a survécu au monde qui l’avait fait naître. La place du donateur du Nord dépend désormais de sa capacité à reconstruire une légitimité et une coopération …</p>
+<p class="pub-meta"><time datetime="2024-09-20">2024-09-20</time> · 8 min</p></div>
+</article>
+<article class="d-topic-article" data-publication="/policy/notes/aide-crise-identite/">
+<a aria-hidden="true" class="d-topic-visual" href="/policy/notes/aide-crise-identite/" tabindex="-1"><img alt="" decoding="async" height="720" loading="lazy" src="/editorial/illustrations/catalogue/notes-aide-crise-identite_hu_16adbae670a58956.webp" width="1280"/></a>
+<div><p class="pub-kicker">Note analytique</p>
+<h4 lang="fr"><a href="/policy/notes/aide-crise-identite/" hreflang="fr">L'industrie de l'aide est en crise d'identité</a></h4>
+<p class="d-topic-deck" lang="fr">Conflits, changement climatique, dette et rivalités géopolitiques mettent l’industrie de l’aide à l’épreuve. Sa crise est existentielle autant que financière.</p>
+<p class="pub-meta"><time datetime="2024-06-15">2024-06-15</time> · 8 min</p></div>
+</article>
+</details></div></section>
+<section aria-labelledby="sujet-titre-institutions" class="d-topic" id="sujet-institutions"><header><h3 id="sujet-titre-institutions">Dette, banques de développement et réforme</h3><p>Suivre les emprunteurs, les instruments financiers et les règles de l’architecture internationale.</p></header><div class="d-topic-contents"><article class="d-topic-article" data-publication="/policy/notes/economie-developpement-debat-banque-mondiale/">
+<a aria-hidden="true" class="d-topic-visual" href="/policy/notes/economie-developpement-debat-banque-mondiale/" tabindex="-1"><img alt="" decoding="async" height="720" loading="lazy" src="/editorial/illustrations/market-access-missing-link-v1_hu_3ca94bed29dadbe1.webp" width="1280"/></a>
+<div><p class="pub-kicker">Note analytique</p>
+<h4 lang="fr"><a href="/policy/notes/economie-developpement-debat-banque-mondiale/" hreflang="fr">L'économie du développement a-t-elle échoué ? Le débat que la Banque mondiale a ouvert malgré elle</a></h4>
+<p class="d-topic-deck" lang="fr">En mars 2026, la Banque mondiale a reconnu que trois décennies de conseils anti-politique industrielle avaient « la valeur pratique d'une disquette ». Le débat ouvert par Jesús …</p>
+<p class="pub-meta"><time datetime="2026-06-16">2026-06-16</time> · 15 min</p></div>
+</article>
+<article class="d-topic-article" data-publication="/policy/notes/spring-meetings-2026-verdict-fragmentation/">
+<a aria-hidden="true" class="d-topic-visual" href="/policy/notes/spring-meetings-2026-verdict-fragmentation/" tabindex="-1"><img alt="" decoding="async" height="720" loading="lazy" src="/editorial/illustrations/catalogue/briefs-polycrisis-stabilisateurs-qui-cede_hu_c70117c450b38953.webp" width="1280"/></a>
+<div><p class="pub-kicker">Note analytique</p>
+<h4 lang="fr"><a href="/policy/notes/spring-meetings-2026-verdict-fragmentation/" hreflang="fr">Spring Meetings 2026 : le premier verdict macro de la fragmentation</a></h4>
+<p class="d-topic-deck" lang="fr">Les Spring Meetings d'avril 2026 livrent le premier verdict macroéconomique global sur la fragmentation géoéconomique. Le FMI projette une croissance mondiale de 3,1 % en 2026, …</p>
+<p class="pub-meta"><time datetime="2026-05-15">2026-05-15</time> · 14 min</p></div>
+</article>
+<article class="d-topic-article" data-publication="/policy/notes/borrowers-platform-spring-meetings-2026/">
+<a aria-hidden="true" class="d-topic-visual" href="/policy/notes/borrowers-platform-spring-meetings-2026/" tabindex="-1"><img alt="" decoding="async" height="720" loading="lazy" src="/editorial/illustrations/catalogue/notes-borrowers-platform-spring-meetings-2026_hu_e2fb8a4260ae7bda.webp" width="1280"/></a>
+<div><p class="pub-kicker">Note analytique</p>
+<h4 lang="fr"><a href="/policy/notes/borrowers-platform-spring-meetings-2026/" hreflang="fr">La Borrowers' Platform est née aux Spring Meetings — et le G7 doit choisir son camp</a></h4>
+<p class="d-topic-deck" lang="fr">Le 15 avril 2026, 30 pays en développement ont lancé la première plateforme de coordination des emprunteurs souverains de l'histoire. Cette note évalue l'acquis au regard des …</p>
+<p class="pub-meta"><time datetime="2026-04-20">2026-04-20</time> · 6 min</p></div>
+</article>
+<article class="d-topic-article" data-publication="/policy/briefs/spring-meetings-2026/j1-soft-landing-declasse/">
+<a aria-hidden="true" class="d-topic-visual" href="/policy/briefs/spring-meetings-2026/j1-soft-landing-declasse/" tabindex="-1"><img alt="" decoding="async" height="720" loading="lazy" src="/editorial/illustrations/catalogue/11-briefs-spring-meetings-2026-j1-soft-landing-declasse_hu_22fbdae14a84b09a.webp" width="1280"/></a>
+<div><p class="pub-kicker">Note analytique</p>
+<h4 lang="fr"><a href="/policy/briefs/spring-meetings-2026/j1-soft-landing-declasse/" hreflang="fr">Spring Meetings — Jour 3 : le *soft landing* déclassé</a></h4>
+<p class="d-topic-deck" lang="fr">Vingt-quatre heures après la présentation du *World Economic Outlook* d'avril 2026, une ligne de rupture s'impose dans les couloirs washingtoniens. Moins la révision chiffrée — …</p>
+<p class="pub-meta"><time datetime="2026-04-15">2026-04-15</time> · 4 min</p></div>
+</article>
+<details class="d-topic-archives"><summary>Les autres analyses de ce sujet</summary><article class="d-topic-article" data-publication="/policy/notes/acceleration-reforme-afi-update-2026/">
+<a aria-hidden="true" class="d-topic-visual" href="/policy/notes/acceleration-reforme-afi-update-2026/" tabindex="-1"><img alt="" decoding="async" height="720" loading="lazy" src="/editorial/illustrations/catalogue/notes-acceleration-reforme-afi-update-2026_hu_8bf6ba82a1272100.webp" width="1280"/></a>
+<div><p class="pub-kicker">Note analytique</p>
+<h4 lang="fr"><a href="/policy/notes/acceleration-reforme-afi-update-2026/" hreflang="fr">Réforme de l'architecture financière internationale : bilan d'étape et enjeux de 2026</a></h4>
+<p class="d-topic-deck" lang="fr">En septembre 2024, cette note identifiait trois conditions minimales pour une réforme ambitieuse de l'architecture financière internationale : un Nouvel objectif collectif …</p>
+<p class="pub-meta"><time datetime="2026-03-31">2026-03-31</time> · 10 min</p></div>
+</article>
+<article class="d-topic-article" data-publication="/policy/notes/borrowers-club-coordination-update-2026/">
+<a aria-hidden="true" class="d-topic-visual" href="/policy/notes/borrowers-club-coordination-update-2026/" tabindex="-1"><img alt="" decoding="async" height="720" loading="lazy" src="/editorial/illustrations/catalogue/notes-borrowers-club-coordination-update-2026_hu_77788191f594eeae.webp" width="1280"/></a>
+<div><p class="pub-kicker">Note analytique</p>
+<h4 lang="fr"><a href="/policy/notes/borrowers-club-coordination-update-2026/" hreflang="fr">Le Club des emprunteurs, dix-huit mois plus tard : de l'argument à l'institution</a></h4>
+<p class="d-topic-deck" lang="fr">En septembre 2024, une note précédente argumentait que la coordination des pays emprunteurs constituait un bien public mondial sous-produit — qu'elle bénéficiait à la stabilité …</p>
+<p class="pub-meta"><time datetime="2026-03-31">2026-03-31</time> · 11 min</p></div>
+</article>
+<article class="d-topic-article" data-publication="/policy/notes/ifi-allocation-geopolitique/">
+<a aria-hidden="true" class="d-topic-visual" href="/policy/notes/ifi-allocation-geopolitique/" tabindex="-1"><img alt="" decoding="async" height="720" loading="lazy" src="/editorial/illustrations/catalogue/notes-ifi-allocation-geopolitique_hu_c68bd175532bb5bd.webp" width="1280"/></a>
+<div><p class="pub-kicker">Note analytique</p>
+<h4 lang="fr"><a href="/policy/notes/ifi-allocation-geopolitique/" hreflang="fr">L'allocation géopolitique des IFI : quand les données confirment le soupçon</a></h4>
+<p class="d-topic-deck" lang="fr">Le soupçon est aussi vieux que les institutions elles-mêmes. Depuis la création du Fonds monétaire international et de la Banque mondiale à Bretton Woods en 1944, les pays en …</p>
+<p class="pub-meta"><time datetime="2026-03-31">2026-03-31</time> · 17 min</p></div>
+</article>
+<article class="d-topic-article" data-publication="/policy/notes/hickel-ajustement-structurel-proces/">
+<a aria-hidden="true" class="d-topic-visual" href="/policy/notes/hickel-ajustement-structurel-proces/" tabindex="-1"><img alt="" decoding="async" height="720" loading="lazy" src="/editorial/illustrations/catalogue/notes-hickel-ajustement-structurel-proces_hu_a33a9b839294ecb3.webp" width="1280"/></a>
+<div><p class="pub-kicker">Note analytique</p>
+<h4 lang="fr"><a href="/policy/notes/hickel-ajustement-structurel-proces/" hreflang="fr">L'ajustement structurel en procès : ce que les données montrent, ce que la méthode ne capture pas</a></h4>
+<p class="d-topic-deck" lang="fr">Le 26 mars 2026, Jason Hickel — anthropologue économique à l'Université autonome de Barcelone et figure intellectuelle du mouvement décroissant — a publié sur X : « Nous compilons …</p>
+<p class="pub-meta"><time datetime="2026-03-31">2026-03-31</time> · 15 min</p></div>
+</article>
+<article class="d-topic-article" data-publication="/policy/debates/hickel-ajustement-structurel/">
+<a aria-hidden="true" class="d-topic-visual" href="/policy/debates/hickel-ajustement-structurel/" tabindex="-1"><img alt="" decoding="async" height="720" loading="lazy" src="/editorial/illustrations/catalogue/debates-hickel-ajustement-structurel_hu_95a4ad021622efba.webp" width="1280"/></a>
+<div><p class="pub-kicker">Controverse</p>
+<h4 lang="fr"><a href="/policy/debates/hickel-ajustement-structurel/" hreflang="fr">Controverse : L'ajustement structurel en procès — ce que Hickel accuse, ce que les libertariens contestent, et ce que les spécialistes ne disent pas</a></h4>
+<p class="d-topic-deck" lang="fr">Le 25 mars 2026, Jostein Hauge, économiste de l'université de Cambridge spécialiste de politique industrielle, ouvre les hostilités sur X : « La Banque mondiale a reconnu que sa …</p>
+<p class="pub-meta"><time datetime="2026-03-31">2026-03-31</time> · 20 min</p></div>
+</article>
+<article class="d-topic-article" data-publication="/policy/notes/unleashing-development-banks-update-2026/">
+<a aria-hidden="true" class="d-topic-visual" href="/policy/notes/unleashing-development-banks-update-2026/" tabindex="-1"><img alt="" decoding="async" height="720" loading="lazy" src="/editorial/illustrations/catalogue/notes-unleashing-development-banks-update-2026_hu_2d5467a5adb73a11.webp" width="1280"/></a>
+<div><p class="pub-kicker">Note analytique</p>
+<h4 lang="fr"><a href="/policy/notes/unleashing-development-banks-update-2026/" hreflang="fr">Banques de développement en 2026 : l'optimisation ne suffit plus</a></h4>
+<p class="d-topic-deck" lang="fr">En juillet 2024, cette note plaidait pour un changement de paradigme dans le rôle des banques publiques de développement (BPD) : passer de la correction des défaillances de marché …</p>
+<p class="pub-meta"><time datetime="2026-03-31">2026-03-31</time> · 11 min</p></div>
+</article>
+<article class="d-topic-article" data-publication="/policy/notes/borrowers-club-coordination/">
+<a aria-hidden="true" class="d-topic-visual" href="/policy/notes/borrowers-club-coordination/" tabindex="-1"><img alt="" decoding="async" height="720" loading="lazy" src="/editorial/illustrations/catalogue/notes-borrowers-club-coordination_hu_22acd48e1142b95b.webp" width="1280"/></a>
+<div><p class="pub-kicker">Note analytique</p>
+<h4 lang="fr"><a href="/policy/notes/borrowers-club-coordination/" hreflang="fr">Le Club des emprunteurs : la coordination des débiteurs, bien public mondial sous-produit</a></h4>
+<p class="d-topic-deck" lang="fr">La discussion sur la réforme de l'architecture internationale de la dette souveraine tourne, depuis une décennie, autour d'un seul axe : la coordination des créanciers. Comment …</p>
+<p class="pub-meta"><time datetime="2024-09-15">2024-09-15</time> · 10 min</p></div>
+</article>
+<article class="d-topic-article" data-publication="/policy/notes/acceleration-reforme-afi/">
+<a aria-hidden="true" class="d-topic-visual" href="/policy/notes/acceleration-reforme-afi/" tabindex="-1"><img alt="" decoding="async" height="720" loading="lazy" src="/editorial/illustrations/catalogue/notes-acceleration-reforme-afi_hu_5ac3bb0dcfaf7333.webp" width="1280"/></a>
+<div><p class="pub-kicker">Note analytique</p>
+<h4 lang="fr"><a href="/policy/notes/acceleration-reforme-afi/" hreflang="fr">Accélération de la réforme de l'architecture financière internationale</a></h4>
+<p class="d-topic-deck" lang="fr">Les agendas chargés de l'automne 2024 — Assemblées annuelles de la Banque mondiale et du FMI, sommet du G20 sous présidence brésilienne, COP29 à Bakou — offraient une fenêtre …</p>
+<p class="pub-meta"><time datetime="2024-09-15">2024-09-15</time> · 10 min</p></div>
+</article>
+<article class="d-topic-article" data-publication="/policy/notes/unleashing-development-banks/">
+<a aria-hidden="true" class="d-topic-visual" href="/policy/notes/unleashing-development-banks/" tabindex="-1"><img alt="" decoding="async" height="720" loading="lazy" src="/editorial/illustrations/catalogue/notes-unleashing-development-banks_hu_cc210c875c0a2720.webp" width="1280"/></a>
+<div><p class="pub-kicker">Note analytique</p>
+<h4 lang="fr"><a href="/policy/notes/unleashing-development-banks/" hreflang="fr">Banques de développement : de la correction des marchés à leur transformation</a></h4>
+<p class="d-topic-deck" lang="fr">À six ans de l'échéance de l'Agenda 2030, les pays à revenu faible et intermédiaire doivent mobiliser 4 000 milliards de dollars par an pour investir dans la santé, les …</p>
+<p class="pub-meta"><time datetime="2024-07-10">2024-07-10</time> · 12 min</p></div>
+</article>
+</details></div></section>
+<section aria-labelledby="sujet-titre-gouvernance" class="d-topic" id="sujet-gouvernance"><header><h3 id="sujet-titre-gouvernance">Sommets, coalitions et trajectoires africaines</h3><p>Relier les négociations internationales aux choix de développement et d’infrastructure.</p></header><div class="d-topic-contents"><article class="d-topic-article" data-publication="/policy/reports/roads-forward-corridors-africains/">
+<a aria-hidden="true" class="d-topic-visual" href="/policy/reports/roads-forward-corridors-africains/" tabindex="-1"><span aria-label="Couverture de lecture Vigie : Roads Forward : connecter l'Afrique pour une prospérité partagée" class="vigie-cover vigie-cover--geopol" data-visual-family="vigie-report" role="img">
+<span aria-hidden="true" class="vigie-cover-motif"><svg fill="none" viewbox="0 0 400 560"><g stroke="currentColor" stroke-width="1.2"><path d="M170 120l100-35 85 90-42 110-120-20zm-70 190 120-20 70 110-100 95-105-70z"></path></g></svg></span>
+<span aria-hidden="true" class="vigie-cover-ghost">03</span>
+<span aria-hidden="true" class="vigie-cover-top"><span class="vigie-wordmark">Vigie<span class="vigie-sign"><i></i><b></b></span></span><span class="vigie-collection">Géoéconomie<small>Collection 03</small></span></span>
+<span aria-hidden="true" class="vigie-cover-copy"><span class="vigie-cover-kind"><i></i>Rapport</span><span class="vigie-cover-title">Roads Forward : connecter l'Afrique pour une prospérité partagée</span><span class="vigie-cover-date">2026</span></span>
+<span aria-hidden="true" class="vigie-cover-footer"><span>Eric Gabin Kilama</span><span>erickilama.com</span></span>
+</span>
+</a>
+<div><p class="pub-kicker">Rapport · Version publique en ligne</p>
+<h4 lang="fr"><a href="/policy/reports/roads-forward-corridors-africains/" hreflang="fr">Roads Forward : connecter l'Afrique pour une prospérité partagée</a></h4>
+<p class="d-topic-deck" lang="fr">Cadre orienté-mission pour faire des corridors routiers africains un bien commun continental. Le rapport propose un mécanisme — Roads Compact, gouvernance par jalons, adossement …</p>
+<p class="pub-meta"><time datetime="2026-06-16">2026-06-16</time> · 2 min</p></div>
+</article>
+<article class="d-topic-article" data-publication="/policy/notes/evian-desequilibres-mondiaux/">
+<a aria-hidden="true" class="d-topic-visual" href="/policy/notes/evian-desequilibres-mondiaux/" tabindex="-1"><img alt="" decoding="async" height="720" loading="lazy" src="/editorial/illustrations/evian-paper-latch-v1_hu_ace590ebe88abf53.webp" width="1280"/></a>
+<div><p class="pub-kicker">Note analytique · Version publique en ligne</p>
+<h4 lang="fr"><a href="/policy/notes/evian-desequilibres-mondiaux/" hreflang="fr">Évian et les déséquilibres mondiaux : le diagnostic juste, la cible à ne pas manquer</a></h4>
+<p class="d-topic-deck" lang="fr">La présidence française a fait des grands déséquilibres mondiaux l'enjeu central d'Évian, sur la base d'un mémo d'experts remarquablement lucide. Le risque n'est pas un diagnostic …</p>
+<p class="pub-meta"><time datetime="2026-06-15">2026-06-15</time> · 19 min</p></div>
+</article>
+<article class="d-topic-article" data-publication="/policy/notes/ce-qui-se-joue-a-evian-3jours/">
+<a aria-hidden="true" class="d-topic-visual" href="/policy/notes/ce-qui-se-joue-a-evian-3jours/" tabindex="-1"><img alt="" decoding="async" height="720" loading="lazy" src="/editorial/illustrations/evian-paper-latch-v1_hu_ace590ebe88abf53.webp" width="1280"/></a>
+<div><p class="pub-kicker">Note analytique · Version publique en ligne</p>
+<h4 lang="fr"><a href="/policy/notes/ce-qui-se-joue-a-evian-3jours/" hreflang="fr">Ce qui se joue à Évian</a></h4>
+<p class="d-topic-deck" lang="fr">Le G7 se réunit trois jours à Évian, sans communiqué unique — par choix. Trois lignes de force structurent le sommet : réduction des déséquilibres et sécurité économique, refonte …</p>
+<p class="pub-meta"><time datetime="2026-06-15">2026-06-15</time> · 4 min</p></div>
+</article>
+<article class="d-topic-article" data-publication="/policy/notes/ce-que-la-france-peut-porter-a-evian/">
+<a aria-hidden="true" class="d-topic-visual" href="/policy/notes/ce-que-la-france-peut-porter-a-evian/" tabindex="-1"><img alt="" decoding="async" height="720" loading="lazy" src="/editorial/illustrations/evian-paper-latch-v1_hu_ace590ebe88abf53.webp" width="1280"/></a>
+<div><p class="pub-kicker">Note analytique · Version publique en ligne</p>
+<h4 lang="fr"><a href="/policy/notes/ce-que-la-france-peut-porter-a-evian/" hreflang="fr">Ce que la France peut porter à Évian</a></h4>
+<p class="d-topic-deck" lang="fr">Le débat d'Évian ne se gagnera pas sur les volumes que le G7 n'a plus, mais sur la crédibilité de ce qu'il promet. Quatre propositions que la présidence française peut porter — …</p>
+<p class="pub-meta"><time datetime="2026-06-15">2026-06-15</time> · 6 min</p></div>
+</article>
+<details class="d-topic-archives"><summary>Les autres analyses de ce sujet</summary><article class="d-topic-article" data-publication="/policy/notes/ce-qui-se-joue-a-evian/">
+<a aria-hidden="true" class="d-topic-visual" href="/policy/notes/ce-qui-se-joue-a-evian/" tabindex="-1"><img alt="" decoding="async" height="720" loading="lazy" src="/editorial/illustrations/catalogue/01-briefs-apd-g7-spring-meetings_hu_b8ceb8c1204cfaa0.webp" width="1280"/></a>
+<div><p class="pub-kicker">Note analytique · Version publique en ligne</p>
+<h4 lang="fr"><a href="/policy/notes/ce-qui-se-joue-a-evian/" hreflang="fr">À Évian, le partenariat à l'épreuve de l'effondrement de l'aide</a></h4>
+<p class="d-topic-deck" lang="fr">À la veille du sommet d'Évian (15-17 juin 2026), la présidence française inscrit la réforme des partenariats de développement comme deuxième priorité de sa filière Finances au …</p>
+<p class="pub-meta"><time datetime="2026-06-13">2026-06-13</time> · 7 min</p></div>
+</article>
+<article class="d-topic-article" data-publication="/policy/notes/africa-forward-nairobi-coherence-francaise/">
+<a aria-hidden="true" class="d-topic-visual" href="/policy/notes/africa-forward-nairobi-coherence-francaise/" tabindex="-1"><img alt="" decoding="async" height="853" loading="lazy" src="/editorial/illustrations/nairobi-distinct-instruments-v1_hu_b799c513838b0759.webp" width="1280"/></a>
+<div><p class="pub-kicker">Note analytique</p>
+<h4 lang="fr"><a href="/policy/notes/africa-forward-nairobi-coherence-francaise/" hreflang="fr">Africa Forward Nairobi : le test de cohérence française</a></h4>
+<p class="d-topic-deck" lang="fr">Le sommet Africa Forward de Nairobi (11-12 mai 2026), co-présidé par Macron et Ruto, constitue le premier exercice de politique africaine de la France en pays anglophone non ancien …</p>
+<p class="pub-meta"><time datetime="2026-05-15">2026-05-15</time> · 18 min</p></div>
+</article>
+<article class="d-topic-article" data-publication="/policy/notes/zero-tarif-chine-afrique-nairobi/">
+<a aria-hidden="true" class="d-topic-visual" href="/policy/notes/zero-tarif-chine-afrique-nairobi/" tabindex="-1"><img alt="" decoding="async" height="720" loading="lazy" src="/editorial/illustrations/market-access-missing-link-v1_hu_3ca94bed29dadbe1.webp" width="1280"/></a>
+<div><p class="pub-kicker">Note analytique</p>
+<h4 lang="fr"><a href="/policy/notes/zero-tarif-chine-afrique-nairobi/" hreflang="fr">Zéro-tarif chinois pour l'Afrique : compétition d'offres avant Nairobi</a></h4>
+<p class="d-topic-deck" lang="fr">La Chine accorde depuis le 1er mai 2026 un accès zéro-tarif sur 100 % des lignes tarifaires aux 53 pays africains avec lesquels elle entretient des relations diplomatiques -- …</p>
+<p class="pub-meta"><time datetime="2026-04-06">2026-04-06</time> · 18 min</p></div>
+</article>
+<article class="d-topic-article" data-publication="/policy/notes/triangle_impossible_evian/">
+<a aria-hidden="true" class="d-topic-visual" href="/policy/notes/triangle_impossible_evian/" tabindex="-1"><img alt="" decoding="async" height="720" loading="lazy" src="/editorial/illustrations/catalogue/55-notes-triangle-impossible-evian_hu_8381017d92b4e7de.webp" width="1280"/></a>
+<div><p class="pub-kicker">Note analytique</p>
+<h4 lang="fr"><a href="/policy/notes/triangle_impossible_evian/" hreflang="fr">Le triangle impossible d'Évian : Ukraine, réarmement et Afrique sous présidence française</a></h4>
+<p class="d-topic-deck" lang="fr">La présidence française du G7 repose sur trois piliers affichés par Barrot à Munich (14 février 2026) : sécurité euro-atlantique et Ukraine, partenariats et développement, …</p>
+<p class="pub-meta"><time datetime="2026-03-31">2026-03-31</time> · 16 min</p></div>
+</article>
+<article class="d-topic-article" data-publication="/policy/notes/france-presidence-g7-contraintes/">
+<a aria-hidden="true" class="d-topic-visual" href="/policy/notes/france-presidence-g7-contraintes/" tabindex="-1"><img alt="" decoding="async" height="720" loading="lazy" src="/editorial/illustrations/catalogue/notes-france-presidence-g7-contraintes_hu_c32a7f1aab9fe8a8.webp" width="1280"/></a>
+<div><p class="pub-kicker">Note analytique</p>
+<h4 lang="fr"><a href="/policy/notes/france-presidence-g7-contraintes/" hreflang="fr">La France au G7 : présider sous contrainte</a></h4>
+<p class="d-topic-deck" lang="fr">La France a pris la présidence du G7 le 1er janvier 2026, avec pour point culminant le sommet des chefs d'État et de gouvernement à Évian-les-Bains du 15 au 17 juin. Le choix …</p>
+<p class="pub-meta"><time datetime="2026-03-31">2026-03-31</time> · 12 min</p></div>
+</article>
+<article class="d-topic-article" data-publication="/policy/notes/afrique-triangle-evian/">
+<a aria-hidden="true" class="d-topic-visual" href="/policy/notes/afrique-triangle-evian/" tabindex="-1"><img alt="" decoding="async" height="720" loading="lazy" src="/editorial/illustrations/catalogue/notes-apd-defense-reallocation_hu_c0ad92646a55215.webp" width="1280"/></a>
+<div><p class="pub-kicker">Note analytique</p>
+<h4 lang="fr"><a href="/policy/notes/afrique-triangle-evian/" hreflang="fr">L'Afrique dans le triangle d'Évian : le continent perdant de la présidence française du G7</a></h4>
+<p class="d-topic-deck" lang="fr">Le sommet du G7 d'Évian (15-17 juin 2026) se prépare dans un contexte de compétition budgétaire sans précédent entre trois agendas majeurs de l'Occident : la reconstruction de …</p>
+<p class="pub-meta"><time datetime="2026-03-31">2026-03-31</time> · 15 min</p></div>
+</article>
+<article class="d-topic-article" data-publication="/policy/notes/routes-rail-afrique-update-2026/">
+<a aria-hidden="true" class="d-topic-visual" href="/policy/notes/routes-rail-afrique-update-2026/" tabindex="-1"><img alt="" decoding="async" height="720" loading="lazy" src="/editorial/illustrations/catalogue/notes-routes-rail-afrique-update-2026_hu_c58eb23f7bf7e32d.webp" width="1280"/></a>
+<div><p class="pub-kicker">Note analytique</p>
+<h4 lang="fr"><a href="/policy/notes/routes-rail-afrique-update-2026/" hreflang="fr">Infrastructures africaines en 2026 : le corridor de Lobito, la ZLECAf et la nouvelle géopolitique du transport</a></h4>
+<p class="d-topic-deck" lang="fr">Depuis notre analyse de septembre 2024 sur les investissements optimaux en infrastructures de transport en Afrique, le paysage a significativement évolué. Trois développements …</p>
+<p class="pub-meta"><time datetime="2026-03-31">2026-03-31</time> · 10 min</p></div>
+</article>
+<article class="d-topic-article" data-publication="/policy/briefs/polycrisis-evian/">
+<a aria-hidden="true" class="d-topic-visual" href="/policy/briefs/polycrisis-evian/" tabindex="-1"><img alt="" decoding="async" height="720" loading="lazy" src="/editorial/illustrations/catalogue/briefs-polycrisis-evian_hu_c5fe444b973a8b7e.webp" width="1280"/></a>
+<div><p class="pub-kicker">Policy brief</p>
+<h4 lang="fr"><a href="/policy/briefs/polycrisis-evian/" hreflang="fr">Polycrisis 2026 : ce que le G7 d'Évian peut encore faire</a></h4>
+<p class="d-topic-deck" lang="fr">L'administration Trump II active simultanément trois canaux de crise — financier, commercial, énergétique — dont la convergence vers un noeud causal commun engendre des dynamiques …</p>
+<p class="pub-meta"><time datetime="2026-03-30">2026-03-30</time> · 12 min</p></div>
+</article>
+<article class="d-topic-article" data-publication="/policy/notes/bilan-g7-mae/">
+<a aria-hidden="true" class="d-topic-visual" href="/policy/notes/bilan-g7-mae/" tabindex="-1"><img alt="" decoding="async" height="720" loading="lazy" src="/editorial/illustrations/catalogue/notes-bilan-g7-mae_hu_cb7b073ba0443a38.webp" width="1280"/></a>
+<div><p class="pub-kicker">Note analytique</p>
+<h4 lang="fr"><a href="/policy/notes/bilan-g7-mae/" hreflang="fr">Bilan G7 MAE Vaux-de-Cernay : la désescalade conditionnelle comme doctrine française</a></h4>
+<p class="d-topic-deck" lang="fr">La première réunion ministérielle des Affaires étrangères du G7 sous présidence française, tenue les 26 et 27 mars 2026 à l'abbaye de Vaux-de-Cernay, a révélé une reconfiguration …</p>
+<p class="pub-meta"><time datetime="2026-03-29">2026-03-29</time> · 10 min</p></div>
+</article>
+<article class="d-topic-article" data-publication="/policy/notes/routes-rail-afrique/">
+<a aria-hidden="true" class="d-topic-visual" href="/policy/notes/routes-rail-afrique/" tabindex="-1"><img alt="" decoding="async" height="720" loading="lazy" src="/editorial/illustrations/catalogue/notes-routes-rail-afrique_hu_ebeb34452e965e5a.webp" width="1280"/></a>
+<div><p class="pub-kicker">Note analytique</p>
+<h4 lang="fr"><a href="/policy/notes/routes-rail-afrique/" hreflang="fr">Routes, rail et développement africain : une analyse des investissements optimaux</a></h4>
+<p class="d-topic-deck" lang="fr">Malgré une croissance économique notable sur les deux dernières décennies, le déficit infrastructurel persistant du continent africain — particulièrement dans les réseaux routiers …</p>
+<p class="pub-meta"><time datetime="2024-09-05">2024-09-05</time> · 10 min</p></div>
+</article>
+</details></div></section>
+</section>
+<section class="d-paths" id="parcours"><h2 class="d-heading">Recherche, données, prospective</h2><div><a class="d-path" href="/research/#publication-oil-aid-allocation"><h3>Pétrole et allocation de l’aide <span aria-hidden="true">↗</span></h3></a><a class="d-path" href="/research/#publication-donors-competition-africa"><h3>La concurrence entre donateurs <span aria-hidden="true">↗</span></h3></a><a class="d-path" href="/data/?indicator=oda"><h3>Comparer l’aide publique au développement <span aria-hidden="true">↗</span></h3></a><a class="d-path" href="/foresight/?dossier=development"><h3>Explorer les trajectoires de l’aide <span aria-hidden="true">↗</span></h3></a></div></section>
+<section class="d-more d-complete"><h2 class="d-heading">Rechercher dans le dossier</h2><p>Retrouver une publication par mot-clé, thème ou format. Les éditions antérieures restent accessibles dans les sujets ci-dessus.</p><a class="pub-link" href="/policy/catalogue/?dossier=financement#catalogue">Retrouver toutes les analyses du dossier →</a></section>
+</main>
+<footer class="ek-foot site-footer"><a class="ek-wordmark" href="/">Eric Kilama</a>
+<nav aria-label="Lectures et informations"><a href="/about/">À propos</a><a href="/policy/catalogue/">Toutes les analyses</a><a href="/library/">Bibliothèque de données</a><a href="/index.xml">RSS</a><a href="mailto:kilamaericgabin@yahoo.fr">Contact</a><a href="/trust/">Authenticité et sécurité</a></nav>
+<p>© 2026 Eric Gabin Kilama</p>
+</footer>
+<script>
+(function() {
+  var header = document.querySelector('.site-header');
+  if (!header) return;
+  window.addEventListener('scroll', function() {
+    header.classList.toggle('scrolled', window.scrollY > 40);
+  });
+})();
+</script>
+<script defer="" src="/js/site-continuity.js"></script>
+<script defer="" src="/js/public-document-access.js"></script></body>
+</html>

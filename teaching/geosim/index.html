@@ -1,14 +1,15 @@
 <!DOCTYPE html>
-<html lang="fr">
+
+<html data-site-layout="complete" lang="fr">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>GeoSim — Macro Shock Simulator | Eric Kilama Teaching Lab</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
-  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.7/dist/chart.umd.min.js"></script>
-  <style>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>GeoSim — Macro Shock Simulator | Eric Kilama Teaching Lab</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500;700&amp;family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.7/dist/chart.umd.min.js"></script>
+<style>
     :root {
       --navy: #1B2A4A;
       --blue-fpsq: #2C5F8A;
@@ -877,367 +878,327 @@
       }
     }
   </style>
-</head>
-<body>
-  <header class="geosim-header">
-    <div class="geosim-brand">
-      <span class="geosim-logo">GeoSim</span>
-      <span class="geosim-title">Macro Shock Simulator</span>
-      <span class="geosim-tag">Démonstrateur pédagogique</span>
-    </div>
-    <a class="geosim-back" href="/teaching/">&larr; Teaching Lab</a>
-  </header>
-
-  <main class="geosim-main">
-    <section class="hero-grid">
-      <div class="intro-panel">
-        <div class="eyebrow">Décider · Observer · Réviser · Débriefer</div>
-        <h1>Simuler la transmission économique d'un choc géopolitique</h1>
-        <p class="standfirst">
+<link href="/css/site-continuity.css" rel="stylesheet"/><link href="/css/section-navigation.css" rel="stylesheet"/><script defer="True" src="/js/section-navigation.js?v=75c99e7d357cd1b0"></script></head>
+<body data-tool-surface="teaching"><a class="skip-link" href="#tool-content">Aller au contenu</a><header class="mast ek-mast"><a class="wordmark ek-wordmark" href="/">Eric Kilama<span>Économie · Géopolitique · Prospective</span></a><nav aria-label="Navigation principale" class="ek-primary"><div class="ek-nav-item"><a href="/research/">Recherche</a><details class="ek-nav-group"><summary aria-label="Rubriques : Recherche"></summary><div class="ek-nav-panel"><div class="ek-nav-intro"><a href="/research/">Recherche ↗</a><p>Les questions, les articles et leurs méthodes.</p></div><div class="ek-nav-links"><a href="/research/#publications">Articles publiés</a><a href="/research/#manuscripts">Manuscrits</a><a href="/research/#fields">Questions de recherche</a><a href="/research/#methods">Données et méthodes</a><a href="/figures/?figure=oil-aid-reported-coefficients">Lire les résultats en figures</a></div></div></details></div><div class="ek-nav-item"><a href="/policy/">Policy</a><details class="ek-nav-group"><summary aria-label="Rubriques : Policy"></summary><div class="ek-nav-panel"><div class="ek-nav-intro"><a href="/policy/">Policy ↗</a><p>Entrer par un sujet, suivre un dossier, retrouver un texte.</p></div><div class="ek-nav-links"><a href="/policy/dossiers/puissance/">Puissances et interdépendances</a><a href="/policy/dossiers/entreprises/">Entreprises et chaînes de valeur</a><a href="/policy/dossiers/normes-expertise/">Normes et expertise</a><a href="/policy/dossiers/financement/">Finance et développement</a><a href="/policy/dossiers/energie/">Énergie et ressources</a><a href="/policy/#weekly-figure">Le Graphique de la semaine</a><a href="/policy/catalogue/">Toutes les analyses</a><a href="/reports/">Rapports de fond</a></div></div></details></div><div class="ek-nav-item"><a href="/data/">Données</a><details class="ek-nav-group"><summary aria-label="Rubriques : Données"></summary><div class="ek-nav-panel"><div class="ek-nav-intro"><a href="/data/">Données ↗</a><p>Des chocs aux expositions : explorer les mesures et leur portée.</p></div><div class="ek-nav-links"><a href="/panorama/">Panorama économique</a><a href="/figures/">Données et résultats en figures</a><a href="/data/#questions">Partir d’une question</a><a href="/data/?view=observations">Séries et observations</a><a href="/data/?view=indices&amp;index=gvi">Expositions géoéconomiques</a><a href="/data/?view=indices&amp;index=fsci">Coûts de diversification</a><a href="/data/?view=sources">Sources et méthodes</a><a href="/data/#constructed">Modèles, prototypes et archives</a><a href="/library/">Bibliothèque de données</a><a href="/data/#data-views">Toutes les explorations</a></div></div></details></div><div class="ek-nav-item"><a href="/foresight/">Prospective</a><details class="ek-nav-group"><summary aria-label="Rubriques : Prospective"></summary><div class="ek-nav-panel"><div class="ek-nav-intro"><a href="/foresight/">Prospective ↗</a><p>Futurs possibles, quantification et conditions de décision.</p></div><div class="ek-nav-links"><a href="/foresight/#dossiers">Les dossiers</a><a href="/foresight/dossiers/ormuz/">Ormuz et approvisionnements</a><a href="/foresight/dossiers/polycrisis/">Crises et transmissions</a><a href="/foresight/dossiers/development/">Financement du développement</a><a href="/foresight/#approach">Notre approche</a><a href="/foresight/#revision">Réviser les hypothèses</a></div></div></details></div><div class="ek-nav-item"><a aria-current="page" href="/teaching/">Enseignement</a><details class="ek-nav-group"><summary aria-label="Rubriques : Enseignement"></summary><div class="ek-nav-panel"><div class="ek-nav-intro"><a href="/teaching/">Enseignement ↗</a><p>Travailler les mécanismes, les données et le jugement.</p></div><div class="ek-nav-links"><a href="/teaching/#workshops">Ateliers</a><a href="/teaching/#courses">Cours</a><a href="/teaching/#resources">Supports et ressources</a></div></div></details></div><div class="ek-nav-item"><a href="/reports/">Rapports</a><details class="ek-nav-group"><summary aria-label="Rubriques : Rapports"></summary><div class="ek-nav-panel"><div class="ek-nav-intro"><a href="/reports/">Rapports ↗</a><p>Des études au long cours et leurs dossiers de lecture.</p></div><div class="ek-nav-links"><a href="/reports/">Tous les rapports</a><a href="/policy/catalogue/">Notes et policy briefs</a><a href="/research/#publications">Articles de recherche</a></div></div></details></div></nav><a class="language" href="/en/teaching/" lang="en" title="English teaching index; this workshop is in French">EN</a></header>
+<main class="geosim-main" id="tool-content">
+<section class="hero-grid">
+<div class="intro-panel">
+<div class="eyebrow">Décider · Observer · Réviser · Débriefer</div>
+<h1>Simuler la transmission économique d'un choc géopolitique</h1>
+<p class="standfirst">
           Ce démonstrateur transforme un scénario géopolitique en exercice de politique économique. L'étudiant prend des décisions trimestre après trimestre, observe leurs effets sur l'inflation, les marges des PME, le crédit et les spreads, puis produit une note de décision.
         </p>
-        <div class="learning-contract" aria-label="Contrat pédagogique">
-          <div class="contract-step">
-            <span>1. Briefing</span>
-            <small>Lire le choc, les canaux et l'objectif du tour.</small>
-          </div>
-          <div class="contract-step">
-            <span>2. Décision</span>
-            <small>Choisir des leviers concrets avec coûts et délais.</small>
-          </div>
-          <div class="contract-step">
-            <span>3. Dashboard</span>
-            <small>Comparer la trajectoire jouée à une référence passive.</small>
-          </div>
-          <div class="contract-step">
-            <span>4. Débrief</span>
-            <small>Identifier les arbitrages et rédiger une note.</small>
-          </div>
-        </div>
-      </div>
-
-      <aside class="status-panel">
-        <div class="status-grid">
-          <div class="status-item">
-            <span class="status-label">Tour courant</span>
-            <span class="status-value" id="status-quarter">T1/8</span>
-          </div>
-          <div class="status-item">
-            <span class="status-label">Scénario actif</span>
-            <span class="status-value" id="status-scenario">Embargo</span>
-          </div>
-          <div class="status-item">
-            <span class="status-label">Runs comparés</span>
-            <span class="status-value" id="status-runs">0</span>
-          </div>
-        </div>
-        <p class="status-copy">
+<div aria-label="Contrat pédagogique" class="learning-contract">
+<div class="contract-step">
+<span>1. Briefing</span>
+<small>Lire le choc, les canaux et l'objectif du tour.</small>
+</div>
+<div class="contract-step">
+<span>2. Décision</span>
+<small>Choisir des leviers concrets avec coûts et délais.</small>
+</div>
+<div class="contract-step">
+<span>3. Dashboard</span>
+<small>Comparer la trajectoire jouée à une référence passive.</small>
+</div>
+<div class="contract-step">
+<span>4. Débrief</span>
+<small>Identifier les arbitrages et rédiger une note.</small>
+</div>
+</div>
+</div>
+<aside class="status-panel">
+<div class="status-grid">
+<div class="status-item">
+<span class="status-label">Tour courant</span>
+<span class="status-value" id="status-quarter">T1/8</span>
+</div>
+<div class="status-item">
+<span class="status-label">Scénario actif</span>
+<span class="status-value" id="status-scenario">Embargo</span>
+</div>
+<div class="status-item">
+<span class="status-label">Runs comparés</span>
+<span class="status-value" id="status-runs">0</span>
+</div>
+</div>
+<p class="status-copy">
           Modèle stylisé, non prédictif : il sert à faire apparaître les mécanismes et les arbitrages, pas à produire une prévision macroéconomique.
         </p>
-      </aside>
-    </section>
-
-    <section style="max-width:1100px;margin:0 auto;padding:1.5rem 2rem 2rem;">
-      <details open style="border:1px solid var(--border-light);border-radius:3px;background:var(--paper);">
-        <summary style="cursor:pointer;padding:0.9rem 1.2rem;font-family:Inter,sans-serif;font-weight:700;font-size:1rem;color:var(--navy);background:var(--ivory-deep);border-radius:3px;display:flex;align-items:center;gap:0.6rem;">
-          <span style="font-size:1.15rem;">&#9432;</span> Comment utiliser ce simulateur
+</aside>
+</section>
+<section style="max-width:1100px;margin:0 auto;padding:1.5rem 2rem 2rem;">
+<details open="" style="border:1px solid var(--border-light);border-radius:3px;background:var(--paper);">
+<summary style="cursor:pointer;padding:0.9rem 1.2rem;font-family:Inter,sans-serif;font-weight:700;font-size:1rem;color:var(--navy);background:var(--ivory-deep);border-radius:3px;display:flex;align-items:center;gap:0.6rem;">
+<span style="font-size:1.15rem;">ⓘ</span> Comment utiliser ce simulateur
         </summary>
-        <div style="padding:1.2rem 1.4rem;font-family:'Source Serif 4',serif;font-size:0.93rem;line-height:1.65;color:var(--anthracite);">
-
-          <p style="margin:0 0 1rem;"><strong style="color:var(--navy);">Objectif.</strong> Vous êtes membre d'un comité de politique économique. Un choc géopolitique frappe l'économie : vous devez décider, trimestre après trimestre, de la réponse à apporter — puis évaluer la cohérence de votre stratégie.</p>
-
-          <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1rem;margin:1rem 0 1.2rem;">
-            <div style="border-left:3px solid var(--blue-fpsq);padding:0.6rem 0.8rem;background:var(--ivory-deep);border-radius:0 2px 2px 0;">
-              <strong style="font-family:Inter,sans-serif;font-size:0.82rem;color:var(--navy);">Étape 1 — Choisir un scénario</strong>
-              <p style="margin:0.3rem 0 0;font-size:0.85rem;">Chaque scénario active des canaux de transmission différents (coûts, incertitude, crédit, demande). Lisez le briefing avant de commencer.</p>
-            </div>
-            <div style="border-left:3px solid var(--blue-fpsq);padding:0.6rem 0.8rem;background:var(--ivory-deep);border-radius:0 2px 2px 0;">
-              <strong style="font-family:Inter,sans-serif;font-size:0.82rem;color:var(--navy);">Étape 2 — Décider (×8 trimestres)</strong>
-              <p style="margin:0.3rem 0 0;font-size:0.85rem;">À chaque tour, choisissez vos 4 leviers (taux, garantie, budget, approvisionnement), puis cliquez « Simuler le trimestre ». Observez le feedback et les KPIs avant le tour suivant.</p>
-            </div>
-            <div style="border-left:3px solid var(--blue-fpsq);padding:0.6rem 0.8rem;background:var(--ivory-deep);border-radius:0 2px 2px 0;">
-              <strong style="font-family:Inter,sans-serif;font-size:0.82rem;color:var(--navy);">Étape 3 — Analyser le débrief</strong>
-              <p style="margin:0.3rem 0 0;font-size:0.85rem;">Après 8 tours, un score de résilience et des observations identifient votre « doctrine ». Enregistrez le run, rejouez avec une autre stratégie, comparez.</p>
-            </div>
-            <div style="border-left:3px solid var(--blue-fpsq);padding:0.6rem 0.8rem;background:var(--ivory-deep);border-radius:0 2px 2px 0;">
-              <strong style="font-family:Inter,sans-serif;font-size:0.82rem;color:var(--navy);">Étape 4 — Rédiger la note</strong>
-              <p style="margin:0.3rem 0 0;font-size:0.85rem;">Produisez une note de décision (1-2 pages) : diagnostic du choc, justification de votre stratégie, arbitrages assumés, recommandation pour la suite.</p>
-            </div>
-          </div>
-
-          <div style="border-top:1px solid var(--border-light);padding-top:0.9rem;margin-top:0.5rem;">
-            <strong style="font-family:Inter,sans-serif;font-size:0.85rem;color:var(--navy);">Critères d'évaluation</strong>
-            <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:0.6rem;margin-top:0.5rem;font-size:0.84rem;">
-              <div><span style="color:var(--blue-fpsq);font-weight:600;">1. Cohérence de la doctrine</span> — Les décisions suivent-elles une logique identifiable (stabilisation monétaire, bouclier budgétaire, résilience structurelle) ?</div>
-              <div><span style="color:var(--blue-fpsq);font-weight:600;">2. Maîtrise des arbitrages</span> — L'étudiant identifie-t-il que protéger les marges coûte du déficit, que le taux freine le crédit, que la diversification est lente ?</div>
-              <div><span style="color:var(--blue-fpsq);font-weight:600;">3. Lecture des boucles</span> — La note mentionne-t-elle les rétroactions (dette → spread → crédit, inflation → marges, charge d'intérêts → déficit) ?</div>
-              <div><span style="color:var(--blue-fpsq);font-weight:600;">4. Qualité de la note</span> — Diagnostic structuré, pas de narration chronologique tour par tour ; capacité à hiérarchiser les enjeux.</div>
-            </div>
-          </div>
-
-          <div style="border-top:1px solid var(--border-light);padding-top:0.9rem;margin-top:0.9rem;">
-            <strong style="font-family:Inter,sans-serif;font-size:0.85rem;color:var(--navy);">Ancrage théorique et empirique</strong>
-            <p style="margin:0.4rem 0 0;font-size:0.84rem;">Le modèle stylise les mécanismes de transmission étudiés dans la littérature macro récente. Les canaux s'appuient sur : la transmission des chocs d'offre aux prix (Kilian, 2009 ; Blanchard & Galí, 2007), les multiplicateurs budgétaires en situation de stress (Blanchard & Leigh, 2013 ; Auerbach & Gorodnichenko, 2012), la boucle dette-spread souverain (Corsetti et al., 2013 ; Bocola, 2016), et l'impact du rationnement de crédit sur les PME (Bernanke, Gertler & Gilchrist, 1999 — accélérateur financier). Les ordres de grandeur sont calibrés sur la crise énergétique européenne de 2022-2023 et les sanctions financières post-février 2022.</p>
-          </div>
-
-          <p style="margin:0.9rem 0 0;font-size:0.82rem;color:var(--text-secondary);font-style:italic;">Durée indicative : 45-60 min (10 min briefing, 25-30 min simulation, 15-20 min note). L'exercice peut être réalisé en individuel ou en groupe (comité de 3-4 étudiants).</p>
-        </div>
-      </details>
-    </section>
-
-    <section class="scenario-panel" aria-label="Sélection du scénario">
-      <div class="scenario-header">
-        <div>
-          <div class="eyebrow">Scénarios</div>
-          <h2>Choisir le choc à jouer</h2>
-        </div>
-        <p class="scenario-note">Chaque scénario modifie les canaux dominants : coûts importés, incertitude financière, crédit, demande externe ou dépendance fournisseur.</p>
-      </div>
-      <div class="scenario-grid" id="scenario-grid"></div>
-    </section>
-
-    <div class="simulation-header">
-      <div>
-        <div class="eyebrow">Simulation séquentielle</div>
-        <h2>Prendre une décision par trimestre</h2>
-      </div>
-      <div class="phase-rail" aria-label="Phases pédagogiques">
-        <span class="phase-step active">Briefing</span>
-        <span class="phase-step active">Décision</span>
-        <span class="phase-step">Observation</span>
-        <span class="phase-step">Révision</span>
-        <span class="phase-step">Débrief</span>
-      </div>
-    </div>
-
-    <section class="simulation-grid">
-      <div class="decision-panel">
-        <div class="briefing-box">
-          <h3 id="round-title">T1 — Le choc arrive dans les prix importés</h3>
-          <p id="round-briefing">Choisissez une réponse initiale. Les effets de diversification sont lents ; les garanties de crédit protègent plus vite les PME, mais elles n'annulent pas le choc de coût.</p>
-        </div>
-
-        <div id="decision-controls"></div>
-
-        <div class="decision-actions">
-          <button class="primary-btn" id="advance-btn">Simuler le trimestre</button>
-          <button class="secondary-btn" id="save-run-btn" disabled>Enregistrer le run</button>
-          <button class="ghost-btn" id="reset-btn">Réinitialiser</button>
-        </div>
-      </div>
-
-      <div class="dashboard-panel">
-        <div class="kpi-grid">
-          <div class="kpi-card">
-            <span>Inflation</span>
-            <strong id="kpi-inflation">2,1%</strong>
-            <small id="kpi-inflation-note">point de départ</small>
-          </div>
-          <div class="kpi-card">
-            <span>Marge PME</span>
-            <strong id="kpi-margin">11,5%</strong>
-            <small id="kpi-margin-note">marge nette</small>
-          </div>
-          <div class="kpi-card">
-            <span>Crédit</span>
-            <strong id="kpi-credit">100</strong>
-            <small id="kpi-credit-note">indice conditions</small>
-          </div>
-          <div class="kpi-card">
-            <span>Spread</span>
-            <strong id="kpi-spread">80 pb</strong>
-            <small id="kpi-spread-note">vs Bund</small>
-          </div>
-          <div class="kpi-card">
-            <span>Dette</span>
-            <strong id="kpi-debt">92%</strong>
-            <small id="kpi-debt-note">PIB</small>
-          </div>
-          <div class="kpi-card">
-            <span>Résilience</span>
-            <strong id="kpi-resilience">82</strong>
-            <small id="kpi-resilience-note">indice 0-100</small>
-          </div>
-        </div>
-
-        <div class="feedback-box">
-          <div class="feedback-head">
-            <span>Feedback adaptatif</span>
-            <strong id="feedback-status">Avant décision</strong>
-          </div>
-          <div class="feedback-body" id="feedback-body">
+<div style="padding:1.2rem 1.4rem;font-family:'Source Serif 4',serif;font-size:0.93rem;line-height:1.65;color:var(--anthracite);">
+<p style="margin:0 0 1rem;"><strong style="color:var(--navy);">Objectif.</strong> Vous êtes membre d'un comité de politique économique. Un choc géopolitique frappe l'économie : vous devez décider, trimestre après trimestre, de la réponse à apporter — puis évaluer la cohérence de votre stratégie.</p>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1rem;margin:1rem 0 1.2rem;">
+<div style="border-left:3px solid var(--blue-fpsq);padding:0.6rem 0.8rem;background:var(--ivory-deep);border-radius:0 2px 2px 0;">
+<strong style="font-family:Inter,sans-serif;font-size:0.82rem;color:var(--navy);">Étape 1 — Choisir un scénario</strong>
+<p style="margin:0.3rem 0 0;font-size:0.85rem;">Chaque scénario active des canaux de transmission différents (coûts, incertitude, crédit, demande). Lisez le briefing avant de commencer.</p>
+</div>
+<div style="border-left:3px solid var(--blue-fpsq);padding:0.6rem 0.8rem;background:var(--ivory-deep);border-radius:0 2px 2px 0;">
+<strong style="font-family:Inter,sans-serif;font-size:0.82rem;color:var(--navy);">Étape 2 — Décider (×8 trimestres)</strong>
+<p style="margin:0.3rem 0 0;font-size:0.85rem;">À chaque tour, choisissez vos 4 leviers (taux, garantie, budget, approvisionnement), puis cliquez « Simuler le trimestre ». Observez le feedback et les KPIs avant le tour suivant.</p>
+</div>
+<div style="border-left:3px solid var(--blue-fpsq);padding:0.6rem 0.8rem;background:var(--ivory-deep);border-radius:0 2px 2px 0;">
+<strong style="font-family:Inter,sans-serif;font-size:0.82rem;color:var(--navy);">Étape 3 — Analyser le débrief</strong>
+<p style="margin:0.3rem 0 0;font-size:0.85rem;">Après 8 tours, un score de résilience et des observations identifient votre « doctrine ». Enregistrez le run, rejouez avec une autre stratégie, comparez.</p>
+</div>
+<div style="border-left:3px solid var(--blue-fpsq);padding:0.6rem 0.8rem;background:var(--ivory-deep);border-radius:0 2px 2px 0;">
+<strong style="font-family:Inter,sans-serif;font-size:0.82rem;color:var(--navy);">Étape 4 — Rédiger la note</strong>
+<p style="margin:0.3rem 0 0;font-size:0.85rem;">Produisez une note de décision (1-2 pages) : diagnostic du choc, justification de votre stratégie, arbitrages assumés, recommandation pour la suite.</p>
+</div>
+</div>
+<div style="border-top:1px solid var(--border-light);padding-top:0.9rem;margin-top:0.5rem;">
+<strong style="font-family:Inter,sans-serif;font-size:0.85rem;color:var(--navy);">Critères d'évaluation</strong>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:0.6rem;margin-top:0.5rem;font-size:0.84rem;">
+<div><span style="color:var(--blue-fpsq);font-weight:600;">1. Cohérence de la doctrine</span> — Les décisions suivent-elles une logique identifiable (stabilisation monétaire, bouclier budgétaire, résilience structurelle) ?</div>
+<div><span style="color:var(--blue-fpsq);font-weight:600;">2. Maîtrise des arbitrages</span> — L'étudiant identifie-t-il que protéger les marges coûte du déficit, que le taux freine le crédit, que la diversification est lente ?</div>
+<div><span style="color:var(--blue-fpsq);font-weight:600;">3. Lecture des boucles</span> — La note mentionne-t-elle les rétroactions (dette → spread → crédit, inflation → marges, charge d'intérêts → déficit) ?</div>
+<div><span style="color:var(--blue-fpsq);font-weight:600;">4. Qualité de la note</span> — Diagnostic structuré, pas de narration chronologique tour par tour ; capacité à hiérarchiser les enjeux.</div>
+</div>
+</div>
+<div style="border-top:1px solid var(--border-light);padding-top:0.9rem;margin-top:0.9rem;">
+<strong style="font-family:Inter,sans-serif;font-size:0.85rem;color:var(--navy);">Ancrage théorique et empirique</strong>
+<p style="margin:0.4rem 0 0;font-size:0.84rem;">Le modèle stylise les mécanismes de transmission étudiés dans la littérature macro récente. Les canaux s'appuient sur : la transmission des chocs d'offre aux prix (Kilian, 2009 ; Blanchard &amp; Galí, 2007), les multiplicateurs budgétaires en situation de stress (Blanchard &amp; Leigh, 2013 ; Auerbach &amp; Gorodnichenko, 2012), la boucle dette-spread souverain (Corsetti et al., 2013 ; Bocola, 2016), et l'impact du rationnement de crédit sur les PME (Bernanke, Gertler &amp; Gilchrist, 1999 — accélérateur financier). Les ordres de grandeur sont calibrés sur la crise énergétique européenne de 2022-2023 et les sanctions financières post-février 2022.</p>
+</div>
+<p style="margin:0.9rem 0 0;font-size:0.82rem;color:var(--text-secondary);font-style:italic;">Durée indicative : 45-60 min (10 min briefing, 25-30 min simulation, 15-20 min note). L'exercice peut être réalisé en individuel ou en groupe (comité de 3-4 étudiants).</p>
+</div>
+</details>
+</section>
+<section aria-label="Sélection du scénario" class="scenario-panel">
+<div class="scenario-header">
+<div>
+<div class="eyebrow">Scénarios</div>
+<h2>Choisir le choc à jouer</h2>
+</div>
+<p class="scenario-note">Chaque scénario modifie les canaux dominants : coûts importés, incertitude financière, crédit, demande externe ou dépendance fournisseur.</p>
+</div>
+<div class="scenario-grid" id="scenario-grid"></div>
+</section>
+<div class="simulation-header">
+<div>
+<div class="eyebrow">Simulation séquentielle</div>
+<h2>Prendre une décision par trimestre</h2>
+</div>
+<div aria-label="Phases pédagogiques" class="phase-rail">
+<span class="phase-step active">Briefing</span>
+<span class="phase-step active">Décision</span>
+<span class="phase-step">Observation</span>
+<span class="phase-step">Révision</span>
+<span class="phase-step">Débrief</span>
+</div>
+</div>
+<section class="simulation-grid">
+<div class="decision-panel">
+<div class="briefing-box">
+<h3 id="round-title">T1 — Le choc arrive dans les prix importés</h3>
+<p id="round-briefing">Choisissez une réponse initiale. Les effets de diversification sont lents ; les garanties de crédit protègent plus vite les PME, mais elles n'annulent pas le choc de coût.</p>
+</div>
+<div id="decision-controls"></div>
+<div class="decision-actions">
+<button class="primary-btn" id="advance-btn">Simuler le trimestre</button>
+<button class="secondary-btn" disabled="" id="save-run-btn">Enregistrer le run</button>
+<button class="ghost-btn" id="reset-btn">Réinitialiser</button>
+</div>
+</div>
+<div class="dashboard-panel">
+<div class="kpi-grid">
+<div class="kpi-card">
+<span>Inflation</span>
+<strong id="kpi-inflation">2,1%</strong>
+<small id="kpi-inflation-note">point de départ</small>
+</div>
+<div class="kpi-card">
+<span>Marge PME</span>
+<strong id="kpi-margin">11,5%</strong>
+<small id="kpi-margin-note">marge nette</small>
+</div>
+<div class="kpi-card">
+<span>Crédit</span>
+<strong id="kpi-credit">100</strong>
+<small id="kpi-credit-note">indice conditions</small>
+</div>
+<div class="kpi-card">
+<span>Spread</span>
+<strong id="kpi-spread">80 pb</strong>
+<small id="kpi-spread-note">vs Bund</small>
+</div>
+<div class="kpi-card">
+<span>Dette</span>
+<strong id="kpi-debt">92%</strong>
+<small id="kpi-debt-note">PIB</small>
+</div>
+<div class="kpi-card">
+<span>Résilience</span>
+<strong id="kpi-resilience">82</strong>
+<small id="kpi-resilience-note">indice 0-100</small>
+</div>
+</div>
+<div class="feedback-box">
+<div class="feedback-head">
+<span>Feedback adaptatif</span>
+<strong id="feedback-status">Avant décision</strong>
+</div>
+<div class="feedback-body" id="feedback-body">
             Le premier tour sert à fixer votre doctrine de réponse. Une réaction trop faible protège les finances publiques mais laisse le choc se transmettre aux marges ; une réaction trop forte soutient l'activité mais peut peser sur le spread.
           </div>
-        </div>
-
-        <h3 class="history-title">Historique des décisions</h3>
-        <div id="history-wrap">
-          <div class="empty-history">Aucun trimestre joué pour le moment.</div>
-        </div>
-      </div>
-    </section>
-
-    <section class="debrief-panel" id="debrief-panel" aria-live="polite">
-      <div class="eyebrow">Débrief final</div>
-      <h2>Lecture pédagogique du run</h2>
-      <div class="debrief-grid">
-        <div class="score-tile">
-          <span>Score de résilience</span>
-          <strong id="final-score">—</strong>
-          <small id="final-score-note">Décomposition à partir des trois derniers trimestres.</small>
-        </div>
-        <ul class="debrief-list" id="debrief-list"></ul>
-      </div>
-    </section>
-
-    <section aria-label="Graphiques de simulation">
-      <div class="charts-header">
-        <div>
-          <div class="eyebrow">Dashboard</div>
-          <h2>Trajectoires simulées et référence passive</h2>
-        </div>
-        <div class="legend">
-          <span class="legend-item"><i class="legend-line" style="background:#999;border-top:2px dashed #999;"></i> Référence passive</span>
-          <span class="legend-item"><i class="legend-line" style="background:#1B2A4A;"></i> Run courant</span>
-          <span class="legend-item"><i class="legend-line" style="background:#D4A017;"></i> Runs enregistrés</span>
-        </div>
-      </div>
-
-      <div class="charts-grid">
-        <article class="chart-card">
-          <div class="chart-card-header">
-            <h3>Inflation importée</h3>
-            <span>Zone danger &gt; 6%</span>
-          </div>
-          <canvas id="chart-inflation"></canvas>
-        </article>
-        <article class="chart-card">
-          <div class="chart-card-header">
-            <h3>Marge nette PME</h3>
-            <span>Zone danger &lt; 6%</span>
-          </div>
-          <canvas id="chart-margin"></canvas>
-        </article>
-        <article class="chart-card">
-          <div class="chart-card-header">
-            <h3>Spread souverain</h3>
-            <span>Zone danger &gt; 200 pb</span>
-          </div>
-          <canvas id="chart-spread"></canvas>
-        </article>
-        <article class="chart-card">
-          <div class="chart-card-header">
-            <h3>Score de résilience</h3>
-            <span>Zone danger &lt; 55</span>
-          </div>
-          <canvas id="chart-resilience"></canvas>
-        </article>
-      </div>
-    </section>
-
-    <section class="method-panel">
-      <div class="eyebrow">Hypothèses pédagogiques</div>
-      <h2>Un modèle stylisé avec rétroactions, pas une prévision</h2>
-      <p style="max-width:720px;margin:0 auto 1.5rem;color:var(--text-secondary);font-family:'Source Serif 4',serif;font-size:0.97rem;line-height:1.55;">
+</div>
+<h3 class="history-title">Historique des décisions</h3>
+<div id="history-wrap">
+<div class="empty-history">Aucun trimestre joué pour le moment.</div>
+</div>
+</div>
+</section>
+<section aria-live="polite" class="debrief-panel" id="debrief-panel">
+<div class="eyebrow">Débrief final</div>
+<h2>Lecture pédagogique du run</h2>
+<div class="debrief-grid">
+<div class="score-tile">
+<span>Score de résilience</span>
+<strong id="final-score">—</strong>
+<small id="final-score-note">Décomposition à partir des trois derniers trimestres.</small>
+</div>
+<ul class="debrief-list" id="debrief-list"></ul>
+</div>
+</section>
+<section aria-label="Graphiques de simulation">
+<div class="charts-header">
+<div>
+<div class="eyebrow">Dashboard</div>
+<h2>Trajectoires simulées et référence passive</h2>
+</div>
+<div class="legend">
+<span class="legend-item"><i class="legend-line" style="background:#999;border-top:2px dashed #999;"></i> Référence passive</span>
+<span class="legend-item"><i class="legend-line" style="background:#1B2A4A;"></i> Run courant</span>
+<span class="legend-item"><i class="legend-line" style="background:#D4A017;"></i> Runs enregistrés</span>
+</div>
+</div>
+<div class="charts-grid">
+<article class="chart-card">
+<div class="chart-card-header">
+<h3>Inflation importée</h3>
+<span>Zone danger &gt; 6%</span>
+</div>
+<canvas id="chart-inflation"></canvas>
+</article>
+<article class="chart-card">
+<div class="chart-card-header">
+<h3>Marge nette PME</h3>
+<span>Zone danger &lt; 6%</span>
+</div>
+<canvas id="chart-margin"></canvas>
+</article>
+<article class="chart-card">
+<div class="chart-card-header">
+<h3>Spread souverain</h3>
+<span>Zone danger &gt; 200 pb</span>
+</div>
+<canvas id="chart-spread"></canvas>
+</article>
+<article class="chart-card">
+<div class="chart-card-header">
+<h3>Score de résilience</h3>
+<span>Zone danger &lt; 55</span>
+</div>
+<canvas id="chart-resilience"></canvas>
+</article>
+</div>
+</section>
+<section class="method-panel">
+<div class="eyebrow">Hypothèses pédagogiques</div>
+<h2>Un modèle stylisé avec rétroactions, pas une prévision</h2>
+<p style="max-width:720px;margin:0 auto 1.5rem;color:var(--text-secondary);font-family:'Source Serif 4',serif;font-size:0.97rem;line-height:1.55;">
         Le simulateur repose sur un système d'équations couplées à ajustement partiel. Chaque variable converge vers une cible déterminée par les autres variables et les décisions de politique, avec une inertie calibrée. Le modèle n'est pas prédictif : il rend visibles les mécanismes de transmission et les arbitrages.
       </p>
-      <div class="method-grid">
-        <div class="method-item">
-          <strong>Canal coûts → inflation → marges</strong>
-          <p>Le choc de coûts nourrit l'inflation importée ; l'inflation et le pouvoir de pass-through déterminent la compression des marges.</p>
-        </div>
-        <div class="method-item">
-          <strong>Canal spread → crédit → PME</strong>
-          <p>L'incertitude et le déficit alimentent le spread ; le spread et le taux directeur durcissent les conditions de crédit.</p>
-        </div>
-        <div class="method-item">
-          <strong>Canal politique → arbitrages</strong>
-          <p>Le soutien budgétaire protège l'activité à court terme mais pèse sur le déficit ; la diversification agit plus lentement mais réduit le choc.</p>
-        </div>
-      </div>
-
-      <details style="max-width:820px;margin:1.5rem auto 0;border:1px solid var(--border-light);border-radius:3px;padding:0;">
-        <summary style="cursor:pointer;padding:0.85rem 1.2rem;font-family:Inter,sans-serif;font-weight:600;font-size:0.92rem;color:var(--navy);background:var(--ivory-deep);border-radius:3px;">
+<div class="method-grid">
+<div class="method-item">
+<strong>Canal coûts → inflation → marges</strong>
+<p>Le choc de coûts nourrit l'inflation importée ; l'inflation et le pouvoir de pass-through déterminent la compression des marges.</p>
+</div>
+<div class="method-item">
+<strong>Canal spread → crédit → PME</strong>
+<p>L'incertitude et le déficit alimentent le spread ; le spread et le taux directeur durcissent les conditions de crédit.</p>
+</div>
+<div class="method-item">
+<strong>Canal politique → arbitrages</strong>
+<p>Le soutien budgétaire protège l'activité à court terme mais pèse sur le déficit ; la diversification agit plus lentement mais réduit le choc.</p>
+</div>
+</div>
+<details style="max-width:820px;margin:1.5rem auto 0;border:1px solid var(--border-light);border-radius:3px;padding:0;">
+<summary style="cursor:pointer;padding:0.85rem 1.2rem;font-family:Inter,sans-serif;font-weight:600;font-size:0.92rem;color:var(--navy);background:var(--ivory-deep);border-radius:3px;">
           Équations du modèle et calibration
         </summary>
-        <div style="padding:1rem 1.2rem;font-family:'JetBrains Mono',monospace;font-size:0.78rem;line-height:1.7;color:var(--anthracite);">
-          <p style="font-family:'Source Serif 4',serif;font-size:0.88rem;margin-bottom:1rem;color:var(--text-secondary);">
+<div style="padding:1rem 1.2rem;font-family:'JetBrains Mono',monospace;font-size:0.78rem;line-height:1.7;color:var(--anthracite);">
+<p style="font-family:'Source Serif 4',serif;font-size:0.88rem;margin-bottom:1rem;color:var(--text-secondary);">
             Chaque variable suit un ajustement partiel : <code>x(t) = α·x(t-1) + (1-α)·x*(t)</code>, où x* est la cible et α l'inertie. Les canaux de transmission créent des boucles de rétroaction non triviales.
           </p>
-
-          <p><strong style="color:var(--navy);">Inflation (α = 0.58)</strong></p>
-          <code style="display:block;background:var(--ivory-deep);padding:0.6rem;border-radius:2px;margin:0.3rem 0 0.8rem;white-space:pre-wrap;">π* = 2.0 + 2.05·costPressure + 0.22·max(0, spread−90)/100
+<p><strong style="color:var(--navy);">Inflation (α = 0.58)</strong></p>
+<code style="display:block;background:var(--ivory-deep);padding:0.6rem;border-radius:2px;margin:0.3rem 0 0.8rem;white-space:pre-wrap;">π* = 2.0 + 2.05·costPressure + 0.22·max(0, spread−90)/100
     + 0.18·fiscal − 0.62·max(0, rate) + 0.16·max(0, −rate)</code>
-
-          <p><strong style="color:var(--navy);">Déficit (α = 0.62)</strong></p>
-          <code style="display:block;background:var(--ivory-deep);padding:0.6rem;border-radius:2px;margin:0.3rem 0 0.8rem;white-space:pre-wrap;">interestCost = max(0, spread−80) · debt · 0.00012
+<p><strong style="color:var(--navy);">Déficit (α = 0.62)</strong></p>
+<code style="display:block;background:var(--ivory-deep);padding:0.6rem;border-radius:2px;margin:0.3rem 0 0.8rem;white-space:pre-wrap;">interestCost = max(0, spread−80) · debt · 0.00012
 def* = 2.7 + 1.18·fiscalCost + interestCost
      + 0.22·max(0, −output) − 0.12·max(0, output) + 0.10·max(0, rate)</code>
-
-          <p><strong style="color:var(--navy);">Dette</strong></p>
-          <code style="display:block;background:var(--ivory-deep);padding:0.6rem;border-radius:2px;margin:0.3rem 0 0.8rem;white-space:pre-wrap;">debt(t) = debt(t-1) + 0.22·deficit + 0.006·max(0, spread−100)
+<p><strong style="color:var(--navy);">Dette</strong></p>
+<code style="display:block;background:var(--ivory-deep);padding:0.6rem;border-radius:2px;margin:0.3rem 0 0.8rem;white-space:pre-wrap;">debt(t) = debt(t-1) + 0.22·deficit + 0.006·max(0, spread−100)
          − 0.05·max(0, output)     [bornes: 70–135]</code>
-
-          <p><strong style="color:var(--navy);">Spread souverain (α = 0.48)</strong></p>
-          <code style="display:block;background:var(--ivory-deep);padding:0.6rem;border-radius:2px;margin:0.3rem 0 0.8rem;white-space:pre-wrap;">s* = 80 + 112·uncertainty + 44·financialStress + 7.5·max(0, π−3)
+<p><strong style="color:var(--navy);">Spread souverain (α = 0.48)</strong></p>
+<code style="display:block;background:var(--ivory-deep);padding:0.6rem;border-radius:2px;margin:0.3rem 0 0.8rem;white-space:pre-wrap;">s* = 80 + 112·uncertainty + 44·financialStress + 7.5·max(0, π−3)
    + 3.2·max(0, debt−92) + 0.06·max(0, debt−110)²
    + 12·max(0, fiscalCost−1.25) − 22·max(0, rate) − 16·guarantee</code>
-
-          <p><strong style="color:var(--navy);">Conditions de crédit (α = 0.52)</strong></p>
-          <code style="display:block;background:var(--ivory-deep);padding:0.6rem;border-radius:2px;margin:0.3rem 0 0.8rem;white-space:pre-wrap;">c* = 100 − 0.068·max(0, spread−80) − 3.2·max(0, rate)
+<p><strong style="color:var(--navy);">Conditions de crédit (α = 0.52)</strong></p>
+<code style="display:block;background:var(--ivory-deep);padding:0.6rem;border-radius:2px;margin:0.3rem 0 0.8rem;white-space:pre-wrap;">c* = 100 − 0.068·max(0, spread−80) − 3.2·max(0, rate)
    − 9.5·financialStress + 8.5·guarantee + 2.2·fiscalSupport</code>
-
-          <p><strong style="color:var(--navy);">Marge nette PME (α = 0.45)</strong></p>
-          <code style="display:block;background:var(--ivory-deep);padding:0.6rem;border-radius:2px;margin:0.3rem 0 0.8rem;white-space:pre-wrap;">m* = 11.5 − 2.35·costPressure − 0.045·max(0, 100−credit)
+<p><strong style="color:var(--navy);">Marge nette PME (α = 0.45)</strong></p>
+<code style="display:block;background:var(--ivory-deep);padding:0.6rem;border-radius:2px;margin:0.3rem 0 0.8rem;white-space:pre-wrap;">m* = 11.5 − 2.35·costPressure − 0.045·max(0, 100−credit)
    − 0.34·max(0, π−3) + 0.92·fiscalSupport
    + 0.82·guarantee + 0.46·supplyRelief</code>
-
-          <p><strong style="color:var(--navy);">Output gap (α = 0.55)</strong></p>
-          <code style="display:block;background:var(--ivory-deep);padding:0.6rem;border-radius:2px;margin:0.3rem 0 0.8rem;white-space:pre-wrap;">y* = −1.0·costPressure − 0.036·max(0, 100−credit)
+<p><strong style="color:var(--navy);">Output gap (α = 0.55)</strong></p>
+<code style="display:block;background:var(--ivory-deep);padding:0.6rem;border-radius:2px;margin:0.3rem 0 0.8rem;white-space:pre-wrap;">y* = −1.0·costPressure − 0.036·max(0, 100−credit)
    − 0.36·max(0, rate) + 0.54·fiscalSupport
    + 0.17·supplyRelief − 0.22·financialStress</code>
-
-          <p><strong style="color:var(--navy);">Score de résilience</strong></p>
-          <code style="display:block;background:var(--ivory-deep);padding:0.6rem;border-radius:2px;margin:0.3rem 0 0.8rem;white-space:pre-wrap;">R = 100 − 5.8·max(0, π−3) − 4.8·max(0, 8−margin)
+<p><strong style="color:var(--navy);">Score de résilience</strong></p>
+<code style="display:block;background:var(--ivory-deep);padding:0.6rem;border-radius:2px;margin:0.3rem 0 0.8rem;white-space:pre-wrap;">R = 100 − 5.8·max(0, π−3) − 4.8·max(0, 8−margin)
   − 0.075·max(0, spread−100) − 0.62·max(0, 95−credit)
   − 0.45·max(0, debt−95)</code>
-
-          <p style="font-family:'Source Serif 4',serif;font-size:0.85rem;margin-top:1.2rem;color:var(--text-secondary);border-top:1px solid var(--border-light);padding-top:0.8rem;">
-            <strong>Boucles de rétroaction clés :</strong> (1) fiscal → déficit → dette → spread → crédit → marges ; (2) inflation → spread → crédit → output ; (3) dette × spread → charge d'intérêts → déficit (contrainte budgétaire intertemporelle). Les coefficients sont calibrés sur des ordres de grandeur zone euro (2022-2023), pas sur une estimation économétrique.
+<p style="font-family:'Source Serif 4',serif;font-size:0.85rem;margin-top:1.2rem;color:var(--text-secondary);border-top:1px solid var(--border-light);padding-top:0.8rem;">
+<strong>Boucles de rétroaction clés :</strong> (1) fiscal → déficit → dette → spread → crédit → marges ; (2) inflation → spread → crédit → output ; (3) dette × spread → charge d'intérêts → déficit (contrainte budgétaire intertemporelle). Les coefficients sont calibrés sur des ordres de grandeur zone euro (2022-2023), pas sur une estimation économétrique.
           </p>
-        </div>
-      </details>
-    </section>
-
-    <section style="max-width:1100px;margin:0 auto;padding:1rem 2rem 2.5rem;">
-      <div style="border-top:1px solid var(--border-light);padding-top:1.5rem;">
-        <div style="font-family:Inter,sans-serif;font-size:0.82rem;font-weight:600;color:var(--text-secondary);letter-spacing:0.08em;text-transform:uppercase;margin-bottom:0.8rem;">Syllabi et ressources associés</div>
-        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:0.8rem;">
-          <a href="/teaching/Syllabus_GeoEco_M1M2.pdf" style="display:block;padding:0.7rem 0.9rem;border:1px solid var(--border-light);border-radius:2px;background:var(--paper);text-decoration:none;transition:border-color 0.15s;">
-            <strong style="display:block;font-family:Inter,sans-serif;font-size:0.85rem;color:var(--navy);margin-bottom:0.2rem;">Géoéconomie et entreprises</strong>
-            <span style="font-size:0.78rem;color:var(--text-secondary);">M1-M2 — Scoring d'exposition, chaînes de valeur, friend-shoring</span>
-          </a>
-          <a href="/teaching/Syllabus_Sanctions_M2.pdf" style="display:block;padding:0.7rem 0.9rem;border:1px solid var(--border-light);border-radius:2px;background:var(--paper);text-decoration:none;transition:border-color 0.15s;">
-            <strong style="display:block;font-family:Inter,sans-serif;font-size:0.85rem;color:var(--navy);margin-bottom:0.2rem;">Sanctions et coercition</strong>
-            <span style="font-size:0.78rem;color:var(--text-secondary);">M2 — Sanctions, contrôles export, évaluation empirique</span>
-          </a>
-          <a href="/teaching/Syllabus_EcoBancaire_M1.pdf" style="display:block;padding:0.7rem 0.9rem;border:1px solid var(--border-light);border-radius:2px;background:var(--paper);text-decoration:none;transition:border-color 0.15s;">
-            <strong style="display:block;font-family:Inter,sans-serif;font-size:0.85rem;color:var(--navy);margin-bottom:0.2rem;">Système bancaire et risque géopolitique</strong>
-            <span style="font-size:0.78rem;color:var(--text-secondary);">M1 — Intermédiation, stress-tests, transmission aux bilans</span>
-          </a>
-          <a href="/teaching/Syllabus_FinDev_M1M2.pdf" style="display:block;padding:0.7rem 0.9rem;border:1px solid var(--border-light);border-radius:2px;background:var(--paper);text-decoration:none;transition:border-color 0.15s;">
-            <strong style="display:block;font-family:Inter,sans-serif;font-size:0.85rem;color:var(--navy);margin-bottom:0.2rem;">Financement du développement</strong>
-            <span style="font-size:0.78rem;color:var(--text-secondary);">M1-M2 — APD, dette, prêts chinois, compétition G7-Chine</span>
-          </a>
-        </div>
-        <div style="margin-top:1rem;text-align:center;">
-          <a href="/teaching/" style="font-family:Inter,sans-serif;font-size:0.85rem;color:var(--blue-fpsq);font-weight:600;">&larr; Tous les cours, Data Labs et outils pédagogiques</a>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <script>
+</div>
+</details>
+</section>
+<section style="max-width:1100px;margin:0 auto;padding:1rem 2rem 2.5rem;">
+<div style="border-top:1px solid var(--border-light);padding-top:1.5rem;">
+<div style="font-family:Inter,sans-serif;font-size:0.82rem;font-weight:600;color:var(--text-secondary);letter-spacing:0.08em;text-transform:uppercase;margin-bottom:0.8rem;">Syllabi et ressources associés</div>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:0.8rem;">
+<a href="/teaching/Syllabus_GeoEco_M1M2.pdf" style="display:block;padding:0.7rem 0.9rem;border:1px solid var(--border-light);border-radius:2px;background:var(--paper);text-decoration:none;transition:border-color 0.15s;">
+<strong style="display:block;font-family:Inter,sans-serif;font-size:0.85rem;color:var(--navy);margin-bottom:0.2rem;">Géoéconomie et entreprises</strong>
+<span style="font-size:0.78rem;color:var(--text-secondary);">M1-M2 — Scoring d'exposition, chaînes de valeur, friend-shoring</span>
+</a>
+<a href="/teaching/Syllabus_Sanctions_M2.pdf" style="display:block;padding:0.7rem 0.9rem;border:1px solid var(--border-light);border-radius:2px;background:var(--paper);text-decoration:none;transition:border-color 0.15s;">
+<strong style="display:block;font-family:Inter,sans-serif;font-size:0.85rem;color:var(--navy);margin-bottom:0.2rem;">Sanctions et coercition</strong>
+<span style="font-size:0.78rem;color:var(--text-secondary);">M2 — Sanctions, contrôles export, évaluation empirique</span>
+</a>
+<a href="/teaching/Syllabus_EcoBancaire_M1.pdf" style="display:block;padding:0.7rem 0.9rem;border:1px solid var(--border-light);border-radius:2px;background:var(--paper);text-decoration:none;transition:border-color 0.15s;">
+<strong style="display:block;font-family:Inter,sans-serif;font-size:0.85rem;color:var(--navy);margin-bottom:0.2rem;">Système bancaire et risque géopolitique</strong>
+<span style="font-size:0.78rem;color:var(--text-secondary);">M1 — Intermédiation, stress-tests, transmission aux bilans</span>
+</a>
+<a href="/teaching/Syllabus_FinDev_M1M2.pdf" style="display:block;padding:0.7rem 0.9rem;border:1px solid var(--border-light);border-radius:2px;background:var(--paper);text-decoration:none;transition:border-color 0.15s;">
+<strong style="display:block;font-family:Inter,sans-serif;font-size:0.85rem;color:var(--navy);margin-bottom:0.2rem;">Financement du développement</strong>
+<span style="font-size:0.78rem;color:var(--text-secondary);">M1-M2 — APD, dette, prêts chinois, compétition G7-Chine</span>
+</a>
+</div>
+<div style="margin-top:1rem;text-align:center;">
+<a href="/teaching/" style="font-family:Inter,sans-serif;font-size:0.85rem;color:var(--blue-fpsq);font-weight:600;">← Tous les cours, Data Labs et outils pédagogiques</a>
+</div>
+</div>
+</section>
+</main>
+<script>
   (function() {
     "use strict";
 
@@ -2002,5 +1963,5 @@ def* = 2.7 + 1.18·fiscalCost + interestCost
     renderAll();
   })();
   </script>
-</body>
+<footer class="foot ek-foot"><a class="wordmark ek-wordmark" href="/">Eric Kilama</a><nav aria-label="Lectures et informations"><a href="/about/">À propos</a><a href="/policy/catalogue/">Toutes les analyses</a><a href="/library/">Bibliothèque de données</a><a href="/index.xml">RSS</a><a href="mailto:kilamaericgabin@yahoo.fr">Contact</a><a href="/trust/">Authenticité</a></nav><p>© 2026 Eric Gabin Kilama</p></footer><script defer="" src="/js/public-document-access.js"></script></body>
 </html>

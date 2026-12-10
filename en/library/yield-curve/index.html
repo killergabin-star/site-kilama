@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+
+<html data-palette="vivid-bloomberg" data-site-layout="complete" lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Yield Curve Slope (10Y-2Y) · Eric Kilama — Eric Gabin Kilama</title>
+<meta content="Eric Gabin Kilama — Macroéconomiste, Conseiller stratégique, Chercheur" name="description"/>
+<meta content="Eric Gabin Kilama" name="author"/>
+<meta content="Yield Curve Slope (10Y-2Y) · Eric Kilama" property="og:title"/>
+<meta content="Eric Gabin Kilama — Macroéconomiste, Conseiller stratégique, Chercheur" property="og:description"/>
+<meta content="website" property="og:type"/>
+<meta content="https://erickilama.com/en/library/yield-curve/" property="og:url"/>
+<meta content="https://erickilama.com/portraits/eric-dark_hu_27ea6375feb555ef.jpg" property="og:image"/>
+<meta content="summary" name="twitter:card"/>
+<meta content="https://erickilama.com/portraits/eric-dark_hu_27ea6375feb555ef.jpg" name="twitter:image"/>
+<meta content="en_GB" property="og:locale"/>
+<link href="https://erickilama.com/library/yield-curve/" hreflang="fr" rel="alternate"/><link href="https://erickilama.com/en/library/yield-curve/" hreflang="en" rel="alternate"/>
+<link href="https://erickilama.com/en/index.xml" rel="alternate" title="Eric Gabin Kilama — RSS feed" type="application/rss+xml"/>
+<link as="font" crossorigin="" href="/fonts/source/serif-roman.woff2" rel="preload" type="font/woff2"/>
+<link as="font" crossorigin="" href="/fonts/source/sans-roman.woff2" rel="preload" type="font/woff2"/>
+<link href="https://erickilama.com/en/library/yield-curve/" rel="canonical"/>
+<link href="/css/tokens.css?v=59fc15167865" rel="stylesheet"/>
+<link href="/css/brand-layer.css?v=7d516ddd8431" rel="stylesheet"/>
+<link href="/css/components.css?v=04e74dc3fb1a" rel="stylesheet"/>
+<link href="/css/grammars/editorial.css?v=7cfd4d2cac56" rel="stylesheet"/>
+<link href="/css/theme-toggle.css" rel="stylesheet"/>
+<link href="/favicon.svg" rel="icon" type="image/svg+xml"/>
+<link href="/favicon-32x32.png" rel="icon" sizes="32x32" type="image/png"/>
+<link href="/favicon-16x16.png" rel="icon" sizes="16x16" type="image/png"/>
+<link href="/apple-touch-icon.png" rel="apple-touch-icon" sizes="180x180"/>
+<link href="/css/publication-system.css?v=e95024269069" rel="stylesheet"/>
+<script type="text/javascript">
+(function(c,l,a,r,i,t,y){
+    c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+    t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+    y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+})(window, document, "clarity", "script", "w9edchhwok");
+</script>
+<script>
+(function() {
+  'use strict';
+
+  
+  var DOMAIN_PROFILES = {
+    
+    'worldbank.org':      {type: 'institution', org: 'World Bank'},
+    'imf.org':            {type: 'institution', org: 'IMF'},
+    'oecd.org':           {type: 'institution', org: 'OECD'},
+    'afd.fr':             {type: 'institution', org: 'AFD'},
+    'afdb.org':           {type: 'institution', org: 'AfDB'},
+    'undp.org':           {type: 'institution', org: 'UNDP'},
+    'europa.eu':          {type: 'institution', org: 'EU'},
+    'eib.org':            {type: 'institution', org: 'EIB'},
+    'ebrd.com':           {type: 'institution', org: 'EBRD'},
+    'g7germany.de':       {type: 'institution', org: 'G7'},
+    'g7italy.it':         {type: 'institution', org: 'G7'},
+    'elysee.fr':          {type: 'institution', org: 'Elysee'},
+    
+    'diplomatie.gouv.fr': {type: 'gov_fr', org: 'MEAE'},
+    'gouv.fr':            {type: 'gov_fr', org: 'Govt FR'},
+    'defense.gouv.fr':    {type: 'gov_fr', org: 'MinArm'},
+    'economie.gouv.fr':   {type: 'gov_fr', org: 'DG Tresor'},
+    'sgdsn.gouv.fr':      {type: 'gov_fr', org: 'SGDSN'},
+    'assemblee-nationale.fr': {type: 'gov_fr', org: 'AN'},
+    'senat.fr':           {type: 'gov_fr', org: 'Senat'},
+    
+    'bruegel.org':        {type: 'thinktank', org: 'Bruegel'},
+    'piie.com':           {type: 'thinktank', org: 'PIIE'},
+    'ifri.org':           {type: 'thinktank', org: 'IFRI'},
+    'irsem.fr':           {type: 'thinktank', org: 'IRSEM'},
+    'ecfr.eu':            {type: 'thinktank', org: 'ECFR'},
+    'cgdev.org':          {type: 'thinktank', org: 'CGD'},
+    'odi.org':            {type: 'thinktank', org: 'ODI'},
+    'ferdi.fr':           {type: 'thinktank', org: 'FERDI'},
+    'cerdi.uca.fr':       {type: 'thinktank', org: 'CERDI'},
+    'fondapol.org':       {type: 'thinktank', org: 'Fondapol'},
+    'iddri.org':          {type: 'thinktank', org: 'IDDRI'},
+    'iris-france.org':    {type: 'thinktank', org: 'IRIS'},
+    'csis.org':           {type: 'thinktank', org: 'CSIS'},
+    'chathamhouse.org':   {type: 'thinktank', org: 'Chatham House'},
+    
+    'mckinsey.com':       {type: 'consulting', org: 'McKinsey'},
+    'bcg.com':            {type: 'consulting', org: 'BCG'},
+    'deloitte.com':       {type: 'consulting', org: 'Deloitte'},
+    'oliverwyman.com':    {type: 'consulting', org: 'Oliver Wyman'},
+    'rolandberger.com':   {type: 'consulting', org: 'Roland Berger'},
+    
+    'edu':                {type: 'academic', org: 'University'},
+    'ac.uk':              {type: 'academic', org: 'UK University'},
+    'univ-':              {type: 'academic', org: 'FR University'},
+    'cnrs.fr':            {type: 'academic', org: 'CNRS'},
+    'nber.org':           {type: 'academic', org: 'NBER'},
+    'cepr.org':           {type: 'academic', org: 'CEPR'},
+    'ssrn.com':           {type: 'academic', org: 'SSRN'},
+    'repec.org':          {type: 'academic', org: 'RePEc'},
+    
+    'galaxie.enseignementsup-recherche.gouv.fr': {type: 'recruitment', org: 'Galaxie MCF'},
+    'emploi-territorial.fr': {type: 'recruitment', org: 'FPT'},
+    'place-emploi-public.gouv.fr': {type: 'recruitment', org: 'FP Emploi'},
+    
+    'ft.com':             {type: 'media', org: 'Financial Times'},
+    'lemonde.fr':         {type: 'media', org: 'Le Monde'},
+    'economist.com':      {type: 'media', org: 'The Economist'},
+    'bloomberg.com':      {type: 'media', org: 'Bloomberg'},
+    
+    'linkedin.com':       {type: 'social', org: 'LinkedIn'},
+    'twitter.com':        {type: 'social', org: 'X/Twitter'},
+    'x.com':              {type: 'social', org: 'X/Twitter'},
+    't.co':               {type: 'social', org: 'X/Twitter'}
+  };
+
+  function classifyReferrer(ref) {
+    if (!ref) return {type: 'direct', org: 'Direct'};
+    try {
+      var hostname = new URL(ref).hostname.toLowerCase();
+      
+      for (var domain in DOMAIN_PROFILES) {
+        if (hostname === domain || hostname.endsWith('.' + domain)) {
+          return DOMAIN_PROFILES[domain];
+        }
+      }
+      
+      for (var pattern in DOMAIN_PROFILES) {
+        if (hostname.includes(pattern)) {
+          return DOMAIN_PROFILES[pattern];
+        }
+      }
+      
+      if (hostname.includes('google') || hostname.includes('bing') || hostname.includes('duckduckgo')) {
+        return {type: 'search', org: 'Search'};
+      }
+      return {type: 'other', org: hostname};
+    } catch(e) {
+      return {type: 'unknown', org: 'Unknown'};
+    }
+  }
+
+  
+  function getUTM() {
+    var params = new URLSearchParams(window.location.search);
+    return {
+      source:   params.get('utm_source')   || '',
+      medium:   params.get('utm_medium')   || '',
+      campaign: params.get('utm_campaign') || '',
+      content:  params.get('utm_content')  || '',
+      term:     params.get('utm_term')     || ''
+    };
+  }
+
+  
+  var engagement = {
+    startTime: Date.now(),
+    maxScroll: 0,
+    section: document.title,
+    path: window.location.pathname
+  };
+
+  window.addEventListener('scroll', function() {
+    var scrollPct = Math.round(
+      (window.scrollY / (document.documentElement.scrollHeight - window.innerHeight)) * 100
+    );
+    if (scrollPct > engagement.maxScroll) {
+      engagement.maxScroll = scrollPct;
+    }
+  });
+
+  
+  function tagClarity(visitor, utm) {
+    if (typeof clarity !== 'function') return;
+
+    
+    clarity('set', 'visitor_type', visitor.type);
+    clarity('set', 'visitor_org', visitor.org);
+
+    
+    if (utm.source)   clarity('set', 'utm_source', utm.source);
+    if (utm.campaign) clarity('set', 'utm_campaign', utm.campaign);
+    if (utm.medium)   clarity('set', 'utm_medium', utm.medium);
+    if (utm.content)  clarity('set', 'utm_content', utm.content);
+
+    
+    clarity('set', 'page_section', engagement.path.split('/')[1] || 'home');
+  }
+
+  
+  function logVisit(visitor, utm) {
+    try {
+      var visits = JSON.parse(localStorage.getItem('ek_visits') || '[]');
+      visits.push({
+        ts: new Date().toISOString(),
+        path: engagement.path,
+        ref: document.referrer,
+        type: visitor.type,
+        org: visitor.org,
+        utm_source: utm.source,
+        utm_campaign: utm.campaign,
+        scroll: engagement.maxScroll,
+        duration: 0
+      });
+      
+      if (visits.length > 500) visits = visits.slice(-500);
+      localStorage.setItem('ek_visits', JSON.stringify(visits));
+    } catch(e) {   }
+  }
+
+  
+  function sendEngagement() {
+    var duration = Math.round((Date.now() - engagement.startTime) / 1000);
+    if (typeof clarity === 'function') {
+      clarity('set', 'scroll_depth', String(engagement.maxScroll));
+      clarity('set', 'time_on_page', String(duration));
+      if (engagement.maxScroll > 75 && duration > 30) {
+        clarity('set', 'engaged_reader', 'true');
+      }
+    }
+    
+    try {
+      var visits = JSON.parse(localStorage.getItem('ek_visits') || '[]');
+      if (visits.length > 0) {
+        visits[visits.length - 1].duration = duration;
+        visits[visits.length - 1].scroll = engagement.maxScroll;
+        localStorage.setItem('ek_visits', JSON.stringify(visits));
+      }
+    } catch(e) {}
+  }
+
+  
+  document.addEventListener('click', function(e) {
+    var link = e.target.closest('a');
+    if (link && link.href && link.href.match(/\.(pdf|docx|xlsx)$/i)) {
+      if (typeof clarity === 'function') {
+        clarity('set', 'download', link.href.split('/').pop());
+      }
+    }
+  });
+
+  
+  var visitor = classifyReferrer(document.referrer);
+  var utm = getUTM();
+
+  
+  setTimeout(function() {
+    tagClarity(visitor, utm);
+    logVisit(visitor, utm);
+  }, 1500);
+
+  
+  window.addEventListener('beforeunload', sendEngagement);
+  document.addEventListener('visibilitychange', function() {
+    if (document.visibilityState === 'hidden') sendEngagement();
+  });
+
+})();
+</script>
+<link href="/css/reader-shell.css?v=b550a4b71aa5" rel="stylesheet"/>
+<link href="/css/site-continuity.css?v=98c028bb92c2" rel="stylesheet"/>
+<link href="/quantitative-assets/style.css" rel="stylesheet"/><link href="/review-assets/reading-corrections.css" rel="stylesheet"/><link href="/css/quantitative-shell.css" rel="stylesheet"/>
+<link href="/css/section-navigation.css" rel="stylesheet"/><script defer="True" src="/js/section-navigation.js?v=75c99e7d357cd1b0"></script></head>
+<body class="quantitative library" data-room="library">
+<a class="skip-link" href="#main-content">Skip to content</a>
+<header class="ek-mast site-header">
+<a class="ek-wordmark" href="/en/">Eric Kilama<span>Economics · Geopolitics · Foresight</span></a>
+<nav aria-label="Main navigation" class="ek-primary">
+<div class="ek-nav-item"><a href="/en/research/">Research</a><details class="ek-nav-group"><summary aria-label="Sections: Research"></summary><div class="ek-nav-panel"><div class="ek-nav-intro"><a href="/en/research/">Research ↗</a><p>Questions, papers and their methods.</p></div><div class="ek-nav-links"><a href="/en/research/#publications">Published papers</a><a href="/en/research/#manuscripts">Manuscripts</a><a href="/en/research/#fields">Research questions</a><a href="/en/research/#methods">Data and methods</a><a href="/en/figures/?figure=oil-aid-reported-coefficients">Read results in figures</a></div></div></details></div>
+<div class="ek-nav-item"><a href="/en/policy/">Policy</a><details class="ek-nav-group"><summary aria-label="Sections: Policy"></summary><div class="ek-nav-panel"><div class="ek-nav-intro"><a href="/en/policy/">Policy ↗</a><p>Enter through a topic, follow a dossier, find an analysis.</p></div><div class="ek-nav-links"><a href="/en/policy/dossiers/puissance/">Power and interdependencies</a><a href="/en/policy/dossiers/entreprises/">Firms and value chains</a><a href="/en/policy/dossiers/normes-expertise/">Standards and expertise</a><a href="/en/policy/dossiers/financement/">Finance and development</a><a href="/en/policy/dossiers/energie/">Energy and resources</a><a href="/en/policy/#weekly-figure">Chart of the week</a><a href="/en/policy/catalogue/">All analyses</a><a href="/en/reports/">Long-form reports</a></div></div></details></div>
+<div class="ek-nav-item"><a href="/en/data/">Data</a><details class="ek-nav-group"><summary aria-label="Sections: Data"></summary><div class="ek-nav-panel"><div class="ek-nav-intro"><a href="/en/data/">Data ↗</a><p>From shocks to exposures: explore measures and their scope.</p></div><div class="ek-nav-links"><a href="/en/panorama/">Economic panorama</a><a href="/en/figures/">Data and results in figures</a><a href="/en/data/#questions">Start with a question</a><a href="/en/data/?view=observations">Series and observations</a><a href="/en/data/?view=indices&amp;index=gvi">Geoeconomic exposures</a><a href="/en/data/?view=indices&amp;index=fsci">Diversification costs</a><a href="/en/data/?view=sources">Sources and methods</a><a href="/en/data/#constructed">Models, prototypes and archives</a><a href="/en/library/">Data library</a><a href="/en/data/#data-views">All explorers</a></div></div></details></div>
+<div class="ek-nav-item"><a href="/en/foresight/">Foresight</a><details class="ek-nav-group"><summary aria-label="Sections: Foresight"></summary><div class="ek-nav-panel"><div class="ek-nav-intro"><a href="/en/foresight/">Foresight ↗</a><p>Alternative futures, quantification and conditions for decisions.</p></div><div class="ek-nav-links"><a href="/en/foresight/#dossiers">Dossiers</a><a href="/en/foresight/dossiers/ormuz/">Hormuz and supply</a><a href="/en/foresight/dossiers/polycrisis/">Crises and transmission</a><a href="/en/foresight/dossiers/development/">Development finance</a><a href="/en/foresight/#approach">Our approach</a><a href="/en/foresight/#revision">Revising assumptions</a></div></div></details></div>
+<div class="ek-nav-item"><a href="/en/teaching/">Teaching</a><details class="ek-nav-group"><summary aria-label="Sections: Teaching"></summary><div class="ek-nav-panel"><div class="ek-nav-intro"><a href="/en/teaching/">Teaching ↗</a><p>Work with mechanisms, data and judgement.</p></div><div class="ek-nav-links"><a href="/en/teaching/#workshops">Workshops</a><a href="/en/teaching/#courses">Courses</a><a href="/en/teaching/#resources">Materials and resources</a></div></div></details></div>
+<div class="ek-nav-item"><a href="/en/reports/">Reports</a><details class="ek-nav-group"><summary aria-label="Sections: Reports"></summary><div class="ek-nav-panel"><div class="ek-nav-intro"><a href="/en/reports/">Reports ↗</a><p>Long-form studies and their reading dossiers.</p></div><div class="ek-nav-links"><a href="/en/reports/">All reports</a><a href="/en/policy/catalogue/">Notes and policy briefs</a><a href="/en/research/#publications">Research papers</a></div></div></details></div></nav>
+<div class="ek-language"><span aria-current="true" class="active" lang="en">EN</span>/ <a class="language" data-language-link="" href="/library/yield-curve/" hreflang="fr" lang="fr" title="Lire cette page en français">FR</a></div>
+</header>
+<main id="main-content" tabindex="-1"><aside class="retained-edition-note">Archived source view · the original dates and context are retained. <a href="/en/data/?indicator=yield-curve">Explore the current observation edition →</a></aside><a class="back" href="/en/library/?theme=markets&amp;kind=observed#collection">← Back to domain</a><div class="detail-mast"><p class="eyebrow">Markets / Observations</p><h1>Yield Curve Slope (10Y-2Y)</h1><p class="state">2026-07-13 · Partial public coverage</p></div><div class="detail-grid"><section><div class="record-content" lang="fr"><p>Spread between 10Y and 2Y sovereign yields. Inversion (negative) historically signals recession risk.</p><p>ECB SDW · Fed FRED · FPSQ</p><p>pp · Germany, France, United States, United Kingdom, Japan</p></div><a class="primary" href="/archive/data/?indicator=yield-curve#data-detail-title">Open archived charts and functions ↗</a></section><aside class="provenance"><h2>Coverage and provenance</h2><p>{"United States": {"points": 24, "first": "2026-06-08", "last": "2026-07-13"}}</p><p>Historical content retained in its original language. Prototype or simulation: no new validation.</p><details><summary>Production lineage</summary><p>refresh_vigie_site_snapshot.py → JSON → vigie-data-engine.js</p></details></aside></div><section class="observations"><h2>Public observations — local edition</h2><p>The file retains its own coverage and dates, without synthetic completion.</p><section aria-labelledby="source-title" class="source-room" id="source-workspace"><p class="pub-kicker">Explore the available series</p><h2 id="source-title">Global geopolitical risk</h2><div class="source-controls"><label>Indicator<select id="source-indicator"><option value="gpr-index">Global geopolitical risk</option><option selected="selected" value="yield-curve">US yield curve</option><option value="sovereign-spreads">Sovereign yield spreads</option></select></label><label>Series<select aria-label="Geographical series" id="source-country"></select></label><a hidden="" id="source-download">Download CSV</a><a href="/data/fpsq/gpr-index.json" id="source-raw">Source file (JSON)</a></div><p aria-live="polite" id="source-status" role="status">Loading the source file…</p><div class="source-chart" id="source-chart"></div><p id="source-provenance"></p><p id="source-limits"></p><details><summary>View the observations</summary><div class="source-table" id="source-table"></div></details><noscript><p>Source files remain available without JavaScript: <a href="/data/fpsq/gpr-index.json">Global geopolitical risk</a> · <a href="/data/fpsq/yield-curve.json">US yield curve</a> · <a href="/data/fpsq/sovereign-spreads.json">Sovereign yield spreads</a> ·</p></noscript></section><script id="source-explorer-labels" type="application/json">{"archive":"Archived files · No real-time market data","chart_desc":"{n} observations, from {first} to {last}. Exact values are available in the table below.","countries":{"France":"France","Global":"World","Greece":"Greece","Italy":"Italy","Spain":"Spain","United States":"United States"},"cross_title":"Read, then test the evidence","csv":"Download CSV","date":"Date","explore":"Explore the available series","failure":"The file cannot be displayed. No replacement values have been generated. Please consult the source JSON.","geographic":"Geographical series","indicator":"Indicator","indicators":{"gpr-index":["Global geopolitical risk","An index of media coverage of geopolitical risk. It does not measure the probability of conflict."],"sovereign-spreads":["Sovereign yield spreads","The spread over German government bond yields. Available months differ across countries: these are not comparisons at a common date."],"yield-curve":["US yield curve","The spread between 10-year and 2-year yields. Dates are those available in the archived file."]},"intro":"The series used to examine geopolitical risks and their economic transmission. Every observation retains its date and geographical coverage.","kicker":"Data \u0026 methods","loading":"Loading the source file…","locale":"en-GB","nojs":"Source files remain available without JavaScript:","observation_many":"observations","observation_one":"observation","observations":"View the observations","policy":"Analysis and reports","precision":"Display values are rounded to at most two decimal places; the CSV retains the source file’s precision and identifiers, identical in both languages.","prototype_link":"Explore Vigie and its dated snapshot →","prototype_text":"The FSCI, contagion and crisis-convergence prototypes are part of a research programme. Their demonstrations should not be read as validated observations or forecasts.","prototype_title":"Indicators in development","provenance":"Source: {source}. File updated on {date}.","raw":"Source file (JSON)","research":"Research and replication","reuse_kicker":"Figures \u0026 reuse","reuse_link":"View the GPR figure and its download formats →","reuse_text":"A figure describes a series, a period and a unit. Differences in coverage remain visible: a single point cannot establish a trend, and missing data are never replaced by a simulation.","reuse_title":"From the chart to its observations","series":"Series","single":"Only one observation is available: {value} {unit} on {date}. No trend line is drawn.","source_link":"View the original source ↗","status":"{name} · {n} {observations} · Latest observation: {date} — {value} {unit}","teaching":"Exercises and teaching resources","title":["Explore the measure.","Trace the source."],"units":{"bp":"basis points","indice (moyenne 1985–2019 = 100)":"Index · 1985–2019 average = 100","pp":"percentage points"},"unknown_date":"date not provided","value":"Value"}</script><script defer="" src="/quantitative-assets/source-explorer.js"></script></section><p class="downloads"><a href="/data/fpsq/yield-curve.json">Frozen online JSON</a><a href="/data/fpsq/yield-curve.json">Local-edition JSON</a></p><section class="related"><h2>Continue in this domain</h2><div class="collection"><a class="object" data-date="2026-05-01" data-kind="observed" data-object="sovereign-spreads" data-search="sovereign-spreads Sovereign Spreads vs. Bund Sovereign Spreads vs. Bund" data-theme="markets" href="/en/library/sovereign-spreads/"><span class="type">Observations</span><strong>Sovereign Spreads vs. Bund</strong><span class="state">Partial public coverage · 2026-05-01</span><span aria-hidden="true" class="arrow">↗</span></a><a class="object" data-date="2026-03-26" data-kind="simulation" data-object="cds-spreads" data-search="cds-spreads CDS Spreads (5Y) CDS Spreads (5Y)" data-theme="markets" href="/en/library/cds-spreads/"><span class="type">Simulations</span><strong>CDS Spreads (5Y)</strong><span class="state">Simulation · 2026-03-26</span><span aria-hidden="true" class="arrow">↗</span></a><a class="object" data-date="2026-03-26" data-kind="simulation" data-object="country-comparison" data-search="country-comparison Comparaison entre pays Country comparison" data-theme="markets" href="/en/library/country-comparison/"><span class="type">Simulations</span><strong>Country comparison</strong><span class="state">Observations and simulations · 2026-03-26</span><span aria-hidden="true" class="arrow">↗</span></a><a class="object" data-date="2026-07-14" data-kind="observed" data-object="foresight-data" data-search="foresight-data Repères de marché et APD Market and development-aid observations" data-theme="markets" href="/en/library/foresight-data/"><span class="type">Observations</span><strong>Market and development-aid observations</strong><span class="state">Dated snapshot · 2026-07-14</span><span aria-hidden="true" class="arrow">↗</span></a><a class="object" data-date="2026-04-29" data-kind="simulation" data-object="vigie-signals" data-search="vigie-signals Signaux et alertes Vigie Vigie signals and alerts" data-theme="markets" href="/en/library/vigie-signals/"><span class="type">Simulations</span><strong>Vigie signals and alerts</strong><span class="state">Archive for review · 2026-04-29</span><span aria-hidden="true" class="arrow">↗</span></a></div></section></main><script id="source-explorer-labels" type="application/json">{"archive":"Archived files · No real-time market data","chart_desc":"{n} observations, from {first} to {last}. Exact values are available in the table below.","countries":{"France":"France","Global":"World","Greece":"Greece","Italy":"Italy","Spain":"Spain","United States":"United States"},"cross_title":"Read, then test the evidence","csv":"Download CSV","date":"Date","explore":"Explore the available series","failure":"The file cannot be displayed. No replacement values have been generated. Please consult the source JSON.","geographic":"Geographical series","indicator":"Indicator","indicators":{"gpr-index":["Global geopolitical risk","An index of media coverage of geopolitical risk. It does not measure the probability of conflict."],"sovereign-spreads":["Sovereign yield spreads","The spread over German government bond yields. Available months differ across countries: these are not comparisons at a common date."],"yield-curve":["US yield curve","The spread between 10-year and 2-year yields. Dates are those available in the archived file."]},"intro":"The series used to examine geopolitical risks and their economic transmission. Every observation retains its date and geographical coverage.","kicker":"Data \u0026 methods","loading":"Loading the source file…","locale":"en-GB","nojs":"Source files remain available without JavaScript:","observation_many":"observations","observation_one":"observation","observations":"View the observations","policy":"Analysis and reports","precision":"Display values are rounded to at most two decimal places; the CSV retains the source file’s precision and identifiers, identical in both languages.","prototype_link":"Explore Vigie and its dated snapshot →","prototype_text":"The FSCI, contagion and crisis-convergence prototypes are part of a research programme. Their demonstrations should not be read as validated observations or forecasts.","prototype_title":"Indicators in development","provenance":"Source: {source}. File updated on {date}.","raw":"Source file (JSON)","research":"Research and replication","reuse_kicker":"Figures \u0026 reuse","reuse_link":"View the GPR figure and its download formats →","reuse_text":"A figure describes a series, a period and a unit. Differences in coverage remain visible: a single point cannot establish a trend, and missing data are never replaced by a simulation.","reuse_title":"From the chart to its observations","series":"Series","single":"Only one observation is available: {value} {unit} on {date}. No trend line is drawn.","source_link":"View the original source ↗","status":"{name} · {n} {observations} · Latest observation: {date} — {value} {unit}","teaching":"Exercises and teaching resources","title":["Explore the measure.","Trace the source."],"units":{"bp":"basis points","indice (moyenne 1985–2019 = 100)":"Index · 1985–2019 average = 100","pp":"percentage points"},"unknown_date":"date not provided","value":"Value"}</script><script id="catalogue" type="application/json">[{"id": "multi-risk-triple-menace", "theme": "industry", "kind": "constructed", "date": "2026-04-29", "title": "Multi-Risk / Triple Threat"}, {"id": "fsci", "theme": "industry", "kind": "constructed", "date": "2026-04-29", "title": "Friend-Shoring Cost Index"}, {"id": "gvi", "theme": "industry", "kind": "constructed", "date": "2026-04-29", "title": "Geopolitical Vulnerability Index"}, {"id": "chokepoints", "theme": "industry", "kind": "constructed", "date": "2026-04-29", "title": "Supply-chain chokepoints"}, {"id": "fiscal-stress", "theme": "fiscal", "kind": "simulation", "date": "2026-03-26", "title": "Fiscal Stress Index"}, {"id": "debt-sustainability", "theme": "fiscal", "kind": "simulation", "date": "2026-03-26", "title": "Debt Sustainability Score"}, {"id": "primary-balance", "theme": "fiscal", "kind": "simulation", "date": "2026-03-26", "title": "Primary Balance Gap"}, {"id": "interest-growth", "theme": "fiscal", "kind": "simulation", "date": "2026-03-26", "title": "Interest-Growth Differential (r-g)"}, {"id": "sovereign-spreads", "theme": "markets", "kind": "observed", "date": "2026-05-01", "title": "Sovereign Spreads vs. Bund"}, {"id": "cds-spreads", "theme": "markets", "kind": "simulation", "date": "2026-03-26", "title": "CDS Spreads (5Y)"}, {"id": "yield-curve", "theme": "markets", "kind": "observed", "date": "2026-07-13", "title": "Yield Curve Slope (10Y-2Y)"}, {"id": "gpr-index", "theme": "geopolitics", "kind": "observed", "date": "2026-06-01", "title": "Geopolitical Risk Index"}, {"id": "trade-uncertainty", "theme": "geopolitics", "kind": "simulation", "date": "2026-03-26", "title": "Trade Policy Uncertainty"}, {"id": "economic-sentiment", "theme": "geopolitics", "kind": "simulation", "date": "2026-03-26", "title": "Economic Sentiment (GDELT)"}, {"id": "projections", "theme": "fiscal", "kind": "scenario", "date": "2026-01", "title": "Projections and terminal values"}, {"id": "country-comparison", "theme": "markets", "kind": "simulation", "date": "2026-03-26", "title": "Country comparison"}, {"id": "fpsq-method", "theme": "fiscal", "kind": "method", "date": "2026-04-29", "title": "FPSQ indicator methodology"}, {"id": "dossier-polycrisis", "theme": "geopolitics", "kind": "dossier", "date": "2026-07-14", "title": "Polycrisis"}, {"id": "dossier-iran-hormuz", "theme": "energy", "kind": "dossier", "date": "2026-07-14", "title": "Iran–Hormuz"}, {"id": "dossier-apd-future", "theme": "development", "kind": "dossier", "date": "2026-07-14", "title": "Future of development aid"}, {"id": "foresight-scenarios", "theme": "geopolitics", "kind": "scenario", "date": "2026-07-14", "title": "Macroeconomic scenarios"}, {"id": "foresight-gpr", "theme": "fiscal", "kind": "scenario", "date": "2026-07-14", "title": "Sovereign spreads vs Bund"}, {"id": "foresight-fpsq", "theme": "fiscal", "kind": "observed", "date": "2026-07-14", "title": "G7 growth and fiscal monitoring"}, {"id": "foresight-data", "theme": "markets", "kind": "observed", "date": "2026-07-14", "title": "Market and development-aid observations"}, {"id": "foresight-methodologie", "theme": "geopolitics", "kind": "method", "date": "2026-07-14", "title": "Foresight methodology"}, {"id": "watch-0", "theme": "institutions", "kind": "watch", "date": "2026-04-30", "title": "Monetary policy decisions"}, {"id": "watch-1", "theme": "institutions", "kind": "watch", "date": "2026-05-15", "title": "Economic Bulletin Issue 3, 2026"}, {"id": "watch-2", "theme": "institutions", "kind": "watch", "date": "2026-04-28", "title": "Commodity Markets Outlook, April 2026"}, {"id": "watch-3", "theme": "institutions", "kind": "watch", "date": "2026-04-22", "title": "Investment funds' de facto currency risk exposure"}, {"id": "watch-4", "theme": "institutions", "kind": "watch", "date": "2026-04-29", "title": "Shifting forces behind RMB internationalization"}, {"id": "analysis-0", "theme": "geopolitics", "kind": "analysis", "date": "2026-04", "title": "La convergence des crises : anatomie d'une polycrise"}, {"id": "analysis-1", "theme": "energy", "kind": "analysis", "date": "2026-04", "title": "Iran-Ormuz : scénarios d'éscalade et impact sur le Brent"}, {"id": "analysis-2", "theme": "development", "kind": "analysis", "date": "2026-04", "title": "Le déclin de l'APD du G7 : trajectoires et arbitrages"}, {"id": "vigie-signals", "theme": "markets", "kind": "simulation", "date": "2026-04-29", "title": "Vigie signals and alerts"}]</script>
+<footer class="ek-foot site-footer"><a class="ek-wordmark" href="/en/">Eric Kilama</a>
+<nav aria-label="Further reading and information"><a href="/en/about/">About</a><a href="/en/policy/catalogue/">All analyses</a><a href="/en/library/">Data library</a><a href="/en/index.xml">RSS</a><a href="mailto:kilamaericgabin@yahoo.fr">Contact</a><a href="/trust/">Authenticity and security · FR</a></nav>
+<p>© 2026 Eric Gabin Kilama</p>
+</footer>
+<script>
+(function() {
+  var header = document.querySelector('.site-header');
+  if (!header) return;
+  window.addEventListener('scroll', function() {
+    header.classList.toggle('scrolled', window.scrollY > 40);
+  });
+})();
+</script>
+<script defer="" src="/quantitative-assets/source-explorer.js"></script><script defer="" src="/quantitative-assets/app.js"></script>
+<script defer="" src="/js/site-continuity.js"></script>
+<script defer="" src="/js/public-document-access.js"></script></body>
+</html>

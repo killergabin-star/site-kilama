@@ -1,0 +1,236 @@
+{
+  "source": "https://erickilama.com/data/",
+  "source_edition": "Frozen published tables dated 2026-04-29",
+  "source_feed_sha256": "30d07b42dcf586f4a57a575d16741907e2b8f07e111dbf62039a3f77148ecade",
+  "status": "ARCHIVED_PROTOTYPES_NOT_REESTIMATED",
+  "figures": [
+    {
+      "id": "multi-risk-triple-menace",
+      "source_body_sha256": "02bf82d07924974d586883d27dad166c2f5c42fa69fae7f1d955cb0638f45618",
+      "date": "2026-04-29",
+      "rows": [
+        {
+          "rank": 1,
+          "code": "C27",
+          "label_fr": "C27 · Éq. électriques",
+          "context_fr": "Triple menace",
+          "value": 65.4,
+          "value_original": "65,4"
+        },
+        {
+          "rank": 2,
+          "code": "C26",
+          "label_fr": "C26 · Électronique",
+          "context_fr": "Triple menace",
+          "value": 59.3,
+          "value_original": "59,3"
+        },
+        {
+          "rank": 3,
+          "code": "C24",
+          "label_fr": "C24 · Métallurgie",
+          "context_fr": "Triple menace",
+          "value": 49.2,
+          "value_original": "49,2"
+        },
+        {
+          "rank": 4,
+          "code": "C29",
+          "label_fr": "C29 · Automobile",
+          "context_fr": "Triple menace",
+          "value": 47.2,
+          "value_original": "47,2"
+        },
+        {
+          "rank": 5,
+          "code": "C28",
+          "label_fr": "C28 · Machines",
+          "context_fr": "Triple menace",
+          "value": 40.9,
+          "value_original": "40,9"
+        }
+      ],
+      "files": {
+        "fr/web-mobile-light.png": "195db2737deba435f3f9794578b4003f70dc4b68b0e08c03b2397241fec7b562",
+        "fr/publication-vector.svg": "be3c1802313749fa1f8488e3e0f8afcf7046a79934996605b679fd11a156dd24",
+        "fr/publication.pdf": "3579d04f0f1d3c12d55db4546e007864288261b8bef022c6b89d66a6ea9ec240",
+        "fr/data.csv": "926a28cb115bdbb0060c27a73b63d67d2c326f59a12d00eec5b09891fbc252e5",
+        "en/web-mobile-light.png": "ef23b71737017861ca03b278a1d1d58215944aef7bdd36f1b804915117c826b0",
+        "en/publication-vector.svg": "5756975cc84b5f73cfb6459bda7c2ea755dfd015801e41d42d432808930cc502",
+        "en/publication.pdf": "d585990ed5a2d7ed2f4caea4d67fedf3efcea85b5fb95cb46ddee909c8ba98bd",
+        "en/data.csv": "926a28cb115bdbb0060c27a73b63d67d2c326f59a12d00eec5b09891fbc252e5"
+      }
+    },
+    {
+      "id": "fsci",
+      "source_body_sha256": "afcfebd427abb36d6be73f89a3a2432218683f57f7fbc18953e61822a693541d",
+      "date": "2026-04-29",
+      "rows": [
+        {
+          "rank": 1,
+          "code": "DEU C19",
+          "label_fr": "DEU C19 · Raffinage Allemagne",
+          "context_fr": "FSCI 12,3",
+          "value": 10.7,
+          "value_original": "10,7 Md€"
+        },
+        {
+          "rank": 2,
+          "code": "ITA C19",
+          "label_fr": "ITA C19 · Raffinage Italie",
+          "context_fr": "FSCI 13,2",
+          "value": 6.3,
+          "value_original": "6,3 Md€"
+        },
+        {
+          "rank": 3,
+          "code": "FRA C19",
+          "label_fr": "FRA C19 · Raffinage France",
+          "context_fr": "FSCI 11,4",
+          "value": 5.0,
+          "value_original": "5,0 Md€"
+        },
+        {
+          "rank": 4,
+          "code": "EU C26",
+          "label_fr": "C26 · Électronique (UE)",
+          "context_fr": "FSCI moyen 10,0",
+          "value": 9.2,
+          "value_original": "9,2 Md€"
+        },
+        {
+          "rank": 5,
+          "code": "EU C10T12",
+          "label_fr": "C10T12 · Alimentation (UE)",
+          "context_fr": "FSCI moyen 3,3",
+          "value": 14.4,
+          "value_original": "14,4 Md€"
+        }
+      ],
+      "files": {
+        "fr/web-mobile-light.png": "ec6bc79f3adcfa976674b6695dc4d8ba3c92e781f0143b74995be32514ad6849",
+        "fr/publication-vector.svg": "0426c42c50d6100d93842240a01b0314dec4c03c4b79ec18b80f58972114b755",
+        "fr/publication.pdf": "3971cb0e384b5d4e500f87796b3745ddcc78f9d3236a479537b78a4de87cd784",
+        "fr/data.csv": "68a8efdbbfd2f550cf4dd5f609e04ba8acc735cfd0284f6bf23e196a38404563",
+        "en/web-mobile-light.png": "32493731515e6a654bff4274bf3753dff797e982af0d878a1d6bc795e627d533",
+        "en/publication-vector.svg": "f8d505204a1edef6d43cde8c7f833fba78a65dc613e789ac8972751158f28ffe",
+        "en/publication.pdf": "f4fea619e7d3e5d56e1de657984f162db52871678a1157b161b0ce72789b3c94",
+        "en/data.csv": "68a8efdbbfd2f550cf4dd5f609e04ba8acc735cfd0284f6bf23e196a38404563"
+      }
+    },
+    {
+      "id": "gvi",
+      "source_body_sha256": "921cee97453f733dc285b78a5cc1938f60476880bd2f0f21857ab29e76f203be",
+      "date": "2026-04-29",
+      "rows": [
+        {
+          "rank": 1,
+          "code": "C26",
+          "label_fr": "C26 · Électronique",
+          "context_fr": "Concentration Asie",
+          "value": 56.0,
+          "value_original": "56,0"
+        },
+        {
+          "rank": 2,
+          "code": "C27",
+          "label_fr": "C27 · Éq. électriques",
+          "context_fr": "Inputs stratégiques",
+          "value": 53.3,
+          "value_original": "53,3"
+        },
+        {
+          "rank": 3,
+          "code": "C24",
+          "label_fr": "C24 · Métallurgie",
+          "context_fr": "Dépendance import",
+          "value": 49.7,
+          "value_original": "49,7"
+        },
+        {
+          "rank": 4,
+          "code": "C19",
+          "label_fr": "C19 · Raffinage",
+          "context_fr": "Distance géopolitique",
+          "value": 47.8,
+          "value_original": "47,8"
+        },
+        {
+          "rank": 5,
+          "code": "C20",
+          "label_fr": "C20 · Chimie",
+          "context_fr": "Concentration fournisseurs",
+          "value": 42.1,
+          "value_original": "42,1"
+        }
+      ],
+      "files": {
+        "fr/web-mobile-light.png": "a0af58f853b5b20dd5e1b572c26d3076ecaf84ec3af136a1cc5221d6c86e17eb",
+        "fr/publication-vector.svg": "8b7b8288d08875247bf1a9402465604e41077c61084b02fd169a2ba5bd49ff91",
+        "fr/publication.pdf": "6bb2f3ede3566101a9b50e3bf121fe8663639d1c1e3857b26d5550734e6c3f87",
+        "fr/data.csv": "d7c303c9b4e6a979e3f1807541f9b6857faa62a6f6d55c5a6236d7294b1bcfdf",
+        "en/web-mobile-light.png": "e7f9da57d09f03128b5e98ebb7d4ab19d712d80e14a3fd8bc74303242fb55a5b",
+        "en/publication-vector.svg": "9154b30287a645ec69674cae95b456ff0d54588958253133d12516f7f27b6cec",
+        "en/publication.pdf": "910c6ed87c0bb699f3069fde82c95e5a273895e8be4659fe094fa35b5a17b395",
+        "en/data.csv": "d7c303c9b4e6a979e3f1807541f9b6857faa62a6f6d55c5a6236d7294b1bcfdf"
+      }
+    },
+    {
+      "id": "chokepoints",
+      "source_body_sha256": "65727da4845995d2f02eb708307cf24491df0d513d5f6f080bc9a822ad50614a",
+      "date": "2026-04-29",
+      "rows": [
+        {
+          "rank": 1,
+          "code": "C27",
+          "label_fr": "C27 · Éq. électriques",
+          "context_fr": "Terres rares, aimants",
+          "value": 144.4,
+          "value_original": "144,4"
+        },
+        {
+          "rank": 2,
+          "code": "C26",
+          "label_fr": "C26 · Électronique",
+          "context_fr": "Semi-conducteurs",
+          "value": 134.2,
+          "value_original": "134,2"
+        },
+        {
+          "rank": 3,
+          "code": "C24",
+          "label_fr": "C24 · Métallurgie",
+          "context_fr": "Nickel, cobalt",
+          "value": 125.3,
+          "value_original": "125,3"
+        },
+        {
+          "rank": 4,
+          "code": "C30",
+          "label_fr": "C30 · Aut. transports",
+          "context_fr": "Titane, lithium",
+          "value": 118.7,
+          "value_original": "118,7"
+        },
+        {
+          "rank": 5,
+          "code": "C20",
+          "label_fr": "C20 · Chimie",
+          "context_fr": "Catalyseurs, phosphates",
+          "value": 97.2,
+          "value_original": "97,2"
+        }
+      ],
+      "files": {
+        "fr/web-mobile-light.png": "00d48c3c9975b1acc985da0a58e94478c90e38773c3eca2fa94a9a0d913168d7",
+        "fr/publication-vector.svg": "2afcf170e46a26f9059ab95edcd7b83e373ef9ce216156661ddd38178e6d61a8",
+        "fr/publication.pdf": "ff70d22cc12217a51126cdb3944fbaece77ae1b4b7af62d03230684e3939f2e1",
+        "fr/data.csv": "e79332b595ed74624d543332f2d12e210880399fb7565685db8da32bbd575506",
+        "en/web-mobile-light.png": "00d48c3c9975b1acc985da0a58e94478c90e38773c3eca2fa94a9a0d913168d7",
+        "en/publication-vector.svg": "f5a38f82eca1894f6153d112dc713497fa23eb7a4d5fb51a2420c5a23c78aa57",
+        "en/publication.pdf": "7f6260f988d540f9bedf91adacf7a38dfafacaff626a1239e85439a598a3180b",
+        "en/data.csv": "e79332b595ed74624d543332f2d12e210880399fb7565685db8da32bbd575506"
+      }
+    }
+  ]
+}

@@ -1,0 +1,218 @@
+{
+  "schema": "site-data-delivery/v1",
+  "edition_id": "public-sources-2026-10-02",
+  "as_of": "2026-10-02",
+  "sources": {
+    "gpr-index": {
+      "sha256": "7281e57c4a1c81b1d69a9469f7c0416439b0fcbdfde75c0edd0a78cf87765240",
+      "class": "public-observation",
+      "label": "Caldara–Iacoviello, Geopolitical Risk Index",
+      "url": "https://www.matteoiacoviello.com/gpr.htm"
+    },
+    "yield-curve": {
+      "sha256": "8416add2f0ef7b1c7fc32bb6f2765c61d0882d496ec1ed0a2115438d09027fd2",
+      "class": "public-observation",
+      "label": "FRED T10Y2Y",
+      "url": "https://fred.stlouisfed.org/series/T10Y2Y"
+    },
+    "sovereign-spreads": {
+      "sha256": "f55c0ef75770a15b249a1c5c96755a3cf90977d201790e3a236ed91111071cda",
+      "class": "public-observation",
+      "label": "FRED/OECD long-term government bond yields, spread vs Germany",
+      "url": "https://fred.stlouisfed.org/categories/115"
+    },
+    "snapshot": {
+      "sha256": "8c3f88a536baeaf2e9cde7eea365b626f9729edd8621be31b3a35c60135da71d",
+      "class": "published-archive",
+      "label": "Published site snapshot, 14 July 2026"
+    },
+    "ormuz": {
+      "sha256": "41f9b17d8cd9f37d330cf7e388492d1c69921fa13e0846bf2d438e4212de4ab8",
+      "class": "published-archive",
+      "label": "Published ormuz dossier archive"
+    },
+    "development": {
+      "sha256": "13d6e9901c283d46526ab03f949233fccd83d201ec8daf12ad140d578388853d",
+      "class": "published-archive",
+      "label": "Published development dossier archive"
+    },
+    "polycrisis": {
+      "sha256": "2b3d85249d9c7d1fd38265338ae42c8d55d1f447c4a416ae599bda7893786c1e",
+      "class": "published-archive",
+      "label": "Published polycrisis dossier archive"
+    },
+    "conditional": {
+      "sha256": "ff86fe5ed160811312d7f19592a3dcd7bda7106293b7b67eabc69260e3258e51",
+      "class": "editorial-conditional",
+      "label": "Conditional dossier study; pending editorial review"
+    },
+    "records": {
+      "sha256": "ac526822232f71886c78ccd33eb4f1dc9a0e1cb712b1ab3717852e327af66b93",
+      "class": "prototype-registry",
+      "label": "Preserved published collection and sector prototypes"
+    },
+    "collected-gpr-index": {
+      "sha256": "a94670abe1fa23c7a3b817a341e858ca55f58b012753b4034654536c86d5f489",
+      "class": "public-observation",
+      "label": "Caldara–Iacoviello, Geopolitical Risk Index",
+      "url": "https://www.matteoiacoviello.com/gpr.htm"
+    },
+    "collected-yield-curve": {
+      "sha256": "a70c14b8c90e5a79c92cd65d2fb6afa4272fbad442231788dfb0a1304d888437",
+      "class": "public-observation",
+      "label": "FRED T10Y2Y",
+      "url": "https://fred.stlouisfed.org/series/T10Y2Y"
+    }
+  },
+  "instruments": {
+    "gpr-index": {
+      "source": "collected-gpr-index",
+      "source_sha256": "a94670abe1fa23c7a3b817a341e858ca55f58b012753b4034654536c86d5f489",
+      "selector": {
+        "source": "collected-gpr-index",
+        "pointer": "/countries",
+        "kind": "country-series"
+      },
+      "rows": 201,
+      "unit": "index",
+      "state": "observed"
+    },
+    "yield-curve": {
+      "source": "collected-yield-curve",
+      "source_sha256": "a70c14b8c90e5a79c92cd65d2fb6afa4272fbad442231788dfb0a1304d888437",
+      "selector": {
+        "source": "collected-yield-curve",
+        "pointer": "/countries",
+        "kind": "country-series"
+      },
+      "rows": 4190,
+      "unit": "pp",
+      "state": "observed"
+    },
+    "sovereign-spreads": {
+      "source": "sovereign-spreads",
+      "source_sha256": "f55c0ef75770a15b249a1c5c96755a3cf90977d201790e3a236ed91111071cda",
+      "selector": {
+        "source": "sovereign-spreads",
+        "pointer": "/countries",
+        "kind": "country-series"
+      },
+      "rows": 4,
+      "unit": "bp",
+      "state": "observed"
+    },
+    "g7-growth": {
+      "source": "snapshot",
+      "source_sha256": "8c3f88a536baeaf2e9cde7eea365b626f9729edd8621be31b3a35c60135da71d",
+      "selector": {
+        "source": "snapshot",
+        "pointer": "/fiscal_chart/series",
+        "kind": "named-series"
+      },
+      "rows": 42,
+      "unit": "%",
+      "state": "archive"
+    },
+    "oda": {
+      "source": "development",
+      "source_sha256": "13d6e9901c283d46526ab03f949233fccd83d201ec8daf12ad140d578388853d",
+      "selector": {
+        "source": "development",
+        "pointer": "/featured_chart",
+        "kind": "single-series",
+        "series": "DAC"
+      },
+      "rows": 16,
+      "unit": "%",
+      "state": "archive"
+    },
+    "brent": {
+      "source": "snapshot",
+      "source_sha256": "8c3f88a536baeaf2e9cde7eea365b626f9729edd8621be31b3a35c60135da71d",
+      "selector": {
+        "source": "snapshot",
+        "pointer": "/data_room/1",
+        "kind": "dated-point",
+        "expected_name": "Brent",
+        "series": "Global",
+        "strip_suffix": " $/b"
+      },
+      "rows": 1,
+      "unit": "USD/bbl",
+      "state": "archive"
+    },
+    "dollar": {
+      "source": "snapshot",
+      "source_sha256": "8c3f88a536baeaf2e9cde7eea365b626f9729edd8621be31b3a35c60135da71d",
+      "selector": {
+        "source": "snapshot",
+        "pointer": "/data_room/2",
+        "kind": "dated-point",
+        "expected_name": "DXY broad",
+        "series": "Global",
+        "strip_suffix": ""
+      },
+      "rows": 1,
+      "unit": "index",
+      "state": "archive"
+    },
+    "vix": {
+      "source": "snapshot",
+      "source_sha256": "8c3f88a536baeaf2e9cde7eea365b626f9729edd8621be31b3a35c60135da71d",
+      "selector": {
+        "source": "snapshot",
+        "pointer": "/data_room/3",
+        "kind": "dated-point",
+        "expected_name": "VIX",
+        "series": "United States",
+        "strip_suffix": ""
+      },
+      "rows": 1,
+      "unit": "index",
+      "state": "archive"
+    },
+    "eur-usd": {
+      "source": "snapshot",
+      "source_sha256": "8c3f88a536baeaf2e9cde7eea365b626f9729edd8621be31b3a35c60135da71d",
+      "selector": {
+        "source": "snapshot",
+        "pointer": "/data_room/5",
+        "kind": "dated-point",
+        "expected_name": "EUR/USD",
+        "series": "Euro area",
+        "strip_suffix": ""
+      },
+      "rows": 1,
+      "unit": "USD/EUR",
+      "state": "archive"
+    },
+    "us-hy": {
+      "source": "snapshot",
+      "source_sha256": "8c3f88a536baeaf2e9cde7eea365b626f9729edd8621be31b3a35c60135da71d",
+      "selector": {
+        "source": "snapshot",
+        "pointer": "/data_room/7",
+        "kind": "dated-point",
+        "expected_name": "US HY OAS",
+        "series": "United States",
+        "strip_suffix": " pp"
+      },
+      "rows": 1,
+      "unit": "pp",
+      "state": "archive"
+    }
+  },
+  "style_engine_sha256": "e8e4e3cf970ab26fafd8e32db85a01f0ace212d1ab66972aca5c42edf972cb4f",
+  "authority": {
+    "scope": "LOCAL_REVIEW_ONLY",
+    "publication_authorized": false,
+    "forecast_admission": "NOT_PERFORMED",
+    "current_run_attested": false,
+    "external_authority": "HUMAN_HOLD"
+  },
+  "limits": [
+    "Hash binding establishes artifact identity, not factual validity.",
+    "Archived model weights are unchanged and are not current probabilities.",
+    "Conditional scenarios do not constitute quantitative forecasts."
+  ]
+}

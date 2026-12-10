@@ -1,0 +1,2 @@
+/* Reading utilities only: no sending, tracking or content mutation. */
+(()=>{document.querySelectorAll('[data-print]').forEach(b=>b.addEventListener('click',()=>window.print()));document.querySelectorAll('[data-copy-link]').forEach(b=>b.addEventListener('click',async()=>{const status=b.parentElement.querySelector('[role=status]');try{const url=new URL(document.querySelector('link[rel=canonical]')?.href||location.href);url.hash='';await navigator.clipboard.writeText(url.href);status.textContent=b.dataset.copied;}catch{status.textContent=location.href;}}));})();

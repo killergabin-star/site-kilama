@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+
+<html data-palette="vivid-bloomberg" data-site-layout="complete" lang="fr">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Dépendances industrielles — Eric Gabin Kilama</title>
+<meta content="Eric Gabin Kilama — Macroéconomiste, Conseiller stratégique, Chercheur" name="description"/>
+<meta content="Eric Gabin Kilama" name="author"/>
+<meta content="Dépendances industrielles" property="og:title"/>
+<meta content="Eric Gabin Kilama — Macroéconomiste, Conseiller stratégique, Chercheur" property="og:description"/>
+<meta content="website" property="og:type"/>
+<meta content="https://erickilama.com/industries/" property="og:url"/>
+<meta content="https://erickilama.com/portraits/eric-dark_hu_27ea6375feb555ef.jpg" property="og:image"/>
+<meta content="summary" name="twitter:card"/>
+<meta content="https://erickilama.com/portraits/eric-dark_hu_27ea6375feb555ef.jpg" name="twitter:image"/>
+<meta content="fr_FR" property="og:locale"/>
+<link href="https://erickilama.com/industries/" hreflang="fr" rel="alternate"/><link href="https://erickilama.com/en/industries/" hreflang="en" rel="alternate"/>
+<link href="https://erickilama.com/index.xml" rel="alternate" title="Eric Gabin Kilama — Flux RSS" type="application/rss+xml"/>
+<link as="font" crossorigin="" href="/fonts/source/serif-roman.woff2" rel="preload" type="font/woff2"/>
+<link as="font" crossorigin="" href="/fonts/source/sans-roman.woff2" rel="preload" type="font/woff2"/>
+<link href="https://erickilama.com/industries/" rel="canonical"/>
+<link href="/css/tokens.css?v=59fc15167865" rel="stylesheet"/>
+<link href="/css/brand-layer.css?v=7d516ddd8431" rel="stylesheet"/>
+<link href="/css/components.css?v=04e74dc3fb1a" rel="stylesheet"/>
+<link href="/css/grammars/editorial.css?v=7cfd4d2cac56" rel="stylesheet"/>
+<link href="/css/theme-toggle.css" rel="stylesheet"/>
+<link href="/favicon.svg" rel="icon" type="image/svg+xml"/>
+<link href="/favicon-32x32.png" rel="icon" sizes="32x32" type="image/png"/>
+<link href="/favicon-16x16.png" rel="icon" sizes="16x16" type="image/png"/>
+<link href="/apple-touch-icon.png" rel="apple-touch-icon" sizes="180x180"/>
+<link href="/css/publication-system.css?v=e95024269069" rel="stylesheet"/>
+<script type="text/javascript">
+(function(c,l,a,r,i,t,y){
+    c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+    t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+    y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+})(window, document, "clarity", "script", "w9edchhwok");
+</script>
+<script>
+(function() {
+  'use strict';
+
+  
+  var DOMAIN_PROFILES = {
+    
+    'worldbank.org':      {type: 'institution', org: 'World Bank'},
+    'imf.org':            {type: 'institution', org: 'IMF'},
+    'oecd.org':           {type: 'institution', org: 'OECD'},
+    'afd.fr':             {type: 'institution', org: 'AFD'},
+    'afdb.org':           {type: 'institution', org: 'AfDB'},
+    'undp.org':           {type: 'institution', org: 'UNDP'},
+    'europa.eu':          {type: 'institution', org: 'EU'},
+    'eib.org':            {type: 'institution', org: 'EIB'},
+    'ebrd.com':           {type: 'institution', org: 'EBRD'},
+    'g7germany.de':       {type: 'institution', org: 'G7'},
+    'g7italy.it':         {type: 'institution', org: 'G7'},
+    'elysee.fr':          {type: 'institution', org: 'Elysee'},
+    
+    'diplomatie.gouv.fr': {type: 'gov_fr', org: 'MEAE'},
+    'gouv.fr':            {type: 'gov_fr', org: 'Govt FR'},
+    'defense.gouv.fr':    {type: 'gov_fr', org: 'MinArm'},
+    'economie.gouv.fr':   {type: 'gov_fr', org: 'DG Tresor'},
+    'sgdsn.gouv.fr':      {type: 'gov_fr', org: 'SGDSN'},
+    'assemblee-nationale.fr': {type: 'gov_fr', org: 'AN'},
+    'senat.fr':           {type: 'gov_fr', org: 'Senat'},
+    
+    'bruegel.org':        {type: 'thinktank', org: 'Bruegel'},
+    'piie.com':           {type: 'thinktank', org: 'PIIE'},
+    'ifri.org':           {type: 'thinktank', org: 'IFRI'},
+    'irsem.fr':           {type: 'thinktank', org: 'IRSEM'},
+    'ecfr.eu':            {type: 'thinktank', org: 'ECFR'},
+    'cgdev.org':          {type: 'thinktank', org: 'CGD'},
+    'odi.org':            {type: 'thinktank', org: 'ODI'},
+    'ferdi.fr':           {type: 'thinktank', org: 'FERDI'},
+    'cerdi.uca.fr':       {type: 'thinktank', org: 'CERDI'},
+    'fondapol.org':       {type: 'thinktank', org: 'Fondapol'},
+    'iddri.org':          {type: 'thinktank', org: 'IDDRI'},
+    'iris-france.org':    {type: 'thinktank', org: 'IRIS'},
+    'csis.org':           {type: 'thinktank', org: 'CSIS'},
+    'chathamhouse.org':   {type: 'thinktank', org: 'Chatham House'},
+    
+    'mckinsey.com':       {type: 'consulting', org: 'McKinsey'},
+    'bcg.com':            {type: 'consulting', org: 'BCG'},
+    'deloitte.com':       {type: 'consulting', org: 'Deloitte'},
+    'oliverwyman.com':    {type: 'consulting', org: 'Oliver Wyman'},
+    'rolandberger.com':   {type: 'consulting', org: 'Roland Berger'},
+    
+    'edu':                {type: 'academic', org: 'University'},
+    'ac.uk':              {type: 'academic', org: 'UK University'},
+    'univ-':              {type: 'academic', org: 'FR University'},
+    'cnrs.fr':            {type: 'academic', org: 'CNRS'},
+    'nber.org':           {type: 'academic', org: 'NBER'},
+    'cepr.org':           {type: 'academic', org: 'CEPR'},
+    'ssrn.com':           {type: 'academic', org: 'SSRN'},
+    'repec.org':          {type: 'academic', org: 'RePEc'},
+    
+    'galaxie.enseignementsup-recherche.gouv.fr': {type: 'recruitment', org: 'Galaxie MCF'},
+    'emploi-territorial.fr': {type: 'recruitment', org: 'FPT'},
+    'place-emploi-public.gouv.fr': {type: 'recruitment', org: 'FP Emploi'},
+    
+    'ft.com':             {type: 'media', org: 'Financial Times'},
+    'lemonde.fr':         {type: 'media', org: 'Le Monde'},
+    'economist.com':      {type: 'media', org: 'The Economist'},
+    'bloomberg.com':      {type: 'media', org: 'Bloomberg'},
+    
+    'linkedin.com':       {type: 'social', org: 'LinkedIn'},
+    'twitter.com':        {type: 'social', org: 'X/Twitter'},
+    'x.com':              {type: 'social', org: 'X/Twitter'},
+    't.co':               {type: 'social', org: 'X/Twitter'}
+  };
+
+  function classifyReferrer(ref) {
+    if (!ref) return {type: 'direct', org: 'Direct'};
+    try {
+      var hostname = new URL(ref).hostname.toLowerCase();
+      
+      for (var domain in DOMAIN_PROFILES) {
+        if (hostname === domain || hostname.endsWith('.' + domain)) {
+          return DOMAIN_PROFILES[domain];
+        }
+      }
+      
+      for (var pattern in DOMAIN_PROFILES) {
+        if (hostname.includes(pattern)) {
+          return DOMAIN_PROFILES[pattern];
+        }
+      }
+      
+      if (hostname.includes('google') || hostname.includes('bing') || hostname.includes('duckduckgo')) {
+        return {type: 'search', org: 'Search'};
+      }
+      return {type: 'other', org: hostname};
+    } catch(e) {
+      return {type: 'unknown', org: 'Unknown'};
+    }
+  }
+
+  
+  function getUTM() {
+    var params = new URLSearchParams(window.location.search);
+    return {
+      source:   params.get('utm_source')   || '',
+      medium:   params.get('utm_medium')   || '',
+      campaign: params.get('utm_campaign') || '',
+      content:  params.get('utm_content')  || '',
+      term:     params.get('utm_term')     || ''
+    };
+  }
+
+  
+  var engagement = {
+    startTime: Date.now(),
+    maxScroll: 0,
+    section: document.title,
+    path: window.location.pathname
+  };
+
+  window.addEventListener('scroll', function() {
+    var scrollPct = Math.round(
+      (window.scrollY / (document.documentElement.scrollHeight - window.innerHeight)) * 100
+    );
+    if (scrollPct > engagement.maxScroll) {
+      engagement.maxScroll = scrollPct;
+    }
+  });
+
+  
+  function tagClarity(visitor, utm) {
+    if (typeof clarity !== 'function') return;
+
+    
+    clarity('set', 'visitor_type', visitor.type);
+    clarity('set', 'visitor_org', visitor.org);
+
+    
+    if (utm.source)   clarity('set', 'utm_source', utm.source);
+    if (utm.campaign) clarity('set', 'utm_campaign', utm.campaign);
+    if (utm.medium)   clarity('set', 'utm_medium', utm.medium);
+    if (utm.content)  clarity('set', 'utm_content', utm.content);
+
+    
+    clarity('set', 'page_section', engagement.path.split('/')[1] || 'home');
+  }
+
+  
+  function logVisit(visitor, utm) {
+    try {
+      var visits = JSON.parse(localStorage.getItem('ek_visits') || '[]');
+      visits.push({
+        ts: new Date().toISOString(),
+        path: engagement.path,
+        ref: document.referrer,
+        type: visitor.type,
+        org: visitor.org,
+        utm_source: utm.source,
+        utm_campaign: utm.campaign,
+        scroll: engagement.maxScroll,
+        duration: 0
+      });
+      
+      if (visits.length > 500) visits = visits.slice(-500);
+      localStorage.setItem('ek_visits', JSON.stringify(visits));
+    } catch(e) {   }
+  }
+
+  
+  function sendEngagement() {
+    var duration = Math.round((Date.now() - engagement.startTime) / 1000);
+    if (typeof clarity === 'function') {
+      clarity('set', 'scroll_depth', String(engagement.maxScroll));
+      clarity('set', 'time_on_page', String(duration));
+      if (engagement.maxScroll > 75 && duration > 30) {
+        clarity('set', 'engaged_reader', 'true');
+      }
+    }
+    
+    try {
+      var visits = JSON.parse(localStorage.getItem('ek_visits') || '[]');
+      if (visits.length > 0) {
+        visits[visits.length - 1].duration = duration;
+        visits[visits.length - 1].scroll = engagement.maxScroll;
+        localStorage.setItem('ek_visits', JSON.stringify(visits));
+      }
+    } catch(e) {}
+  }
+
+  
+  document.addEventListener('click', function(e) {
+    var link = e.target.closest('a');
+    if (link && link.href && link.href.match(/\.(pdf|docx|xlsx)$/i)) {
+      if (typeof clarity === 'function') {
+        clarity('set', 'download', link.href.split('/').pop());
+      }
+    }
+  });
+
+  
+  var visitor = classifyReferrer(document.referrer);
+  var utm = getUTM();
+
+  
+  setTimeout(function() {
+    tagClarity(visitor, utm);
+    logVisit(visitor, utm);
+  }, 1500);
+
+  
+  window.addEventListener('beforeunload', sendEngagement);
+  document.addEventListener('visibilitychange', function() {
+    if (document.visibilityState === 'hidden') sendEngagement();
+  });
+
+})();
+</script>
+<link href="/css/reader-shell.css?v=b550a4b71aa5" rel="stylesheet"/>
+<link href="/css/site-continuity.css?v=98c028bb92c2" rel="stylesheet"/>
+<link href="/css/quantitative-shell.css" rel="stylesheet"/><link href="/css/industrial-reading.css" rel="stylesheet"/>
+<link href="/css/section-navigation.css" rel="stylesheet"/><script defer="True" src="/js/section-navigation.js?v=75c99e7d357cd1b0"></script></head>
+<body class="quantitative industries" data-room="industries">
+<a class="skip-link" href="#main-content">Aller au contenu</a>
+<header class="ek-mast site-header">
+<a class="ek-wordmark" href="/">Eric Kilama<span>Économie · Géopolitique · Prospective</span></a>
+<nav aria-label="Navigation principale" class="ek-primary">
+<div class="ek-nav-item"><a href="/research/">Recherche</a><details class="ek-nav-group"><summary aria-label="Rubriques : Recherche"></summary><div class="ek-nav-panel"><div class="ek-nav-intro"><a href="/research/">Recherche ↗</a><p>Les questions, les articles et leurs méthodes.</p></div><div class="ek-nav-links"><a href="/research/#publications">Articles publiés</a><a href="/research/#manuscripts">Manuscrits</a><a href="/research/#fields">Questions de recherche</a><a href="/research/#methods">Données et méthodes</a><a href="/figures/?figure=oil-aid-reported-coefficients">Lire les résultats en figures</a></div></div></details></div>
+<div class="ek-nav-item"><a href="/policy/">Policy</a><details class="ek-nav-group"><summary aria-label="Rubriques : Policy"></summary><div class="ek-nav-panel"><div class="ek-nav-intro"><a href="/policy/">Policy ↗</a><p>Entrer par un sujet, suivre un dossier, retrouver un texte.</p></div><div class="ek-nav-links"><a href="/policy/dossiers/puissance/">Puissances et interdépendances</a><a href="/policy/dossiers/entreprises/">Entreprises et chaînes de valeur</a><a href="/policy/dossiers/normes-expertise/">Normes et expertise</a><a href="/policy/dossiers/financement/">Finance et développement</a><a href="/policy/dossiers/energie/">Énergie et ressources</a><a href="/policy/#weekly-figure">Le Graphique de la semaine</a><a href="/policy/catalogue/">Toutes les analyses</a><a href="/reports/">Rapports de fond</a></div></div></details></div>
+<div class="ek-nav-item"><a href="/data/">Données</a><details class="ek-nav-group"><summary aria-label="Rubriques : Données"></summary><div class="ek-nav-panel"><div class="ek-nav-intro"><a href="/data/">Données ↗</a><p>Des chocs aux expositions : explorer les mesures et leur portée.</p></div><div class="ek-nav-links"><a href="/panorama/">Panorama économique</a><a href="/figures/">Données et résultats en figures</a><a href="/data/#questions">Partir d’une question</a><a href="/data/?view=observations">Séries et observations</a><a href="/data/?view=indices&amp;index=gvi">Expositions géoéconomiques</a><a href="/data/?view=indices&amp;index=fsci">Coûts de diversification</a><a href="/data/?view=sources">Sources et méthodes</a><a href="/data/#constructed">Modèles, prototypes et archives</a><a href="/library/">Bibliothèque de données</a><a href="/data/#data-views">Toutes les explorations</a></div></div></details></div>
+<div class="ek-nav-item"><a href="/foresight/">Prospective</a><details class="ek-nav-group"><summary aria-label="Rubriques : Prospective"></summary><div class="ek-nav-panel"><div class="ek-nav-intro"><a href="/foresight/">Prospective ↗</a><p>Futurs possibles, quantification et conditions de décision.</p></div><div class="ek-nav-links"><a href="/foresight/#dossiers">Les dossiers</a><a href="/foresight/dossiers/ormuz/">Ormuz et approvisionnements</a><a href="/foresight/dossiers/polycrisis/">Crises et transmissions</a><a href="/foresight/dossiers/development/">Financement du développement</a><a href="/foresight/#approach">Notre approche</a><a href="/foresight/#revision">Réviser les hypothèses</a></div></div></details></div>
+<div class="ek-nav-item"><a href="/teaching/">Enseignement</a><details class="ek-nav-group"><summary aria-label="Rubriques : Enseignement"></summary><div class="ek-nav-panel"><div class="ek-nav-intro"><a href="/teaching/">Enseignement ↗</a><p>Travailler les mécanismes, les données et le jugement.</p></div><div class="ek-nav-links"><a href="/teaching/#workshops">Ateliers</a><a href="/teaching/#courses">Cours</a><a href="/teaching/#resources">Supports et ressources</a></div></div></details></div>
+<div class="ek-nav-item"><a href="/reports/">Rapports</a><details class="ek-nav-group"><summary aria-label="Rubriques : Rapports"></summary><div class="ek-nav-panel"><div class="ek-nav-intro"><a href="/reports/">Rapports ↗</a><p>Des études au long cours et leurs dossiers de lecture.</p></div><div class="ek-nav-links"><a href="/reports/">Tous les rapports</a><a href="/policy/catalogue/">Notes et policy briefs</a><a href="/research/#publications">Articles de recherche</a></div></div></details></div></nav>
+<div class="ek-language"><span aria-current="true" class="active" lang="fr">FR</span>/ <a class="language" data-language-link="" href="/en/industries/" hreflang="en" lang="en" title="Read this page in English">EN</a></div>
+</header>
+<main class="industrial-reading" data-language="fr" id="main-content" style="--series-primary:#1976D2" tabindex="-1">
+<header class="i-intro"><div><p class="kicker">Données / Expositions industrielles</p><h1>Lire les<br/>dépendances.</h1></div><p>Quelle activité est exposée, par quelle dépendance et à quelle échelle ? Partir du secteur, distinguer les mesures et examiner les éléments disponibles.</p></header>
+<div class="i-edition"><p>Extrait publié · 29 avril 2026 · Prototypes archivés</p><a href="/archive/data/" hreflang="fr">Contexte d’origine ↗</a></div>
+<nav aria-label="Choisir une mesure" class="i-indicator-nav"><a href="#multi-risk-triple-menace"><span>Multi-Risk / Triple Menace</span>Cumul des risques sectoriels <b aria-hidden="true">↓</b></a><a href="#fsci"><span>FSCI — Friend-Shoring Cost Index</span>Coût de diversification des approvisionnements <b aria-hidden="true">↓</b></a><a href="#gvi"><span>GVI — Geopolitical Vulnerability Index</span>Vulnérabilité géopolitique sectorielle <b aria-hidden="true">↓</b></a><a href="#chokepoints"><span>Chokepoints</span>Goulots d’étranglement industriels <b aria-hidden="true">↓</b></a></nav>
+<p class="i-intro-note">Ces quatre mesures répondent à des questions différentes. Les scores ne sont ni des probabilités ni des pourcentages et ne s’additionnent pas. Le détail par pays n’existe ici que pour les trois couples pays-secteur du FSCI.</p>
+<section aria-labelledby="title-multi-risk-triple-menace" class="i-measure" data-indicator="multi-risk-triple-menace" id="multi-risk-triple-menace">
+<header class="i-measure-title"><div><p class="kicker">Multi-Risk / Triple Menace</p><h2 id="title-multi-risk-triple-menace">Cumul des risques sectoriels</h2></div><p>Quels secteurs cumulent plusieurs formes de dépendance ?</p></header>
+<div class="i-measure-layout"><aside class="i-measure-explainer"><h3>Ce que l’on mesure</h3><p>La notice présente un score composite réunissant vulnérabilité géopolitique, coût de diversification, goulots d’étranglement et autres dimensions de risque. Il cherche à repérer leur cumul au niveau d’un secteur.</p><dl><dt>Unité</dt><dd>Score composite · échelle propre au prototype</dd><dt>Périmètre disponible</dt><dd>Cinq secteurs européens dans l’extrait public ; la notice annonce un univers de 28 secteurs. Aucun détail par pays n’est fourni ici.</dd></dl><details><summary>Composantes et méthode</summary><p>La notice historique annonce sept dimensions et une « triple menace » au-delà du quintile supérieur d’au moins trois dimensions. Le script retrouvé utilise six familles de risque et au moins trois présences dans le top 10. Ce décalage doit être rapproché avant usage décisionnel ; les valeurs affichées restent celles de l’extrait public.</p><ul><li>GVI</li><li>FSCI</li><li>Chokepoints</li><li>SIS</li><li>CMNI</li><li>AMAI</li><li>GASRI</li></ul><a href="/library/multi-risk-triple-menace/">Lire la notice originale →</a></details></aside>
+<div class="i-measure-data">
+<form class="i-filters" data-filter-form="">
+<label for="sector-multi-risk-triple-menace">Secteur<select id="sector-multi-risk-triple-menace" name="sector"><option value="all">Tous les secteurs publiés</option><option value="C27">C27 · Équipements électriques</option><option value="C26">C26 · Produits informatiques, électroniques et optiques</option><option value="C24">C24 · Métallurgie</option><option value="C29">C29 · Véhicules automobiles</option><option value="C28">C28 · Machines et équipements</option></select></label>
+<label for="view-multi-risk-triple-menace">Lecture<select id="view-multi-risk-triple-menace" name="view"><option value="comparison">Comparer les valeurs</option><option value="table">Table détaillée</option></select></label>
+<button type="reset">Réinitialiser</button></form>
+<p class="i-chart-unit">Score composite · échelle propre au prototype</p>
+<div class="i-bars" data-comparison-view=""><div class="i-bar-legend"><span>Secteur / territoire</span><span>Valeur publiée</span></div>
+<button aria-pressed="false" class="i-bar-row" data-row="C27" data-sector="C27" data-territory="unknown" data-value="65.4" type="button"><span class="i-bar-label"><span class="i-code">C27</span><span>Équipements électriques</span><strong>65,4</strong></span><span aria-hidden="true" class="i-bar-track"><span style="width:93.42857%"></span></span></button>
+<button aria-pressed="false" class="i-bar-row" data-row="C26" data-sector="C26" data-territory="unknown" data-value="59.3" type="button"><span class="i-bar-label"><span class="i-code">C26</span><span>Produits informatiques, électroniques et optiques</span><strong>59,3</strong></span><span aria-hidden="true" class="i-bar-track"><span style="width:84.71429%"></span></span></button>
+<button aria-pressed="false" class="i-bar-row" data-row="C24" data-sector="C24" data-territory="unknown" data-value="49.2" type="button"><span class="i-bar-label"><span class="i-code">C24</span><span>Métallurgie</span><strong>49,2</strong></span><span aria-hidden="true" class="i-bar-track"><span style="width:70.28571%"></span></span></button>
+<button aria-pressed="false" class="i-bar-row" data-row="C29" data-sector="C29" data-territory="unknown" data-value="47.2" type="button"><span class="i-bar-label"><span class="i-code">C29</span><span>Véhicules automobiles</span><strong>47,2</strong></span><span aria-hidden="true" class="i-bar-track"><span style="width:67.42857%"></span></span></button>
+<button aria-pressed="false" class="i-bar-row" data-row="C28" data-sector="C28" data-territory="unknown" data-value="40.9" type="button"><span class="i-bar-label"><span class="i-code">C28</span><span>Machines et équipements</span><strong>40,9</strong></span><span aria-hidden="true" class="i-bar-track"><span style="width:58.42857%"></span></span></button>
+<div aria-hidden="true" class="i-axis"><span>0</span><span>70</span></div><p class="i-source">Source : tableau public archivé · 29 avril 2026. Ordre et valeurs d’origine conservés.</p></div>
+<div class="i-table-wrap" data-table-view=""><table><caption>Multi-Risk / Triple Menace · Score composite · échelle propre au prototype</caption><thead><tr><th scope="col">Secteur</th><th scope="col">Territoire</th><th scope="col">Valeur</th><th scope="col">Annotation d’origine</th></tr></thead><tbody><tr data-row="C27" data-sector="C27" data-territory="unknown"><th scope="row">C27 · Équipements électriques</th><td>Non détaillé par pays</td><td>65,4</td><td lang="fr">Triple menace</td></tr><tr data-row="C26" data-sector="C26" data-territory="unknown"><th scope="row">C26 · Produits informatiques, électroniques et optiques</th><td>Non détaillé par pays</td><td>59,3</td><td lang="fr">Triple menace</td></tr><tr data-row="C24" data-sector="C24" data-territory="unknown"><th scope="row">C24 · Métallurgie</th><td>Non détaillé par pays</td><td>49,2</td><td lang="fr">Triple menace</td></tr><tr data-row="C29" data-sector="C29" data-territory="unknown"><th scope="row">C29 · Véhicules automobiles</th><td>Non détaillé par pays</td><td>47,2</td><td lang="fr">Triple menace</td></tr><tr data-row="C28" data-sector="C28" data-territory="unknown"><th scope="row">C28 · Machines et équipements</th><td>Non détaillé par pays</td><td>40,9</td><td lang="fr">Triple menace</td></tr></tbody></table></div>
+<p aria-live="polite" class="i-filter-status" role="status"></p>
+<div class="i-selected" data-selection-panel="" hidden=""><p class="kicker">Observation sélectionnée</p><p data-selection-label=""></p><p>Cette valeur est une ligne de l’extrait publié. Aucun détail par pays ni aucune valeur de composante manquante n’en est déduit.</p></div>
+<div class="i-reading-note"><h3>Comment lire cette mesure</h3><p>65,4 est le score publié des équipements électriques. Ce n’est ni une probabilité de crise ni une part de production exposée. Les cinq lignes ne permettent pas d’identifier les pays concernés.</p></div>
+<nav aria-label="Sources et exports" class="i-data-actions"><a href="/industrial-assets/multi-risk-triple-menace/fr/data.csv">CSV ↓</a><a href="/industrial-assets/multi-risk-triple-menace/fr/publication.pdf">PDF archivé ↓</a><a href="/industrial-assets/multi-risk-triple-menace/fr/publication-vector.svg">SVG ↓</a><a href="/library/multi-risk-triple-menace/">Source et méthode →</a></nav>
+</div></div></section>
+<section aria-labelledby="title-fsci" class="i-measure" data-indicator="fsci" id="fsci">
+<header class="i-measure-title"><div><p class="kicker">FSCI — Friend-Shoring Cost Index</p><h2 id="title-fsci">Coût de diversification des approvisionnements</h2></div><p>Quel surcoût est associé au changement d’approvisionnement ?</p></header>
+<div class="i-measure-layout"><aside class="i-measure-explainer"><h3>Ce que l’on mesure</h3><p>Le FSCI combine plusieurs composantes du coût de réorientation des chaînes de valeur. La figure représente le surcoût simulé en milliards d’euros, et non la valeur de l’indice FSCI.</p><dl><dt>Unité</dt><dd>Surcoût simulé · milliards d’euros</dd><dt>Périmètre disponible</dt><dd>Trois couples pays-secteur et deux agrégats UE. L’extrait ne fournit pas les 756 couples annoncés dans la notice.</dd></dl><details><summary>Composantes et méthode</summary><p>La méthode annoncée combine différentiel de prix des intrants, logistique, tarifs, coûts de changement de fournisseur et multiplicateur PME. L’indice mentionné dans le tableau d’origine reste distinct du montant en euros.</p><ul><li>Prix des intrants</li><li>Logistique</li><li>Tarifs</li><li>Changement de fournisseur</li><li>Multiplicateur PME</li></ul><a href="/library/fsci/">Lire la notice originale →</a></details></aside>
+<div class="i-measure-data">
+<form class="i-filters" data-filter-form="">
+<label for="sector-fsci">Secteur<select id="sector-fsci" name="sector"><option value="all">Tous les secteurs publiés</option><option value="C19">C19 · Cokéfaction et raffinage pétrolier</option><option value="C26">C26 · Produits informatiques, électroniques et optiques</option><option value="C10T12">C10T12 · Produits alimentaires, boissons et tabac</option></select></label>
+<label for="territory-fsci">Territoire<select id="territory-fsci" name="territory"><option value="all">Tous les périmètres publiés</option><option value="DEU">Allemagne</option><option value="ITA">Italie</option><option value="FRA">France</option><option value="EU">Union européenne · agrégat</option></select></label>
+<label for="view-fsci">Lecture<select id="view-fsci" name="view"><option value="comparison">Comparer les valeurs</option><option value="table">Table détaillée</option></select></label>
+<button type="reset">Réinitialiser</button></form>
+<p class="i-chart-unit">Surcoût simulé · milliards d’euros</p>
+<div class="i-bars" data-comparison-view=""><div class="i-bar-legend"><span>Secteur / territoire</span><span>Valeur publiée</span></div>
+<button aria-pressed="false" class="i-bar-row" data-row="DEU C19" data-sector="C19" data-territory="DEU" data-value="10.7" type="button"><span class="i-bar-label"><span class="i-code">C19</span><span>Cokéfaction et raffinage pétrolier<small>Allemagne</small></span><strong>10,7</strong></span><span aria-hidden="true" class="i-bar-track"><span style="width:53.50000%"></span></span></button>
+<button aria-pressed="false" class="i-bar-row" data-row="ITA C19" data-sector="C19" data-territory="ITA" data-value="6.3" type="button"><span class="i-bar-label"><span class="i-code">C19</span><span>Cokéfaction et raffinage pétrolier<small>Italie</small></span><strong>6,3</strong></span><span aria-hidden="true" class="i-bar-track"><span style="width:31.50000%"></span></span></button>
+<button aria-pressed="false" class="i-bar-row" data-row="FRA C19" data-sector="C19" data-territory="FRA" data-value="5" type="button"><span class="i-bar-label"><span class="i-code">C19</span><span>Cokéfaction et raffinage pétrolier<small>France</small></span><strong>5,0</strong></span><span aria-hidden="true" class="i-bar-track"><span style="width:25.00000%"></span></span></button>
+<button aria-pressed="false" class="i-bar-row" data-row="EU C26" data-sector="C26" data-territory="EU" data-value="9.2" type="button"><span class="i-bar-label"><span class="i-code">C26</span><span>Produits informatiques, électroniques et optiques<small>Union européenne · agrégat</small></span><strong>9,2</strong></span><span aria-hidden="true" class="i-bar-track"><span style="width:46.00000%"></span></span></button>
+<button aria-pressed="false" class="i-bar-row" data-row="EU C10T12" data-sector="C10T12" data-territory="EU" data-value="14.4" type="button"><span class="i-bar-label"><span class="i-code">C10T12</span><span>Produits alimentaires, boissons et tabac<small>Union européenne · agrégat</small></span><strong>14,4</strong></span><span aria-hidden="true" class="i-bar-track"><span style="width:72.00000%"></span></span></button>
+<div aria-hidden="true" class="i-axis"><span>0</span><span>20</span></div><p class="i-source">Source : tableau public archivé · 29 avril 2026. Ordre et valeurs d’origine conservés.</p></div>
+<div class="i-table-wrap" data-table-view=""><table><caption>FSCI — Friend-Shoring Cost Index · Surcoût simulé · milliards d’euros</caption><thead><tr><th scope="col">Secteur</th><th scope="col">Territoire</th><th scope="col">Valeur</th><th scope="col">Annotation d’origine</th></tr></thead><tbody><tr data-row="DEU C19" data-sector="C19" data-territory="DEU"><th scope="row">C19 · Cokéfaction et raffinage pétrolier</th><td>Allemagne</td><td>10,7</td><td lang="fr">FSCI 12,3</td></tr><tr data-row="ITA C19" data-sector="C19" data-territory="ITA"><th scope="row">C19 · Cokéfaction et raffinage pétrolier</th><td>Italie</td><td>6,3</td><td lang="fr">FSCI 13,2</td></tr><tr data-row="FRA C19" data-sector="C19" data-territory="FRA"><th scope="row">C19 · Cokéfaction et raffinage pétrolier</th><td>France</td><td>5,0</td><td lang="fr">FSCI 11,4</td></tr><tr data-row="EU C26" data-sector="C26" data-territory="EU"><th scope="row">C26 · Produits informatiques, électroniques et optiques</th><td>Union européenne · agrégat</td><td>9,2</td><td lang="fr">FSCI moyen 10,0</td></tr><tr data-row="EU C10T12" data-sector="C10T12" data-territory="EU"><th scope="row">C10T12 · Produits alimentaires, boissons et tabac</th><td>Union européenne · agrégat</td><td>14,4</td><td lang="fr">FSCI moyen 3,3</td></tr></tbody></table></div>
+<p aria-live="polite" class="i-filter-status" role="status"></p>
+<div class="i-selected" data-selection-panel="" hidden=""><p class="kicker">Observation sélectionnée</p><p data-selection-label=""></p><p>Cette valeur est une ligne de l’extrait publié. Aucun détail par pays ni aucune valeur de composante manquante n’en est déduit.</p></div>
+<div class="i-reading-note"><h3>Comment lire cette mesure</h3><p>10,7 Md€ concerne le raffinage allemand. Les lignes Allemagne, Italie et France sont des couples pays-secteur ; électronique et alimentation sont des agrégats UE. Ces postes ne forment pas une comparaison pays à pays et leur somme ne couvre pas toute l’industrie européenne.</p></div>
+<nav aria-label="Sources et exports" class="i-data-actions"><a href="/industrial-assets/fsci/fr/data.csv">CSV ↓</a><a href="/industrial-assets/fsci/fr/publication.pdf">PDF archivé ↓</a><a href="/industrial-assets/fsci/fr/publication-vector.svg">SVG ↓</a><a href="/library/fsci/">Source et méthode →</a></nav>
+</div></div></section>
+<section aria-labelledby="title-gvi" class="i-measure" data-indicator="gvi" id="gvi">
+<header class="i-measure-title"><div><p class="kicker">GVI — Geopolitical Vulnerability Index</p><h2 id="title-gvi">Vulnérabilité géopolitique sectorielle</h2></div><p>Quelles dépendances rendent un secteur vulnérable ?</p></header>
+<div class="i-measure-layout"><aside class="i-measure-explainer"><h3>Ce que l’on mesure</h3><p>Un score de vulnérabilité aux chocs géopolitiques réunissant cinq dimensions de dépendance. Il s’agit d’une mesure construite, pas d’un décompte de crises observées.</p><dl><dt>Unité</dt><dd>Indice · échelle propre au prototype</dd><dt>Périmètre disponible</dt><dd>Cinq lignes sectorielles européennes. La notice annonce 27 pays × 28 secteurs, mais leur détail n’est pas disponible dans cet extrait.</dd></dl><details><summary>Composantes et méthode</summary><p>Dépendance aux importations, concentration géographique des fournisseurs, distance géopolitique, intrants stratégiques et multiplicateur PME : la notice décrit ces cinq dimensions. Leurs pondérations et la décomposition par pays ne figurent pas dans l’extrait.</p><ul><li>Importations</li><li>Concentration géographique</li><li>Distance géopolitique</li><li>Intrants stratégiques</li><li>Multiplicateur PME</li></ul><a href="/library/gvi/">Lire la notice originale →</a></details></aside>
+<div class="i-measure-data">
+<form class="i-filters" data-filter-form="">
+<label for="sector-gvi">Secteur<select id="sector-gvi" name="sector"><option value="all">Tous les secteurs publiés</option><option value="C26">C26 · Produits informatiques, électroniques et optiques</option><option value="C27">C27 · Équipements électriques</option><option value="C24">C24 · Métallurgie</option><option value="C19">C19 · Cokéfaction et raffinage pétrolier</option><option value="C20">C20 · Industrie chimique</option></select></label>
+<label for="view-gvi">Lecture<select id="view-gvi" name="view"><option value="comparison">Comparer les valeurs</option><option value="table">Table détaillée</option></select></label>
+<button type="reset">Réinitialiser</button></form>
+<p class="i-chart-unit">Indice · échelle propre au prototype</p>
+<div class="i-bars" data-comparison-view=""><div class="i-bar-legend"><span>Secteur / territoire</span><span>Valeur publiée</span></div>
+<button aria-pressed="false" class="i-bar-row" data-row="C26" data-sector="C26" data-territory="unknown" data-value="56" type="button"><span class="i-bar-label"><span class="i-code">C26</span><span>Produits informatiques, électroniques et optiques</span><strong>56,0</strong></span><span aria-hidden="true" class="i-bar-track"><span style="width:93.33333%"></span></span></button>
+<button aria-pressed="false" class="i-bar-row" data-row="C27" data-sector="C27" data-territory="unknown" data-value="53.3" type="button"><span class="i-bar-label"><span class="i-code">C27</span><span>Équipements électriques</span><strong>53,3</strong></span><span aria-hidden="true" class="i-bar-track"><span style="width:88.83333%"></span></span></button>
+<button aria-pressed="false" class="i-bar-row" data-row="C24" data-sector="C24" data-territory="unknown" data-value="49.7" type="button"><span class="i-bar-label"><span class="i-code">C24</span><span>Métallurgie</span><strong>49,7</strong></span><span aria-hidden="true" class="i-bar-track"><span style="width:82.83333%"></span></span></button>
+<button aria-pressed="false" class="i-bar-row" data-row="C19" data-sector="C19" data-territory="unknown" data-value="47.8" type="button"><span class="i-bar-label"><span class="i-code">C19</span><span>Cokéfaction et raffinage pétrolier</span><strong>47,8</strong></span><span aria-hidden="true" class="i-bar-track"><span style="width:79.66667%"></span></span></button>
+<button aria-pressed="false" class="i-bar-row" data-row="C20" data-sector="C20" data-territory="unknown" data-value="42.1" type="button"><span class="i-bar-label"><span class="i-code">C20</span><span>Industrie chimique</span><strong>42,1</strong></span><span aria-hidden="true" class="i-bar-track"><span style="width:70.16667%"></span></span></button>
+<div aria-hidden="true" class="i-axis"><span>0</span><span>60</span></div><p class="i-source">Source : tableau public archivé · 29 avril 2026. Ordre et valeurs d’origine conservés.</p></div>
+<div class="i-table-wrap" data-table-view=""><table><caption>GVI — Geopolitical Vulnerability Index · Indice · échelle propre au prototype</caption><thead><tr><th scope="col">Secteur</th><th scope="col">Territoire</th><th scope="col">Valeur</th><th scope="col">Annotation d’origine</th></tr></thead><tbody><tr data-row="C26" data-sector="C26" data-territory="unknown"><th scope="row">C26 · Produits informatiques, électroniques et optiques</th><td>Non détaillé par pays</td><td>56,0</td><td lang="fr">Concentration Asie</td></tr><tr data-row="C27" data-sector="C27" data-territory="unknown"><th scope="row">C27 · Équipements électriques</th><td>Non détaillé par pays</td><td>53,3</td><td lang="fr">Inputs stratégiques</td></tr><tr data-row="C24" data-sector="C24" data-territory="unknown"><th scope="row">C24 · Métallurgie</th><td>Non détaillé par pays</td><td>49,7</td><td lang="fr">Dépendance import</td></tr><tr data-row="C19" data-sector="C19" data-territory="unknown"><th scope="row">C19 · Cokéfaction et raffinage pétrolier</th><td>Non détaillé par pays</td><td>47,8</td><td lang="fr">Distance géopolitique</td></tr><tr data-row="C20" data-sector="C20" data-territory="unknown"><th scope="row">C20 · Industrie chimique</th><td>Non détaillé par pays</td><td>42,1</td><td lang="fr">Concentration fournisseurs</td></tr></tbody></table></div>
+<p aria-live="polite" class="i-filter-status" role="status"></p>
+<div class="i-selected" data-selection-panel="" hidden=""><p class="kicker">Observation sélectionnée</p><p data-selection-label=""></p><p>Cette valeur est une ligne de l’extrait publié. Aucun détail par pays ni aucune valeur de composante manquante n’en est déduit.</p></div>
+<div class="i-reading-note"><h3>Comment lire cette mesure</h3><p>56,0 est la valeur publiée pour l’électronique. Elle ne signifie pas « 56 % de risque ». Les mentions de concentration ou de distance sont des annotations de la notice, pas une décomposition quantitative du score.</p></div>
+<nav aria-label="Sources et exports" class="i-data-actions"><a href="/industrial-assets/gvi/fr/data.csv">CSV ↓</a><a href="/industrial-assets/gvi/fr/publication.pdf">PDF archivé ↓</a><a href="/industrial-assets/gvi/fr/publication-vector.svg">SVG ↓</a><a href="/library/gvi/">Source et méthode →</a></nav>
+</div></div></section>
+<section aria-labelledby="title-chokepoints" class="i-measure" data-indicator="chokepoints" id="chokepoints">
+<header class="i-measure-title"><div><p class="kicker">Chokepoints</p><h2 id="title-chokepoints">Goulots d’étranglement industriels</h2></div><p>Où une concentration de fournisseurs peut-elle créer une rupture ?</p></header>
+<div class="i-measure-layout"><aside class="i-measure-explainer"><h3>Ce que l’on mesure</h3><p>Un score de concentration et de criticité des approvisionnements. La notice relie produits stratégiques et secteurs industriels ; elle ne mesure pas un volume de commerce transitant par une route.</p><dl><dt>Unité</dt><dd>Score de criticité · échelle propre au prototype</dd><dt>Périmètre disponible</dt><dd>Cinq secteurs et leurs annotations de produits. Aucun flux bilatéral ni poids de réseau n’est fourni ici.</dd></dl><details><summary>Composantes et méthode</summary><p>La méthode annoncée combine concentration des fournisseurs (HHI), centralité dans le réseau intersectoriel, risque géopolitique pondéré et criticité des matériaux. Le réseau détaillé et ses flux ne sont pas fournis dans l’extrait.</p><ul><li>Concentration HHI</li><li>Centralité intersectorielle</li><li>Risque géopolitique</li><li>Criticité des matériaux</li></ul><a href="/library/chokepoints/">Lire la notice originale →</a></details></aside>
+<div class="i-measure-data">
+<form class="i-filters" data-filter-form="">
+<label for="sector-chokepoints">Secteur<select id="sector-chokepoints" name="sector"><option value="all">Tous les secteurs publiés</option><option value="C27">C27 · Équipements électriques</option><option value="C26">C26 · Produits informatiques, électroniques et optiques</option><option value="C24">C24 · Métallurgie</option><option value="C30">C30 · Autres matériels de transport</option><option value="C20">C20 · Industrie chimique</option></select></label>
+<label for="view-chokepoints">Lecture<select id="view-chokepoints" name="view"><option value="comparison">Comparer les valeurs</option><option value="table">Table détaillée</option></select></label>
+<button type="reset">Réinitialiser</button></form>
+<p class="i-chart-unit">Score de criticité · échelle propre au prototype</p>
+<div class="i-bars" data-comparison-view=""><div class="i-bar-legend"><span>Secteur / territoire</span><span>Valeur publiée</span></div>
+<button aria-pressed="false" class="i-bar-row" data-row="C27" data-sector="C27" data-territory="unknown" data-value="144.4" type="button"><span class="i-bar-label"><span class="i-code">C27</span><span>Équipements électriques</span><strong>144,4</strong></span><span aria-hidden="true" class="i-bar-track"><span style="width:96.26667%"></span></span></button>
+<button aria-pressed="false" class="i-bar-row" data-row="C26" data-sector="C26" data-territory="unknown" data-value="134.2" type="button"><span class="i-bar-label"><span class="i-code">C26</span><span>Produits informatiques, électroniques et optiques</span><strong>134,2</strong></span><span aria-hidden="true" class="i-bar-track"><span style="width:89.46667%"></span></span></button>
+<button aria-pressed="false" class="i-bar-row" data-row="C24" data-sector="C24" data-territory="unknown" data-value="125.3" type="button"><span class="i-bar-label"><span class="i-code">C24</span><span>Métallurgie</span><strong>125,3</strong></span><span aria-hidden="true" class="i-bar-track"><span style="width:83.53333%"></span></span></button>
+<button aria-pressed="false" class="i-bar-row" data-row="C30" data-sector="C30" data-territory="unknown" data-value="118.7" type="button"><span class="i-bar-label"><span class="i-code">C30</span><span>Autres matériels de transport</span><strong>118,7</strong></span><span aria-hidden="true" class="i-bar-track"><span style="width:79.13333%"></span></span></button>
+<button aria-pressed="false" class="i-bar-row" data-row="C20" data-sector="C20" data-territory="unknown" data-value="97.2" type="button"><span class="i-bar-label"><span class="i-code">C20</span><span>Industrie chimique</span><strong>97,2</strong></span><span aria-hidden="true" class="i-bar-track"><span style="width:64.80000%"></span></span></button>
+<div aria-hidden="true" class="i-axis"><span>0</span><span>150</span></div><p class="i-source">Source : tableau public archivé · 29 avril 2026. Ordre et valeurs d’origine conservés.</p></div>
+<div class="i-table-wrap" data-table-view=""><table><caption>Chokepoints · Score de criticité · échelle propre au prototype</caption><thead><tr><th scope="col">Secteur</th><th scope="col">Territoire</th><th scope="col">Valeur</th><th scope="col">Annotation d’origine</th></tr></thead><tbody><tr data-row="C27" data-sector="C27" data-territory="unknown"><th scope="row">C27 · Équipements électriques</th><td>Non détaillé par pays</td><td>144,4</td><td lang="fr">Terres rares, aimants</td></tr><tr data-row="C26" data-sector="C26" data-territory="unknown"><th scope="row">C26 · Produits informatiques, électroniques et optiques</th><td>Non détaillé par pays</td><td>134,2</td><td lang="fr">Semi-conducteurs</td></tr><tr data-row="C24" data-sector="C24" data-territory="unknown"><th scope="row">C24 · Métallurgie</th><td>Non détaillé par pays</td><td>125,3</td><td lang="fr">Nickel, cobalt</td></tr><tr data-row="C30" data-sector="C30" data-territory="unknown"><th scope="row">C30 · Autres matériels de transport</th><td>Non détaillé par pays</td><td>118,7</td><td lang="fr">Titane, lithium</td></tr><tr data-row="C20" data-sector="C20" data-territory="unknown"><th scope="row">C20 · Industrie chimique</th><td>Non détaillé par pays</td><td>97,2</td><td lang="fr">Catalyseurs, phosphates</td></tr></tbody></table></div>
+<p aria-live="polite" class="i-filter-status" role="status"></p>
+<div class="i-selected" data-selection-panel="" hidden=""><p class="kicker">Observation sélectionnée</p><p data-selection-label=""></p><p>Cette valeur est une ligne de l’extrait publié. Aucun détail par pays ni aucune valeur de composante manquante n’en est déduit.</p></div>
+<div class="i-reading-note"><h3>Comment lire cette mesure</h3><p>Le score 144,4 des équipements électriques n’est pas borné à 100. Les produits cités sont des annotations du tableau ; ils ne donnent ni parts de marché ni pays fournisseurs.</p></div>
+<nav aria-label="Sources et exports" class="i-data-actions"><a href="/industrial-assets/chokepoints/fr/data.csv">CSV ↓</a><a href="/industrial-assets/chokepoints/fr/publication.pdf">PDF archivé ↓</a><a href="/industrial-assets/chokepoints/fr/publication-vector.svg">SVG ↓</a><a href="/library/chokepoints/">Source et méthode →</a></nav>
+</div></div></section>
+<section class="i-method-boundary"><h2>De l’extrait à un atlas des expositions</h2><p>Une carte des pays exige des observations par pays ; un réseau d’approvisionnement exige des liens et des poids documentés. Ces données ne peuvent pas être reconstituées à partir de cinq scores sectoriels. L’extrait actuel permet d’identifier les mesures et de consulter les valeurs publiées. Les jeux complets seront intégrés dans des éditions distinctes et documentées.</p><a href="/policy/dossiers/entreprises/">Lire les analyses sur les entreprises et les chaînes de valeur →</a><a href="/industrial-assets/lineage.json">Provenance des données →</a></section>
+</main>
+<footer class="ek-foot site-footer"><a class="ek-wordmark" href="/">Eric Kilama</a>
+<nav aria-label="Lectures et informations"><a href="/about/">À propos</a><a href="/policy/catalogue/">Toutes les analyses</a><a href="/library/">Bibliothèque de données</a><a href="/index.xml">RSS</a><a href="mailto:kilamaericgabin@yahoo.fr">Contact</a><a href="/trust/">Authenticité et sécurité</a></nav>
+<p>© 2026 Eric Gabin Kilama</p>
+</footer>
+<script>
+(function() {
+  var header = document.querySelector('.site-header');
+  if (!header) return;
+  window.addEventListener('scroll', function() {
+    header.classList.toggle('scrolled', window.scrollY > 40);
+  });
+})();
+</script>
+<script defer="" src="/js/industrial-reading.js"></script>
+<script defer="" src="/js/site-continuity.js"></script>
+<script defer="" src="/js/public-document-access.js"></script></body>
+</html>

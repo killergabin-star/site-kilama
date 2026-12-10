@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+
+<html data-palette="vivid-editorial" data-site-layout="complete" lang="fr">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Enseignements — Eric Gabin Kilama</title>
+<meta content="Cours et ateliers d’économie, de géoéconomie et de méthodes quantitatives. Syllabi, outils pédagogiques et ressources pour argumenter à partir des faits." name="description"/>
+<meta content="Eric Gabin Kilama" name="author"/>
+<meta content="Enseignements" property="og:title"/>
+<meta content="Cours et ateliers d’économie, de géoéconomie et de méthodes quantitatives. Syllabi, outils pédagogiques et ressources pour argumenter à partir des faits." property="og:description"/>
+<meta content="website" property="og:type"/>
+<meta content="https://erickilama.com/teaching/" property="og:url"/>
+<meta content="https://erickilama.com/portraits/eric-dark_hu_27ea6375feb555ef.jpg" property="og:image"/>
+<meta content="summary" name="twitter:card"/>
+<meta content="https://erickilama.com/portraits/eric-dark_hu_27ea6375feb555ef.jpg" name="twitter:image"/>
+<meta content="fr_FR" property="og:locale"/>
+<link href="https://erickilama.com/teaching/" hreflang="fr" rel="alternate"/><link href="https://erickilama.com/en/teaching/" hreflang="en" rel="alternate"/>
+<link href="https://erickilama.com/index.xml" rel="alternate" title="Eric Gabin Kilama — Flux RSS" type="application/rss+xml"/>
+<link as="font" crossorigin="" href="/fonts/source/serif-roman.woff2" rel="preload" type="font/woff2"/>
+<link as="font" crossorigin="" href="/fonts/source/sans-roman.woff2" rel="preload" type="font/woff2"/>
+<link href="https://erickilama.com/teaching/" rel="canonical"/>
+<link href="/css/tokens.css?v=59fc15167865" rel="stylesheet"/>
+<link href="/css/brand-layer.css?v=7d516ddd8431" rel="stylesheet"/>
+<link href="/css/components.css?v=04e74dc3fb1a" rel="stylesheet"/>
+<link href="/css/grammars/landing.css?v=9066e2d00575" rel="stylesheet"/>
+<link href="/css/grammars/catalog.css?v=32e8241c42a4" rel="stylesheet"/>
+<link href="/css/grammars/teaching.css?v=216f31253ad7" rel="stylesheet"/>
+<link href="/css/theme-toggle.css" rel="stylesheet"/>
+<link href="/favicon.svg" rel="icon" type="image/svg+xml"/>
+<link href="/favicon-32x32.png" rel="icon" sizes="32x32" type="image/png"/>
+<link href="/favicon-16x16.png" rel="icon" sizes="16x16" type="image/png"/>
+<link href="/apple-touch-icon.png" rel="apple-touch-icon" sizes="180x180"/>
+<link href="/css/publication-system.css?v=e95024269069" rel="stylesheet"/>
+<script type="text/javascript">
+(function(c,l,a,r,i,t,y){
+    c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+    t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+    y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+})(window, document, "clarity", "script", "w9edchhwok");
+</script>
+<script>
+(function() {
+  'use strict';
+
+  
+  var DOMAIN_PROFILES = {
+    
+    'worldbank.org':      {type: 'institution', org: 'World Bank'},
+    'imf.org':            {type: 'institution', org: 'IMF'},
+    'oecd.org':           {type: 'institution', org: 'OECD'},
+    'afd.fr':             {type: 'institution', org: 'AFD'},
+    'afdb.org':           {type: 'institution', org: 'AfDB'},
+    'undp.org':           {type: 'institution', org: 'UNDP'},
+    'europa.eu':          {type: 'institution', org: 'EU'},
+    'eib.org':            {type: 'institution', org: 'EIB'},
+    'ebrd.com':           {type: 'institution', org: 'EBRD'},
+    'g7germany.de':       {type: 'institution', org: 'G7'},
+    'g7italy.it':         {type: 'institution', org: 'G7'},
+    'elysee.fr':          {type: 'institution', org: 'Elysee'},
+    
+    'diplomatie.gouv.fr': {type: 'gov_fr', org: 'MEAE'},
+    'gouv.fr':            {type: 'gov_fr', org: 'Govt FR'},
+    'defense.gouv.fr':    {type: 'gov_fr', org: 'MinArm'},
+    'economie.gouv.fr':   {type: 'gov_fr', org: 'DG Tresor'},
+    'sgdsn.gouv.fr':      {type: 'gov_fr', org: 'SGDSN'},
+    'assemblee-nationale.fr': {type: 'gov_fr', org: 'AN'},
+    'senat.fr':           {type: 'gov_fr', org: 'Senat'},
+    
+    'bruegel.org':        {type: 'thinktank', org: 'Bruegel'},
+    'piie.com':           {type: 'thinktank', org: 'PIIE'},
+    'ifri.org':           {type: 'thinktank', org: 'IFRI'},
+    'irsem.fr':           {type: 'thinktank', org: 'IRSEM'},
+    'ecfr.eu':            {type: 'thinktank', org: 'ECFR'},
+    'cgdev.org':          {type: 'thinktank', org: 'CGD'},
+    'odi.org':            {type: 'thinktank', org: 'ODI'},
+    'ferdi.fr':           {type: 'thinktank', org: 'FERDI'},
+    'cerdi.uca.fr':       {type: 'thinktank', org: 'CERDI'},
+    'fondapol.org':       {type: 'thinktank', org: 'Fondapol'},
+    'iddri.org':          {type: 'thinktank', org: 'IDDRI'},
+    'iris-france.org':    {type: 'thinktank', org: 'IRIS'},
+    'csis.org':           {type: 'thinktank', org: 'CSIS'},
+    'chathamhouse.org':   {type: 'thinktank', org: 'Chatham House'},
+    
+    'mckinsey.com':       {type: 'consulting', org: 'McKinsey'},
+    'bcg.com':            {type: 'consulting', org: 'BCG'},
+    'deloitte.com':       {type: 'consulting', org: 'Deloitte'},
+    'oliverwyman.com':    {type: 'consulting', org: 'Oliver Wyman'},
+    'rolandberger.com':   {type: 'consulting', org: 'Roland Berger'},
+    
+    'edu':                {type: 'academic', org: 'University'},
+    'ac.uk':              {type: 'academic', org: 'UK University'},
+    'univ-':              {type: 'academic', org: 'FR University'},
+    'cnrs.fr':            {type: 'academic', org: 'CNRS'},
+    'nber.org':           {type: 'academic', org: 'NBER'},
+    'cepr.org':           {type: 'academic', org: 'CEPR'},
+    'ssrn.com':           {type: 'academic', org: 'SSRN'},
+    'repec.org':          {type: 'academic', org: 'RePEc'},
+    
+    'galaxie.enseignementsup-recherche.gouv.fr': {type: 'recruitment', org: 'Galaxie MCF'},
+    'emploi-territorial.fr': {type: 'recruitment', org: 'FPT'},
+    'place-emploi-public.gouv.fr': {type: 'recruitment', org: 'FP Emploi'},
+    
+    'ft.com':             {type: 'media', org: 'Financial Times'},
+    'lemonde.fr':         {type: 'media', org: 'Le Monde'},
+    'economist.com':      {type: 'media', org: 'The Economist'},
+    'bloomberg.com':      {type: 'media', org: 'Bloomberg'},
+    
+    'linkedin.com':       {type: 'social', org: 'LinkedIn'},
+    'twitter.com':        {type: 'social', org: 'X/Twitter'},
+    'x.com':              {type: 'social', org: 'X/Twitter'},
+    't.co':               {type: 'social', org: 'X/Twitter'}
+  };
+
+  function classifyReferrer(ref) {
+    if (!ref) return {type: 'direct', org: 'Direct'};
+    try {
+      var hostname = new URL(ref).hostname.toLowerCase();
+      
+      for (var domain in DOMAIN_PROFILES) {
+        if (hostname === domain || hostname.endsWith('.' + domain)) {
+          return DOMAIN_PROFILES[domain];
+        }
+      }
+      
+      for (var pattern in DOMAIN_PROFILES) {
+        if (hostname.includes(pattern)) {
+          return DOMAIN_PROFILES[pattern];
+        }
+      }
+      
+      if (hostname.includes('google') || hostname.includes('bing') || hostname.includes('duckduckgo')) {
+        return {type: 'search', org: 'Search'};
+      }
+      return {type: 'other', org: hostname};
+    } catch(e) {
+      return {type: 'unknown', org: 'Unknown'};
+    }
+  }
+
+  
+  function getUTM() {
+    var params = new URLSearchParams(window.location.search);
+    return {
+      source:   params.get('utm_source')   || '',
+      medium:   params.get('utm_medium')   || '',
+      campaign: params.get('utm_campaign') || '',
+      content:  params.get('utm_content')  || '',
+      term:     params.get('utm_term')     || ''
+    };
+  }
+
+  
+  var engagement = {
+    startTime: Date.now(),
+    maxScroll: 0,
+    section: document.title,
+    path: window.location.pathname
+  };
+
+  window.addEventListener('scroll', function() {
+    var scrollPct = Math.round(
+      (window.scrollY / (document.documentElement.scrollHeight - window.innerHeight)) * 100
+    );
+    if (scrollPct > engagement.maxScroll) {
+      engagement.maxScroll = scrollPct;
+    }
+  });
+
+  
+  function tagClarity(visitor, utm) {
+    if (typeof clarity !== 'function') return;
+
+    
+    clarity('set', 'visitor_type', visitor.type);
+    clarity('set', 'visitor_org', visitor.org);
+
+    
+    if (utm.source)   clarity('set', 'utm_source', utm.source);
+    if (utm.campaign) clarity('set', 'utm_campaign', utm.campaign);
+    if (utm.medium)   clarity('set', 'utm_medium', utm.medium);
+    if (utm.content)  clarity('set', 'utm_content', utm.content);
+
+    
+    clarity('set', 'page_section', engagement.path.split('/')[1] || 'home');
+  }
+
+  
+  function logVisit(visitor, utm) {
+    try {
+      var visits = JSON.parse(localStorage.getItem('ek_visits') || '[]');
+      visits.push({
+        ts: new Date().toISOString(),
+        path: engagement.path,
+        ref: document.referrer,
+        type: visitor.type,
+        org: visitor.org,
+        utm_source: utm.source,
+        utm_campaign: utm.campaign,
+        scroll: engagement.maxScroll,
+        duration: 0
+      });
+      
+      if (visits.length > 500) visits = visits.slice(-500);
+      localStorage.setItem('ek_visits', JSON.stringify(visits));
+    } catch(e) {   }
+  }
+
+  
+  function sendEngagement() {
+    var duration = Math.round((Date.now() - engagement.startTime) / 1000);
+    if (typeof clarity === 'function') {
+      clarity('set', 'scroll_depth', String(engagement.maxScroll));
+      clarity('set', 'time_on_page', String(duration));
+      if (engagement.maxScroll > 75 && duration > 30) {
+        clarity('set', 'engaged_reader', 'true');
+      }
+    }
+    
+    try {
+      var visits = JSON.parse(localStorage.getItem('ek_visits') || '[]');
+      if (visits.length > 0) {
+        visits[visits.length - 1].duration = duration;
+        visits[visits.length - 1].scroll = engagement.maxScroll;
+        localStorage.setItem('ek_visits', JSON.stringify(visits));
+      }
+    } catch(e) {}
+  }
+
+  
+  document.addEventListener('click', function(e) {
+    var link = e.target.closest('a');
+    if (link && link.href && link.href.match(/\.(pdf|docx|xlsx)$/i)) {
+      if (typeof clarity === 'function') {
+        clarity('set', 'download', link.href.split('/').pop());
+      }
+    }
+  });
+
+  
+  var visitor = classifyReferrer(document.referrer);
+  var utm = getUTM();
+
+  
+  setTimeout(function() {
+    tagClarity(visitor, utm);
+    logVisit(visitor, utm);
+  }, 1500);
+
+  
+  window.addEventListener('beforeunload', sendEngagement);
+  document.addEventListener('visibilitychange', function() {
+    if (document.visibilityState === 'hidden') sendEngagement();
+  });
+
+})();
+</script>
+<link href="/css/editorial-pages.css?v=389da8df1eff" rel="stylesheet"/>
+<link href="/css/reader-shell.css?v=b550a4b71aa5" rel="stylesheet"/>
+<link href="/css/site-continuity.css?v=98c028bb92c2" rel="stylesheet"/>
+<link href="/css/design-studies.css" rel="stylesheet"/>
+</head>
+<body class="">
+<a class="skip-link" href="#main-content">Aller au contenu</a>
+<header class="ek-mast site-header">
+<a class="ek-wordmark" href="/">Eric Kilama<span>Économie · Géopolitique · Prospective</span></a>
+<nav aria-label="Navigation principale" class="ek-primary">
+<div class="ek-nav-item"><a href="/research/">Recherche</a><details class="ek-nav-group"><summary aria-label="Rubriques : Recherche"></summary><div class="ek-nav-panel"><div class="ek-nav-intro"><a href="/research/">Recherche ↗</a><p>Les questions, les articles et leurs méthodes.</p></div><div class="ek-nav-links"><a href="/research/#publications">Articles publiés</a><a href="/research/#manuscripts">Manuscrits</a><a href="/research/#fields">Questions de recherche</a><a href="/research/#methods">Données et méthodes</a><a href="/figures/?figure=oil-aid-reported-coefficients">Lire les résultats en figures</a></div></div></details></div>
+<div class="ek-nav-item"><a href="/policy/">Policy</a><details class="ek-nav-group"><summary aria-label="Rubriques : Policy"></summary><div class="ek-nav-panel"><div class="ek-nav-intro"><a href="/policy/">Policy ↗</a><p>Entrer par un sujet, suivre un dossier, retrouver un texte.</p></div><div class="ek-nav-links"><a href="/policy/dossiers/puissance/">Puissances et interdépendances</a><a href="/policy/dossiers/entreprises/">Entreprises et chaînes de valeur</a><a href="/policy/dossiers/normes-expertise/">Normes et expertise</a><a href="/policy/dossiers/financement/">Finance et développement</a><a href="/policy/dossiers/energie/">Énergie et ressources</a><a href="/policy/#weekly-figure">Le Graphique de la semaine</a><a href="/policy/catalogue/">Toutes les analyses</a><a href="/reports/">Rapports de fond</a></div></div></details></div>
+<div class="ek-nav-item"><a href="/data/">Données</a><details class="ek-nav-group"><summary aria-label="Rubriques : Données"></summary><div class="ek-nav-panel"><div class="ek-nav-intro"><a href="/data/">Données ↗</a><p>Des chocs aux expositions : explorer les mesures et leur portée.</p></div><div class="ek-nav-links"><a href="/panorama/">Panorama économique</a><a href="/figures/">Données et résultats en figures</a><a href="/data/#questions">Partir d’une question</a><a href="/data/?view=observations">Séries et observations</a><a href="/data/?view=indices&amp;index=gvi">Expositions géoéconomiques</a><a href="/data/?view=indices&amp;index=fsci">Coûts de diversification</a><a href="/data/?view=sources">Sources et méthodes</a><a href="/data/#constructed">Modèles, prototypes et archives</a><a href="/library/">Bibliothèque de données</a><a href="/data/#data-views">Toutes les explorations</a></div></div></details></div>
+<div class="ek-nav-item"><a href="/foresight/">Prospective</a><details class="ek-nav-group"><summary aria-label="Rubriques : Prospective"></summary><div class="ek-nav-panel"><div class="ek-nav-intro"><a href="/foresight/">Prospective ↗</a><p>Futurs possibles, quantification et conditions de décision.</p></div><div class="ek-nav-links"><a href="/foresight/#dossiers">Les dossiers</a><a href="/foresight/dossiers/ormuz/">Ormuz et approvisionnements</a><a href="/foresight/dossiers/polycrisis/">Crises et transmissions</a><a href="/foresight/dossiers/development/">Financement du développement</a><a href="/foresight/#approach">Notre approche</a><a href="/foresight/#revision">Réviser les hypothèses</a></div></div></details></div>
+<div class="ek-nav-item"><a aria-current="page" href="/teaching/">Enseignement</a><details class="ek-nav-group"><summary aria-label="Rubriques : Enseignement"></summary><div class="ek-nav-panel"><div class="ek-nav-intro"><a href="/teaching/">Enseignement ↗</a><p>Travailler les mécanismes, les données et le jugement.</p></div><div class="ek-nav-links"><a href="/teaching/#workshops">Ateliers</a><a href="/teaching/#courses">Cours</a><a href="/teaching/#resources">Supports et ressources</a></div></div></details></div>
+<div class="ek-nav-item"><a href="/reports/">Rapports</a><details class="ek-nav-group"><summary aria-label="Rubriques : Rapports"></summary><div class="ek-nav-panel"><div class="ek-nav-intro"><a href="/reports/">Rapports ↗</a><p>Des études au long cours et leurs dossiers de lecture.</p></div><div class="ek-nav-links"><a href="/reports/">Tous les rapports</a><a href="/policy/catalogue/">Notes et policy briefs</a><a href="/research/#publications">Articles de recherche</a></div></div></details></div></nav>
+<div class="ek-language"><span aria-current="true" class="active" lang="fr">FR</span>/ <a class="language" data-language-link="" href="/en/teaching/" hreflang="en" lang="en" title="Read this page in English">EN</a></div>
+</header>
+<main class="s-page s-teaching" id="main-content" tabindex="-1">
+<header class="s-intro"><p class="s-kicker">Enseignement</p><h1>Des faits à la décision</h1><p class="s-lede">Cours, études de cas et ateliers pour formuler une question, examiner les données et défendre une conclusion. De l’analyse économique au raisonnement professionnel.</p><nav aria-label="Enseignement" class="s-jumps"><a href="#teaching-lab">Choisir un atelier</a><a href="#cours">Parcourir les cours</a><a href="#ressources">Trouver un support</a></nav></header>
+<nav aria-label="Parcours de travail" class="s-learning-path"><a href="#teaching-lab"><span>01</span>Choisir une question</a><a href="#ressources"><span>02</span>Travailler les preuves</a><a href="#cours"><span>03</span>Approfondir la méthode</a></nav>
+<section class="s-section" id="teaching-lab"><header class="s-section-head"><h2>Une question à mettre au travail</h2><p>Les outils proposent des exercices et des mises en situation. Les trajectoires simulées servent à discuter des hypothèses ; elles ne constituent pas des prévisions.</p></header><p class="s-language-note"><span class="s-lang">FR</span> Les supports sont en français. Les fichiers de données mentionnés dans les TD peuvent relever de l’espace de cours ; les scripts R listés ici sont téléchargeables.</p>
+<div class="s-tools"><article data-format="interactive" data-workshop="0" id="geosim"><p class="s-kicker">GeoSim</p><div aria-hidden="true" class="s-workshop-route"><span>Choc</span><b>→</b><span>Hypothèses</span><b>→</b><span>Analyse</span></div><h3><a href="/teaching/geosim/" hreflang="fr">Suivre la transmission d’un choc</a></h3><p>Faire varier les hypothèses d’un scénario et examiner les effets simulés sur les prix, le crédit et les entreprises.</p><p class="s-output"><strong>Travail attendu</strong><br/>Trajectoire simulée et note d’analyse</p><a class="s-link" href="/teaching/geosim/" hreflang="fr">Ouvrir l’atelier → <span class="s-lang">FR</span></a></article><article data-format="interactive" data-workshop="1" id="datalabs"><p class="s-kicker">GeoRisk Data Labs</p><div aria-hidden="true" class="s-workshop-route"><span>Série</span><b>→</b><span>Estimation</span><b>→</b><span>Interprétation</span></div><h3><a href="/teaching/datalabs/" hreflang="fr">Passer de la donnée à l’interprétation</a></h3><p>Explorer une série, suivre une estimation guidée et discuter ce que les résultats permettent de conclure.</p><p class="s-output"><strong>Travail attendu</strong><br/>Analyse, script et discussion des limites</p><a class="s-link" href="/teaching/datalabs/" hreflang="fr">Ouvrir l’atelier → <span class="s-lang">FR</span></a></article><article data-format="interactive" data-workshop="2" id="brief"><p class="s-kicker">Decision Brief Studio</p><div aria-hidden="true" class="s-workshop-route"><span>Sources</span><b>→</b><span>Critique</span><b>→</b><span>Corrections</span></div><h3><a href="/teaching/decision-brief/" hreflang="fr">Mettre une analyse à l’épreuve</a></h3><p>Repérer les erreurs, les sources fragiles et les biais d’un brief, puis proposer des corrections étayées.</p><p class="s-output"><strong>Travail attendu</strong><br/>Rapport critique et corrections sourcées</p><a class="s-link" href="/teaching/decision-brief/" hreflang="fr">Ouvrir l’atelier → <span class="s-lang">FR</span></a></article><article data-format="pdf" data-workshop="3" id="sovereign-debt"><p class="s-kicker">Négociation de dette</p><div aria-hidden="true" class="s-workshop-route"><span>Rôles</span><b>→</b><span>Arbitrages</span><b>→</b><span>Accord</span></div><h3><a href="/teaching/SimD_Scenario.pdf" hreflang="fr">Négocier sous contrainte</a></h3><p>Un cas fictif de restructuration souveraine : lire les positions des créanciers, chiffrer les concessions et défendre un accord.</p><p class="s-output"><strong>Travail attendu</strong><br/>Accord de restructuration et mémorandum de justification</p><a class="s-link" href="/teaching/SimD_Scenario.pdf" hreflang="fr">Ouvrir l’atelier → <span class="s-lang">FR</span></a></article><article data-format="pdf" data-workshop="4" id="gpr-python"><p class="s-kicker">GPR · Python</p><div aria-hidden="true" class="s-workshop-route"><span>Données</span><b>→</b><span>Figures</span><b>→</b><span>Interprétation</span></div><h3><a href="/teaching/TD1_Instructions.pdf" hreflang="fr">Lire le risque dans les données</a></h3><p>Explorer l’historique de l’indice GPR, comparer menaces et actes, puis discuter la différence entre corrélation et causalité.</p><p class="s-output"><strong>Travail attendu</strong><br/>Notebook ou script commenté, figures et réponses argumentées</p><a class="s-link" href="/teaching/TD1_Instructions.pdf" hreflang="fr">Ouvrir l’atelier → <span class="s-lang">FR</span></a></article><article data-format="pdf" data-workshop="5" id="safe"><p class="s-kicker">PME · SAFE</p><div aria-hidden="true" class="s-workshop-route"><span>Variables</span><b>→</b><span>Comparaisons</span><b>→</b><span>Discussion</span></div><h3><a href="/teaching/TD3_Instructions.pdf" hreflang="fr">Coûts, profits et accès au financement</a></h3><p>Construire un indicateur d’effet ciseau, comparer les tailles d’entreprise et examiner la transmission des hausses de coûts. Les consignes distinguent données d’enquête et exemples simulés.</p><p class="s-output"><strong>Travail attendu</strong><br/>Indicateurs documentés, comparaisons et discussion des limites</p><a class="s-link" href="/teaching/TD3_Instructions.pdf" hreflang="fr">Ouvrir l’atelier → <span class="s-lang">FR</span></a></article><article data-format="pdf" data-workshop="6" id="trade-exposure"><p class="s-kicker">Commerce · Exposition</p><div aria-hidden="true" class="s-workshop-route"><span>Échanges</span><b>→</b><span>Construction</span><b>→</b><span>Hypothèses</span></div><h3><a href="/teaching/TD4_Instructions.pdf" hreflang="fr">Construire une mesure d’exposition</a></h3><p>Partir des échanges antérieurs au choc, construire les parts pays-secteur et discuter les hypothèses d’une exposition de type shift-share.</p><p class="s-output"><strong>Travail attendu</strong><br/>Matrice d’exposition et justification des hypothèses</p><a class="s-link" href="/teaching/TD4_Instructions.pdf" hreflang="fr">Ouvrir l’atelier → <span class="s-lang">FR</span></a></article></div></section>
+<section class="s-section" id="cours"><header class="s-section-head"><h2>Les cours et leurs supports</h2><p>Entrer par un domaine, puis ouvrir le syllabus pour le contenu, la progression et les modalités de travail.</p></header><div class="s-courses"><article><p class="s-level">M2</p><div><h3><a href="/teaching/Syllabus_Sanctions_M2.pdf" hreflang="fr">Géoéconomie des sanctions et de la coercition</a></h3><p>Sanctions, contrôles export et canaux de transmission.</p></div><a class="s-file" href="/teaching/Syllabus_Sanctions_M2.pdf" hreflang="fr">Consulter le PDF ↗ <span class="s-lang">FR</span></a></article><article><p class="s-level">M1</p><div><h3><a href="/teaching/Syllabus_EcoBancaire_M1.pdf" hreflang="fr">Système bancaire européen et risque géopolitique</a></h3><p>Intermédiation, risque souverain et transmission aux bilans.</p></div><a class="s-file" href="/teaching/Syllabus_EcoBancaire_M1.pdf" hreflang="fr">Consulter le PDF ↗ <span class="s-lang">FR</span></a></article><article><p class="s-level">M1 / M2</p><div><h3><a href="/teaching/Syllabus_GeoEco_M1M2.pdf" hreflang="fr">Géoéconomie et entreprises</a></h3><p>Reconfigurations économiques, dépendances et exposition.</p></div><a class="s-file" href="/teaching/Syllabus_GeoEco_M1M2.pdf" hreflang="fr">Consulter le PDF ↗ <span class="s-lang">FR</span></a></article><article><p class="s-level">M1</p><div><h3><a href="/teaching/Syllabus_Entreprises_M1.pdf" hreflang="fr">Entreprises européennes face aux chocs géopolitiques</a></h3><p>Chaînes de valeur, vulnérabilité des PME et stratégies de réponse.</p></div><a class="s-file" href="/teaching/Syllabus_Entreprises_M1.pdf" hreflang="fr">Consulter le PDF ↗ <span class="s-lang">FR</span></a></article><article><p class="s-level">L3 / M1</p><div><h3><a href="/teaching/Syllabus_EcoDev_L3M1.pdf" hreflang="fr">Économie du développement</a></h3><p>Aide, institutions et croissance.</p></div><a class="s-file" href="/teaching/Syllabus_EcoDev_L3M1.pdf" hreflang="fr">Consulter le PDF ↗ <span class="s-lang">FR</span></a></article><article><p class="s-level">M1 / M2</p><div><h3><a href="/teaching/Syllabus_FinDev_M1M2.pdf" hreflang="fr">Géoéconomie du financement du développement</a></h3><p>Aide, dette, instruments de financement et infrastructures.</p></div><a class="s-file" href="/teaching/Syllabus_FinDev_M1M2.pdf" hreflang="fr">Consulter le PDF ↗ <span class="s-lang">FR</span></a></article><article><p class="s-level">M1 / M2</p><div><h3><a href="/teaching/Syllabus_Econometrie_M1M2.pdf" hreflang="fr">Économétrie causale appliquée</a></h3><p>Identification, estimation, diagnostics et reproductibilité.</p></div><a class="s-file" href="/teaching/Syllabus_Econometrie_M1M2.pdf" hreflang="fr">Consulter le PDF ↗ <span class="s-lang">FR</span></a></article></div></section>
+<section class="s-section" id="ressources"><header class="s-section-head"><h2>Travailler, rédiger, évaluer</h2></header><div class="s-resources"><a data-format="PDF" href="/teaching/TD1_Instructions.pdf" hreflang="fr"><span class="s-kicker">Atelier</span><h3>Explorer l’indice GPR en Python</h3><span class="s-small">PDF · FR ↗</span></a><a data-format="PDF" href="/teaching/TD3_Instructions.pdf" hreflang="fr"><span class="s-kicker">Atelier</span><h3>Travailler les microdonnées SAFE</h3><span class="s-small">PDF · FR ↗</span></a><a data-format="PDF" href="/teaching/TD4_Instructions.pdf" hreflang="fr"><span class="s-kicker">Atelier</span><h3>Construire une exposition commerciale de type Bartik</h3><span class="s-small">PDF · FR ↗</span></a><a data-format="PDF" href="/teaching/SimD_Scenario.pdf" hreflang="fr"><span class="s-kicker">Simulation</span><h3>Négocier une restructuration de dette souveraine</h3><span class="s-small">PDF · FR ↗</span></a><a data-format="PDF" href="/teaching/Student_Guide_PolicyBrief.pdf" hreflang="fr"><span class="s-kicker">Guide</span><h3>Rédiger un policy brief analytique</h3><span class="s-small">PDF · FR ↗</span></a><a data-format="PDF" href="/teaching/Rubric_Policy_Brief.pdf" hreflang="fr"><span class="s-kicker">Grille</span><h3>Évaluer un policy brief</h3><span class="s-small">PDF · FR ↗</span></a><a data-format="PDF" href="/teaching/Rubric_Research_Paper.pdf" hreflang="fr"><span class="s-kicker">Grille</span><h3>Évaluer un mémoire de recherche</h3><span class="s-small">PDF · FR ↗</span></a><a data-format="R" href="/teaching/datalabs/r-scripts/lab1_local_projections.R" hreflang="fr"><span class="s-kicker">Script · Data Lab 1</span><h3>Réponses à un choc · projections locales</h3><p class="s-resource-deck">Script R associé au laboratoire de projections locales.</p><span class="s-small">R · FR ↗</span></a><a data-format="R" href="/teaching/datalabs/r-scripts/lab2_connectedness.R" hreflang="fr"><span class="s-kicker">Script · Data Lab 2</span><h3>Interconnexions et transmissions financières</h3><p class="s-resource-deck">Script R associé au laboratoire de connectedness.</p><span class="s-small">R · FR ↗</span></a><a data-format="R" href="/teaching/datalabs/r-scripts/lab3_eventstudy_did.R" hreflang="fr"><span class="s-kicker">Script · Data Lab 3</span><h3>Études d’événement et différences de différences</h3><p class="s-resource-deck">Script R associé au laboratoire d’étude d’événement.</p><span class="s-small">R · FR ↗</span></a><a data-format="R" href="/teaching/datalabs/r-scripts/lab4_exchange_rate_iv.R" hreflang="fr"><span class="s-kicker">Script · Data Lab 4</span><h3>Change, prix et variables instrumentales</h3><p class="s-resource-deck">Script R associé au laboratoire de transmission du change.</p><span class="s-small">R · FR ↗</span></a></div></section>
+<section class="s-section s-approach" id="officer"><h2>Former au raisonnement géoéconomique</h2><div><p>Pour les professionnels, articuler la lecture d’un choc avec ses canaux de transmission : approvisionnement, financement, marges et choix stratégiques. Le format et les cas peuvent être discutés à partir du contexte de l’organisation.</p><a class="s-link" href="mailto:kilamaericgabin@yahoo.fr">Échanger sur un programme →</a></div></section>
+</main>
+<footer class="ek-foot site-footer"><a class="ek-wordmark" href="/">Eric Kilama</a>
+<nav aria-label="Lectures et informations"><a href="/about/">À propos</a><a href="/policy/catalogue/">Toutes les analyses</a><a href="/library/">Bibliothèque de données</a><a href="/index.xml">RSS</a><a href="mailto:kilamaericgabin@yahoo.fr">Contact</a><a href="/trust/">Authenticité et sécurité</a></nav>
+<p>© 2026 Eric Gabin Kilama</p>
+</footer>
+<script>
+(function() {
+  var header = document.querySelector('.site-header');
+  if (!header) return;
+  window.addEventListener('scroll', function() {
+    header.classList.toggle('scrolled', window.scrollY > 40);
+  });
+})();
+</script>
+<script defer="" src="/js/site-continuity.js"></script>
+<script defer="" src="/js/design-studies.js"></script>
+<script defer="" src="/js/public-document-access.js"></script></body>
+</html>

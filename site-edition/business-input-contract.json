@@ -1,0 +1,40 @@
+{
+  "schema": "business-index-input/v1",
+  "required": [
+    "id",
+    "edition",
+    "status",
+    "measure_kind",
+    "unit",
+    "rows",
+    "acquisition_sha256",
+    "runner_sha256",
+    "scope",
+    "aggregation",
+    "sources",
+    "method"
+  ],
+  "measure_kind": [
+    "score",
+    "additive_amount"
+  ],
+  "treemap_requires": [
+    "nonnegative finite amounts",
+    "explicit common unit",
+    "non-overlapping identifiers",
+    "declared denominator",
+    "explicit partial or exhaustive coverage"
+  ],
+  "score_representation": [
+    "bars with declared scale",
+    "equal-area sector tiles",
+    "no summed score denominator"
+  ],
+  "publication_requires": [
+    "FR/EN title, unit, caveat and source",
+    "original acquisition and calculation provenance",
+    "shared chart engine exports",
+    "human editorial approval"
+  ],
+  "current_status": "visual-pilot-only"
+}

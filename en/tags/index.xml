@@ -1,1 +1,48 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Tags on Eric Gabin Kilama</title><link>https://erickilama.com/en/tags/</link><description>Recent content in Tags on Eric Gabin Kilama</description><generator>Hugo</generator><language>en</language><copyright>&amp;copy; {year} Eric Gabin Kilama</copyright><atom:link href="https://erickilama.com/en/tags/index.xml" rel="self" type="application/rss+xml"/></channel></rss>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Tags on Eric Gabin Kilama</title>
+    <link>https://erickilama.com/en/tags/</link>
+    <description>Recent content in Tags on Eric Gabin Kilama</description>
+    <generator>Hugo</generator>
+    <language>en</language>
+    <copyright>&amp;copy; {year} Eric Gabin Kilama</copyright>
+    <lastBuildDate>Sat, 15 Jun 2024 00:00:00 +0000</lastBuildDate>
+    <atom:link href="https://erickilama.com/en/tags/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Aid</title>
+      <link>https://erickilama.com/en/tags/aid/</link>
+      <pubDate>Sat, 15 Jun 2024 00:00:00 +0000</pubDate>
+      <guid>https://erickilama.com/en/tags/aid/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Debt</title>
+      <link>https://erickilama.com/en/tags/debt/</link>
+      <pubDate>Sat, 15 Jun 2024 00:00:00 +0000</pubDate>
+      <guid>https://erickilama.com/en/tags/debt/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Geopolitics</title>
+      <link>https://erickilama.com/en/tags/geopolitics/</link>
+      <pubDate>Sat, 15 Jun 2024 00:00:00 +0000</pubDate>
+      <guid>https://erickilama.com/en/tags/geopolitics/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>ODA</title>
+      <link>https://erickilama.com/en/tags/oda/</link>
+      <pubDate>Sat, 15 Jun 2024 00:00:00 +0000</pubDate>
+      <guid>https://erickilama.com/en/tags/oda/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Reform</title>
+      <link>https://erickilama.com/en/tags/reform/</link>
+      <pubDate>Sat, 15 Jun 2024 00:00:00 +0000</pubDate>
+      <guid>https://erickilama.com/en/tags/reform/</guid>
+      <description></description>
+    </item>
+  </channel>
+</rss>

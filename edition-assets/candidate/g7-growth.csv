@@ -1,0 +1,43 @@
+series,date,value
+Canada,2020-01-01,-5.04
+Canada,2021-01-01,5.95
+Canada,2022-01-01,4.7
+Canada,2023-01-01,1.95
+Canada,2024-01-01,2.05
+Canada,2025-01-01,1.74
+France,2020-01-01,-7.44
+France,2021-01-01,6.88
+France,2022-01-01,2.72
+France,2023-01-01,1.44
+France,2024-01-01,1.19
+France,2025-01-01,0.84
+Germany,2020-01-01,-4.13
+Germany,2021-01-01,3.91
+Germany,2022-01-01,1.81
+Germany,2023-01-01,-0.87
+Germany,2024-01-01,-0.5
+Germany,2025-01-01,0.24
+Italy,2020-01-01,-8.87
+Italy,2021-01-01,8.93
+Italy,2022-01-01,4.82
+Italy,2023-01-01,0.92
+Italy,2024-01-01,0.78
+Italy,2025-01-01,0.54
+Japan,2020-01-01,-4.28
+Japan,2021-01-01,3.56
+Japan,2022-01-01,1.33
+Japan,2023-01-01,0.72
+Japan,2024-01-01,-0.24
+Japan,2025-01-01,1.19
+United Kingdom,2020-01-01,-10.05
+United Kingdom,2021-01-01,8.54
+United Kingdom,2022-01-01,5.15
+United Kingdom,2023-01-01,0.27
+United Kingdom,2024-01-01,1.08
+United Kingdom,2025-01-01,1.39
+United States,2020-01-01,-2.08
+United States,2021-01-01,6.15
+United States,2022-01-01,2.52
+United States,2023-01-01,2.93
+United States,2024-01-01,2.79
+United States,2025-01-01,2.16

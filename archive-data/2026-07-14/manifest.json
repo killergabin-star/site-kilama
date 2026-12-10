@@ -1,0 +1,51 @@
+{
+  "schema": "retained-legacy-data-edition/v1",
+  "edition": "2026-07-14",
+  "notice": "Historical prototype. Country slices not listed as observed are simulations. Not current validated measures.",
+  "data_base": "/archive-data/2026-07-14/fpsq/",
+  "engine_sha256": "4f46f737dda4dd8a844a130d0f0d847c7eeca8309b679f2e85bae1dc1970af90",
+  "datasets": [
+    {
+      "id": "gpr-index",
+      "sha256": "4b0f565c5761432949dbb40b533e7ca5c978ad2419f5708b6edeaa56ed401f18",
+      "original_url": "https://erickilama.com/data/fpsq/gpr-index.json",
+      "git_blob": "2577bd7c66fee818ee29e85dafeae726070a5fd2",
+      "countries": [
+        "Global"
+      ],
+      "observations": {
+        "Global": 198
+      }
+    },
+    {
+      "id": "sovereign-spreads",
+      "sha256": "f55c0ef75770a15b249a1c5c96755a3cf90977d201790e3a236ed91111071cda",
+      "original_url": "https://erickilama.com/data/fpsq/sovereign-spreads.json",
+      "git_blob": "7da3575d1fe9c923265c0d87179d130dc2410b56",
+      "countries": [
+        "France",
+        "Greece",
+        "Italy",
+        "Spain"
+      ],
+      "observations": {
+        "France": 1,
+        "Italy": 1,
+        "Spain": 1,
+        "Greece": 1
+      }
+    },
+    {
+      "id": "yield-curve",
+      "sha256": "8416add2f0ef7b1c7fc32bb6f2765c61d0882d496ec1ed0a2115438d09027fd2",
+      "original_url": "https://erickilama.com/data/fpsq/yield-curve.json",
+      "git_blob": "76b6c66db5a225df7f56a19bc3d738f990f98015",
+      "countries": [
+        "United States"
+      ],
+      "observations": {
+        "United States": 24
+      }
+    }
+  ]
+}

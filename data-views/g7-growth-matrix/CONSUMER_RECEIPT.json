@@ -1,0 +1,18 @@
+{
+  "schema": "representation-consumer-receipt/v1",
+  "id": "g7-growth-matrix",
+  "family": "A03",
+  "source_sha256": "5e349ebcc1eaabbd471de4b3a1b95d37b5125f6fca43bc6c640b45c39546ae9e",
+  "outputs": {
+    "data.csv": "5eb9d0a3f0353cdc31c5259ad3d35c630f07e145b4c0d3e7f3dde4b495e1c641",
+    "en.pdf": "64d5b06fcc0b4e81db3aed5607737892b3730f728e3df8c46685ec417c27c362",
+    "en.png": "54603d4e08dc454262b2d6e7e9121a8433c23eb16395e0ab81011c1d0c078d64",
+    "en.svg": "3f247f97f444a9e4416f818649bba3dd28beb21c569642c89731f5e1a45ad913",
+    "fr.pdf": "8c30a136ceac9172f4f33395de0c516fece55b51724366e406b4266f48efcd4a",
+    "fr.png": "7315fa70de4777b22f19d9d03cb04a930a1d1d4ebfaa19daeeb0dcf57fc57d70",
+    "fr.svg": "529d27dd6e4962c4263d9e21f35e990003d81ddfb1e440ee99e52c0f6cbaa35d"
+  },
+  "status": "TECHNICAL_REVIEW_ONLY",
+  "scientific_validation": false,
+  "publication_authorized": false
+}

@@ -1,0 +1,65 @@
+/* Reading surfaces use the same local typefaces and masthead as the new edition.
+   Source prose, figures and original publication documents are preserved. */
+@font-face{font-family:EK Sans;src:url(/workroom-assets/fonts/sans-roman.woff2);font-display:swap}
+@font-face{font-family:EK Serif;src:url(/workroom-assets/fonts/serif-roman.woff2);font-display:swap}
+body:not([data-editorial-edition]){--font-ui:'EK Sans',Arial,sans-serif;--font-display:'EK Serif',Georgia,serif;--font-body:'EK Serif',Georgia,serif;font-family:var(--font-ui)}
+body:not([data-editorial-edition]) .site-header{background:var(--color-background-primary);border-bottom:1px solid var(--color-border-tertiary);backdrop-filter:none}
+.site-header .site-header-inner{min-height:96px;padding:16px 32px;gap:24px;max-width:1600px;margin:auto}
+.site-header .wordmark{display:block;text-decoration:none;flex-shrink:0;letter-spacing:-.035em}
+.site-header .wordmark-text{display:block;font:600 1.9rem/1.1 var(--font-ui);text-transform:none;letter-spacing:-.035em}
+.site-header .wordmark-field{display:block;font:.59rem/1.6 var(--font-ui);letter-spacing:.02em;margin-top:8px;white-space:nowrap}
+.site-header .main-nav{gap:24px;margin-left:auto}
+.site-header .main-nav .nav-item>a{font:500 .77rem/1.5 var(--font-ui);letter-spacing:0;text-transform:none;padding:10px 0}
+.site-header .main-nav .nav-item>a[aria-current]{border-bottom:2px solid currentColor}
+.site-header .lang-switch{gap:12px;margin-left:4px}
+.site-header .theme-toggle{min-width:40px;min-height:40px}
+.site-header .burger{min-width:44px;min-height:44px}
+.publication-reader,.publication-hub{--pub-font:var(--font-display)}
+.publication-reader .pub-reader-header h1{font-family:var(--font-ui);font-weight:550;letter-spacing:-.035em;text-wrap:pretty;line-height:1.06}
+.publication-reader .pub-reader-deck{font-family:var(--font-display);line-height:1.5;max-width:62ch}
+.publication-reader .pub-prose{font-family:var(--font-display);font-size:1.2rem;line-height:1.85;overflow-wrap:break-word}
+.publication-reader .pub-prose h2,.publication-reader .pub-prose h3{font-family:var(--font-ui);letter-spacing:-.025em;line-height:1.2;margin-top:2.3em}
+.publication-reader .pub-prose h2{font-size:1.8rem}
+.publication-reader .pub-prose h3{font-size:1.4rem}
+.publication-reader .pub-prose figcaption,.publication-reader .pub-prose table{font-family:var(--font-ui)}
+.publication-reader .pub-prose blockquote{font-size:1.35rem;line-height:1.65}
+.publication-reader .pub-prose a{text-underline-offset:4px;text-decoration-thickness:1px}
+.publication-reader .pub-prose figure img,.publication-reader .pub-prose p>img{object-fit:contain;height:auto;max-width:100%}
+.publication-reader .pub-prose table{font-size:.82rem;line-height:1.6}
+.publication-reader .pub-reader-aside{font-family:var(--font-ui)}
+.pub-reader-header--house{grid-template-columns:minmax(0,1.7fr) minmax(220px,.8fr);gap:48px;align-items:center}
+.pub-house-cover{max-width:310px;justify-self:end;margin:0}
+.pub-house-cover figcaption{font:.65rem/1.6 var(--font-ui);color:var(--pub-muted);margin-top:12px}
+.house-cover{--cover:#6323A4;--cover-ink:#fff;display:flex;flex-direction:column;position:relative;background:var(--cover);color:var(--cover-ink);aspect-ratio:3/4;padding:8%;width:100%;text-align:left;font-family:'EK Sans',Arial,sans-serif;overflow:hidden}
+.house-cover--geopol{--cover:#6323A4}.house-cover--economie{--cover:#003D5C}.house-cover--strategie{--cover:#0E0E10}.house-cover--climat{--cover:#005A38}.house-cover--expertise{--cover:#681D35}
+.house-cover-brand{display:block;font-size:clamp(.7rem,1.2vw,1rem);font-weight:600;letter-spacing:-.02em;border-bottom:1px solid #ffffff70;padding-bottom:12%;margin-bottom:12%}
+.house-cover-kind{font-size:clamp(.5rem,.7vw,.65rem);line-height:1.5}
+.house-cover-title{display:block;font-size:clamp(1rem,1.75vw,1.65rem);font-weight:550;line-height:1.17;letter-spacing:-.025em;margin-top:10%;text-wrap:pretty}
+.house-cover-footer{margin-top:auto;padding-top:14%;display:flex;justify-content:space-between;gap:12px;font-size:clamp(.45rem,.65vw,.6rem);line-height:1.5}
+.card-note-thumb .house-cover,.pub-card-media .house-cover{aspect-ratio:4/3;padding:7%;min-height:180px}
+.card-note-thumb .house-cover-brand,.pub-card-media .house-cover-brand{font-size:.65rem;padding-bottom:4%;margin-bottom:6%}
+.card-note-thumb .house-cover-title,.pub-card-media .house-cover-title{font-size:clamp(.85rem,1.2vw,1.15rem);margin-top:5%}
+.card-note-thumb .house-cover-kind,.pub-card-media .house-cover-kind{font-size:.55rem}
+.card-note-thumb .house-cover-footer,.pub-card-media .house-cover-footer{font-size:.5rem;padding-top:7%}
+body:not([data-editorial-edition]) .editorial-page .article-body{font-family:var(--font-display);line-height:1.85}
+body:not([data-editorial-edition]) .editorial-page .article-title{font-family:var(--font-ui);font-weight:550;letter-spacing:-.035em;line-height:1.08}
+@media(min-width:1001px) and (max-width:1240px){.site-header .site-header-inner{padding-inline:24px;gap:18px}.site-header .main-nav{gap:16px}.site-header .wordmark-text{font-size:1.6rem}.site-header .wordmark-field{font-size:.51rem}.site-header .main-nav .nav-item>a{font-size:.72rem}}
+@media(max-width:1000px){.site-header .site-header-inner{padding:14px 24px;min-height:86px}.site-header .wordmark-text{font-size:1.6rem}.site-header .wordmark-field{font-size:.53rem}.site-header .lang-switch{margin-left:auto}.pub-reader-header--house{gap:32px;grid-template-columns:minmax(0,1.5fr) minmax(180px,.7fr)}}
+@media(max-width:700px){.site-header .site-header-inner{padding:12px 20px;gap:12px;min-height:82px}.site-header .wordmark-text{font-size:1.45rem}.site-header .wordmark-field{font-size:.46rem;letter-spacing:0}.site-header .lang-switch{gap:8px}.site-header .theme-toggle{min-width:32px;min-height:40px}.publication-reader .pub-prose{font-size:1.1rem;line-height:1.8}.publication-reader .pub-prose h2{font-size:1.55rem}.publication-reader .pub-prose h3{font-size:1.25rem}.pub-reader-header--house{display:block}.pub-house-cover{max-width:230px;margin:32px auto 0}.house-cover-title{font-size:1.25rem}.house-cover-brand{font-size:.8rem}.house-cover-kind{font-size:.6rem}.house-cover-footer{font-size:.55rem}}
+@media print{.pub-house-cover{max-width:65mm}.site-header{display:none!important}.publication-reader .pub-prose{font-size:11pt;line-height:1.6}}
+
+/* Preserve the portrait proportions inside landscape card windows. */
+.pub-card-image:has(.house-cover),.card-note-thumbnail:has(.house-cover){display:flex;align-items:center;justify-content:center;background:var(--color-background-secondary);padding:8px}
+.pub-card-image>.house-cover,.card-note-thumbnail>.house-cover{height:100%;width:auto;max-width:100%;aspect-ratio:3/4;padding:6% 4%;flex:none}
+.pub-card-image .house-cover-brand,.card-note-thumbnail .house-cover-brand{font-size:clamp(.4rem,.65vw,.7rem);padding-bottom:6%;margin-bottom:6%}
+.pub-card-image .house-cover-kind,.card-note-thumbnail .house-cover-kind{font-size:clamp(.3rem,.45vw,.5rem)}
+.pub-card-image .house-cover-title,.card-note-thumbnail .house-cover-title{font-size:clamp(.6rem,1vw,1.1rem);margin-top:8%;line-height:1.15}
+.pub-card-image .house-cover-footer,.card-note-thumbnail .house-cover-footer{font-size:clamp(.25rem,.4vw,.45rem);padding-top:8%}
+.pub-grid--archive .pub-card-image:has(.house-cover){aspect-ratio:3/4;padding:0}
+.pub-grid--archive .pub-card-image>.house-cover{width:100%;height:100%;padding:8%}
+.pub-grid--archive .house-cover-title{font-size:.68rem}
+.pub-grid--archive .house-cover-brand{font-size:.48rem}
+.pub-grid--archive .house-cover-kind,.pub-grid--archive .house-cover-footer{font-size:.35rem}
+
+/* Cover lettering belongs to the printed miniature, not to link decoration. */
+a.pub-card-image,a.pub-card-image:hover{text-decoration:none}
