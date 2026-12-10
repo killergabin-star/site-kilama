@@ -3325,6 +3325,16 @@
         "eur-usd",
         "brent"
       ]
+    },
+    "featured": {
+      "fr": {
+        "primary": "ia",
+        "depth_report": "/policy/notes/semi-conducteurs-dependance-qu-aucun-bilan-ne-montre/"
+      },
+      "en": {
+        "primary": "aid",
+        "depth_article": "aid"
+      }
     }
   },
   "portrait": "/portraits/eric-dark_hu_73b4a065336fa40.webp",

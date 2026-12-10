@@ -35,6 +35,9 @@ body[data-page=norms]{--paper:#f3eee5;--ink:#372b31;--rule:#c7b8b9}.norms-breadc
 /* Resource types remain readable when scripts sit beside course PDFs. */
 .resource>div{min-width:0}.resource>div>p{font:.8rem/1.65 var(--sans);margin-top:12px;max-width:75ch}.resource>div>h3{margin:0}@media(max-width:760px){.resource>div{grid-column:1/-1;grid-row:2}.resource>div>p{font-size:.85rem}}
 
+/* A note keeps its editorial illustration when featured alongside reports. */
+.book.depth-article>a{max-width:380px}.book.depth-article img{aspect-ratio:16/9;object-fit:contain}.depth-archive-link{display:block;margin-top:18px;font-size:.8rem}
+
 /* A decision notebook: separate from Policy's illustrated review and Data's room. */
 .qsf-landing{--qsf-ink:#163745;--qsf-paper:#e9eff0;--qsf-rule:#a4b9bf;color:var(--qsf-ink);background:#f5f6f1}
 .qsf-running{display:flex;justify-content:space-between;gap:24px;align-items:center;padding:18px 36px;border-bottom:1px solid var(--qsf-rule);background:var(--qsf-paper);font:.76rem/1.5 var(--sans)}
