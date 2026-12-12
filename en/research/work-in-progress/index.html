@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+
+<html data-palette="vivid-bloomberg" data-site-layout="complete" lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Work in progress — Eric Gabin Kilama</title>
+<meta content="Ongoing research on supply security, investment, development, political economy and quantitative foresight." name="description"/>
+<meta content="Eric Gabin Kilama" name="author"/>
+<meta content="Work in progress" property="og:title"/>
+<meta content="Ongoing research on supply security, investment, development, political economy and quantitative foresight." property="og:description"/>
+<meta content="website" property="og:type"/>
+<meta content="https://erickilama.com/en/research/work-in-progress/" property="og:url"/>
+<meta content="https://erickilama.com/portraits/eric-dark_hu_27ea6375feb555ef.jpg" property="og:image"/>
+<meta content="summary" name="twitter:card"/>
+<meta content="https://erickilama.com/portraits/eric-dark_hu_27ea6375feb555ef.jpg" name="twitter:image"/>
+<meta content="en_GB" property="og:locale"/>
+<link href="https://erickilama.com/research/work-in-progress/" hreflang="fr" rel="alternate"/><link href="https://erickilama.com/en/research/work-in-progress/" hreflang="en" rel="alternate"/>
+<link href="https://erickilama.com/en/index.xml" rel="alternate" title="Eric Gabin Kilama — RSS feed" type="application/rss+xml"/>
+<link as="font" crossorigin="" href="/fonts/source/serif-roman.woff2" rel="preload" type="font/woff2"/>
+<link as="font" crossorigin="" href="/fonts/source/sans-roman.woff2" rel="preload" type="font/woff2"/>
+<link href="https://erickilama.com/en/research/work-in-progress/" rel="canonical"/>
+<link href="/css/tokens.css?v=59fc15167865" rel="stylesheet"/>
+<link href="/css/brand-layer.css?v=7d516ddd8431" rel="stylesheet"/>
+<link href="/css/components.css?v=04e74dc3fb1a" rel="stylesheet"/>
+<link href="/css/grammars/catalog.css?v=32e8241c42a4" rel="stylesheet"/>
+<link href="/css/theme-toggle.css" rel="stylesheet"/>
+<link href="/favicon.svg" rel="icon" type="image/svg+xml"/>
+<link href="/favicon-32x32.png" rel="icon" sizes="32x32" type="image/png"/>
+<link href="/favicon-16x16.png" rel="icon" sizes="16x16" type="image/png"/>
+<link href="/apple-touch-icon.png" rel="apple-touch-icon" sizes="180x180"/>
+<link href="/css/publication-system.css?v=ba53cf8641cc" rel="stylesheet"/>
+<script type="text/javascript">
+(function(c,l,a,r,i,t,y){
+    c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+    t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+    y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+})(window, document, "clarity", "script", "w9edchhwok");
+</script>
+<script>
+(function() {
+  'use strict';
+
+  
+  var DOMAIN_PROFILES = {
+    
+    'worldbank.org':      {type: 'institution', org: 'World Bank'},
+    'imf.org':            {type: 'institution', org: 'IMF'},
+    'oecd.org':           {type: 'institution', org: 'OECD'},
+    'afd.fr':             {type: 'institution', org: 'AFD'},
+    'afdb.org':           {type: 'institution', org: 'AfDB'},
+    'undp.org':           {type: 'institution', org: 'UNDP'},
+    'europa.eu':          {type: 'institution', org: 'EU'},
+    'eib.org':            {type: 'institution', org: 'EIB'},
+    'ebrd.com':           {type: 'institution', org: 'EBRD'},
+    'g7germany.de':       {type: 'institution', org: 'G7'},
+    'g7italy.it':         {type: 'institution', org: 'G7'},
+    'elysee.fr':          {type: 'institution', org: 'Elysee'},
+    
+    'diplomatie.gouv.fr': {type: 'gov_fr', org: 'MEAE'},
+    'gouv.fr':            {type: 'gov_fr', org: 'Govt FR'},
+    'defense.gouv.fr':    {type: 'gov_fr', org: 'MinArm'},
+    'economie.gouv.fr':   {type: 'gov_fr', org: 'DG Tresor'},
+    'sgdsn.gouv.fr':      {type: 'gov_fr', org: 'SGDSN'},
+    'assemblee-nationale.fr': {type: 'gov_fr', org: 'AN'},
+    'senat.fr':           {type: 'gov_fr', org: 'Senat'},
+    
+    'bruegel.org':        {type: 'thinktank', org: 'Bruegel'},
+    'piie.com':           {type: 'thinktank', org: 'PIIE'},
+    'ifri.org':           {type: 'thinktank', org: 'IFRI'},
+    'irsem.fr':           {type: 'thinktank', org: 'IRSEM'},
+    'ecfr.eu':            {type: 'thinktank', org: 'ECFR'},
+    'cgdev.org':          {type: 'thinktank', org: 'CGD'},
+    'odi.org':            {type: 'thinktank', org: 'ODI'},
+    'ferdi.fr':           {type: 'thinktank', org: 'FERDI'},
+    'cerdi.uca.fr':       {type: 'thinktank', org: 'CERDI'},
+    'fondapol.org':       {type: 'thinktank', org: 'Fondapol'},
+    'iddri.org':          {type: 'thinktank', org: 'IDDRI'},
+    'iris-france.org':    {type: 'thinktank', org: 'IRIS'},
+    'csis.org':           {type: 'thinktank', org: 'CSIS'},
+    'chathamhouse.org':   {type: 'thinktank', org: 'Chatham House'},
+    
+    'mckinsey.com':       {type: 'consulting', org: 'McKinsey'},
+    'bcg.com':            {type: 'consulting', org: 'BCG'},
+    'deloitte.com':       {type: 'consulting', org: 'Deloitte'},
+    'oliverwyman.com':    {type: 'consulting', org: 'Oliver Wyman'},
+    'rolandberger.com':   {type: 'consulting', org: 'Roland Berger'},
+    
+    'edu':                {type: 'academic', org: 'University'},
+    'ac.uk':              {type: 'academic', org: 'UK University'},
+    'univ-':              {type: 'academic', org: 'FR University'},
+    'cnrs.fr':            {type: 'academic', org: 'CNRS'},
+    'nber.org':           {type: 'academic', org: 'NBER'},
+    'cepr.org':           {type: 'academic', org: 'CEPR'},
+    'ssrn.com':           {type: 'academic', org: 'SSRN'},
+    'repec.org':          {type: 'academic', org: 'RePEc'},
+    
+    'galaxie.enseignementsup-recherche.gouv.fr': {type: 'recruitment', org: 'Galaxie MCF'},
+    'emploi-territorial.fr': {type: 'recruitment', org: 'FPT'},
+    'place-emploi-public.gouv.fr': {type: 'recruitment', org: 'FP Emploi'},
+    
+    'ft.com':             {type: 'media', org: 'Financial Times'},
+    'lemonde.fr':         {type: 'media', org: 'Le Monde'},
+    'economist.com':      {type: 'media', org: 'The Economist'},
+    'bloomberg.com':      {type: 'media', org: 'Bloomberg'},
+    
+    'linkedin.com':       {type: 'social', org: 'LinkedIn'},
+    'twitter.com':        {type: 'social', org: 'X/Twitter'},
+    'x.com':              {type: 'social', org: 'X/Twitter'},
+    't.co':               {type: 'social', org: 'X/Twitter'}
+  };
+
+  function classifyReferrer(ref) {
+    if (!ref) return {type: 'direct', org: 'Direct'};
+    try {
+      var hostname = new URL(ref).hostname.toLowerCase();
+      
+      for (var domain in DOMAIN_PROFILES) {
+        if (hostname === domain || hostname.endsWith('.' + domain)) {
+          return DOMAIN_PROFILES[domain];
+        }
+      }
+      
+      for (var pattern in DOMAIN_PROFILES) {
+        if (hostname.includes(pattern)) {
+          return DOMAIN_PROFILES[pattern];
+        }
+      }
+      
+      if (hostname.includes('google') || hostname.includes('bing') || hostname.includes('duckduckgo')) {
+        return {type: 'search', org: 'Search'};
+      }
+      return {type: 'other', org: hostname};
+    } catch(e) {
+      return {type: 'unknown', org: 'Unknown'};
+    }
+  }
+
+  
+  function getUTM() {
+    var params = new URLSearchParams(window.location.search);
+    return {
+      source:   params.get('utm_source')   || '',
+      medium:   params.get('utm_medium')   || '',
+      campaign: params.get('utm_campaign') || '',
+      content:  params.get('utm_content')  || '',
+      term:     params.get('utm_term')     || ''
+    };
+  }
+
+  
+  var engagement = {
+    startTime: Date.now(),
+    maxScroll: 0,
+    section: document.title,
+    path: window.location.pathname
+  };
+
+  window.addEventListener('scroll', function() {
+    var scrollPct = Math.round(
+      (window.scrollY / (document.documentElement.scrollHeight - window.innerHeight)) * 100
+    );
+    if (scrollPct > engagement.maxScroll) {
+      engagement.maxScroll = scrollPct;
+    }
+  });
+
+  
+  function tagClarity(visitor, utm) {
+    if (typeof clarity !== 'function') return;
+
+    
+    clarity('set', 'visitor_type', visitor.type);
+    clarity('set', 'visitor_org', visitor.org);
+
+    
+    if (utm.source)   clarity('set', 'utm_source', utm.source);
+    if (utm.campaign) clarity('set', 'utm_campaign', utm.campaign);
+    if (utm.medium)   clarity('set', 'utm_medium', utm.medium);
+    if (utm.content)  clarity('set', 'utm_content', utm.content);
+
+    
+    clarity('set', 'page_section', engagement.path.split('/')[1] || 'home');
+  }
+
+  
+  function logVisit(visitor, utm) {
+    try {
+      var visits = JSON.parse(localStorage.getItem('ek_visits') || '[]');
+      visits.push({
+        ts: new Date().toISOString(),
+        path: engagement.path,
+        ref: document.referrer,
+        type: visitor.type,
+        org: visitor.org,
+        utm_source: utm.source,
+        utm_campaign: utm.campaign,
+        scroll: engagement.maxScroll,
+        duration: 0
+      });
+      
+      if (visits.length > 500) visits = visits.slice(-500);
+      localStorage.setItem('ek_visits', JSON.stringify(visits));
+    } catch(e) {   }
+  }
+
+  
+  function sendEngagement() {
+    var duration = Math.round((Date.now() - engagement.startTime) / 1000);
+    if (typeof clarity === 'function') {
+      clarity('set', 'scroll_depth', String(engagement.maxScroll));
+      clarity('set', 'time_on_page', String(duration));
+      if (engagement.maxScroll > 75 && duration > 30) {
+        clarity('set', 'engaged_reader', 'true');
+      }
+    }
+    
+    try {
+      var visits = JSON.parse(localStorage.getItem('ek_visits') || '[]');
+      if (visits.length > 0) {
+        visits[visits.length - 1].duration = duration;
+        visits[visits.length - 1].scroll = engagement.maxScroll;
+        localStorage.setItem('ek_visits', JSON.stringify(visits));
+      }
+    } catch(e) {}
+  }
+
+  
+  document.addEventListener('click', function(e) {
+    var link = e.target.closest('a');
+    if (link && link.href && link.href.match(/\.(pdf|docx|xlsx)$/i)) {
+      if (typeof clarity === 'function') {
+        clarity('set', 'download', link.href.split('/').pop());
+      }
+    }
+  });
+
+  
+  var visitor = classifyReferrer(document.referrer);
+  var utm = getUTM();
+
+  
+  setTimeout(function() {
+    tagClarity(visitor, utm);
+    logVisit(visitor, utm);
+  }, 1500);
+
+  
+  window.addEventListener('beforeunload', sendEngagement);
+  document.addEventListener('visibilitychange', function() {
+    if (document.visibilityState === 'hidden') sendEngagement();
+  });
+
+})();
+</script>
+<link href="/css/reader-shell.css?v=b550a4b71aa5" rel="stylesheet"/>
+<link href="/css/site-continuity.css?v=318500d12132" rel="stylesheet"/>
+<link href="/css/section-navigation.css" rel="stylesheet"/><script defer="True" src="/js/section-navigation.js?v=ca24501c0d68068c"></script></head>
+<body class="">
+<a class="skip-link" href="#main-content">Skip to content</a>
+<header class="ek-mast site-header">
+<a class="ek-wordmark" href="/en/">Eric Kilama<span>Economics · Geopolitics · Foresight</span></a>
+<nav aria-label="Main navigation" class="ek-primary">
+<div class="ek-nav-item"><a aria-current="page" href="/en/research/">Research</a><details class="ek-nav-group"><summary aria-label="Sections: Research"></summary><div class="ek-nav-panel"><div class="ek-nav-intro"><a href="/en/research/">Research ↗</a><p>Questions, papers and their methods.</p></div><div class="ek-nav-links"><a href="/en/research/#publications">Published papers</a><a href="/en/research/#manuscripts">Manuscripts</a><a href="/en/research/work-in-progress/">Work in progress</a><a href="/en/research/#fields">Research questions</a><a href="/en/research/#methods">Data and methods</a><a href="/en/figures/?figure=oil-aid-reported-coefficients">Read results in figures</a></div></div></details></div>
+<div class="ek-nav-item"><a href="/en/policy/">Policy</a><details class="ek-nav-group"><summary aria-label="Sections: Policy"></summary><div class="ek-nav-panel"><div class="ek-nav-intro"><a href="/en/policy/">Policy ↗</a><p>Enter through a topic, follow a dossier, find an analysis.</p></div><div class="ek-nav-links"><a href="/en/policy/dossiers/puissance/">Power and interdependencies</a><a href="/en/policy/dossiers/entreprises/">Firms and value chains</a><a href="/en/policy/dossiers/normes-expertise/">Standards and expertise</a><a href="/en/policy/dossiers/financement/">Finance and development</a><a href="/en/policy/dossiers/energie/">Energy and resources</a><a href="/en/policy/#weekly-figure">Chart of the week</a><a href="/en/policy/catalogue/">All analyses</a><a href="/en/reports/">Long-form reports</a></div></div></details></div>
+<div class="ek-nav-item"><a href="/en/data/">Data</a><details class="ek-nav-group"><summary aria-label="Sections: Data"></summary><div class="ek-nav-panel"><div class="ek-nav-intro"><a href="/en/data/">Data ↗</a><p>From shocks to exposures: explore measures and their scope.</p></div><div class="ek-nav-links"><a href="/en/panorama/">Economic panorama</a><a href="/en/figures/">Data and results in figures</a><a href="/en/data/#questions">Start with a question</a><a href="/en/data/?view=observations">Series and observations</a><a href="/en/data/?view=indices&amp;index=gvi">Geoeconomic exposures</a><a href="/en/data/?view=indices&amp;index=fsci">Diversification costs</a><a href="/en/data/?view=sources">Sources and methods</a><a href="/en/data/#constructed">Models, prototypes and archives</a><a href="/en/library/">Data library</a><a href="/en/data/#data-views">All explorers</a></div></div></details></div>
+<div class="ek-nav-item"><a href="/en/foresight/">Foresight</a><details class="ek-nav-group"><summary aria-label="Sections: Foresight"></summary><div class="ek-nav-panel"><div class="ek-nav-intro"><a href="/en/foresight/">Foresight ↗</a><p>Alternative futures, quantification and conditions for decisions.</p></div><div class="ek-nav-links"><a href="/en/foresight/#dossiers">Dossiers</a><a href="/en/foresight/dossiers/ormuz/">Hormuz and supply</a><a href="/en/foresight/dossiers/polycrisis/">Crises and transmission</a><a href="/en/foresight/dossiers/development/">Development finance</a><a href="/en/foresight/#approach">Our approach</a><a href="/en/foresight/#revision">Revising assumptions</a></div></div></details></div>
+<div class="ek-nav-item"><a href="/en/teaching/">Teaching</a><details class="ek-nav-group"><summary aria-label="Sections: Teaching"></summary><div class="ek-nav-panel"><div class="ek-nav-intro"><a href="/en/teaching/">Teaching ↗</a><p>Work with mechanisms, data and judgement.</p></div><div class="ek-nav-links"><a href="/en/teaching/#workshops">Workshops</a><a href="/en/teaching/#courses">Courses</a><a href="/en/teaching/#resources">Materials and resources</a></div></div></details></div>
+<div class="ek-nav-item"><a href="/en/reports/">Reports</a><details class="ek-nav-group"><summary aria-label="Sections: Reports"></summary><div class="ek-nav-panel"><div class="ek-nav-intro"><a href="/en/reports/">Reports ↗</a><p>Long-form studies and their reading dossiers.</p></div><div class="ek-nav-links"><a href="/en/reports/">All reports</a><a href="/en/policy/catalogue/">Notes and policy briefs</a><a href="/en/research/#publications">Research papers</a></div></div></details></div></nav>
+<div class="ek-language"><span aria-current="true" class="active" lang="en">EN</span>/ <a class="language" data-language-link="" href="/research/work-in-progress/" hreflang="fr" lang="fr" title="Lire cette page en français">FR</a></div>
+</header>
+<main class="research-collection" id="main-content" tabindex="-1">
+<header class="research-collection-intro"><a class="pub-link" href="/en/research/">← Research</a><p class="pub-kicker">Research · selected resources</p><h1>Work in progress</h1>
+<p class="collection-lede">A supply disruption, a change in reporting rules or a political crisis can alter the choices firms and governments face. How can we measure those effects and distinguish them from changes that would have happened anyway?</p>
+</header>
+<div class="current-catalogue" id="projects">
+<nav aria-label="Research areas" class="project-index">
+<h2>Research areas</h2>
+<a href="#topic-trade">Trade and supply security</a><a href="#topic-firms">Firms, standards and investment</a><a href="#topic-development">Infrastructure and development</a><a href="#topic-institutions">Institutions and political economy</a><a href="#topic-macro">Macroeconomics and foresight</a>
+<a class="related-papers" href="/en/research/#manuscripts">View manuscripts →</a>
+</nav>
+<div class="project-articles">
+<section class="project-group" id="topic-trade" tabindex="-1">
+<h2>Trade and supply security</h2>
+<article class="project-text" id="project-energy" tabindex="-1">
+<h3><a href="#project-energy">Energy diversification in a fragmented world</a></h3>
+<p>Two countries buying energy from the same number of suppliers may have very different options for replacing lost supplies. The project examines the alternatives available before a disruption and traces how prices, volumes and economic activity respond to supply and demand shocks.</p>
+</article>
+<article class="project-text" id="project-sme" tabindex="-1">
+<h3><a href="#project-sme">Which suppliers can small firms replace?</a></h3>
+<p>Can the share of purchases at risk identify the smaller firms most vulnerable to a geopolitical shock? The study compares the losses one can anticipate from that share alone with those identified when alternative suppliers are also taken into account.</p>
+</article>
+<article class="project-text" id="project-china" tabindex="-1">
+<h3><a href="#project-china">Chinese financing and import security</a></h3>
+<p>Does financing production abroad secure deliveries when supply tightens? The study distinguishes the value of a trading relationship from physical deliveries during disruptions and from the stability of China’s overall imports. It examines how the composition of the import basket shapes that assessment.</p>
+</article>
+<article class="project-text" id="project-trade-flows" tabindex="-1">
+<h3><a href="#project-trade-flows">Strategic goods and third-country trade</a></h3>
+<p>What can a rise in strategic imports into a third country tell us? The project breaks down trade by product and supplier. It examines when quantity data support a meaningful interpretation of unit values and why trade flows alone cannot establish the final use of the goods.</p>
+</article>
+<a class="return-projects" href="#projects">All research areas ↑</a>
+</section>
+<section class="project-group" id="topic-firms" tabindex="-1">
+<h2>Firms, standards and investment</h2>
+<article class="project-text" id="project-nature" tabindex="-1">
+<h3><a href="#project-nature">Nature and corporate investment decisions</a></h3>
+<p>When does considering both a firm’s impacts on nature and its dependencies on nature improve investment decisions, and for whom? The study compares options available at the time of the decision, including postponement and cancellation. Gains may be absent or unevenly distributed.</p>
+</article>
+<article class="project-text" id="project-standards" tabindex="-1">
+<h3><a href="#project-standards">Comparing sustainability disclosures across standards</a></h3>
+<p>When does information retain its meaning as it moves between reporting frameworks? The project compares the requirements of standards, company practices and published measurements. For a water disclosure, for example, the comparison depends on the scope, unit and definition of risk.</p>
+</article>
+<article class="project-text" id="project-accounting" tabindex="-1">
+<h3><a href="#project-accounting">AI and the value of accounting advice</a></h3>
+<p>When artificial intelligence reduces the time an assignment takes, how closely do billable hours track the value clients perceive? The project examines how to distinguish productivity gains in the accounting practice from clients’ willingness to pay for advice and verification.</p>
+</article>
+<article class="project-text" id="project-disclosure" tabindex="-1">
+<h3><a href="#project-disclosure">From disclosure to investment decisions</a></h3>
+<p>How can we tell whether information about geopolitical risk influenced a decision? The project traces the steps between disclosure and investor use and examines what evidence could link that use to a change in capital allocation.</p>
+</article>
+<a class="return-projects" href="#projects">All research areas ↑</a>
+</section>
+<section class="project-group" id="topic-development" tabindex="-1">
+<h2>Infrastructure and development</h2>
+<article class="project-text" id="project-roads" tabindex="-1">
+<h3><a href="#project-roads">The value of a link in Africa’s road network</a></h3>
+<p>Which road should be built first when several links complement one another? The project compares the access gains from building a single link with the losses from removing it from a wider programme. The two calculations reveal why connections between regions matter for investment choices.</p>
+</article>
+<article class="project-text" id="project-population" tabindex="-1">
+<h3><a href="#project-population">Who counts in development indicators?</a></h3>
+<p>Assessing service coverage requires knowing which population to compare the number of beneficiaries with. The study traces population estimates back to their sources and examines how differences in definitions, dates and coverage can alter comparisons across areas.</p>
+</article>
+<a class="return-projects" href="#projects">All research areas ↑</a>
+</section>
+<section class="project-group" id="topic-institutions" tabindex="-1">
+<h2>Institutions and political economy</h2>
+<article class="project-text" id="project-coalitions" tabindex="-1">
+<h3><a href="#project-coalitions">Who governs after a failed coup, and at what cost?</a></h3>
+<p>How does a leader who survives a coup attempt rebuild a governing coalition? The project examines the distribution of cabinet positions alongside changes in corruption indicators. It distinguishes shifts in the political leadership from changes measured at the national level.</p>
+</article>
+<article class="project-text" id="project-recourse" tabindex="-1">
+<h3><a href="#project-recourse">Digital services and confidence in redress</a></h3>
+<p>People may avoid an online service if they doubt they can get an error corrected. The research separates perceived first-attempt success, the chances of redress and the cost of each course of action. It examines how those beliefs could be compared with actual service delivery.</p>
+</article>
+<article class="project-text" id="project-automation" tabindex="-1">
+<h3><a href="#project-automation">Public officials’ incentives under digital reform</a></h3>
+<p>What happens when a digital reform reduces the informal income of an official who can still disrupt it? A theoretical model examines the conditions under which changes in compensation would affect participation in the reform.</p>
+</article>
+<a class="return-projects" href="#projects">All research areas ↑</a>
+</section>
+<section class="project-group" id="topic-macro" tabindex="-1">
+<h2>Macroeconomics and foresight</h2>
+<article class="project-text" id="project-capacity" tabindex="-1">
+<h3><a href="#project-capacity">Monetary policy under strategic input rationing</a></h3>
+<p>A firm may invest in equipment without being able to buy more of a component subject to a quota. The model examines how this constraint changes the transmission of monetary policy to investment and future production capacity.</p>
+</article>
+<article class="project-text" id="project-foresight" tabindex="-1">
+<h3><a href="#project-foresight">Using scenarios to revisit decisions</a></h3>
+<p>When does a change in scenario warrant revisiting a decision? Research on quantitative foresight links economic assumptions, indicators to monitor and options that remain open. It asks what the approach adds to conventional economic analysis.</p>
+</article>
+<a class="return-projects" href="#projects">All research areas ↑</a>
+</section>
+</div>
+</div>
+<details class="other-research"><summary>Related questions and earlier publications</summary>
+<nav aria-label="All sections" class="section-rubrics">
+<span>Sections</span><a href="/research/geoeconomie/" hreflang="fr">Geoeconomics &amp; Risks <small class="rubric-language">FR</small></a><a href="/research/institutions/" hreflang="fr">Institutions &amp; Political Economy <small class="rubric-language">FR</small></a><a href="/research/developpement/" hreflang="fr">Development Finance <small class="rubric-language">FR</small></a><a href="/research/methodes/" hreflang="fr">Methods &amp; Resources <small class="rubric-language">FR</small></a><a href="/research/published/" hreflang="fr">Published <small class="rubric-language">FR</small></a><a href="/research/working-papers/" hreflang="fr">Working Papers <small class="rubric-language">FR</small></a><a href="/en/research/work-in-progress/" hreflang="en">Work in Progress</a><a href="/research/datasets/" hreflang="fr">Datasets <small class="rubric-language">FR</small></a></nav>
+<section aria-label="Research questions" class="collection-questions"><article><h2>Firms and value chains</h2><p>How does geopolitical tension become a constraint on supply, market access or financing? Examining firms’ exposure and the channels through which shocks are transmitted.</p></article><article><h2>Development finance</h2><p>How do aid, lending and public investment connect with trade and resources? Distinguishing financial instruments and the relationships between donors and recipient countries.</p><ul><li><a href="/research/publications/oil-aid-allocation/" lang="en">The role of oil in the allocation of foreign aid: The case of the G7 donors</a></li><li><a href="/research/publications/donors-competition-africa/" lang="en">Evidences on Donors Competition in Africa: Traditional Donors versus China?</a></li></ul></article><article><h2>Institutions and political instability</h2><p>How do political change, institutions and economic behaviour relate to one another? Investigating mechanisms, heterogeneous effects and the conditions needed for identification.</p><ul><li><a href="/research/publications/leader-survival-coups/" lang="en">Leader Survival and Political Environment after a Failed Coup</a></li><li><a href="/research/publications/corruption-occupational-choice/" lang="en">Corruption and occupational choice: Evidence from Sub-Saharan Africa</a></li></ul></article><article><h2>Money, finance and fragmentation</h2><p>How do international tensions affect financial conditions and economic policy choices? Connecting shocks to balance sheets, prices and interdependence.</p><ul><li><a href="/research/publications/inflation-targeting/" lang="en">Inflation targeting: Genuine effects or publication selection bias?</a></li></ul></article><article><h2>Risk measurement and foresight</h2><p>How can risks and the conditions underlying a scenario be documented? Distinguishing observations, assumptions and signals that could change the assessment.</p></article></section>
+</details>
+<nav aria-label="Continue exploring" class="collection-next"><a href="/en/research/">All research →</a><a href="/en/data/">Data and sources →</a><a href="/en/policy/catalogue/">Policy analysis →</a></nav>
+</main>
+<footer class="ek-foot site-footer"><a class="ek-wordmark" href="/en/">Eric Kilama</a>
+<nav aria-label="Further reading and information"><a href="/en/about/">About</a><a href="/en/policy/catalogue/">All analyses</a><a href="/en/library/">Data library</a><a href="/en/index.xml">RSS</a><a href="mailto:kilamaericgabin@yahoo.fr">Contact</a><a href="/trust/">Authenticity and security · FR</a></nav>
+<p>© 2026 Eric Gabin Kilama</p>
+</footer>
+<script>
+(function() {
+  var header = document.querySelector('.site-header');
+  if (!header) return;
+  window.addEventListener('scroll', function() {
+    header.classList.toggle('scrolled', window.scrollY > 40);
+  });
+})();
+</script>
+<script>
+  MathJax = {
+    tex: { inlineMath: [['$', '$'], ['\\(', '\\)']] },
+    svg: { fontCache: 'global' }
+  };
+</script>
+<script async="" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+<script defer="" src="/js/site-continuity.js"></script>
+<script defer="" src="/js/public-document-access.js"></script></body>
+</html>

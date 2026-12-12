@@ -3467,6 +3467,16 @@
                 />
   </url><url>
     <loc>https://erickilama.com/research/work-in-progress/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://erickilama.com/en/research/work-in-progress/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="fr"
+                href="https://erickilama.com/research/work-in-progress/"
+                />
   </url><url>
     <loc>https://erickilama.com/research/working-papers/</loc>
   </url><url>

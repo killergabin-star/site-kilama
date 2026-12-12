@@ -565,6 +565,218 @@
       }
     }
   },
+  "currentResearch": [
+    {
+      "id": "trade",
+      "title": {
+        "fr": "Commerce et sécurité des approvisionnements",
+        "en": "Trade and supply security"
+      },
+      "items": [
+        {
+          "id": "energy",
+          "title": {
+            "fr": "La diversification énergétique face à la fragmentation",
+            "en": "Energy diversification in a fragmented world"
+          },
+          "summary": {
+            "fr": "Deux pays qui achètent leur énergie au même nombre de fournisseurs peuvent avoir des possibilités de remplacement très différentes. Le projet examine les options dont chacun dispose avant une rupture, puis étudie la réponse des prix, des volumes et de l’activité aux chocs d’offre et de demande.",
+            "en": "Two countries buying energy from the same number of suppliers may have very different options for replacing lost supplies. The project examines the alternatives available before a disruption and traces how prices, volumes and economic activity respond to supply and demand shocks."
+          }
+        },
+        {
+          "id": "sme",
+          "title": {
+            "fr": "Les fournisseurs que les PME peuvent remplacer",
+            "en": "Which suppliers can small firms replace?"
+          },
+          "summary": {
+            "fr": "Pour repérer les PME les plus vulnérables à un choc géopolitique, suffit-il de connaître la part des achats exposés ? Le travail compare les pertes que l’on peut anticiper en suivant cette seule part à celles que l’on repère en tenant aussi compte des fournisseurs de remplacement.",
+            "en": "Can the share of purchases at risk identify the smaller firms most vulnerable to a geopolitical shock? The study compares the losses one can anticipate from that share alone with those identified when alternative suppliers are also taken into account."
+          }
+        },
+        {
+          "id": "china",
+          "title": {
+            "fr": "Les financements chinois et la sécurité des importations",
+            "en": "Chinese financing and import security"
+          },
+          "summary": {
+            "fr": "Financer la production à l’étranger garantit-il des livraisons lorsque l’offre se contracte ? La recherche distingue la valeur commerciale d’une relation, les quantités effectivement livrées pendant les ruptures et la stabilité de l’ensemble des importations chinoises. Elle examine comment la composition du panier influe sur le diagnostic.",
+            "en": "Does financing production abroad secure deliveries when supply tightens? The study distinguishes the value of a trading relationship from physical deliveries during disruptions and from the stability of China’s overall imports. It examines how the composition of the import basket shapes that assessment."
+          }
+        },
+        {
+          "id": "trade-flows",
+          "title": {
+            "fr": "Le commerce de biens stratégiques par les pays tiers",
+            "en": "Strategic goods and third-country trade"
+          },
+          "summary": {
+            "fr": "Que révèle une hausse des importations de biens stratégiques dans un pays tiers ? Le projet décompose les flux par produit et par fournisseur. Il examine quand les quantités disponibles permettent d’interpréter les valeurs unitaires et explique pourquoi les flux seuls ne permettent pas d’établir l’usage final des biens.",
+            "en": "What can a rise in strategic imports into a third country tell us? The project breaks down trade by product and supplier. It examines when quantity data support a meaningful interpretation of unit values and why trade flows alone cannot establish the final use of the goods."
+          }
+        }
+      ]
+    },
+    {
+      "id": "firms",
+      "title": {
+        "fr": "Entreprises, normes et investissement",
+        "en": "Firms, standards and investment"
+      },
+      "items": [
+        {
+          "id": "nature",
+          "title": {
+            "fr": "Nature et décisions d’investissement des grandes entreprises",
+            "en": "Nature and corporate investment decisions"
+          },
+          "summary": {
+            "fr": "À quelles conditions tenir compte à la fois des impacts sur la nature et des dépendances à la nature améliore-t-il les décisions d’investissement de grandes firmes, et pour qui ? L’étude compare les options ouvertes au moment du choix, y compris différer un projet ou y renoncer. Elle laisse ouverte la possibilité d’un gain nul ou inégalement réparti.",
+            "en": "When does considering both a firm’s impacts on nature and its dependencies on nature improve investment decisions, and for whom? The study compares options available at the time of the decision, including postponement and cancellation. Gains may be absent or unevenly distributed."
+          }
+        },
+        {
+          "id": "standards",
+          "title": {
+            "fr": "Comparer les informations de durabilité entre référentiels",
+            "en": "Comparing sustainability disclosures across standards"
+          },
+          "summary": {
+            "fr": "Dans quelles conditions le passage d’un référentiel à l’autre préserve-t-il le sens de l’information ? Le travail rapproche les exigences des normes, les pratiques des entreprises et les mesures publiées. Pour une même donnée sur l’eau, par exemple, il faut vérifier le périmètre, l’unité et la définition du risque.",
+            "en": "When does information retain its meaning as it moves between reporting frameworks? The project compares the requirements of standards, company practices and published measurements. For a water disclosure, for example, the comparison depends on the scope, unit and definition of risk."
+          }
+        },
+        {
+          "id": "accounting",
+          "title": {
+            "fr": "L’IA et la valeur du conseil comptable",
+            "en": "AI and the value of accounting advice"
+          },
+          "summary": {
+            "fr": "Lorsque l’intelligence artificielle réduit le temps consacré à une mission, que reste-t-il du lien entre les heures facturées et la valeur perçue par le client ? Le projet étudie comment distinguer les gains de productivité du cabinet et le consentement à payer pour le conseil et la vérification.",
+            "en": "When artificial intelligence reduces the time an assignment takes, how closely do billable hours track the value clients perceive? The project examines how to distinguish productivity gains in the accounting practice from clients’ willingness to pay for advice and verification."
+          }
+        },
+        {
+          "id": "disclosure",
+          "title": {
+            "fr": "De l’information publiée à la décision d’investissement",
+            "en": "From disclosure to investment decisions"
+          },
+          "summary": {
+            "fr": "Comment établir qu’une information sur le risque géopolitique a pesé sur une décision ? Le projet suit les étapes qui séparent sa publication de son utilisation par un investisseur. Il recherche les traces qui permettraient de relier cette utilisation à un changement d’allocation.",
+            "en": "How can we tell whether information about geopolitical risk influenced a decision? The project traces the steps between disclosure and investor use and examines what evidence could link that use to a change in capital allocation."
+          }
+        }
+      ]
+    },
+    {
+      "id": "development",
+      "title": {
+        "fr": "Infrastructures et développement",
+        "en": "Infrastructure and development"
+      },
+      "items": [
+        {
+          "id": "roads",
+          "title": {
+            "fr": "La valeur d’une liaison dans le réseau routier africain",
+            "en": "The value of a link in Africa’s road network"
+          },
+          "summary": {
+            "fr": "Quelle route construire en premier lorsque plusieurs tronçons se complètent ? Le projet compare les gains d’accès d’une liaison construite seule et les pertes qu’entraînerait son retrait d’un programme plus vaste. Ces deux calculs éclairent la place des complémentarités entre territoires dans le choix des investissements.",
+            "en": "Which road should be built first when several links complement one another? The project compares the access gains from building a single link with the losses from removing it from a wider programme. The two calculations reveal why connections between regions matter for investment choices."
+          }
+        },
+        {
+          "id": "population",
+          "title": {
+            "fr": "Qui compte dans les indicateurs de développement ?",
+            "en": "Who counts in development indicators?"
+          },
+          "summary": {
+            "fr": "Pour apprécier la couverture d’un service, il faut savoir à quelle population rapporter le nombre de bénéficiaires. L’étude reconstitue la provenance des estimations démographiques et examine comment une différence de définition, de date ou de couverture peut modifier les comparaisons entre territoires.",
+            "en": "Assessing service coverage requires knowing which population to compare the number of beneficiaries with. The study traces population estimates back to their sources and examines how differences in definitions, dates and coverage can alter comparisons across areas."
+          }
+        }
+      ]
+    },
+    {
+      "id": "institutions",
+      "title": {
+        "fr": "Institutions et économie politique",
+        "en": "Institutions and political economy"
+      },
+      "items": [
+        {
+          "id": "coalitions",
+          "title": {
+            "fr": "Après un coup d’État manqué, qui gouverne et à quel prix ?",
+            "en": "Who governs after a failed coup, and at what cost?"
+          },
+          "summary": {
+            "fr": "Comment un dirigeant qui reste au pouvoir après une tentative de coup d’État recompose-t-il sa coalition ? Le projet rapproche la répartition des portefeuilles ministériels et l’évolution des indicateurs de corruption. Il distingue les changements observés au sommet de l’État des évolutions mesurées à l’échelle nationale.",
+            "en": "How does a leader who survives a coup attempt rebuild a governing coalition? The project examines the distribution of cabinet positions alongside changes in corruption indicators. It distinguishes shifts in the political leadership from changes measured at the national level."
+          }
+        },
+        {
+          "id": "recourse",
+          "title": {
+            "fr": "Services numériques et confiance dans les recours",
+            "en": "Digital services and confidence in redress"
+          },
+          "summary": {
+            "fr": "Une personne peut renoncer à une démarche en ligne si elle doute de pouvoir faire corriger une erreur. La recherche distingue la probabilité perçue de réussite au premier essai, la possibilité de recours et le coût de chaque démarche. Elle précise comment confronter ces perceptions au fonctionnement du service.",
+            "en": "People may avoid an online service if they doubt they can get an error corrected. The research separates perceived first-attempt success, the chances of redress and the cost of each course of action. It examines how those beliefs could be compared with actual service delivery."
+          }
+        },
+        {
+          "id": "automation",
+          "title": {
+            "fr": "Les incitations des agents publics face à la numérisation",
+            "en": "Public officials’ incentives under digital reform"
+          },
+          "summary": {
+            "fr": "Que se passe-t-il lorsqu’une réforme numérique réduit les revenus informels d’un agent qui peut encore en entraver le fonctionnement ? Un modèle théorique étudie les conditions dans lesquelles une modification de la rémunération changerait sa participation à la réforme.",
+            "en": "What happens when a digital reform reduces the informal income of an official who can still disrupt it? A theoretical model examines the conditions under which changes in compensation would affect participation in the reform."
+          }
+        }
+      ]
+    },
+    {
+      "id": "macro",
+      "title": {
+        "fr": "Macroéconomie et prospective",
+        "en": "Macroeconomics and foresight"
+      },
+      "items": [
+        {
+          "id": "capacity",
+          "title": {
+            "fr": "Politique monétaire et rationnement des intrants stratégiques",
+            "en": "Monetary policy under strategic input rationing"
+          },
+          "summary": {
+            "fr": "Une entreprise peut investir dans ses équipements sans obtenir davantage d’un composant soumis à un quota. Le modèle étudie comment cette contrainte modifie la transmission de la politique monétaire à l’investissement et à la capacité de production future.",
+            "en": "A firm may invest in equipment without being able to buy more of a component subject to a quota. The model examines how this constraint changes the transmission of monetary policy to investment and future production capacity."
+          }
+        },
+        {
+          "id": "foresight",
+          "title": {
+            "fr": "Des scénarios aux décisions révisables",
+            "en": "Using scenarios to revisit decisions"
+          },
+          "summary": {
+            "fr": "À quel moment un changement de scénario justifie-t-il de revoir une décision ? Les travaux sur la prospective quantifiée relient les hypothèses économiques, les variables à surveiller et les options que l’on peut encore modifier. La question est de savoir ce que cette démarche apporte à l’analyse économique usuelle.",
+            "en": "When does a change in scenario warrant revisiting a decision? Research on quantitative foresight links economic assumptions, indicators to monitor and options that remain open. It asks what the approach adds to conventional economic analysis."
+          }
+        }
+      ]
+    }
+  ],
   "navigation": {
     "schema": "section-navigation/v1",
     "entries": [
@@ -592,6 +804,13 @@
             "label": {
               "fr": "Manuscrits",
               "en": "Manuscripts"
+            }
+          },
+          {
+            "href": "/research/work-in-progress/",
+            "label": {
+              "fr": "Travaux en cours",
+              "en": "Work in progress"
             }
           },
           {
@@ -901,9 +1120,7 @@
   },
   "panorama": {
     "schema": "economic-panorama/v1",
-    "status": "LOCAL_PROPOSAL_HUMAN_HOLD",
     "source": "data/quantitative/room.json",
-    "rule": "Consume only explicit public derivatives. No model probabilities, fan_base or fan_trend from legacy room.models.",
     "questions": [
       {
         "id": "shocks",

@@ -129,6 +129,14 @@
       "working-papers": "/research/#manuscripts",
       "publications": "/research/#publications"
     },
+    "/en/research/work-in-progress/": {
+      "axes": "/en/research/#fields",
+      "data": "/en/research/#methods",
+      "methodo": "/en/research/#methods",
+      "methodo-notes": "/en/research/#methods",
+      "working-papers": "/en/research/#manuscripts",
+      "publications": "/en/research/#publications"
+    },
     "/research/working-papers/": {
       "axes": "/research/#fields",
       "data": "/research/#methods",

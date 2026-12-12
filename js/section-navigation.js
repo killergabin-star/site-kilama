@@ -75,3 +75,27 @@
  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',restoreFragment,{once:true});
  else restoreFragment();
 })();
+
+/* A translated project keeps its stable anchor. Without JS the menu stays open. */
+(()=>{
+ if(!document.querySelector('.current-catalogue'))return;
+ const nav=document.querySelector('.site-header .ek-primary');
+ const link=document.querySelector('.site-header [data-language-link]');
+ if(link){
+  const keepProject=()=>{link.hash=/^#(projects|(topic|project)-[a-z0-9-]+)$/.test(location.hash)?location.hash:'';};
+  keepProject();window.addEventListener('hashchange',keepProject);
+ }
+ if(!nav)return;
+ const btn=document.createElement('button');
+ btn.className='research-menu-button';btn.type='button';
+ nav.id='research-navigation';btn.setAttribute('aria-controls',nav.id);
+ const setOpen=open=>{
+  nav.classList.toggle('is-open',open);
+  btn.setAttribute('aria-expanded',String(open));
+  btn.textContent=open?(document.documentElement.lang==='en'?'Close ×':'Fermer ×'):'Menu +';
+ };
+ setOpen(false);nav.before(btn);
+ btn.addEventListener('click',()=>setOpen(btn.getAttribute('aria-expanded')!=='true'));
+ nav.addEventListener('keydown',e=>{if(e.key==='Escape'&&!nav.querySelector('details[open]')){setOpen(false);btn.focus();}});
+})();
+
