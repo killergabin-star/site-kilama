@@ -1,0 +1,3 @@
+reporter,status,latest_common_period_2026,n_hs6_total,n_hs6_signaled_before_floor,n_hs6_signaled_after_floor,n_hs6_signaled,signaled_weight_before_floor_in_imports_2026,signaled_weight_after_floor_in_imports_2026,signaled_weight_in_imports_2026,total_import_value_eur_2026,value_floor_eur_2025,threshold_volume_yoy,threshold_unit_value_yoy,source
+EU,EXECUTE,2026-09,5239,850,455,455,0.13069654235067982,0.1300503533116983,0.1300503533116983,454579176185.0,1000000.0,0.2,-0.1,Comext DS-045409 hors ligne; script run_exposure.py
+FR,EXECUTE,2026-09,4612,958,486,486,0.1301927788478758,0.12689110868949133,0.12689110868949133,38350674939.0,200000.0,0.2,-0.1,Comext DS-045409 hors ligne; script run_exposure.py

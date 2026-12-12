@@ -7,8 +7,15 @@
     <generator>Hugo</generator>
     <language>fr</language>
     <copyright>&amp;copy; {year} Eric Gabin Kilama</copyright>
-    <lastBuildDate>Sat, 13 Jun 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://erickilama.com/tags/%C3%A9lectricit%C3%A9/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Sept gigafactories et une prise</title>
+      <link>https://erickilama.com/policy/notes/gigafactories-la-prise-et-le-calendrier/</link>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://erickilama.com/policy/notes/gigafactories-la-prise-et-le-calendrier/</guid>
+      <description>L’appel d’offres européen vise jusqu’à sept gigafactories d’IA, soutenues par un achat public de temps de calcul. La France a des atouts électriques ; leur valeur dépend du raccordement, du financement et d’un service réellement accessible aux utilisateurs.</description>
+    </item>
     <item>
       <title>La contrainte décisive de l&#39;IA n&#39;est plus seulement la puce, mais l&#39;électricité</title>
       <link>https://erickilama.com/policy/notes/ia-contrainte-electricite/</link>

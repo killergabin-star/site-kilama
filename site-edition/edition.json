@@ -4,6 +4,27 @@
   "norms": {
     "articles": [
       {
+        "id": "donnees-climat-reports-charge-preuve",
+        "kicker": [
+          "Durabilité · Normes",
+          "Sustainability · Standards"
+        ],
+        "title": [
+          "Climat. Pourquoi simplifier le reporting ne suffit pas",
+          "Climate disclosure. Why simpler reporting is not enough"
+        ],
+        "dek": [
+          "L’allègement des publications de durabilité ne supprime pas les informations demandées pour acheter de l’énergie ou financer une entreprise.",
+          "Lighter sustainability reporting does not remove the information needed to buy energy or finance a business."
+        ],
+        "href": "/policy/notes/donnees-climat-reports-charge-preuve/",
+        "enhref": "/en/policy/notes/donnees-climat-reports-charge-preuve/",
+        "original_title": "Climat. Pourquoi simplifier le reporting ne suffit pas",
+        "date": "2026-12-04",
+        "full_text_language": "fr",
+        "source_status": "published"
+      },
+      {
         "id": "avenir-audit-assurance-csrd-durabilite",
         "title": [
           "L’audit à l’épreuve de la durabilité",

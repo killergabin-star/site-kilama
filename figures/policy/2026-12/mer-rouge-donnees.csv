@@ -1,0 +1,5 @@
+measure,label_fr,label_en,november_2025,november_2026,change_pct,unit
+portcalls,Escales,Vessel calls,134,108,-19.402985074626866,calls
+import,Tonnage importé total,Total import tonnage,1377581,1348663,-2.0991869080656644,estimated tonnes
+import_tanker,Tonnage par pétrolier,Tanker tonnage,412478,582454,41.20850081701326,estimated tonnes
+import_cargo,Fret hors pétroliers,Non-tanker cargo,965092,766201,-20.608501572907034,estimated tonnes

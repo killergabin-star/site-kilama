@@ -38,6 +38,32 @@ body[data-page=norms]{--paper:#f3eee5;--ink:#372b31;--rule:#c7b8b9}.norms-breadc
 /* A note keeps its editorial illustration when featured alongside reports. */
 .book.depth-article>a{max-width:380px}.book.depth-article img{aspect-ratio:16/9;object-fit:contain}.depth-archive-link{display:block;margin-top:18px;font-size:.8rem}
 
+/* Policy and homepage, illustrated reading selection */
+.edition-edit .section-head{align-items:baseline;margin-bottom:clamp(20px,3vw,40px)}
+.edition-strip{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(26px,4.2vw,70px) clamp(20px,2.4vw,36px)}
+.strip-link,.strip-art,.strip-link .eyebrow{display:block}
+.strip-art{aspect-ratio:16/9;margin-bottom:18px}
+.edition-strip .strip-link img{width:100%;height:100%;display:block;object-fit:contain}
+.edition-strip .strip-link{color:inherit;text-decoration:none}
+.strip-link h3{font:500 clamp(23px,2.1vw,34px)/1.14 var(--serif);letter-spacing:-.025em;margin:.4em 0 0;text-wrap:pretty}
+.strip-link:is(:hover,:focus-visible) h3{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.14em}
+@media(max-width:900px){.edition-strip{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:650px){.edition-strip{grid-template-columns:1fr;gap:0}.strip-link{display:grid;grid-template-columns:31% 1fr;gap:6px 16px;padding:20px 0;border-top:1px solid var(--rule)}.strip-art{grid-row:1/3;align-self:start;margin:0}.strip-link h3{font-size:clamp(19px,4.7vw,24px);margin:0}.strip-link .eyebrow{font-size:10px;line-height:1.3;margin:0}.edition-edit .section-head{margin-bottom:8px}}
+/* Reading room refinements */
+.review-opening>figure>a{display:block;min-width:0}
+.review-opening>figure figcaption{font-size:.875rem;line-height:1.55}
+.report-shelf .book.depth-article img{width:100%;height:auto;object-fit:contain}
+@media(min-width:1000px){.home-opening .home-promise{display:flex;flex-direction:column;justify-content:center}.review-opening>figure{grid-template-columns:minmax(0,1fr) minmax(200px,20%);align-items:center}.review-opening>figure img{display:block;max-height:470px}}
+@media(max-width:650px){
+ .mast.ek-mast{padding-block:14px;row-gap:12px}
+ .mast.ek-mast .ek-primary .ek-nav-item>a{padding-block:7px}
+ .policy-lenses .policy-themes{gap:10px 16px;padding:14px 20px}
+ .policy-lenses .policy-themes a span[aria-hidden]{display:none}
+ .policy-lenses .policy-geographies{padding:12px 20px;gap:8px 18px}
+ .policy-lenses .policy-geographies>.eyebrow{flex-basis:auto}
+ .report-shelf>.book.depth-article{max-width:100%}
+}
+
 /* A decision notebook: separate from Policy's illustrated review and Data's room. */
 .qsf-landing{--qsf-ink:#163745;--qsf-paper:#e9eff0;--qsf-rule:#a4b9bf;color:var(--qsf-ink);background:#f5f6f1}
 .qsf-running{display:flex;justify-content:space-between;gap:24px;align-items:center;padding:18px 36px;border-bottom:1px solid var(--qsf-rule);background:var(--qsf-paper);font:.76rem/1.5 var(--sans)}

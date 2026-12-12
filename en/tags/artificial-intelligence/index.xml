@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Artificial Intelligence on Eric Gabin Kilama</title>
+    <link>https://erickilama.com/en/tags/artificial-intelligence/</link>
+    <description>Recent content in Artificial Intelligence on Eric Gabin Kilama</description>
+    <generator>Hugo</generator>
+    <language>en</language>
+    <copyright>&amp;copy; {year} Eric Gabin Kilama</copyright>
+    <lastBuildDate>Sat, 12 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <atom:link href="https://erickilama.com/en/tags/artificial-intelligence/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Seven AI gigafactories and a grid connection</title>
+      <link>https://erickilama.com/en/policy/notes/gigafactories-la-prise-et-le-calendrier/</link>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://erickilama.com/en/policy/notes/gigafactories-la-prise-et-le-calendrier/</guid>
+      <description>Europe’s tender seeks up to seven AI gigafactories, supported by public procurement of compute access time. France has electricity advantages; their value depends on grid connection, financing and a service that users can actually access.</description>
+    </item>
+  </channel>
+</rss>
