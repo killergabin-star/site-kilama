@@ -1,0 +1,537 @@
+<!DOCTYPE html>
+
+<html data-palette="vivid-editorial" data-site-layout="complete" lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>How should accountancy firms use the time AI saves? — Eric Gabin Kilama</title>
+<meta content="Early lessons from introducing AI into accountancy firms: productivity, learning, employment and the value of the service." name="description"/>
+<meta content="Eric Gabin Kilama" name="author"/><meta content="Kilama Micours Milca" name="author"/>
+<meta content="ia-cabinets-comptables" name="publication-id"/><meta content="en" name="publication-language"/><meta content="c48ce684de9d5c4047d3bd1a73b18a029749aa79417599fc47ecb57520437971" name="publication-source-sha256"/>
+<meta content="How should accountancy firms use the time AI saves?" property="og:title"/>
+<meta content="Early lessons from introducing AI into accountancy firms: productivity, learning, employment and the value of the service." property="og:description"/>
+<meta content="article" property="og:type"/>
+<meta content="https://erickilama.com/en/policy/notes/ia-cabinets-comptables/" property="og:url"/>
+<meta content="https://erickilama.com/editorial/illustrations/ia-cabinets-comptables-202612_hu_3e7213e38f295f73.jpg" property="og:image"/>
+<meta content="A quarter of a clock face becomes a ledger sheet on which a hand draws a red tick." property="og:image:alt"/>
+<meta content="2026-12-12T00:00:00Z" property="article:published_time"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<meta content="https://erickilama.com/editorial/illustrations/ia-cabinets-comptables-202612_hu_3e7213e38f295f73.jpg" name="twitter:image"/>
+<meta content="A quarter of a clock face becomes a ledger sheet on which a hand draws a red tick." name="twitter:image:alt"/>
+<meta content="en_GB" property="og:locale"/>
+<link href="https://erickilama.com/policy/notes/ia-cabinets-comptables/" hreflang="fr" rel="alternate"/><link href="https://erickilama.com/en/policy/notes/ia-cabinets-comptables/" hreflang="en" rel="alternate"/>
+<link href="https://erickilama.com/en/index.xml" rel="alternate" title="Eric Gabin Kilama — RSS feed" type="application/rss+xml"/>
+<link as="font" crossorigin="" href="/fonts/source/serif-roman.woff2" rel="preload" type="font/woff2"/>
+<link as="font" crossorigin="" href="/fonts/source/sans-roman.woff2" rel="preload" type="font/woff2"/>
+<link href="https://erickilama.com/en/policy/notes/ia-cabinets-comptables/" rel="canonical"/>
+<link href="/css/tokens.css?v=59fc15167865" rel="stylesheet"/>
+<link href="/css/brand-layer.css?v=7d516ddd8431" rel="stylesheet"/>
+<link href="/css/components.css?v=04e74dc3fb1a" rel="stylesheet"/>
+<link href="/css/grammars/editorial.css?v=7cfd4d2cac56" rel="stylesheet"/>
+<link href="/css/theme-toggle.css" rel="stylesheet"/>
+<link href="/favicon.svg" rel="icon" type="image/svg+xml"/>
+<link href="/favicon-32x32.png" rel="icon" sizes="32x32" type="image/png"/>
+<link href="/favicon-16x16.png" rel="icon" sizes="16x16" type="image/png"/>
+<link href="/apple-touch-icon.png" rel="apple-touch-icon" sizes="180x180"/>
+<link href="/css/publication-system.css?v=ba53cf8641cc" rel="stylesheet"/>
+<script type="text/javascript">
+(function(c,l,a,r,i,t,y){
+    c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+    t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+    y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+})(window, document, "clarity", "script", "w9edchhwok");
+</script>
+<script>
+(function() {
+  'use strict';
+
+  
+  var DOMAIN_PROFILES = {
+    
+    'worldbank.org':      {type: 'institution', org: 'World Bank'},
+    'imf.org':            {type: 'institution', org: 'IMF'},
+    'oecd.org':           {type: 'institution', org: 'OECD'},
+    'afd.fr':             {type: 'institution', org: 'AFD'},
+    'afdb.org':           {type: 'institution', org: 'AfDB'},
+    'undp.org':           {type: 'institution', org: 'UNDP'},
+    'europa.eu':          {type: 'institution', org: 'EU'},
+    'eib.org':            {type: 'institution', org: 'EIB'},
+    'ebrd.com':           {type: 'institution', org: 'EBRD'},
+    'g7germany.de':       {type: 'institution', org: 'G7'},
+    'g7italy.it':         {type: 'institution', org: 'G7'},
+    'elysee.fr':          {type: 'institution', org: 'Elysee'},
+    
+    'diplomatie.gouv.fr': {type: 'gov_fr', org: 'MEAE'},
+    'gouv.fr':            {type: 'gov_fr', org: 'Govt FR'},
+    'defense.gouv.fr':    {type: 'gov_fr', org: 'MinArm'},
+    'economie.gouv.fr':   {type: 'gov_fr', org: 'DG Tresor'},
+    'sgdsn.gouv.fr':      {type: 'gov_fr', org: 'SGDSN'},
+    'assemblee-nationale.fr': {type: 'gov_fr', org: 'AN'},
+    'senat.fr':           {type: 'gov_fr', org: 'Senat'},
+    
+    'bruegel.org':        {type: 'thinktank', org: 'Bruegel'},
+    'piie.com':           {type: 'thinktank', org: 'PIIE'},
+    'ifri.org':           {type: 'thinktank', org: 'IFRI'},
+    'irsem.fr':           {type: 'thinktank', org: 'IRSEM'},
+    'ecfr.eu':            {type: 'thinktank', org: 'ECFR'},
+    'cgdev.org':          {type: 'thinktank', org: 'CGD'},
+    'odi.org':            {type: 'thinktank', org: 'ODI'},
+    'ferdi.fr':           {type: 'thinktank', org: 'FERDI'},
+    'cerdi.uca.fr':       {type: 'thinktank', org: 'CERDI'},
+    'fondapol.org':       {type: 'thinktank', org: 'Fondapol'},
+    'iddri.org':          {type: 'thinktank', org: 'IDDRI'},
+    'iris-france.org':    {type: 'thinktank', org: 'IRIS'},
+    'csis.org':           {type: 'thinktank', org: 'CSIS'},
+    'chathamhouse.org':   {type: 'thinktank', org: 'Chatham House'},
+    
+    'mckinsey.com':       {type: 'consulting', org: 'McKinsey'},
+    'bcg.com':            {type: 'consulting', org: 'BCG'},
+    'deloitte.com':       {type: 'consulting', org: 'Deloitte'},
+    'oliverwyman.com':    {type: 'consulting', org: 'Oliver Wyman'},
+    'rolandberger.com':   {type: 'consulting', org: 'Roland Berger'},
+    
+    'edu':                {type: 'academic', org: 'University'},
+    'ac.uk':              {type: 'academic', org: 'UK University'},
+    'univ-':              {type: 'academic', org: 'FR University'},
+    'cnrs.fr':            {type: 'academic', org: 'CNRS'},
+    'nber.org':           {type: 'academic', org: 'NBER'},
+    'cepr.org':           {type: 'academic', org: 'CEPR'},
+    'ssrn.com':           {type: 'academic', org: 'SSRN'},
+    'repec.org':          {type: 'academic', org: 'RePEc'},
+    
+    'galaxie.enseignementsup-recherche.gouv.fr': {type: 'recruitment', org: 'Galaxie MCF'},
+    'emploi-territorial.fr': {type: 'recruitment', org: 'FPT'},
+    'place-emploi-public.gouv.fr': {type: 'recruitment', org: 'FP Emploi'},
+    
+    'ft.com':             {type: 'media', org: 'Financial Times'},
+    'lemonde.fr':         {type: 'media', org: 'Le Monde'},
+    'economist.com':      {type: 'media', org: 'The Economist'},
+    'bloomberg.com':      {type: 'media', org: 'Bloomberg'},
+    
+    'linkedin.com':       {type: 'social', org: 'LinkedIn'},
+    'twitter.com':        {type: 'social', org: 'X/Twitter'},
+    'x.com':              {type: 'social', org: 'X/Twitter'},
+    't.co':               {type: 'social', org: 'X/Twitter'}
+  };
+
+  function classifyReferrer(ref) {
+    if (!ref) return {type: 'direct', org: 'Direct'};
+    try {
+      var hostname = new URL(ref).hostname.toLowerCase();
+      
+      for (var domain in DOMAIN_PROFILES) {
+        if (hostname === domain || hostname.endsWith('.' + domain)) {
+          return DOMAIN_PROFILES[domain];
+        }
+      }
+      
+      for (var pattern in DOMAIN_PROFILES) {
+        if (hostname.includes(pattern)) {
+          return DOMAIN_PROFILES[pattern];
+        }
+      }
+      
+      if (hostname.includes('google') || hostname.includes('bing') || hostname.includes('duckduckgo')) {
+        return {type: 'search', org: 'Search'};
+      }
+      return {type: 'other', org: hostname};
+    } catch(e) {
+      return {type: 'unknown', org: 'Unknown'};
+    }
+  }
+
+  
+  function getUTM() {
+    var params = new URLSearchParams(window.location.search);
+    return {
+      source:   params.get('utm_source')   || '',
+      medium:   params.get('utm_medium')   || '',
+      campaign: params.get('utm_campaign') || '',
+      content:  params.get('utm_content')  || '',
+      term:     params.get('utm_term')     || ''
+    };
+  }
+
+  
+  var engagement = {
+    startTime: Date.now(),
+    maxScroll: 0,
+    section: document.title,
+    path: window.location.pathname
+  };
+
+  window.addEventListener('scroll', function() {
+    var scrollPct = Math.round(
+      (window.scrollY / (document.documentElement.scrollHeight - window.innerHeight)) * 100
+    );
+    if (scrollPct > engagement.maxScroll) {
+      engagement.maxScroll = scrollPct;
+    }
+  });
+
+  
+  function tagClarity(visitor, utm) {
+    if (typeof clarity !== 'function') return;
+
+    
+    clarity('set', 'visitor_type', visitor.type);
+    clarity('set', 'visitor_org', visitor.org);
+
+    
+    if (utm.source)   clarity('set', 'utm_source', utm.source);
+    if (utm.campaign) clarity('set', 'utm_campaign', utm.campaign);
+    if (utm.medium)   clarity('set', 'utm_medium', utm.medium);
+    if (utm.content)  clarity('set', 'utm_content', utm.content);
+
+    
+    clarity('set', 'page_section', engagement.path.split('/')[1] || 'home');
+  }
+
+  
+  function logVisit(visitor, utm) {
+    try {
+      var visits = JSON.parse(localStorage.getItem('ek_visits') || '[]');
+      visits.push({
+        ts: new Date().toISOString(),
+        path: engagement.path,
+        ref: document.referrer,
+        type: visitor.type,
+        org: visitor.org,
+        utm_source: utm.source,
+        utm_campaign: utm.campaign,
+        scroll: engagement.maxScroll,
+        duration: 0
+      });
+      
+      if (visits.length > 500) visits = visits.slice(-500);
+      localStorage.setItem('ek_visits', JSON.stringify(visits));
+    } catch(e) {   }
+  }
+
+  
+  function sendEngagement() {
+    var duration = Math.round((Date.now() - engagement.startTime) / 1000);
+    if (typeof clarity === 'function') {
+      clarity('set', 'scroll_depth', String(engagement.maxScroll));
+      clarity('set', 'time_on_page', String(duration));
+      if (engagement.maxScroll > 75 && duration > 30) {
+        clarity('set', 'engaged_reader', 'true');
+      }
+    }
+    
+    try {
+      var visits = JSON.parse(localStorage.getItem('ek_visits') || '[]');
+      if (visits.length > 0) {
+        visits[visits.length - 1].duration = duration;
+        visits[visits.length - 1].scroll = engagement.maxScroll;
+        localStorage.setItem('ek_visits', JSON.stringify(visits));
+      }
+    } catch(e) {}
+  }
+
+  
+  document.addEventListener('click', function(e) {
+    var link = e.target.closest('a');
+    if (link && link.href && link.href.match(/\.(pdf|docx|xlsx)$/i)) {
+      if (typeof clarity === 'function') {
+        clarity('set', 'download', link.href.split('/').pop());
+      }
+    }
+  });
+
+  
+  var visitor = classifyReferrer(document.referrer);
+  var utm = getUTM();
+
+  
+  setTimeout(function() {
+    tagClarity(visitor, utm);
+    logVisit(visitor, utm);
+  }, 1500);
+
+  
+  window.addEventListener('beforeunload', sendEngagement);
+  document.addEventListener('visibilitychange', function() {
+    if (document.visibilityState === 'hidden') sendEngagement();
+  });
+
+})();
+</script>
+<link href="/css/editorial-composition.css?v=0847b6b408ed" rel="stylesheet"/>
+<link href="/css/editorial-dossiers.css?v=3d8b5579e98b" rel="stylesheet"/>
+<link href="/css/reader-shell.css?v=b550a4b71aa5" rel="stylesheet"/>
+<link href="/css/site-continuity.css?v=98c028bb92c2" rel="stylesheet"/>
+<style>
+.publication-reader .pub-reader-header h1{text-wrap:balance;font-size:clamp(2rem,3.8vw,3.8rem);letter-spacing:-.036em;line-height:1.065}
+.pub-prose h2:not(:first-child){border-top:2px solid currentColor;padding-top:.7em}
+.pub-prose>h4{line-height:1.35;font-size:1.12em;margin:1.7em 0 .5em}
+.pub-prose .footnotes{font:1rem/1.6 var(--font-ui);overflow-wrap:anywhere}
+.pub-reader-header h1,.pub-prose h2,.pub-prose h3{overflow-wrap:break-word}
+@media (max-width:900px){.publication-reader .pub-reader-header h1{font-size:clamp(1.9rem,8vw,3.35rem)}}
+</style>
+<link href="/css/section-navigation.css" rel="stylesheet"/><script defer="True" src="/js/section-navigation.js?v=75c99e7d357cd1b0"></script></head>
+<body class="">
+<a class="skip-link" href="#main-content">Skip to content</a>
+<header class="ek-mast site-header">
+<a class="ek-wordmark" href="/en/">Eric Kilama<span>Economics · Geopolitics · Foresight</span></a>
+<nav aria-label="Main navigation" class="ek-primary">
+<div class="ek-nav-item"><a href="/en/research/">Research</a><details class="ek-nav-group"><summary aria-label="Sections: Research"></summary><div class="ek-nav-panel"><div class="ek-nav-intro"><a href="/en/research/">Research ↗</a><p>Questions, papers and their methods.</p></div><div class="ek-nav-links"><a href="/en/research/#publications">Published papers</a><a href="/en/research/#manuscripts">Manuscripts</a><a href="/en/research/#fields">Research questions</a><a href="/en/research/#methods">Data and methods</a><a href="/en/figures/?figure=oil-aid-reported-coefficients">Read results in figures</a></div></div></details></div>
+<div class="ek-nav-item"><a aria-current="page" href="/en/policy/">Policy</a><details class="ek-nav-group"><summary aria-label="Sections: Policy"></summary><div class="ek-nav-panel"><div class="ek-nav-intro"><a href="/en/policy/">Policy ↗</a><p>Enter through a topic, follow a dossier, find an analysis.</p></div><div class="ek-nav-links"><a href="/en/policy/dossiers/puissance/">Power and interdependencies</a><a href="/en/policy/dossiers/entreprises/">Firms and value chains</a><a href="/en/policy/dossiers/normes-expertise/">Standards and expertise</a><a href="/en/policy/dossiers/financement/">Finance and development</a><a href="/en/policy/dossiers/energie/">Energy and resources</a><a href="/en/policy/#weekly-figure">Chart of the week</a><a href="/en/policy/catalogue/">All analyses</a><a href="/en/reports/">Long-form reports</a></div></div></details></div>
+<div class="ek-nav-item"><a href="/en/data/">Data</a><details class="ek-nav-group"><summary aria-label="Sections: Data"></summary><div class="ek-nav-panel"><div class="ek-nav-intro"><a href="/en/data/">Data ↗</a><p>From shocks to exposures: explore measures and their scope.</p></div><div class="ek-nav-links"><a href="/en/panorama/">Economic panorama</a><a href="/en/figures/">Data and results in figures</a><a href="/en/data/#questions">Start with a question</a><a href="/en/data/?view=observations">Series and observations</a><a href="/en/data/?view=indices&amp;index=gvi">Geoeconomic exposures</a><a href="/en/data/?view=indices&amp;index=fsci">Diversification costs</a><a href="/en/data/?view=sources">Sources and methods</a><a href="/en/data/#constructed">Models, prototypes and archives</a><a href="/en/library/">Data library</a><a href="/en/data/#data-views">All explorers</a></div></div></details></div>
+<div class="ek-nav-item"><a href="/en/foresight/">Foresight</a><details class="ek-nav-group"><summary aria-label="Sections: Foresight"></summary><div class="ek-nav-panel"><div class="ek-nav-intro"><a href="/en/foresight/">Foresight ↗</a><p>Alternative futures, quantification and conditions for decisions.</p></div><div class="ek-nav-links"><a href="/en/foresight/#dossiers">Dossiers</a><a href="/en/foresight/dossiers/ormuz/">Hormuz and supply</a><a href="/en/foresight/dossiers/polycrisis/">Crises and transmission</a><a href="/en/foresight/dossiers/development/">Development finance</a><a href="/en/foresight/#approach">Our approach</a><a href="/en/foresight/#revision">Revising assumptions</a></div></div></details></div>
+<div class="ek-nav-item"><a href="/en/teaching/">Teaching</a><details class="ek-nav-group"><summary aria-label="Sections: Teaching"></summary><div class="ek-nav-panel"><div class="ek-nav-intro"><a href="/en/teaching/">Teaching ↗</a><p>Work with mechanisms, data and judgement.</p></div><div class="ek-nav-links"><a href="/en/teaching/#workshops">Workshops</a><a href="/en/teaching/#courses">Courses</a><a href="/en/teaching/#resources">Materials and resources</a></div></div></details></div>
+<div class="ek-nav-item"><a href="/en/reports/">Reports</a><details class="ek-nav-group"><summary aria-label="Sections: Reports"></summary><div class="ek-nav-panel"><div class="ek-nav-intro"><a href="/en/reports/">Reports ↗</a><p>Long-form studies and their reading dossiers.</p></div><div class="ek-nav-links"><a href="/en/reports/">All reports</a><a href="/en/policy/catalogue/">Notes and policy briefs</a><a href="/en/research/#publications">Research papers</a></div></div></details></div></nav>
+<div class="ek-language"><span aria-current="true" class="active" lang="en">EN</span>/ <a class="language" data-language-link="" href="/policy/notes/ia-cabinets-comptables/" hreflang="fr" lang="fr" title="Lire cette page en français">FR</a></div>
+</header>
+<main class="publication-reader" id="main-content">
+<nav aria-label="Analysis and reports" class="pub-breadcrumb"><a href="/en/policy/">Analysis and reports</a><span aria-hidden="true"> / </span><a href="/en/policy/catalogue/?theme=normes-expertise#catalogue">Standards and expertise</a></nav>
+<header class="pub-reader-header pub-reader-header--illustrated">
+<div>
+<p class="pub-kicker">Analysis · Standards and expertise</p>
+<h1>How should accountancy firms use the time AI saves?</h1>
+<p class="pub-reader-deck">Early lessons from introducing AI into accountancy firms: productivity, learning, employment and the value of the service.</p>
+<div class="pub-byline"><span>Eric Gabin Kilama, Kilama Micours Milca</span><p class="pub-meta">Edition of <time datetime="2026-12-12">December 12, 2026</time> · 17 min read</p></div>
+<nav aria-label="Language editions" class="pub-editions"><a href="/policy/notes/ia-cabinets-comptables/" hreflang="fr" lang="fr">Lire en français</a></nav>
+<p class="pub-meta pub-web-dates">Sources checked December 11, 2026 · First published December 12, 2026</p>
+</div>
+<figure class="pub-opening pub-opening--illustrated"><img alt="A quarter of a clock face becomes a ledger sheet on which a hand draws a red tick." decoding="async" fetchpriority="high" height="720" sizes="(max-width: 700px) calc(100vw - 40px), (max-width: 1000px) 70vw, 60vw" src="/editorial/illustrations/ia-cabinets-comptables-202612_hu_97684aff9e5c0ec4.webp" srcset="/editorial/illustrations/ia-cabinets-comptables-202612_hu_d5c44f37350363a5.webp 640w, /editorial/illustrations/ia-cabinets-comptables-202612_hu_97684aff9e5c0ec4.webp 1280w" width="1280"/></figure>
+</header>
+<nav aria-label="Reading tools" class="reader-actions"><a href="#article-text">Read the analysis ↓</a><button data-print="" type="button">Print / PDF</button><button data-copied="Link copied" data-copy-link="" type="button">Copy link</button><span class="reader-action-status" role="status"></span></nav>
+<div class="pub-reading-layout" id="article-text">
+<aside class="pub-reader-aside"><details class="pub-toc"><summary>Contents</summary><nav id="TableOfContents">
+<ul>
+<li><a href="#introduction">Introduction</a></li>
+<li><a href="#1-what-research-already-tells-us-about-work-in-accountancy-firms">1. What research already tells us about work in accountancy firms</a></li>
+<li><a href="#2-recommendations">2. Recommendations</a>
+<ul>
+<li><a href="#21-measure-the-gain-actually-achieved">2.1 Measure the gain actually achieved</a></li>
+<li><a href="#22-choose-the-type-of-advisory-service">2.2 Choose the type of advisory service</a></li>
+<li><a href="#23-organise-learning">2.3 Organise learning</a></li>
+<li><a href="#24-decide-on-work-organisation-and-staffing">2.4 Decide on work organisation and staffing</a></li>
+<li><a href="#25-make-commitments-verifiable-for-the-client">2.5 Make commitments verifiable for the client</a></li>
+<li><a href="#a-shared-challenge-for-the-profession">A shared challenge for the profession</a></li>
+<li><a href="#organise-the-transition-around-the-service-delivered">Organise the transition around the service delivered</a></li>
+</ul>
+</li>
+</ul>
+</nav></details><a class="pub-back" href="/en/policy/catalogue/#catalogue">← Back to analysis</a></aside>
+<article class="pub-prose" data-illustrated-edition=""><h2 id="introduction">Introduction</h2>
+<p>Since 1 September 2026, all businesses must be able to receive electronic invoices, and SMEs will have to issue them from 1 September 2027.<sup id="fnref:1"><a class="footnote-ref" href="#fn:1" role="doc-noteref">1</a></sup> For accountancy firms, this reform coincides with the arrival of artificial intelligence, which is spreading through everyday tools rather than only through large projects. Production software can read documents, suggest ledger classifications and reconcile bank statements, while generative assistants draft an initial summary or a response to a client’s question. Data increasingly arrive in a structured form, removing some of the need for manual entry.</p>
+<p>These tools first promise time. What that time will become is a question each member of the profession faces differently. Partners must choose between lower fees, retained margins, more advisory services and smaller teams. Staff wonder how their jobs will change; beginners wonder how they will learn if the tasks that trained them disappear. Business clients want to know what extra service they receive or what less they pay. The profession, meanwhile, must keep training people capable of exercising judgement.</p>
+<p>These questions are linked: a partner’s response affects employees’ work, beginners’ training and the service clients receive. A firm can prepare a file faster yet become less capable of handling an unusual one. It can save time without reducing expenditure, or multiply services that the business owner has no use for. Quick responses, whether “provide more advice” or “do as much with fewer people”, each address only part of the problem.</p>
+<p>This note brings early research findings into conversation with choices that accountancy firms already need to prepare. We combine economic analysis and accounting practice to examine the engagement as a whole: how tasks are divided between the tool, the team and the client, the full cost, service quality and the conditions for learning. On that basis, we propose five steps to measure the gain, choose useful advisory services, organise learning, decide on work and staffing, and clarify commitments to clients.</p>
+<h2 id="1-what-research-already-tells-us-about-work-in-accountancy-firms">1. What research already tells us about work in accountancy firms</h2>
+<p>For an accountancy firm, AI raises a question that a software demonstration alone cannot answer: what happens to work when some operations can be prepared faster? Time saved on data entry can shift the burden to review, change what a beginner learns and alter what a client expects from a fee. Understanding these shifts helps determine the organisation to adopt.</p>
+<p>Available research already clarifies several of these issues. Some studies directly observe accounting or audit work; others shed light on learning and on relationships between professionals and clients who find the service difficult to assess. We connect them to the profession’s practical questions while retaining their different settings. The five lessons below explain why a firm’s transformation cannot be inferred from hours saved alone.</p>
+<p><strong>The gain is built across the whole engagement.</strong> Early observations of an accounting platform used by SMEs associate AI with a shift from data entry towards client communication and quality control. The tool is associated with higher productivity, but the measure remains gross: it does not subtract all the costs of adopting and operating the system.<sup id="fnref:2"><a class="footnote-ref" href="#fn:2" role="doc-noteref">2</a></sup></p>
+<p>That distinction directly concerns a partner assessing an investment. Faster preparation of entries can release time while requiring more training, configuration or review. Some work may also move to the client, who may have to document transactions more thoroughly or resolve certain anomalies. The issue for the firm is therefore what the new organisation enables it to do, at what cost and to what standard. An available hour, an avoided expense and an additional service sold are different outcomes. Confusing them risks promising a margin gain or fee reduction before establishing what will finance it.</p>
+<p><strong>Quality depends on the judgement professionals retain over the tool’s suggestions.</strong> In a transaction-classification experiment involving 99 accountants, assistance increased the average share of correct answers by about 18 percentage points. Yet users can follow the tool when it suggests an unusual, less reliable category. Platform observations also show that experienced professionals concentrate more of their corrections on suggestions for which the tool itself signals uncertainty.<sup id="fnref:3"><a class="footnote-ref" href="#fn:3" role="doc-noteref">3</a></sup></p>
+<p>An improvement overall can therefore coexist with errors that are hard to detect. An engagement manager must decide where to focus a review that cannot repeat every operation. Staff must understand a suggestion, recognise when it needs checking and be able to challenge it. Professional experience does not lose its relevance as the tool improves; part of its value shifts towards diagnosing exceptions. This complementarity nevertheless requires time, competence and an effective ability to correct mistakes. Announcing human oversight does not yet describe how it will be delivered.</p>
+<p><strong>Assistance can transmit skills, but it can also remove opportunities to acquire them.</strong> Research in customer support shows that less experienced employees can benefit substantially from an assistant. Some gains persist during outages after several months of use, suggesting learning.<sup id="fnref:4"><a class="footnote-ref" href="#fn:4" role="doc-noteref">4</a></sup> In another experiment, researchers observe that a tool that gives answers improves assisted performance but worsens subsequent performance without assistance. A version designed to guide reasoning mitigates that problem.<sup id="fnref:5"><a class="footnote-ref" href="#fn:5" role="doc-noteref">5</a></sup></p>
+<p>These studies do not establish what will happen in every accountancy firm. They explain why completing today’s file must be distinguished from preparing a colleague to handle tomorrow’s. In the profession, a repetitive operation can be both a production cost and an opportunity to learn how to read a document, connect information or recognise an anomaly. Removing it may be desirable, provided the firm examines how beginners will acquire that experience instead. The question is particularly important for small teams with limited mentoring time. Training involves more than explaining software commands: it must establish whether staff can justify a treatment and act on an unfamiliar case.</p>
+<p><strong>Time released does not determine an employment path.</strong> Changes in headcount and skills are among the profession’s most sensitive issues. Current research presents a mixed picture: some studies associate technological investment with slower employment growth, while others observe hiring and changes in the skills sought, particularly reasoning and client interaction.<sup id="fnref:6"><a class="footnote-ref" href="#fn:6" role="doc-noteref">6</a></sup><sup id="fnref:7"><a class="footnote-ref" href="#fn:7" role="doc-noteref">7</a></sup><sup id="fnref:8"><a class="footnote-ref" href="#fn:8" role="doc-noteref">8</a></sup> Automation can reduce some labour needs, while expanding engagements can create new ones.</p>
+<p>This disagreement matters for the profession. It prevents presenting job cuts as the certain extension of faster production, while offering no guarantee that AI will preserve or create jobs. The effect depends on displaced tasks, new tasks and activity the firm can actually develop.<sup id="fnref:9"><a class="footnote-ref" href="#fn:9" role="doc-noteref">9</a></sup> An overloaded team may use available time to clear a backlog; a team facing weaker demand confronts a different choice. Both must account for review, skills and transition costs. The organisational choice comes before translating a gain into staffing numbers.</p>
+<p><strong>The value of a service to the client cannot be inferred from the effort the firm puts into it.</strong> A business owner sees the fee and the documents received, but has much less direct visibility over the quality of checks or the judgement that prevented an error. Research on such hard-to-assess services highlights provider liability. In the relevant experiment, making the service more verifiable has at best a limited effect; making professionals answer for the consequences of their intervention matters more.<sup id="fnref:10"><a class="footnote-ref" href="#fn:10" role="doc-noteref">10</a></sup></p>
+<p>Developing advisory services must therefore begin with a client need. Cash-flow analysis can inform a financing choice or payment schedule; a simpler report may suffice when no comparable decision is open. Time spent producing an additional document does not establish its usefulness. This also helps explain why costly training or review, however necessary to the firm, is not automatically perceived as an extra service by the client. We do not yet have a finding establishing what business owners would be willing to pay for each transformation. That is precisely one of the questions addressed by the research this note accompanies.</p>
+<p>These lessons give practical meaning to professional recommendations on training, human review and support for teams.<sup id="fnref:11"><a class="footnote-ref" href="#fn:11" role="doc-noteref">11</a></sup> They call for examining production gains, quality, learning and service usefulness together. The following five steps propose doing so for one engagement: establish what has actually changed, choose possible uses of released time and clarify the firm’s commitments to staff and clients.</p>
+<h2 id="2-recommendations">2. Recommendations</h2>
+<h3 id="21-measure-the-gain-actually-achieved">2.1 Measure the gain actually achieved</h3>
+<p>Electronic invoicing makes this assessment pressing: by reducing manual entry across files, it releases time in many places at once. The first task is to establish what has been saved on a comparable engagement while maintaining quality. Entry time can fall while review time rises. Licences, integration, training, rework and additional client exchanges must all be included. If clients must now prepare more documents or resolve certain anomalies themselves, part of the firm’s saving may simply have been transferred to them.</p>
+<p>Above all, distinguish available time, allocated cost and cash. A salaried employee spending fewer hours on a file releases capacity; their salary does not disappear. That capacity may absorb additional demand, shorten turnaround times, allow training or accommodate another engagement. It becomes a cash saving only when expenditure is actually avoided. A new engagement adds margin only if it really exists, with its own costs.</p>
+<p>Consider a purely illustrative example that describes no actual firm. An engagement billed at €1,200 has a fully allocated cost of €800. If that cost falls to €720 after accounting for new expenses, the allocated gain is €80: 10% of the original cost but about 6.7% of the fee. A 10% fee reduction would therefore cost €120 against an €80 gain. It remains necessary to establish whether that €80 represents avoided expenditure or available time assigned a value. Promising a lower bill on the basis of faster work alone confuses time saved, allocated cost and cash.</p>
+<p>In practice, the engagement manager describes the workflow before and after the change, including client tasks and cases needing review, then prepares a comparison on a consistent basis. Partners assess the financial consequences while the team identifies possible uses of released capacity. If total cost rises or quality falls, modifying use of the tool may be preferable to immediately seeking an extra service to bill. Worksheet 1 describes the full organisation before and after the tool.</p>
+<h4 id="worksheet-1-a-recurring-engagement-before-and-after-the-tool">Worksheet 1. A recurring engagement before and after the tool</h4>
+<table>
+<thead>
+<tr>
+<th>Measure</th>
+<th>Before</th>
+<th>After</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Preparation and review time</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Licences, integration, training and rework</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Work transferred to the client: documents, anomalies</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Turnaround time and quality of corrections</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Mentor time and autonomy on unfamiliar cases</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Fully allocated cost</strong></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Allocated gain: cost before minus cost after</strong></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td><strong>of which expenditure actually avoided: cash</strong></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td><strong>of which capacity released: hours valued</strong></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Revenue lost or obtained, net of acquisition costs, including staff time</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Net effect: allocated gain plus net revenue</strong></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<h3 id="22-choose-the-type-of-advisory-service">2.2 Choose the type of advisory service</h3>
+<p>Clients buy a service to meet a need, not to occupy time the firm has saved. Additional advice must connect to a decision: should payment terms be adjusted, financing prepared, a margin reviewed or the effects of a change in activity checked? The deliverable is a means. A brief report enabling the right decision can be more valuable than another dashboard.</p>
+<p>Two situations illustrate the difference. A seasonal business must organise cash before receipts weaken; examining assumptions and financing options then addresses an open decision. A small, stable business may already have appropriate monitoring and face no comparable decision. An additional monthly meeting may mainly cost the owner time. In that case, clearer reporting, support on demand or a simpler offer should be compared with a monthly advisory package.</p>
+<p>Advice can also be premature. Where documents are poorly reconciled or assumptions weak, multiplying scenarios creates an appearance of precision without improving the diagnosis. Data must first be made reliable. If the firm lacks the necessary expertise, cooperating with a specialist may be more reasonable than expanding an engagement beyond its capabilities.</p>
+<p>We therefore propose comparing a clearly defined basic offer with an advisory option linked to a specific need. For each, the business owner should know what they receive, what they must provide, when they can call on the firm and what additional price applies. Relevance depends on the use made of the advice and the decision it informs, not the number of documents produced. Where no decision is identified, client effort exceeds the expected benefit or the current offer meets the need, adding no advice is a professional decision in its own right.</p>
+<h3 id="23-organise-learning">2.3 Organise learning</h3>
+<p>Automating a tedious task can improve employees’ work. Removing an operation without examining what it helped them learn may nevertheless deprive beginners of an opportunity to understand documents, exceptions and reasons for a correction. The studies discussed above support examining how the tool assists. This is an organisational issue to address before removing tasks that trained people.</p>
+<p>A firm should arrange situations in which staff explain and check reasoning rather than merely validate an output. A trainee might first analyse a practice file personally, then compare it with the tool’s proposal and receive feedback from a mentor. A plausible error becomes a basis for discussion: which document is missing, which assumption can be challenged and when should review be requested? Learning to recognise suggestions about which the tool is uncertain is part of this process. Exercises belong in a controlled environment; learning does not justify exposing clients to risk.</p>
+<p>Progress should also be assessed on unfamiliar cases, with or without assistance according to the purpose of the exercise. Knowing how to ask software for an answer, detect an inconsistency, justify a treatment and explain its implications to a business owner are different skills. Training hours or files processed alone do not establish that they have been acquired.</p>
+<p>There is no need to retain every repetitive entry to train a professional. Opportunities to learn that disappear must nevertheless be deliberately replaced, through mentor time, exceptional cases, situations requiring a treatment to be defended against an objection and progressively greater autonomy. Without these resources, asking beginners to “provide advice” earlier may merely transfer responsibility they are not yet equipped to bear.</p>
+<p>Our proposal is supported integration: deploy the tool with an available mentor, practice cases and stopping criteria set in advance. These are signals for suspending further deployment, such as excessive rework, an unsustainable review burden or loss of autonomy on unfamiliar cases. Mentor time is the principal cost. It belongs in Worksheet 1 and must be compared with the gain it helps convert. We suggest that this approach converts more saved time into reliable work and autonomy than leaving teams with a tool and no dedicated support; the firm can test that proposition itself. It fails if training produces no usable competence, review becomes too costly or released capacity finds no use.</p>
+<h3 id="24-decide-on-work-organisation-and-staffing">2.4 Decide on work organisation and staffing</h3>
+<p>An actual payroll reduction can improve margins if demand, quality and commitments remain satisfied and new expenditure does not absorb the saving. Released hours do not establish that these conditions hold. Before deciding on staffing, examine actual workload, delays, review needs, missing skills and redeployment options. Available studies cannot decide for a firm; its own review burden and training needs must guide the choice.</p>
+<p>This reorganisation should be developed with staff. Beginners need a learning path and an available mentor, experienced employees training suited to their engagements, and reviewers time to handle exceptions and explain their reasoning. Some work may shift towards data reliability or analysis, provided the required skills and genuinely accessible tasks are defined. A new job title alone does not create that capability.</p>
+<p>For an employee performing operational and technical work, progress does not mean immediately becoming a strategic adviser. The priority may be better reconciliation, explaining a treatment, identifying an exception or preparing review. Production targets must leave room for finding and reporting errors. If speed alone is measured, time spent checking appears as underperformance. We recommend tracking rework, the quality of explanations, review burden and deadlines together, and discussing the results with the people concerned.</p>
+<p>How staff share the benefits through working conditions or opportunities to progress should be specified and monitored rather than simply announced.</p>
+<p>Partners can then compare realistic uses of the gain. These uses may coexist, but each depends on a condition. Training or checking expenditure already counted in post-transformation cost in Worksheet 1 must not be counted twice.</p>
+<h4 id="worksheet-2-uses-of-the-gain-and-the-condition-for-each">Worksheet 2. Uses of the gain and the condition for each</h4>
+<table>
+<thead>
+<tr>
+<th>Use of the gain</th>
+<th>Appropriate when…</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Simplify the offer or reduce the price</td>
+<td>expenditure is actually avoided and quality maintained</td>
+</tr>
+<tr>
+<td>Reduce payroll</td>
+<td>actual workload, review and commitments remain manageable after redeployment, and new spending does not absorb the saving</td>
+</tr>
+<tr>
+<td>Strengthen review</td>
+<td>rework or errors increase</td>
+</tr>
+<tr>
+<td>Fund organised learning</td>
+<td>operations that helped train people have disappeared</td>
+</tr>
+<tr>
+<td>Develop advice</td>
+<td>a client decision is identified</td>
+</tr>
+<tr>
+<td>Retain some margin</td>
+<td>it is presented as margin, not as a service</td>
+</tr>
+</tbody>
+</table>
+<p>Fewer jobs alone do not establish a net gain, just as attendance at training does not establish learning.</p>
+<p>Before extending use, management should specify what it will observe, beginning with stopping criteria and including excess client workload and worsening deadlines. The aim is a firm capable of advising without relying on a few senior staff to understand everything its tools produce. Human supervision announced without time, competence or power to correct mistakes leaves the problem in place and makes it less visible.</p>
+<h3 id="25-make-commitments-verifiable-for-the-client">2.5 Make commitments verifiable for the client</h3>
+<p>Clients see the price but poorly observe the work. Research on credence goods suggests that provider liability matters more than verifiability alone.<sup id="fnref:12"><a class="footnote-ref" href="#fn:12" role="doc-noteref">12</a></sup> For each engagement, the firm should therefore clarify who prepares, who reviews sensitive points, who decides and, above all, how an error is corrected and at whose expense. Clients can observe that commitment, rather than having to take an “augmented advice” claim on trust. Data commitments likewise need to describe actual uses and precautions rather than imply absolute security. Clients need not know every technical detail, but must be able to identify their contact and understand the service’s scope.</p>
+<p>Naming a technology does not describe an organisation. The firm should explain what software and professionals do, their limits and available remedies. An announced saving calls for the same precision: is it estimated or observed, an allocated-cost gain or avoided expenditure, and what is it actually used for? The gain finances staff training; clients do not receive that training as a service and it should not be presented to them as one.</p>
+<h3 id="a-shared-challenge-for-the-profession">A shared challenge for the profession</h3>
+<p>The profession has a role of its own because training beginners benefits more than the firm paying for it: trained employees may later join another practice. If learning opportunities diminish, each firm may rely on recruiting people trained elsewhere. At sector level, that will not suffice to renew skills.</p>
+<p>We propose that professional bodies, training organisations and firms work with employees on shareable practice cases, explicit routes towards autonomy and mentoring resources accessible to small firms. Pooling specialist skills could also avoid each small practice having to fund every area of expertise on its own, provided responsibilities are clear and client data protected.</p>
+<h3 id="organise-the-transition-around-the-service-delivered">Organise the transition around the service delivered</h3>
+<p>A firm can begin with a recurring engagement and compare two organisations at comparable service and quality. The assessment should identify genuinely available time, full cost and what clients receive. Partners can then decide how to use the gain: absorb additional demand, shorten deadlines, train teams, develop useful advice, retain margin or reduce expenditure where commitments remain met. If the assessment deteriorates, use of the tool must be reconsidered.</p>
+<p>Clients must be able to compare defined services, know their price and know who answers for an error. Teams must understand the work and opportunities to progress that will be open to them. The profession must preserve the paths through which beginners acquire judgement. The challenge is to connect these requirements: a real gain for the firm, a service clients find useful and skills capable of sustaining it.</p>
+<blockquote>
+<p>This note accompanies research in preparation on the impact of AI in accountancy and clients’ willingness to pay for firms’ services.</p>
+</blockquote>
+<div class="footnotes" role="doc-endnotes">
+<hr/>
+<ol>
+<li id="fn:1">
+<p>DGFiP, <a href="https://www.impots.gouv.fr/professionnel/questions/partir-de-quand-suis-je-concerne-par-la-reforme-de-la-facturation">Electronic invoicing reform timetable</a>. French reform: businesses within the VAT scope; SMEs here include microenterprises. DGFiP timetable consulted on 11 December 2026. <a class="footnote-backref" href="#fnref:1" role="doc-backlink">↩︎</a></p>
+</li>
+<li id="fn:2">
+<p>Choi and Xie, <a href="https://onlinelibrary.wiley.com/doi/10.1111/1475-679x.70052">Human + AI in Accounting: Early Evidence from the Field</a>, Journal of Accounting Research (2026). Platform observations: gross productivity, full costs unmeasured. <a class="footnote-backref" href="#fnref:2" role="doc-backlink">↩︎</a></p>
+</li>
+<li id="fn:3">
+<p>Choi and Xie (2026), <a href="https://onlinelibrary.wiley.com/doi/10.1111/1475-679x.70052">cited article</a>. Classification experiment and human-intervention analysis; distinct settings, without generalisation to every firm. <a class="footnote-backref" href="#fnref:3" role="doc-backlink">↩︎</a></p>
+</li>
+<li id="fn:4">
+<p>Brynjolfsson, Li and Raymond, <a href="https://arxiv.org/pdf/2304.11771">Generative AI at Work</a>, Quarterly Journal of Economics (2025). Customer support study, not accounting. <a class="footnote-backref" href="#fnref:4" role="doc-backlink">↩︎</a></p>
+</li>
+<li id="fn:5">
+<p>Bastani et al., <a href="https://hamsabastani.github.io/education_llm.pdf">Generative AI Without Guardrails Can Harm Learning</a>, PNAS (2025). Secondary-school mathematics experiment comparing answer-giving and guided assistance. <a class="footnote-backref" href="#fnref:5" role="doc-backlink">↩︎</a></p>
+</li>
+<li id="fn:6">
+<p>OMECA, <a href="https://www.metierscomptabilite.fr/system/files/media/2024-01/20211122-quadrat_atlas_omeca_etude_competences_ec_synthese.pdf">Study of occupations and skills in the accountancy sector</a>, summary (2021). Firms’ investment, including software, before the current spread of generative AI. <a class="footnote-backref" href="#fnref:6" role="doc-backlink">↩︎</a></p>
+</li>
+<li id="fn:7">
+<p>Fedyk et al., <a href="https://link.springer.com/article/10.1007/s11142-022-09697-x">Is Artificial Intelligence Improving the Audit Process?</a>, Review of Accounting Studies (2022). Large US audit firms; lagged effects on employment growth, not equivalent to jobs being cut. <a class="footnote-backref" href="#fnref:7" role="doc-backlink">↩︎</a></p>
+</li>
+<li id="fn:8">
+<p>Law and Shen, <a href="https://pubsonline.informs.org/doi/10.1287/mnsc.2022.04040">How Does Artificial Intelligence Shape Audit Firms?</a>, Management Science (2025). US audit: hiring at junior and intermediate levels, cognitive and interpersonal skills, and discussion of earlier results’ robustness. <a class="footnote-backref" href="#fnref:8" role="doc-backlink">↩︎</a></p>
+</li>
+<li id="fn:9">
+<p>Acemoglu and Restrepo, <a href="https://www.aeaweb.org/articles?id=10.1257/jep.33.2.3">Automation and New Tasks: How Technology Displaces and Reinstates Labor</a>, Journal of Economic Perspectives (2019). Task framework; no staffing forecast for an individual firm. <a class="footnote-backref" href="#fnref:9" role="doc-backlink">↩︎</a></p>
+</li>
+<li id="fn:10">
+<p>Dulleck, Kerschbamer and Sutter, <a href="https://www.aeaweb.org/articles?id=10.1257/aer.101.2.526">The Economics of Credence Goods</a>, American Economic Review (2011). Experiment on liability and verifiability; application to accountancy firms is an interpretation discussed here. <a class="footnote-backref" href="#fnref:10" role="doc-backlink">↩︎</a></p>
+</li>
+<li id="fn:11">
+<p>Dufour and Catanese Aubier, <a href="https://www.francenum.gouv.fr/guides-et-conseils/intelligence-artificielle/comprendre-et-adopter-lia/ia-generative-pour-les">Generative AI for accountancy firms: a practical guide</a>, France Num (2025). Training, review and support for professionals. <a class="footnote-backref" href="#fnref:11" role="doc-backlink">↩︎</a></p>
+</li>
+<li id="fn:12">
+<p>Dulleck, Kerschbamer and Sutter (2011), <a href="https://www.aeaweb.org/articles?id=10.1257/aer.101.2.526">cited article</a>. The correction commitments proposed here are not findings observed among accountancy firms’ clients. <a class="footnote-backref" href="#fnref:12" role="doc-backlink">↩︎</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<nav aria-label="Publication topics" class="pub-tags"><a href="/en/policy/catalogue/?q=Accountancy#catalogue">Accountancy</a><a href="/en/policy/catalogue/?q=AI#catalogue">AI</a><a href="/en/policy/catalogue/?q=Training#catalogue">Training</a></nav>
+</main>
+<footer class="ek-foot site-footer"><a class="ek-wordmark" href="/en/">Eric Kilama</a>
+<nav aria-label="Further reading and information"><a href="/en/about/">About</a><a href="/en/policy/catalogue/">All analyses</a><a href="/en/library/">Data library</a><a href="/en/index.xml">RSS</a><a href="mailto:kilamaericgabin@yahoo.fr">Contact</a><a href="/trust/">Authenticity and security · FR</a></nav>
+<p>© 2026 Eric Gabin Kilama</p>
+</footer>
+<script>
+(function() {
+  var header = document.querySelector('.site-header');
+  if (!header) return;
+  window.addEventListener('scroll', function() {
+    header.classList.toggle('scrolled', window.scrollY > 40);
+  });
+})();
+</script>
+<script defer="" src="/js/publication-reader.js"></script>
+<script defer="" src="/js/site-continuity.js"></script>
+<script defer="" src="/js/public-document-access.js"></script></body>
+</html>

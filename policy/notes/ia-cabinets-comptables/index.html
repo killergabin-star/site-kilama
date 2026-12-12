@@ -1,0 +1,537 @@
+<!DOCTYPE html>
+
+<html data-palette="vivid-editorial" data-site-layout="complete" lang="fr">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Cabinets comptables. Que faire du temps gagné grâce à l’IA ? — Eric Gabin Kilama</title>
+<meta content="Premiers enseignements de l’introduction de l’IA dans les cabinets : productivité, apprentissage, emploi et valeur du service." name="description"/>
+<meta content="Eric Gabin Kilama" name="author"/><meta content="Kilama Micours Milca" name="author"/>
+<meta content="ia-cabinets-comptables" name="publication-id"/><meta content="fr" name="publication-language"/><meta content="457be87c853491ed1bc5abaeb5648917edcf75b68c0fc499e8ccbcca42703ce1" name="publication-source-sha256"/>
+<meta content="Cabinets comptables. Que faire du temps gagné grâce à l’IA ?" property="og:title"/>
+<meta content="Premiers enseignements de l’introduction de l’IA dans les cabinets : productivité, apprentissage, emploi et valeur du service." property="og:description"/>
+<meta content="article" property="og:type"/>
+<meta content="https://erickilama.com/policy/notes/ia-cabinets-comptables/" property="og:url"/>
+<meta content="https://erickilama.com/editorial/illustrations/ia-cabinets-comptables-202612_hu_3e7213e38f295f73.jpg" property="og:image"/>
+<meta content="Un quart de cadran détaché d’une horloge devient une feuille de comptes sur laquelle une main trace une coche rouge." property="og:image:alt"/>
+<meta content="2026-12-12T00:00:00Z" property="article:published_time"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<meta content="https://erickilama.com/editorial/illustrations/ia-cabinets-comptables-202612_hu_3e7213e38f295f73.jpg" name="twitter:image"/>
+<meta content="Un quart de cadran détaché d’une horloge devient une feuille de comptes sur laquelle une main trace une coche rouge." name="twitter:image:alt"/>
+<meta content="fr_FR" property="og:locale"/>
+<link href="https://erickilama.com/policy/notes/ia-cabinets-comptables/" hreflang="fr" rel="alternate"/><link href="https://erickilama.com/en/policy/notes/ia-cabinets-comptables/" hreflang="en" rel="alternate"/>
+<link href="https://erickilama.com/index.xml" rel="alternate" title="Eric Gabin Kilama — Flux RSS" type="application/rss+xml"/>
+<link as="font" crossorigin="" href="/fonts/source/serif-roman.woff2" rel="preload" type="font/woff2"/>
+<link as="font" crossorigin="" href="/fonts/source/sans-roman.woff2" rel="preload" type="font/woff2"/>
+<link href="https://erickilama.com/policy/notes/ia-cabinets-comptables/" rel="canonical"/>
+<link href="/css/tokens.css?v=59fc15167865" rel="stylesheet"/>
+<link href="/css/brand-layer.css?v=7d516ddd8431" rel="stylesheet"/>
+<link href="/css/components.css?v=04e74dc3fb1a" rel="stylesheet"/>
+<link href="/css/grammars/editorial.css?v=7cfd4d2cac56" rel="stylesheet"/>
+<link href="/css/theme-toggle.css" rel="stylesheet"/>
+<link href="/favicon.svg" rel="icon" type="image/svg+xml"/>
+<link href="/favicon-32x32.png" rel="icon" sizes="32x32" type="image/png"/>
+<link href="/favicon-16x16.png" rel="icon" sizes="16x16" type="image/png"/>
+<link href="/apple-touch-icon.png" rel="apple-touch-icon" sizes="180x180"/>
+<link href="/css/publication-system.css?v=ba53cf8641cc" rel="stylesheet"/>
+<script type="text/javascript">
+(function(c,l,a,r,i,t,y){
+    c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+    t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+    y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+})(window, document, "clarity", "script", "w9edchhwok");
+</script>
+<script>
+(function() {
+  'use strict';
+
+  
+  var DOMAIN_PROFILES = {
+    
+    'worldbank.org':      {type: 'institution', org: 'World Bank'},
+    'imf.org':            {type: 'institution', org: 'IMF'},
+    'oecd.org':           {type: 'institution', org: 'OECD'},
+    'afd.fr':             {type: 'institution', org: 'AFD'},
+    'afdb.org':           {type: 'institution', org: 'AfDB'},
+    'undp.org':           {type: 'institution', org: 'UNDP'},
+    'europa.eu':          {type: 'institution', org: 'EU'},
+    'eib.org':            {type: 'institution', org: 'EIB'},
+    'ebrd.com':           {type: 'institution', org: 'EBRD'},
+    'g7germany.de':       {type: 'institution', org: 'G7'},
+    'g7italy.it':         {type: 'institution', org: 'G7'},
+    'elysee.fr':          {type: 'institution', org: 'Elysee'},
+    
+    'diplomatie.gouv.fr': {type: 'gov_fr', org: 'MEAE'},
+    'gouv.fr':            {type: 'gov_fr', org: 'Govt FR'},
+    'defense.gouv.fr':    {type: 'gov_fr', org: 'MinArm'},
+    'economie.gouv.fr':   {type: 'gov_fr', org: 'DG Tresor'},
+    'sgdsn.gouv.fr':      {type: 'gov_fr', org: 'SGDSN'},
+    'assemblee-nationale.fr': {type: 'gov_fr', org: 'AN'},
+    'senat.fr':           {type: 'gov_fr', org: 'Senat'},
+    
+    'bruegel.org':        {type: 'thinktank', org: 'Bruegel'},
+    'piie.com':           {type: 'thinktank', org: 'PIIE'},
+    'ifri.org':           {type: 'thinktank', org: 'IFRI'},
+    'irsem.fr':           {type: 'thinktank', org: 'IRSEM'},
+    'ecfr.eu':            {type: 'thinktank', org: 'ECFR'},
+    'cgdev.org':          {type: 'thinktank', org: 'CGD'},
+    'odi.org':            {type: 'thinktank', org: 'ODI'},
+    'ferdi.fr':           {type: 'thinktank', org: 'FERDI'},
+    'cerdi.uca.fr':       {type: 'thinktank', org: 'CERDI'},
+    'fondapol.org':       {type: 'thinktank', org: 'Fondapol'},
+    'iddri.org':          {type: 'thinktank', org: 'IDDRI'},
+    'iris-france.org':    {type: 'thinktank', org: 'IRIS'},
+    'csis.org':           {type: 'thinktank', org: 'CSIS'},
+    'chathamhouse.org':   {type: 'thinktank', org: 'Chatham House'},
+    
+    'mckinsey.com':       {type: 'consulting', org: 'McKinsey'},
+    'bcg.com':            {type: 'consulting', org: 'BCG'},
+    'deloitte.com':       {type: 'consulting', org: 'Deloitte'},
+    'oliverwyman.com':    {type: 'consulting', org: 'Oliver Wyman'},
+    'rolandberger.com':   {type: 'consulting', org: 'Roland Berger'},
+    
+    'edu':                {type: 'academic', org: 'University'},
+    'ac.uk':              {type: 'academic', org: 'UK University'},
+    'univ-':              {type: 'academic', org: 'FR University'},
+    'cnrs.fr':            {type: 'academic', org: 'CNRS'},
+    'nber.org':           {type: 'academic', org: 'NBER'},
+    'cepr.org':           {type: 'academic', org: 'CEPR'},
+    'ssrn.com':           {type: 'academic', org: 'SSRN'},
+    'repec.org':          {type: 'academic', org: 'RePEc'},
+    
+    'galaxie.enseignementsup-recherche.gouv.fr': {type: 'recruitment', org: 'Galaxie MCF'},
+    'emploi-territorial.fr': {type: 'recruitment', org: 'FPT'},
+    'place-emploi-public.gouv.fr': {type: 'recruitment', org: 'FP Emploi'},
+    
+    'ft.com':             {type: 'media', org: 'Financial Times'},
+    'lemonde.fr':         {type: 'media', org: 'Le Monde'},
+    'economist.com':      {type: 'media', org: 'The Economist'},
+    'bloomberg.com':      {type: 'media', org: 'Bloomberg'},
+    
+    'linkedin.com':       {type: 'social', org: 'LinkedIn'},
+    'twitter.com':        {type: 'social', org: 'X/Twitter'},
+    'x.com':              {type: 'social', org: 'X/Twitter'},
+    't.co':               {type: 'social', org: 'X/Twitter'}
+  };
+
+  function classifyReferrer(ref) {
+    if (!ref) return {type: 'direct', org: 'Direct'};
+    try {
+      var hostname = new URL(ref).hostname.toLowerCase();
+      
+      for (var domain in DOMAIN_PROFILES) {
+        if (hostname === domain || hostname.endsWith('.' + domain)) {
+          return DOMAIN_PROFILES[domain];
+        }
+      }
+      
+      for (var pattern in DOMAIN_PROFILES) {
+        if (hostname.includes(pattern)) {
+          return DOMAIN_PROFILES[pattern];
+        }
+      }
+      
+      if (hostname.includes('google') || hostname.includes('bing') || hostname.includes('duckduckgo')) {
+        return {type: 'search', org: 'Search'};
+      }
+      return {type: 'other', org: hostname};
+    } catch(e) {
+      return {type: 'unknown', org: 'Unknown'};
+    }
+  }
+
+  
+  function getUTM() {
+    var params = new URLSearchParams(window.location.search);
+    return {
+      source:   params.get('utm_source')   || '',
+      medium:   params.get('utm_medium')   || '',
+      campaign: params.get('utm_campaign') || '',
+      content:  params.get('utm_content')  || '',
+      term:     params.get('utm_term')     || ''
+    };
+  }
+
+  
+  var engagement = {
+    startTime: Date.now(),
+    maxScroll: 0,
+    section: document.title,
+    path: window.location.pathname
+  };
+
+  window.addEventListener('scroll', function() {
+    var scrollPct = Math.round(
+      (window.scrollY / (document.documentElement.scrollHeight - window.innerHeight)) * 100
+    );
+    if (scrollPct > engagement.maxScroll) {
+      engagement.maxScroll = scrollPct;
+    }
+  });
+
+  
+  function tagClarity(visitor, utm) {
+    if (typeof clarity !== 'function') return;
+
+    
+    clarity('set', 'visitor_type', visitor.type);
+    clarity('set', 'visitor_org', visitor.org);
+
+    
+    if (utm.source)   clarity('set', 'utm_source', utm.source);
+    if (utm.campaign) clarity('set', 'utm_campaign', utm.campaign);
+    if (utm.medium)   clarity('set', 'utm_medium', utm.medium);
+    if (utm.content)  clarity('set', 'utm_content', utm.content);
+
+    
+    clarity('set', 'page_section', engagement.path.split('/')[1] || 'home');
+  }
+
+  
+  function logVisit(visitor, utm) {
+    try {
+      var visits = JSON.parse(localStorage.getItem('ek_visits') || '[]');
+      visits.push({
+        ts: new Date().toISOString(),
+        path: engagement.path,
+        ref: document.referrer,
+        type: visitor.type,
+        org: visitor.org,
+        utm_source: utm.source,
+        utm_campaign: utm.campaign,
+        scroll: engagement.maxScroll,
+        duration: 0
+      });
+      
+      if (visits.length > 500) visits = visits.slice(-500);
+      localStorage.setItem('ek_visits', JSON.stringify(visits));
+    } catch(e) {   }
+  }
+
+  
+  function sendEngagement() {
+    var duration = Math.round((Date.now() - engagement.startTime) / 1000);
+    if (typeof clarity === 'function') {
+      clarity('set', 'scroll_depth', String(engagement.maxScroll));
+      clarity('set', 'time_on_page', String(duration));
+      if (engagement.maxScroll > 75 && duration > 30) {
+        clarity('set', 'engaged_reader', 'true');
+      }
+    }
+    
+    try {
+      var visits = JSON.parse(localStorage.getItem('ek_visits') || '[]');
+      if (visits.length > 0) {
+        visits[visits.length - 1].duration = duration;
+        visits[visits.length - 1].scroll = engagement.maxScroll;
+        localStorage.setItem('ek_visits', JSON.stringify(visits));
+      }
+    } catch(e) {}
+  }
+
+  
+  document.addEventListener('click', function(e) {
+    var link = e.target.closest('a');
+    if (link && link.href && link.href.match(/\.(pdf|docx|xlsx)$/i)) {
+      if (typeof clarity === 'function') {
+        clarity('set', 'download', link.href.split('/').pop());
+      }
+    }
+  });
+
+  
+  var visitor = classifyReferrer(document.referrer);
+  var utm = getUTM();
+
+  
+  setTimeout(function() {
+    tagClarity(visitor, utm);
+    logVisit(visitor, utm);
+  }, 1500);
+
+  
+  window.addEventListener('beforeunload', sendEngagement);
+  document.addEventListener('visibilitychange', function() {
+    if (document.visibilityState === 'hidden') sendEngagement();
+  });
+
+})();
+</script>
+<link href="/css/editorial-composition.css?v=0847b6b408ed" rel="stylesheet"/>
+<link href="/css/editorial-dossiers.css?v=3d8b5579e98b" rel="stylesheet"/>
+<link href="/css/reader-shell.css?v=b550a4b71aa5" rel="stylesheet"/>
+<link href="/css/site-continuity.css?v=98c028bb92c2" rel="stylesheet"/>
+<style>
+.publication-reader .pub-reader-header h1{text-wrap:balance;font-size:clamp(2rem,3.8vw,3.8rem);letter-spacing:-.036em;line-height:1.065}
+.pub-prose h2:not(:first-child){border-top:2px solid currentColor;padding-top:.7em}
+.pub-prose>h4{line-height:1.35;font-size:1.12em;margin:1.7em 0 .5em}
+.pub-prose .footnotes{font:1rem/1.6 var(--font-ui);overflow-wrap:anywhere}
+.pub-reader-header h1,.pub-prose h2,.pub-prose h3{overflow-wrap:break-word}
+@media (max-width:900px){.publication-reader .pub-reader-header h1{font-size:clamp(1.9rem,8vw,3.35rem)}}
+</style>
+<link href="/css/section-navigation.css" rel="stylesheet"/><script defer="True" src="/js/section-navigation.js?v=75c99e7d357cd1b0"></script></head>
+<body class="">
+<a class="skip-link" href="#main-content">Aller au contenu</a>
+<header class="ek-mast site-header">
+<a class="ek-wordmark" href="/">Eric Kilama<span>Économie · Géopolitique · Prospective</span></a>
+<nav aria-label="Navigation principale" class="ek-primary">
+<div class="ek-nav-item"><a href="/research/">Recherche</a><details class="ek-nav-group"><summary aria-label="Rubriques : Recherche"></summary><div class="ek-nav-panel"><div class="ek-nav-intro"><a href="/research/">Recherche ↗</a><p>Les questions, les articles et leurs méthodes.</p></div><div class="ek-nav-links"><a href="/research/#publications">Articles publiés</a><a href="/research/#manuscripts">Manuscrits</a><a href="/research/#fields">Questions de recherche</a><a href="/research/#methods">Données et méthodes</a><a href="/figures/?figure=oil-aid-reported-coefficients">Lire les résultats en figures</a></div></div></details></div>
+<div class="ek-nav-item"><a aria-current="page" href="/policy/">Policy</a><details class="ek-nav-group"><summary aria-label="Rubriques : Policy"></summary><div class="ek-nav-panel"><div class="ek-nav-intro"><a href="/policy/">Policy ↗</a><p>Entrer par un sujet, suivre un dossier, retrouver un texte.</p></div><div class="ek-nav-links"><a href="/policy/dossiers/puissance/">Puissances et interdépendances</a><a href="/policy/dossiers/entreprises/">Entreprises et chaînes de valeur</a><a href="/policy/dossiers/normes-expertise/">Normes et expertise</a><a href="/policy/dossiers/financement/">Finance et développement</a><a href="/policy/dossiers/energie/">Énergie et ressources</a><a href="/policy/#weekly-figure">Le Graphique de la semaine</a><a href="/policy/catalogue/">Toutes les analyses</a><a href="/reports/">Rapports de fond</a></div></div></details></div>
+<div class="ek-nav-item"><a href="/data/">Données</a><details class="ek-nav-group"><summary aria-label="Rubriques : Données"></summary><div class="ek-nav-panel"><div class="ek-nav-intro"><a href="/data/">Données ↗</a><p>Des chocs aux expositions : explorer les mesures et leur portée.</p></div><div class="ek-nav-links"><a href="/panorama/">Panorama économique</a><a href="/figures/">Données et résultats en figures</a><a href="/data/#questions">Partir d’une question</a><a href="/data/?view=observations">Séries et observations</a><a href="/data/?view=indices&amp;index=gvi">Expositions géoéconomiques</a><a href="/data/?view=indices&amp;index=fsci">Coûts de diversification</a><a href="/data/?view=sources">Sources et méthodes</a><a href="/data/#constructed">Modèles, prototypes et archives</a><a href="/library/">Bibliothèque de données</a><a href="/data/#data-views">Toutes les explorations</a></div></div></details></div>
+<div class="ek-nav-item"><a href="/foresight/">Prospective</a><details class="ek-nav-group"><summary aria-label="Rubriques : Prospective"></summary><div class="ek-nav-panel"><div class="ek-nav-intro"><a href="/foresight/">Prospective ↗</a><p>Futurs possibles, quantification et conditions de décision.</p></div><div class="ek-nav-links"><a href="/foresight/#dossiers">Les dossiers</a><a href="/foresight/dossiers/ormuz/">Ormuz et approvisionnements</a><a href="/foresight/dossiers/polycrisis/">Crises et transmissions</a><a href="/foresight/dossiers/development/">Financement du développement</a><a href="/foresight/#approach">Notre approche</a><a href="/foresight/#revision">Réviser les hypothèses</a></div></div></details></div>
+<div class="ek-nav-item"><a href="/teaching/">Enseignement</a><details class="ek-nav-group"><summary aria-label="Rubriques : Enseignement"></summary><div class="ek-nav-panel"><div class="ek-nav-intro"><a href="/teaching/">Enseignement ↗</a><p>Travailler les mécanismes, les données et le jugement.</p></div><div class="ek-nav-links"><a href="/teaching/#workshops">Ateliers</a><a href="/teaching/#courses">Cours</a><a href="/teaching/#resources">Supports et ressources</a></div></div></details></div>
+<div class="ek-nav-item"><a href="/reports/">Rapports</a><details class="ek-nav-group"><summary aria-label="Rubriques : Rapports"></summary><div class="ek-nav-panel"><div class="ek-nav-intro"><a href="/reports/">Rapports ↗</a><p>Des études au long cours et leurs dossiers de lecture.</p></div><div class="ek-nav-links"><a href="/reports/">Tous les rapports</a><a href="/policy/catalogue/">Notes et policy briefs</a><a href="/research/#publications">Articles de recherche</a></div></div></details></div></nav>
+<div class="ek-language"><span aria-current="true" class="active" lang="fr">FR</span>/ <a class="language" data-language-link="" href="/en/policy/notes/ia-cabinets-comptables/" hreflang="en" lang="en" title="Read this page in English">EN</a></div>
+</header>
+<main class="publication-reader" id="main-content">
+<nav aria-label="Analyses et rapports" class="pub-breadcrumb"><a href="/policy/">Analyses et rapports</a><span aria-hidden="true"> / </span><a href="/policy/catalogue/?theme=normes-expertise#catalogue">Normes et expertise</a></nav>
+<header class="pub-reader-header pub-reader-header--illustrated">
+<div>
+<p class="pub-kicker">Note analytique · Normes et expertise</p>
+<h1>Cabinets comptables. Que faire du temps gagné grâce à l’IA ?</h1>
+<p class="pub-reader-deck">Premiers enseignements de l’introduction de l’IA dans les cabinets : productivité, apprentissage, emploi et valeur du service.</p>
+<div class="pub-byline"><span>Eric Gabin Kilama, Kilama Micours Milca</span><p class="pub-meta">Édition du <time datetime="2026-12-12">12 décembre 2026</time> · 21 min de lecture</p></div>
+<nav aria-label="Éditions linguistiques" class="pub-editions"><a href="/en/policy/notes/ia-cabinets-comptables/" hreflang="en" lang="en">Read in English</a></nav>
+<p class="pub-meta pub-web-dates">Sources vérifiées le 11 décembre 2026 · Mis en ligne le 12 décembre 2026</p>
+</div>
+<figure class="pub-opening pub-opening--illustrated"><img alt="Un quart de cadran détaché d’une horloge devient une feuille de comptes sur laquelle une main trace une coche rouge." decoding="async" fetchpriority="high" height="720" sizes="(max-width: 700px) calc(100vw - 40px), (max-width: 1000px) 70vw, 60vw" src="/editorial/illustrations/ia-cabinets-comptables-202612_hu_97684aff9e5c0ec4.webp" srcset="/editorial/illustrations/ia-cabinets-comptables-202612_hu_d5c44f37350363a5.webp 640w, /editorial/illustrations/ia-cabinets-comptables-202612_hu_97684aff9e5c0ec4.webp 1280w" width="1280"/></figure>
+</header>
+<nav aria-label="Outils de lecture" class="reader-actions"><a href="#article-text">Lire l’analyse ↓</a><button data-print="" type="button">Imprimer / PDF</button><button data-copied="Lien copié" data-copy-link="" type="button">Copier le lien</button><span class="reader-action-status" role="status"></span></nav>
+<div class="pub-reading-layout" id="article-text">
+<aside class="pub-reader-aside"><details class="pub-toc"><summary>Sommaire</summary><nav id="TableOfContents">
+<ul>
+<li><a href="#introduction">Introduction</a></li>
+<li><a href="#1-ce-que-la-recherche-éclaire-déjà-dans-le-travail-des-cabinets">1. Ce que la recherche éclaire déjà dans le travail des cabinets</a></li>
+<li><a href="#2-recommandations">2. Recommandations</a>
+<ul>
+<li><a href="#21-mesurer-le-gain-réellement-obtenu">2.1 Mesurer le gain réellement obtenu</a></li>
+<li><a href="#22-choisir-la-nature-du-conseil">2.2 Choisir la nature du conseil</a></li>
+<li><a href="#23-organiser-lapprentissage">2.3 Organiser l’apprentissage</a></li>
+<li><a href="#24-décider-de-lorganisation-et-des-effectifs">2.4 Décider de l’organisation et des effectifs</a></li>
+<li><a href="#25-rendre-les-engagements-vérifiables-pour-le-client">2.5 Rendre les engagements vérifiables pour le client</a></li>
+<li><a href="#la-filière-un-chantier-commun">La filière, un chantier commun</a></li>
+<li><a href="#organiser-la-transition-autour-du-service-rendu">Organiser la transition autour du service rendu</a></li>
+</ul>
+</li>
+</ul>
+</nav></details><a class="pub-back" href="/policy/catalogue/#catalogue">← Revenir aux analyses</a></aside>
+<article class="pub-prose" data-illustrated-edition=""><h2 id="introduction">Introduction</h2>
+<p>Depuis le 1er septembre 2026, toutes les entreprises doivent être en mesure de recevoir des factures électroniques, et les PME devront les émettre à partir du 1er septembre 2027.<sup id="fnref:1"><a class="footnote-ref" href="#fn:1" role="doc-noteref">1</a></sup> Pour les cabinets d’expertise comptable, cette réforme coïncide avec l’arrivée de l’intelligence artificielle, qui s’installe moins par de grands projets que par les outils du quotidien. Les logiciels de production lisent désormais les pièces, proposent l’imputation d’une écriture et rapprochent les relevés bancaires, tandis que des assistants génératifs rédigent une première synthèse ou préparent la réponse à une question de client. La donnée arrive de plus en plus structurée, et une partie de la saisie disparaît avec elle.</p>
+<p>Ces outils promettent d’abord du temps. Reste à savoir ce que ce temps deviendra, et chaque acteur de la profession se pose la question à sa manière. L’associé doit choisir entre baisser les honoraires, conserver la marge, vendre davantage de conseil ou réduire les effectifs. Le collaborateur s’interroge sur l’évolution de son métier, et le débutant sur la façon dont il apprendra si les tâches qui servaient à le former disparaissent. Le dirigeant client, quant à lui, veut savoir ce qu’il reçoit de plus ou ce qu’il paie de moins. La filière, enfin, doit continuer à former des professionnels capables de jugement.</p>
+<p>Ces questions sont liées, car la réponse de l’associé engage à la fois le métier du collaborateur, la formation du débutant et ce que reçoit le client. Un cabinet peut en effet préparer un dossier plus vite et devenir moins capable de traiter celui qui sort de l’ordinaire. Il peut aussi gagner du temps sans réduire ses dépenses, ou multiplier les prestations sans que le dirigeant en ait l’usage. Les réponses rapides, qu’il s’agisse de « faire du conseil » ou de « faire autant avec moins », ne traitent chacune qu’une partie du problème.</p>
+<p>Cette note met en regard les premiers résultats de la recherche et les arbitrages que les cabinets doivent déjà préparer. Nous croisons l’analyse économique et la pratique comptable pour examiner la mission dans son ensemble : la répartition des tâches entre l’outil, l’équipe et le client, le coût complet, la qualité du service et les conditions d’apprentissage. À partir de ce bilan, nous proposons cinq étapes pour mesurer le gain, choisir le conseil utile, organiser l’apprentissage, décider de l’organisation du travail et des effectifs, et préciser les engagements envers le client.</p>
+<h2 id="1-ce-que-la-recherche-éclaire-déjà-dans-le-travail-des-cabinets">1. Ce que la recherche éclaire déjà dans le travail des cabinets</h2>
+<p>Pour un cabinet, l’arrivée de l’IA pose une question que la seule démonstration d’un logiciel ne résout pas : que devient le travail lorsque certaines opérations peuvent être préparées plus vite ? Le temps gagné à la saisie peut déplacer la charge vers la revue, modifier ce qu’un débutant apprend et changer ce que le client attend de son honoraire. Il faut comprendre ces déplacements pour décider de l’organisation à retenir.</p>
+<p>Les recherches disponibles permettent déjà de préciser plusieurs de ces enjeux. Certaines observent directement le travail comptable ou l’audit ; d’autres éclairent l’apprentissage et la relation entre un professionnel et un client qui évalue difficilement sa prestation. Nous les rapprochons des questions concrètes de la profession, en gardant leurs différences de contexte. Les cinq enseignements qui suivent expliquent pourquoi la transformation du cabinet ne peut pas se déduire du seul nombre d’heures économisées.</p>
+<p><strong>Le gain se construit sur la mission entière.</strong> Dans les premières observations d’une plateforme comptable utilisée par des PME, l’IA s’accompagne d’un déplacement du travail de la saisie vers la communication avec le client et le contrôle de qualité. L’outil est associé à une productivité plus élevée, mais la mesure reste brute : elle ne retranche pas tous les coûts nécessaires pour adopter et faire fonctionner le système.<sup id="fnref:2"><a class="footnote-ref" href="#fn:2" role="doc-noteref">2</a></sup></p>
+<p>Cette distinction concerne directement l’associé qui doit apprécier l’intérêt d’un équipement. Préparer plus vite des écritures peut dégager du temps, tout en exigeant davantage de formation, de paramétrage ou de revue. Une partie de la charge peut aussi passer au client s’il doit mieux documenter ses pièces ou traiter lui-même certaines anomalies. Pour le cabinet, l’enjeu est donc de savoir ce que la nouvelle organisation permet de faire, à quel coût et avec quelle qualité. Une heure disponible, une dépense évitée et un service supplémentaire vendu sont trois résultats différents. Les confondre conduit à promettre une marge ou une baisse d’honoraires avant de savoir ce qui les financera.</p>
+<p><strong>La qualité dépend du jugement que le professionnel conserve sur les propositions de l’outil.</strong> Dans une expérience de classement d’opérations auprès de 99 comptables, l’assistance améliore en moyenne d’environ 18 points la part des réponses correctes. Elle peut pourtant être suivie lorsqu’elle propose une catégorie inhabituelle et moins fiable. Les observations de la plateforme montrent aussi que les professionnels expérimentés concentrent davantage leurs corrections sur les propositions dont l’outil signale lui-même l’incertitude.<sup id="fnref:3"><a class="footnote-ref" href="#fn:3" role="doc-noteref">3</a></sup></p>
+<p>Un résultat globalement meilleur peut ainsi coexister avec des erreurs difficiles à repérer. Pour le responsable de mission, la difficulté est de savoir où concentrer une revue qui ne peut pas refaire chaque opération. Pour le collaborateur, elle consiste à comprendre une proposition, à reconnaître ce qui mérite une vérification et à pouvoir la contester. L’expérience du professionnel ne devient donc pas inutile lorsque l’outil progresse ; sa valeur se déplace en partie vers le diagnostic des exceptions. Mais cette complémentarité suppose du temps, une compétence et un pouvoir de correction effectifs. L’annonce d’un contrôle humain ne décrit pas encore la façon dont ce contrôle sera assuré.</p>
+<p><strong>L’assistance peut transmettre des compétences, mais elle peut aussi retirer les occasions de les acquérir.</strong> Les résultats observés dans le support client montrent que les salariés les moins expérimentés peuvent beaucoup bénéficier d’un assistant. Certains gains persistent lors de pannes après plusieurs mois d’usage, ce qui suggère un apprentissage.<sup id="fnref:4"><a class="footnote-ref" href="#fn:4" role="doc-noteref">4</a></sup> Dans une autre expérience, on observe qu’un outil qui donne les réponses améliore le travail assisté mais détériore ensuite la performance sans assistance. Une version conçue pour guider le raisonnement atténue ce problème.<sup id="fnref:5"><a class="footnote-ref" href="#fn:5" role="doc-noteref">5</a></sup></p>
+<p>Ces travaux ne démontrent pas ce qui se produira dans chaque cabinet. Ils montrent pourquoi il faut distinguer le dossier terminé aujourd’hui et la capacité du collaborateur à traiter celui de demain. Dans la profession, une opération répétitive peut être à la fois un coût de production et une occasion d’apprendre à lire une pièce, à rapprocher des informations ou à reconnaître une anomalie. La supprimer peut être souhaitable, à condition d’examiner comment le débutant acquiert désormais cette expérience. Le sujet est particulièrement important pour les petites équipes, où le temps du référent est limité. Former ne consiste pas seulement à expliquer les commandes du logiciel : il faut vérifier que le collaborateur devient capable de justifier un traitement et d’agir sur un cas nouveau.</p>
+<p><strong>Le temps libéré ne dicte pas une trajectoire d’emploi.</strong> L’évolution des effectifs et des compétences est l’une des questions les plus sensibles pour la profession. Les travaux actuels en donnent une lecture contrastée : certains associent l’investissement technologique à un frein à la croissance des effectifs, tandis que d’autres observent des recrutements et une évolution des compétences recherchées, notamment en matière de raisonnement et de relation avec le client.<sup id="fnref:6"><a class="footnote-ref" href="#fn:6" role="doc-noteref">6</a></sup><sup id="fnref:7"><a class="footnote-ref" href="#fn:7" role="doc-noteref">7</a></sup><sup id="fnref:8"><a class="footnote-ref" href="#fn:8" role="doc-noteref">8</a></sup> L’automatisation peut réduire certains besoins de travail, tandis que l’expansion des missions peut en soutenir de nouveaux.</p>
+<p>Cette divergence importe pour le débat professionnel. Elle interdit de présenter une réduction de postes comme le prolongement certain d’un gain de vitesse, mais ne permet pas davantage de garantir que l’IA préservera ou créera les emplois. L’effet dépend des tâches remplacées, des tâches nouvelles et de l’activité que le cabinet peut réellement développer.<sup id="fnref:9"><a class="footnote-ref" href="#fn:9" role="doc-noteref">9</a></sup> Une équipe débordée peut utiliser le temps disponible pour résorber des retards ; une équipe dont la demande recule rencontre un autre arbitrage. Dans les deux cas, il faut tenir compte de la revue, des compétences et du coût de la transition. Le choix de l’organisation précède la traduction du gain en effectifs.</p>
+<p><strong>La valeur du service pour le client ne se déduit pas de l’effort que le cabinet lui consacre.</strong> Le dirigeant voit l’honoraire et les documents reçus ; il observe beaucoup moins facilement la qualité d’une vérification ou le jugement qui a permis d’éviter une erreur. Les recherches sur ces services difficiles à évaluer soulignent le rôle de la responsabilité du prestataire. Dans l’expérience concernée, rendre la prestation plus vérifiable a au mieux un effet limité ; faire répondre le professionnel des conséquences de son intervention compte davantage.<sup id="fnref:10"><a class="footnote-ref" href="#fn:10" role="doc-noteref">10</a></sup></p>
+<p>Pour le cabinet, développer le conseil demande alors de partir d’un besoin du client. Une analyse de trésorerie peut éclairer un financement ou un calendrier de paiement ; une restitution plus simple peut suffire lorsqu’aucune décision comparable n’est ouverte. Le temps passé à produire un document supplémentaire n’établit pas son utilité. Cette difficulté aide aussi à comprendre pourquoi une formation ou une revue coûteuse, bien qu’indispensable au cabinet, n’est pas automatiquement perçue comme un service supplémentaire par le client. Nous ne disposons pas encore d’un résultat établissant ce que les dirigeants accepteraient de payer pour chacune de ces transformations. C’est précisément l’une des questions du travail de recherche que cette note accompagne.</p>
+<p>Ces enseignements donnent un contenu concret aux recommandations professionnelles de formation, de contrôle humain et d’accompagnement des équipes.<sup id="fnref:11"><a class="footnote-ref" href="#fn:11" role="doc-noteref">11</a></sup> Ils conduisent à examiner ensemble le gain de production, la qualité, l’apprentissage et l’utilité du service. Les cinq étapes suivantes proposent de le faire à l’échelle d’une mission : établir ce qui a réellement changé, choisir les usages possibles du temps libéré et rendre explicites les engagements du cabinet envers ses équipes et ses clients.</p>
+<h2 id="2-recommandations">2. Recommandations</h2>
+<h3 id="21-mesurer-le-gain-réellement-obtenu">2.1 Mesurer le gain réellement obtenu</h3>
+<p>La facture électronique rend cette mesure pressante : en réduisant la saisie sur l’ensemble des dossiers, elle libère du temps partout à la fois. Le premier travail consiste donc à établir ce qui a été économisé sur une mission comparable, à qualité maintenue. Le temps de saisie peut en effet diminuer alors que le temps de revue augmente, et il faut intégrer licences, intégration, formation, reprises et échanges supplémentaires avec le client. Si celui-ci doit désormais préparer davantage ses pièces ou résoudre seul certaines anomalies, une partie de l’économie du cabinet lui a simplement été transférée.</p>
+<p>Il convient surtout de séparer temps disponible, coût imputé et trésorerie. Un collaborateur salarié qui consacre moins d’heures à un dossier libère une capacité de travail ; cela ne fait pas disparaître son salaire. Cette capacité peut absorber une surcharge, raccourcir des délais, permettre une formation ou accueillir une autre mission. Elle ne devient une économie de trésorerie que lorsque des dépenses sont effectivement évitées, et une mission nouvelle n’apporte une marge supplémentaire que si elle existe réellement, avec ses propres coûts.</p>
+<p>Prenons un exemple purement illustratif, qui ne décrit aucun cabinet. Une mission facturée 1 200 euros présente un coût complet imputé de 800 euros. Si, après prise en compte des dépenses nouvelles, ce coût passe à 720 euros, le gain imputé est de 80 euros : 10 % du coût initial, mais environ 6,7 % des honoraires. Une baisse de prix de 10 % coûterait donc 120 euros pour 80 euros gagnés. Encore faut-il déterminer si ces 80 euros correspondent à une dépense évitée ou à du temps disponible valorisé. Promettre une baisse de facture sur la seule base d’un gain de vitesse reviendrait à confondre temps gagné, coût imputé et trésorerie.</p>
+<p>Concrètement, le responsable de mission décrit la chaîne de travail avant et après le changement, y compris les tâches du client et les situations qui exigent une revue, puis établit un bilan à périmètre constant. L’associé en déduit les conséquences financières, tandis que l’équipe précise les usages possibles de la capacité libérée. Si le coût total augmente ou si la qualité recule, la bonne réponse peut être de modifier l’usage de l’outil plutôt que de chercher immédiatement une nouvelle prestation à facturer. La fiche 1 décrit cette organisation complète, avant et après l’outil.</p>
+<h4 id="fiche-1-bilan-dune-mission-récurrente-avant-et-après-loutil">Fiche 1. Bilan d’une mission récurrente, avant et après l’outil</h4>
+<table>
+<thead>
+<tr>
+<th>À mesurer</th>
+<th>Avant</th>
+<th>Après</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Temps de préparation et temps de revue</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Licences, intégration, formation et reprises</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Travail transféré au client (pièces, anomalies)</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Délai de restitution et qualité des corrections</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Temps du référent et autonomie sur des cas nouveaux</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Coût complet imputé</strong></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Gain imputé (coût avant moins coût après)</strong></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td><strong>dont dépenses réellement évitées (trésorerie)</strong></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td><strong>dont capacité libérée (heures valorisées)</strong></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Recettes perdues ou obtenues, nettes des coûts pour les obtenir, temps du personnel compris</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Effet net (gain imputé plus recettes nettes)</strong></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<h3 id="22-choisir-la-nature-du-conseil">2.2 Choisir la nature du conseil</h3>
+<p>Le client achète une prestation pour répondre à un besoin, pas pour occuper le temps que le cabinet a gagné. Un conseil supplémentaire doit donc être relié à une décision : faut-il ajuster les délais de paiement, préparer un financement, revoir une marge ou vérifier l’effet d’un changement d’activité ? Le livrable n’est qu’un moyen, et un compte rendu bref qui permet de prendre la bonne décision vaut mieux qu’un tableau de bord de plus.</p>
+<p>Deux situations montrent la différence. Une entreprise saisonnière doit organiser sa trésorerie avant une période de faibles encaissements, et un examen des hypothèses et des options de financement répond alors à une décision ouverte. Une petite activité stable, en revanche, dispose déjà d’un suivi adapté et n’a pas de décision comparable à prendre, si bien qu’une réunion mensuelle supplémentaire risque surtout de lui coûter du temps. Dans ce second cas, une restitution plus lisible, une intervention à la demande ou une offre plus simple méritent d’être comparées à un forfait de conseil mensuel.</p>
+<p>Le conseil peut aussi être prématuré. Si les pièces sont mal rapprochées ou les hypothèses fragiles, multiplier les scénarios donne une apparence de précision sans améliorer le diagnostic, et il faut alors fiabiliser les données avant de développer l’analyse. De même, si le cabinet ne possède pas la compétence nécessaire, la réponse raisonnable peut être une coopération avec un spécialiste plutôt qu’une extension de mission qui dépasse ses capacités.</p>
+<p>Nous proposons ainsi de comparer une offre de base clairement définie avec une option de conseil associée à un besoin précis. Pour chacune, le dirigeant doit savoir ce qu’il reçoit, ce qu’il doit fournir, quand il peut solliciter le cabinet et quel prix supplémentaire s’applique. La pertinence se juge à l’utilisation du conseil et à la décision qu’il éclaire, et non au nombre de documents produits. Si aucune décision n’est identifiée, si le travail demandé au client excède le bénéfice attendu ou si l’offre courante répond déjà au besoin, ne pas ajouter de conseil constitue une décision professionnelle à part entière.</p>
+<h3 id="23-organiser-lapprentissage">2.3 Organiser l’apprentissage</h3>
+<p>Automatiser une tâche fastidieuse peut améliorer le travail des salariés. Supprimer une opération sans examiner ce qu’elle permettait d’apprendre peut toutefois retirer aux débutants une occasion de comprendre les pièces, les exceptions et les raisons d’une correction. Les travaux cités plus haut vont dans ce sens, puisque tout dépend de la manière dont l’outil assiste. C’est donc un problème d’organisation, qu’il faut régler avant de supprimer les tâches qui servaient à former.</p>
+<p>Le cabinet gagnerait à organiser des situations dans lesquelles le collaborateur doit expliquer et vérifier le raisonnement, et non seulement valider une sortie. Cela peut prendre la forme d’une première analyse personnelle d’un dossier pédagogique, suivie d’une comparaison avec la proposition de l’outil et d’un retour du référent. Une erreur plausible devient alors un support de discussion : quelle pièce manque, quelle hypothèse est contestable, dans quel cas faut-il demander une revue ? Apprendre à repérer les propositions dont l’outil est peu sûr en fait partie. Ces exercices restent dans un environnement maîtrisé, car l’apprentissage ne justifie pas de faire prendre un risque au client.</p>
+<p>La progression devrait par ailleurs être appréciée sur des cas nouveaux, avec ou sans assistance selon l’objectif de l’exercice. Savoir demander une réponse au logiciel, détecter une incohérence, justifier un traitement et expliquer sa portée au dirigeant sont en effet des compétences différentes, et compter les heures de formation ou les dossiers traités ne suffit pas à vérifier qu’elles ont été acquises.</p>
+<p>Il n’est pas nécessaire de conserver chaque saisie répétitive pour former un professionnel. Il faut en revanche remplacer explicitement les occasions d’apprendre qui disparaissent, en prévoyant le temps du référent, des cas d’exception, des situations où il faut défendre un traitement face à une objection et une autonomie progressive. Sans ces moyens, demander au débutant de « faire du conseil » plus tôt peut seulement déplacer sur lui une responsabilité qu’il n’est pas encore préparé à assumer.</p>
+<p>Notre proposition est une intégration accompagnée : déployer l’outil avec un référent disponible, des cas pédagogiques et des critères d’arrêt fixés à l’avance, c’est-à-dire les signaux qui conduiraient à suspendre l’extension de l’outil, comme des reprises excessives, une revue devenue insoutenable ou une perte d’autonomie sur les cas nouveaux. Le temps du référent en est le coût principal. Il figure dans le bilan de la fiche 1 et doit être mis en regard du gain qu’il permet de convertir. Nous pensons qu’une telle intégration convertit davantage du temps gagné en travail fiable et en autonomie qu’un outil laissé aux équipes sans temps dédié, et le cabinet peut le vérifier lui-même. La proposition échoue si la formation n’apporte aucune compétence utilisable, si la revue devient trop coûteuse ou si la capacité dégagée reste sans emploi.</p>
+<h3 id="24-décider-de-lorganisation-et-des-effectifs">2.4 Décider de l’organisation et des effectifs</h3>
+<p>Une réduction effective de masse salariale peut améliorer la marge si la demande, la qualité et les engagements restent satisfaits et si les dépenses nouvelles n’absorbent pas l’économie. Des heures libérées ne prouvent pourtant pas que ces conditions sont réunies. Avant tout arbitrage sur les effectifs, il convient d’examiner la charge réelle, les retards, les besoins de revue, les compétences manquantes et les possibilités de réaffectation. Les études disponibles ne tranchent pas la question à la place du cabinet, et c’est sa propre charge de revue, avec ses besoins de formation, qui doit guider la décision.</p>
+<p>Cette réorganisation se construit avec les équipes. Les débutants ont besoin d’un parcours et d’un référent disponible, les collaborateurs expérimentés de formations adaptées à leurs missions, et les responsables de revue de temps pour traiter les exceptions et transmettre leur raisonnement. Une partie du travail peut certes se déplacer vers la fiabilisation des données ou l’analyse, à condition de définir les compétences requises et les tâches réellement accessibles. Le changement de titre d’un poste ne crée pas, à lui seul, cette capacité.</p>
+<p>Pour un collaborateur chargé de tâches opérationnelles et techniques, progresser ne signifie d’ailleurs pas devenir immédiatement conseiller stratégique. La priorité peut être de mieux rapprocher les pièces, d’expliquer un traitement, de repérer une exception ou de préparer une revue. Les objectifs de production doivent aussi laisser une place à la détection et au signalement des erreurs, car si l’on mesure seulement la vitesse, le temps consacré à une vérification apparaît comme une contre-performance. Nous recommandons de suivre conjointement reprises, qualité des justifications, charge de revue et délais, et d’en discuter les résultats avec les personnes concernées.</p>
+<p>Le partage des bénéfices avec les équipes, sous forme de conditions de travail ou de perspectives de progression, gagne à être précisé et suivi plutôt que simplement annoncé.</p>
+<p>L’associé compare ensuite les emplois réalistes du gain. Ils peuvent se combiner, mais chacun suppose une condition, et une dépense de formation ou de contrôle déjà comptée dans le coût après transformation (fiche 1) ne doit pas l’être une seconde fois.</p>
+<h4 id="fiche-2-emplois-du-gain-et-condition-de-chacun">Fiche 2. Emplois du gain et condition de chacun</h4>
+<table>
+<thead>
+<tr>
+<th>Emploi du gain</th>
+<th>À retenir si…</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Simplifier l’offre ou baisser le prix</td>
+<td>des dépenses sont réellement évitées et la qualité est maintenue</td>
+</tr>
+<tr>
+<td>Réduire la masse salariale</td>
+<td>la charge réelle, la revue et les engagements restent tenus après réaffectation, et les dépenses nouvelles n’absorbent pas l’économie</td>
+</tr>
+<tr>
+<td>Renforcer la revue</td>
+<td>les reprises ou les erreurs augmentent</td>
+</tr>
+<tr>
+<td>Financer un apprentissage organisé</td>
+<td>des opérations formatrices ont disparu</td>
+</tr>
+<tr>
+<td>Développer un conseil</td>
+<td>une décision du client est identifiée</td>
+</tr>
+<tr>
+<td>Conserver une part de marge</td>
+<td>elle est présentée comme telle, et non comme un service</td>
+</tr>
+</tbody>
+</table>
+<p>Une réduction de postes ne constitue pas, seule, une preuve de gain net, pas plus qu’une formation suivie ne prouve un apprentissage.</p>
+<p>Avant d’étendre l’usage, la direction fixe enfin ce qu’elle observera, à commencer par les critères d’arrêt, auxquels s’ajoutent la surcharge du client et les délais dégradés. L’enjeu est de construire un cabinet capable de conseiller sans dépendre de quelques seniors pour comprendre tout ce que les outils produisent. Une supervision humaine annoncée mais dépourvue de temps, de compétence ou de pouvoir de correction ne règle pas le problème. Elle le rend moins visible.</p>
+<h3 id="25-rendre-les-engagements-vérifiables-pour-le-client">2.5 Rendre les engagements vérifiables pour le client</h3>
+<p>Le client voit le prix mais observe mal le travail, et les travaux sur les biens de confiance indiquent que la responsabilité du prestataire compte davantage que la seule possibilité de vérifier.<sup id="fnref:12"><a class="footnote-ref" href="#fn:12" role="doc-noteref">12</a></sup> Le cabinet gagne donc à préciser, pour chaque mission, qui prépare, qui revoit les points sensibles, qui décide, et surtout comment une erreur est corrigée et à quelle charge. Ce dernier engagement est celui que le client pourra constater, plutôt qu’une formule sur le « conseil augmenté » qu’il devrait croire sur parole. Les engagements sur les données doivent, eux aussi, décrire les usages et les précautions effectivement retenus plutôt que suggérer une sécurité absolue. Le client n’a pas à connaître tous les détails techniques, mais il doit pouvoir identifier son interlocuteur et comprendre la portée du service.</p>
+<p>Nommer la technologie ne décrit pas l’organisation. Le cabinet gagne à expliquer ce que fait le logiciel et ce que font les professionnels, leurs limites et les possibilités de recours. Une économie annoncée appelle la même précision : est-elle estimée ou constatée, porte-t-elle sur un coût imputé ou sur une dépense évitée, et quel usage en est réellement fait ? C’est le gain qui finance la formation des équipes ; le client, lui, ne la reçoit pas comme un service, et elle ne doit pas lui être présentée comme telle.</p>
+<h3 id="la-filière-un-chantier-commun">La filière, un chantier commun</h3>
+<p>La filière a un rôle propre, car la formation des débutants profite au-delà du cabinet qui la finance : un collaborateur formé peut ensuite en rejoindre un autre. Si les occasions d’apprendre se raréfient, chaque cabinet peut être tenté de compter sur le recrutement de professionnels formés ailleurs, ce qui, à l’échelle de la branche, ne suffira pas à assurer leur renouvellement.</p>
+<p>Nous proposons aux acteurs de la branche, aux organismes de formation et aux cabinets de travailler, avec les salariés, sur des cas pédagogiques partageables, des parcours d’autonomie explicites et des moyens de tutorat accessibles aux petites structures. Mutualiser des compétences spécialisées éviterait en outre que chaque petit cabinet finance seul toutes les expertises, à condition de clarifier les responsabilités et de préserver les données des clients.</p>
+<h3 id="organiser-la-transition-autour-du-service-rendu">Organiser la transition autour du service rendu</h3>
+<p>Le cabinet peut commencer par une mission récurrente et comparer deux organisations à service et qualité comparables. Le bilan doit faire apparaître le temps réellement disponible, le coût complet et ce qui revient au client. L’associé peut alors décider de l’emploi du gain : absorber une charge supplémentaire, raccourcir les délais, former les équipes, développer un conseil utile, conserver une part de marge ou réduire des dépenses lorsque les engagements restent tenus. Si le bilan se dégrade, l’usage de l’outil doit être revu.</p>
+<p>Le client doit pouvoir comparer des services définis, connaître leur prix et savoir qui répond d’une erreur. Les équipes doivent connaître les missions et les possibilités de progression qui leur seront ouvertes. La filière, enfin, doit préserver les parcours par lesquels un débutant acquiert du jugement. L’enjeu est de relier ces trois exigences : un gain réel pour le cabinet, un service dont le client reconnaît l’utilité et des compétences capables d’assurer ce service dans la durée.</p>
+<blockquote>
+<p>Cette note accompagne une recherche en préparation sur l’impact de l’IA dans l’expertise comptable et le consentement à payer des clients pour les services des cabinets.</p>
+</blockquote>
+<div class="footnotes" role="doc-endnotes">
+<hr/>
+<ol>
+<li id="fn:1">
+<p>DGFiP, <a href="https://www.impots.gouv.fr/professionnel/questions/partir-de-quand-suis-je-concerne-par-la-reforme-de-la-facturation">Calendrier de la réforme de la facturation électronique</a>. Réforme française : champ des entreprises assujetties à la TVA. Les PME incluent ici les microentreprises. Calendrier DGFiP consulté le 11 décembre 2026. <a class="footnote-backref" href="#fnref:1" role="doc-backlink">↩︎</a></p>
+</li>
+<li id="fn:2">
+<p>Choi et Xie, <a href="https://onlinelibrary.wiley.com/doi/10.1111/1475-679x.70052">Human + AI in Accounting: Early Evidence from the Field</a>, Journal of Accounting Research (2026). Observations de plateforme : productivité brute, coûts complets non mesurés. <a class="footnote-backref" href="#fnref:2" role="doc-backlink">↩︎</a></p>
+</li>
+<li id="fn:3">
+<p>Choi et Xie (2026), <a href="https://onlinelibrary.wiley.com/doi/10.1111/1475-679x.70052">article cité</a>. Expérience de classement et analyse de l’intervention humaine ; contextes distincts, sans généralisation à tous les cabinets. <a class="footnote-backref" href="#fnref:3" role="doc-backlink">↩︎</a></p>
+</li>
+<li id="fn:4">
+<p>Brynjolfsson, Li et Raymond, <a href="https://arxiv.org/pdf/2304.11771">Generative AI at Work</a>, Quarterly Journal of Economics (2025). Étude du support client, et non de la comptabilité. <a class="footnote-backref" href="#fnref:4" role="doc-backlink">↩︎</a></p>
+</li>
+<li id="fn:5">
+<p>Bastani et al., <a href="https://hamsabastani.github.io/education_llm.pdf">Generative AI Without Guardrails Can Harm Learning</a>, PNAS (2025). Expérience en mathématiques au lycée ; comparaison entre assistance donnant des réponses et assistance guidée. <a class="footnote-backref" href="#fnref:5" role="doc-backlink">↩︎</a></p>
+</li>
+<li id="fn:6">
+<p>OMECA, <a href="https://www.metierscomptabilite.fr/system/files/media/2024-01/20211122-quadrat_atlas_omeca_etude_competences_ec_synthese.pdf">Étude sur les métiers et les compétences dans la branche de l’expertise comptable</a>, synthèse (2021). Investissement des cabinets, logiciels compris, avant la diffusion actuelle de l’IA générative. <a class="footnote-backref" href="#fnref:6" role="doc-backlink">↩︎</a></p>
+</li>
+<li id="fn:7">
+<p>Fedyk et al., <a href="https://link.springer.com/article/10.1007/s11142-022-09697-x">Is Artificial Intelligence Improving the Audit Process?</a>, Review of Accounting Studies (2022). Grands cabinets d’audit américains ; effets différés sur la croissance, non assimilables à des suppressions de postes. <a class="footnote-backref" href="#fnref:7" role="doc-backlink">↩︎</a></p>
+</li>
+<li id="fn:8">
+<p>Law et Shen, <a href="https://pubsonline.informs.org/doi/10.1287/mnsc.2022.04040">How Does Artificial Intelligence Shape Audit Firms?</a>, Management Science (2025). Audit américain : recrutements juniors et intermédiaires, compétences cognitives et relationnelles ; discussion de la robustesse des résultats antérieurs. <a class="footnote-backref" href="#fnref:8" role="doc-backlink">↩︎</a></p>
+</li>
+<li id="fn:9">
+<p>Acemoglu et Restrepo, <a href="https://www.aeaweb.org/articles?id=10.1257/jep.33.2.3">Automation and New Tasks: How Technology Displaces and Reinstates Labor</a>, Journal of Economic Perspectives (2019). Cadre d’analyse des tâches ; aucune prévision d’effectifs pour un cabinet particulier. <a class="footnote-backref" href="#fnref:9" role="doc-backlink">↩︎</a></p>
+</li>
+<li id="fn:10">
+<p>Dulleck, Kerschbamer et Sutter, <a href="https://www.aeaweb.org/articles?id=10.1257/aer.101.2.526">The Economics of Credence Goods</a>, American Economic Review (2011). Expérience sur responsabilité et vérifiabilité ; l’application aux cabinets est une interprétation discutée ici. <a class="footnote-backref" href="#fnref:10" role="doc-backlink">↩︎</a></p>
+</li>
+<li id="fn:11">
+<p>Dufour et Catanese Aubier, <a href="https://www.francenum.gouv.fr/guides-et-conseils/intelligence-artificielle/comprendre-et-adopter-lia/ia-generative-pour-les">IA générative pour les cabinets d’expertise comptables : guide pratique</a>, France Num (2025). Formation, contrôle et accompagnement des professionnels. <a class="footnote-backref" href="#fnref:11" role="doc-backlink">↩︎</a></p>
+</li>
+<li id="fn:12">
+<p>Dulleck, Kerschbamer et Sutter (2011), <a href="https://www.aeaweb.org/articles?id=10.1257/aer.101.2.526">article cité</a>. Les engagements de correction proposés dans cette partie ne sont pas un résultat observé sur les clients des cabinets. <a class="footnote-backref" href="#fnref:12" role="doc-backlink">↩︎</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<nav aria-label="Sujets de la publication" class="pub-tags"><a href="/policy/catalogue/?q=Expertise+comptable#catalogue">Expertise comptable</a><a href="/policy/catalogue/?q=IA#catalogue">IA</a><a href="/policy/catalogue/?q=Formation#catalogue">Formation</a></nav>
+</main>
+<footer class="ek-foot site-footer"><a class="ek-wordmark" href="/">Eric Kilama</a>
+<nav aria-label="Lectures et informations"><a href="/about/">À propos</a><a href="/policy/catalogue/">Toutes les analyses</a><a href="/library/">Bibliothèque de données</a><a href="/index.xml">RSS</a><a href="mailto:kilamaericgabin@yahoo.fr">Contact</a><a href="/trust/">Authenticité et sécurité</a></nav>
+<p>© 2026 Eric Gabin Kilama</p>
+</footer>
+<script>
+(function() {
+  var header = document.querySelector('.site-header');
+  if (!header) return;
+  window.addEventListener('scroll', function() {
+    header.classList.toggle('scrolled', window.scrollY > 40);
+  });
+})();
+</script>
+<script defer="" src="/js/publication-reader.js"></script>
+<script defer="" src="/js/site-continuity.js"></script>
+<script defer="" src="/js/public-document-access.js"></script></body>
+</html>

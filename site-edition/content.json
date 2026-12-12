@@ -958,6 +958,7 @@
   },
   "publication_visuals": {
     "fr": {
+      "/policy/notes/ia-cabinets-comptables/": "<img alt=\"\" class=\"card-note-thumb-img\" decoding=\"async\" height=\"720\" loading=\"lazy\" sizes=\"(max-width: 640px) 90vw, (max-width: 1000px) 45vw, 360px\" src=\"/editorial/illustrations/ia-cabinets-comptables-202612_hu_97684aff9e5c0ec4.webp\" srcset=\"/editorial/illustrations/ia-cabinets-comptables-202612_hu_d5c44f37350363a5.webp 640w, /editorial/illustrations/ia-cabinets-comptables-202612_hu_97684aff9e5c0ec4.webp 1280w\" width=\"1280\"/>",
       "/policy/notes/gigafactories-la-prise-et-le-calendrier/": "<img alt=\"\" class=\"card-note-thumb-img\" decoding=\"async\" height=\"720\" loading=\"lazy\" sizes=\"(max-width: 640px) 90vw, (max-width: 1000px) 45vw, 360px\" src=\"/editorial/illustrations/ia-grid-cutaway-v1_hu_c7725e2e53051ada.webp\" srcset=\"/editorial/illustrations/ia-grid-cutaway-v1_hu_2d47e92551c67ffc.webp 640w, /editorial/illustrations/ia-grid-cutaway-v1_hu_c7725e2e53051ada.webp 1280w\" width=\"1280\"/>",
       "/policy/notes/donnees-climat-reports-charge-preuve/": "<img alt=\"\" class=\"card-note-thumb-img\" decoding=\"async\" height=\"720\" loading=\"lazy\" sizes=\"(max-width: 640px) 90vw, (max-width: 1000px) 45vw, 360px\" src=\"/editorial/illustrations/donnees-climat-reports-charge-preuve-202612_hu_24ff834ecf9a781b.webp\" srcset=\"/editorial/illustrations/donnees-climat-reports-charge-preuve-202612_hu_8233ff6d0ec2aec7.webp 640w, /editorial/illustrations/donnees-climat-reports-charge-preuve-202612_hu_24ff834ecf9a781b.webp 1280w\" width=\"1280\"/>",
       "/policy/notes/mer-rouge-le-risque-a-terre/": "<img alt=\"\" class=\"card-note-thumb-img\" decoding=\"async\" height=\"720\" loading=\"lazy\" sizes=\"(max-width: 640px) 90vw, (max-width: 1000px) 45vw, 360px\" src=\"/editorial/illustrations/mer-rouge-le-risque-a-terre-202612_hu_2d801bfbf2fcbb00.webp\" srcset=\"/editorial/illustrations/mer-rouge-le-risque-a-terre-202612_hu_3f6a634b64f432df.webp 640w, /editorial/illustrations/mer-rouge-le-risque-a-terre-202612_hu_2d801bfbf2fcbb00.webp 1280w\" width=\"1280\"/>",
@@ -1081,6 +1082,7 @@
       "/policy/notes/1100-kenyans-haiti/": "<img alt=\"\" class=\"card-note-thumb-img\" decoding=\"async\" height=\"720\" loading=\"lazy\" sizes=\"(max-width: 640px) 90vw, (max-width: 1000px) 45vw, 360px\" src=\"/editorial/illustrations/catalogue/notes-1100-kenyans-haiti_hu_e1032975b6d629b4.webp\" srcset=\"/editorial/illustrations/catalogue/notes-1100-kenyans-haiti_hu_3a9af5e777b15abc.webp 640w, /editorial/illustrations/catalogue/notes-1100-kenyans-haiti_hu_e1032975b6d629b4.webp 1280w\" width=\"1280\"/>"
     },
     "en": {
+      "/policy/notes/ia-cabinets-comptables/": "<img alt=\"\" class=\"card-note-thumb-img\" decoding=\"async\" height=\"720\" loading=\"lazy\" sizes=\"(max-width: 640px) 90vw, (max-width: 1000px) 45vw, 360px\" src=\"/editorial/illustrations/ia-cabinets-comptables-202612_hu_97684aff9e5c0ec4.webp\" srcset=\"/editorial/illustrations/ia-cabinets-comptables-202612_hu_d5c44f37350363a5.webp 640w, /editorial/illustrations/ia-cabinets-comptables-202612_hu_97684aff9e5c0ec4.webp 1280w\" width=\"1280\"/>",
       "/policy/notes/gigafactories-la-prise-et-le-calendrier/": "<img alt=\"\" class=\"card-note-thumb-img\" decoding=\"async\" height=\"720\" loading=\"lazy\" sizes=\"(max-width: 640px) 90vw, (max-width: 1000px) 45vw, 360px\" src=\"/editorial/illustrations/ia-grid-cutaway-v1_hu_c7725e2e53051ada.webp\" srcset=\"/editorial/illustrations/ia-grid-cutaway-v1_hu_2d47e92551c67ffc.webp 640w, /editorial/illustrations/ia-grid-cutaway-v1_hu_c7725e2e53051ada.webp 1280w\" width=\"1280\"/>",
       "/policy/notes/donnees-climat-reports-charge-preuve/": "<img alt=\"\" class=\"card-note-thumb-img\" decoding=\"async\" height=\"720\" loading=\"lazy\" sizes=\"(max-width: 640px) 90vw, (max-width: 1000px) 45vw, 360px\" src=\"/editorial/illustrations/donnees-climat-reports-charge-preuve-202612_hu_24ff834ecf9a781b.webp\" srcset=\"/editorial/illustrations/donnees-climat-reports-charge-preuve-202612_hu_8233ff6d0ec2aec7.webp 640w, /editorial/illustrations/donnees-climat-reports-charge-preuve-202612_hu_24ff834ecf9a781b.webp 1280w\" width=\"1280\"/>",
       "/policy/notes/mer-rouge-le-risque-a-terre/": "<img alt=\"\" class=\"card-note-thumb-img\" decoding=\"async\" height=\"720\" loading=\"lazy\" sizes=\"(max-width: 640px) 90vw, (max-width: 1000px) 45vw, 360px\" src=\"/editorial/illustrations/mer-rouge-le-risque-a-terre-202612_hu_2d801bfbf2fcbb00.webp\" srcset=\"/editorial/illustrations/mer-rouge-le-risque-a-terre-202612_hu_3f6a634b64f432df.webp 640w, /editorial/illustrations/mer-rouge-le-risque-a-terre-202612_hu_2d801bfbf2fcbb00.webp 1280w\" width=\"1280\"/>",
@@ -1206,6 +1208,16 @@
   },
   "publication_placement_visuals": {
     "fr": {
+      "/policy/notes/ia-cabinets-comptables/": {
+        "default": {
+          "alt": "Un quart de cadran détaché d’une horloge devient une feuille de comptes sur laquelle une main trace une coche rouge.",
+          "caption": "Un quart de cadran détaché d’une horloge devient une feuille de comptes sur laquelle une main trace une coche rouge.",
+          "height": 720,
+          "path": "/editorial/illustrations/ia-cabinets-comptables-202612_hu_97684aff9e5c0ec4.webp",
+          "srcset": "/editorial/illustrations/ia-cabinets-comptables-202612_hu_d5c44f37350363a5.webp 640w, /editorial/illustrations/ia-cabinets-comptables-202612_hu_97684aff9e5c0ec4.webp 1280w",
+          "width": 1280
+        }
+      },
       "/policy/notes/gigafactories-la-prise-et-le-calendrier/": {
         "default": {
           "alt": "Coupe d’un centre de calcul et du raccordement électrique souterrain.",
@@ -2326,6 +2338,16 @@
       }
     },
     "en": {
+      "/policy/notes/ia-cabinets-comptables/": {
+        "default": {
+          "alt": "A quarter of a clock face becomes a ledger sheet on which a hand draws a red tick.",
+          "caption": "A quarter of a clock face becomes a ledger sheet on which a hand draws a red tick.",
+          "height": 720,
+          "path": "/editorial/illustrations/ia-cabinets-comptables-202612_hu_97684aff9e5c0ec4.webp",
+          "srcset": "/editorial/illustrations/ia-cabinets-comptables-202612_hu_d5c44f37350363a5.webp 640w, /editorial/illustrations/ia-cabinets-comptables-202612_hu_97684aff9e5c0ec4.webp 1280w",
+          "width": 1280
+        }
+      },
       "/policy/notes/gigafactories-la-prise-et-le-calendrier/": {
         "default": {
           "alt": "A cutaway data centre and the underground electrical connection on which it depends.",
@@ -3468,6 +3490,23 @@
           "Le nouveau\nchoc chinois.",
           "The new\nChina shock."
         ]
+      },
+      {
+        "id": "ia-cabinets-comptables",
+        "kicker": [
+          "Expertise comptable · IA",
+          "Accountancy · AI"
+        ],
+        "title": [
+          "Cabinets comptables. Que faire du temps gagné grâce à l’IA ?",
+          "How should accountancy firms use the time AI saves?"
+        ],
+        "dek": [
+          "Premiers enseignements de l’introduction de l’IA dans les cabinets : productivité, apprentissage, emploi et valeur du service.",
+          "Early lessons from introducing AI into accountancy firms: productivity, learning, employment and the value of the service."
+        ],
+        "href": "/policy/notes/ia-cabinets-comptables/",
+        "enhref": "/en/policy/notes/ia-cabinets-comptables/"
       },
       {
         "id": "afcra-qui-utilisera-la-note",

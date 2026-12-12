@@ -2,8 +2,18 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>https://erickilama.com/tags/%C3%A9lectricit%C3%A9/</loc>
+    <loc>https://erickilama.com/policy/notes/ia-cabinets-comptables/</loc>
     <lastmod>2026-12-12T00:00:00+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://erickilama.com/en/policy/notes/ia-cabinets-comptables/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="fr"
+                href="https://erickilama.com/policy/notes/ia-cabinets-comptables/"
+                />
   </url><url>
     <loc>https://erickilama.com/</loc>
     <lastmod>2026-12-12T00:00:00+00:00</lastmod>
@@ -18,7 +28,13 @@
                 href="https://erickilama.com/"
                 />
   </url><url>
-    <loc>https://erickilama.com/tags/intelligence-artificielle/</loc>
+    <loc>https://erickilama.com/tags/expertise-comptable/</loc>
+    <lastmod>2026-12-12T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://erickilama.com/tags/formation/</loc>
+    <lastmod>2026-12-12T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://erickilama.com/tags/ia/</loc>
     <lastmod>2026-12-12T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://erickilama.com/policy/</loc>
@@ -34,6 +50,25 @@
                 href="https://erickilama.com/policy/"
                 />
   </url><url>
+    <loc>https://erickilama.com/tags/</loc>
+    <lastmod>2026-12-12T00:00:00+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://erickilama.com/en/tags/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="fr"
+                href="https://erickilama.com/tags/"
+                />
+  </url><url>
+    <loc>https://erickilama.com/tags/%C3%A9lectricit%C3%A9/</loc>
+    <lastmod>2026-12-12T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://erickilama.com/tags/intelligence-artificielle/</loc>
+    <lastmod>2026-12-12T00:00:00+00:00</lastmod>
+  </url><url>
     <loc>https://erickilama.com/tags/politique-industrielle/</loc>
     <lastmod>2026-12-12T00:00:00+00:00</lastmod>
   </url><url>
@@ -48,19 +83,6 @@
                 rel="alternate"
                 hreflang="fr"
                 href="https://erickilama.com/policy/notes/gigafactories-la-prise-et-le-calendrier/"
-                />
-  </url><url>
-    <loc>https://erickilama.com/tags/</loc>
-    <lastmod>2026-12-12T00:00:00+00:00</lastmod>
-    <xhtml:link
-                rel="alternate"
-                hreflang="en"
-                href="https://erickilama.com/en/tags/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="fr"
-                href="https://erickilama.com/tags/"
                 />
   </url><url>
     <loc>https://erickilama.com/policy/notes/donnees-climat-reports-charge-preuve/</loc>
@@ -566,13 +588,7 @@
     <loc>https://erickilama.com/tags/durabilite/</loc>
     <lastmod>2026-07-11T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>https://erickilama.com/tags/expertise-comptable/</loc>
-    <lastmod>2026-07-11T00:00:00+00:00</lastmod>
-  </url><url>
     <loc>https://erickilama.com/tags/flagship/</loc>
-    <lastmod>2026-07-11T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>https://erickilama.com/tags/ia/</loc>
     <lastmod>2026-07-11T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://erickilama.com/policy/notes/avenir-audit-assurance-csrd-durabilite/</loc>

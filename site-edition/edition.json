@@ -4,6 +4,27 @@
   "norms": {
     "articles": [
       {
+        "id": "ia-cabinets-comptables",
+        "kicker": [
+          "Expertise comptable · IA",
+          "Accountancy · AI"
+        ],
+        "title": [
+          "Cabinets comptables. Que faire du temps gagné grâce à l’IA ?",
+          "How should accountancy firms use the time AI saves?"
+        ],
+        "dek": [
+          "Premiers enseignements de l’introduction de l’IA dans les cabinets : productivité, apprentissage, emploi et valeur du service.",
+          "Early lessons from introducing AI into accountancy firms: productivity, learning, employment and the value of the service."
+        ],
+        "href": "/policy/notes/ia-cabinets-comptables/",
+        "enhref": "/en/policy/notes/ia-cabinets-comptables/",
+        "original_title": "Cabinets comptables. Que faire du temps gagné grâce à l’IA ?",
+        "date": "2026-12-12",
+        "full_text_language": "fr",
+        "source_status": "published"
+      },
+      {
         "id": "donnees-climat-reports-charge-preuve",
         "kicker": [
           "Durabilité · Normes",

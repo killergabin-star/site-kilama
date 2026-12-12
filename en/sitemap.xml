@@ -2,10 +2,10 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>https://erickilama.com/en/tags/artificial-intelligence/</loc>
+    <loc>https://erickilama.com/en/tags/accountancy/</loc>
     <lastmod>2026-12-12T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>https://erickilama.com/en/tags/electricity/</loc>
+    <loc>https://erickilama.com/en/tags/ai/</loc>
     <lastmod>2026-12-12T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://erickilama.com/en/</loc>
@@ -21,8 +21,18 @@
                 href="https://erickilama.com/en/"
                 />
   </url><url>
-    <loc>https://erickilama.com/en/tags/industrial-policy/</loc>
+    <loc>https://erickilama.com/en/policy/notes/ia-cabinets-comptables/</loc>
     <lastmod>2026-12-12T00:00:00+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="fr"
+                href="https://erickilama.com/policy/notes/ia-cabinets-comptables/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://erickilama.com/en/policy/notes/ia-cabinets-comptables/"
+                />
   </url><url>
     <loc>https://erickilama.com/en/policy/</loc>
     <lastmod>2026-12-12T00:00:00+00:00</lastmod>
@@ -37,19 +47,6 @@
                 href="https://erickilama.com/en/policy/"
                 />
   </url><url>
-    <loc>https://erickilama.com/en/policy/notes/gigafactories-la-prise-et-le-calendrier/</loc>
-    <lastmod>2026-12-12T00:00:00+00:00</lastmod>
-    <xhtml:link
-                rel="alternate"
-                hreflang="fr"
-                href="https://erickilama.com/policy/notes/gigafactories-la-prise-et-le-calendrier/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="en"
-                href="https://erickilama.com/en/policy/notes/gigafactories-la-prise-et-le-calendrier/"
-                />
-  </url><url>
     <loc>https://erickilama.com/en/tags/</loc>
     <lastmod>2026-12-12T00:00:00+00:00</lastmod>
     <xhtml:link
@@ -61,6 +58,31 @@
                 rel="alternate"
                 hreflang="en"
                 href="https://erickilama.com/en/tags/"
+                />
+  </url><url>
+    <loc>https://erickilama.com/en/tags/training/</loc>
+    <lastmod>2026-12-12T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://erickilama.com/en/tags/artificial-intelligence/</loc>
+    <lastmod>2026-12-12T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://erickilama.com/en/tags/electricity/</loc>
+    <lastmod>2026-12-12T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://erickilama.com/en/tags/industrial-policy/</loc>
+    <lastmod>2026-12-12T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://erickilama.com/en/policy/notes/gigafactories-la-prise-et-le-calendrier/</loc>
+    <lastmod>2026-12-12T00:00:00+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="fr"
+                href="https://erickilama.com/policy/notes/gigafactories-la-prise-et-le-calendrier/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://erickilama.com/en/policy/notes/gigafactories-la-prise-et-le-calendrier/"
                 />
   </url><url>
     <loc>https://erickilama.com/en/policy/notes/donnees-climat-reports-charge-preuve/</loc>
