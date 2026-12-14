@@ -213,3 +213,9 @@
  .pub-reader-header:has(.pub-web-dates) .pub-opening img{height:auto}
  .pub-prose .evidence-chart .evidence-zoom img{max-height:none;object-fit:contain}
 }
+
+/* Ordered authors with their requested professional descriptions. */
+.pub-byline .pub-authors{display:flex;flex-direction:column;gap:.7rem}
+.pub-byline .pub-author{display:block}
+.pub-byline .pub-author-name{font-weight:600}
+.pub-byline .pub-author-role{display:block;font-size:.9rem;line-height:1.45;font-weight:400}
