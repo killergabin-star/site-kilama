@@ -1,0 +1,3731 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="434.16pt" height="706.752pt" viewBox="0 0 434.16 706.752" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-14T21:50:38.610664</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.8, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 706.752 
+L 434.16 706.752 
+L 434.16 -0 
+L 0 -0 
+z
+" style="fill: #f5efdf"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 57.282078 510.631053 
+L 218.826234 510.631053 
+Q 225.979481 510.631053 225.979481 505.468212 
+L 225.979481 274.861322 
+Q 225.979481 269.698482 218.826234 269.698482 
+L 57.282078 269.698482 
+Q 50.128831 269.698482 50.128831 274.861322 
+L 50.128831 505.468212 
+Q 50.128831 510.631053 57.282078 510.631053 
+z
+" clip-path="url(#p47baf7bba1)" style="fill: #e4ebe4"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 239.093766 510.631053 
+L 400.637922 510.631053 
+Q 407.791169 510.631053 407.791169 505.468212 
+L 407.791169 274.861322 
+Q 407.791169 269.698482 400.637922 269.698482 
+L 239.093766 269.698482 
+Q 231.940519 269.698482 231.940519 274.861322 
+L 231.940519 505.468212 
+Q 231.940519 510.631053 239.093766 510.631053 
+z
+" clip-path="url(#p47baf7bba1)" style="fill: #e4ebe4"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 52.513247 190.534922 
+L 68.011948 190.534922 
+Q 70.396364 190.534922 70.396364 188.813976 
+L 70.396364 181.930188 
+Q 70.396364 180.209241 68.011948 180.209241 
+L 52.513247 180.209241 
+Q 50.128831 180.209241 50.128831 181.930188 
+L 50.128831 188.813976 
+Q 50.128831 190.534922 52.513247 190.534922 
+z
+" clip-path="url(#p47baf7bba1)" style="fill: #175463; stroke: #175463; stroke-width: 1.75; stroke-linecap: round"/>
+   </g>
+   <g id="text_1">
+    <!-- Observé -->
+    <g style="fill: #163d48" transform="translate(76.357403 187.969256) scale(0.084 -0.084)">
+     <defs>
+      <path id="EKSansChart-Bold-4f" d="M 2189 -77 
+Q 1626 -77 1200 185 
+Q 774 448 534 934 
+Q 294 1421 294 2106 
+Q 294 2784 534 3264 
+Q 774 3744 1200 3997 
+Q 1626 4250 2189 4250 
+Q 2752 4250 3181 3997 
+Q 3610 3744 3846 3264 
+Q 4083 2784 4083 2106 
+Q 4083 1421 3846 934 
+Q 3610 448 3181 185 
+Q 2752 -77 2189 -77 
+z
+M 2189 736 
+Q 2477 736 2685 905 
+Q 2893 1075 3005 1382 
+Q 3117 1690 3117 2106 
+Q 3117 2522 3005 2819 
+Q 2893 3117 2685 3273 
+Q 2477 3430 2189 3430 
+Q 1907 3430 1696 3273 
+Q 1485 3117 1373 2819 
+Q 1261 2522 1261 2106 
+Q 1261 1690 1373 1382 
+Q 1485 1075 1696 905 
+Q 1907 736 2189 736 
+z
+" transform="scale(0.015625)"/>
+      <path id="EKSansChart-Bold-62" d="M 2080 -77 
+Q 1869 -77 1657 28 
+Q 1446 134 1254 339 
+L 1229 339 
+L 1152 0 
+L 416 0 
+L 416 4486 
+L 1357 4486 
+L 1357 3386 
+L 1331 2899 
+Q 1510 3066 1728 3158 
+Q 1946 3251 2170 3251 
+Q 2554 3251 2835 3052 
+Q 3117 2854 3267 2492 
+Q 3418 2131 3418 1645 
+Q 3418 1101 3226 713 
+Q 3034 326 2730 124 
+Q 2426 -77 2080 -77 
+z
+M 1862 691 
+Q 2022 691 2160 787 
+Q 2298 883 2374 1091 
+Q 2451 1299 2451 1626 
+Q 2451 1914 2390 2102 
+Q 2330 2291 2208 2387 
+Q 2086 2483 1901 2483 
+Q 1760 2483 1629 2416 
+Q 1498 2349 1357 2195 
+L 1357 896 
+Q 1478 787 1612 739 
+Q 1747 691 1862 691 
+z
+" transform="scale(0.015625)"/>
+      <path id="EKSansChart-Bold-73" d="M 1350 -77 
+Q 1037 -77 704 44 
+Q 371 166 134 397 
+L 531 928 
+Q 749 755 963 688 
+Q 1178 621 1376 621 
+Q 1587 621 1683 694 
+Q 1779 768 1779 890 
+Q 1779 998 1692 1068 
+Q 1606 1139 1468 1193 
+Q 1331 1248 1158 1312 
+Q 928 1395 736 1523 
+Q 544 1651 425 1830 
+Q 307 2010 307 2259 
+Q 307 2707 643 2979 
+Q 979 3251 1523 3251 
+Q 1869 3251 2153 3139 
+Q 2438 3027 2643 2848 
+L 2240 2323 
+Q 2067 2445 1894 2499 
+Q 1722 2554 1555 2554 
+Q 1370 2554 1280 2483 
+Q 1190 2413 1190 2304 
+Q 1190 2214 1254 2150 
+Q 1318 2086 1449 2032 
+Q 1581 1978 1779 1914 
+Q 2022 1830 2224 1705 
+Q 2426 1581 2541 1395 
+Q 2656 1210 2656 947 
+Q 2656 659 2505 428 
+Q 2355 198 2067 60 
+Q 1779 -77 1350 -77 
+z
+" transform="scale(0.015625)"/>
+      <path id="EKSansChart-Bold-65" d="M 1837 -77 
+Q 1382 -77 1017 121 
+Q 653 320 441 691 
+Q 230 1062 230 1587 
+Q 230 2106 444 2477 
+Q 659 2848 1004 3049 
+Q 1350 3251 1728 3251 
+Q 2182 3251 2483 3049 
+Q 2784 2848 2931 2502 
+Q 3078 2157 3078 1728 
+Q 3078 1606 3065 1488 
+Q 3053 1370 3040 1299 
+L 960 1299 
+L 947 1952 
+L 2272 1952 
+Q 2272 2202 2150 2365 
+Q 2029 2528 1747 2528 
+Q 1594 2528 1446 2445 
+Q 1299 2362 1203 2157 
+Q 1107 1952 1114 1587 
+Q 1120 1229 1245 1024 
+Q 1370 819 1562 732 
+Q 1754 646 1965 646 
+Q 2150 646 2320 700 
+Q 2490 755 2656 851 
+L 2963 275 
+Q 2726 109 2425 16 
+Q 2125 -77 1837 -77 
+z
+" transform="scale(0.015625)"/>
+      <path id="EKSansChart-Bold-72" d="M 416 0 
+L 416 3174 
+L 1184 3174 
+L 1248 2618 
+L 1274 2618 
+Q 1446 2938 1686 3094 
+Q 1926 3251 2176 3251 
+Q 2310 3251 2400 3235 
+Q 2490 3219 2554 3187 
+L 2374 2387 
+Q 2298 2406 2227 2416 
+Q 2157 2426 2054 2426 
+Q 1875 2426 1680 2298 
+Q 1485 2170 1357 1843 
+L 1357 0 
+L 416 0 
+z
+" transform="scale(0.015625)"/>
+      <path id="EKSansChart-Bold-76" d="M 1146 0 
+L 77 3174 
+L 1024 3174 
+L 1434 1677 
+Q 1498 1440 1558 1197 
+Q 1619 954 1683 698 
+L 1709 698 
+Q 1766 954 1830 1197 
+Q 1894 1440 1952 1677 
+L 2368 3174 
+L 3270 3174 
+L 2234 0 
+L 1146 0 
+z
+" transform="scale(0.015625)"/>
+      <path id="EKSansChart-Bold-e9" d="M 1837 -77 
+Q 1382 -77 1017 121 
+Q 653 320 441 691 
+Q 230 1062 230 1587 
+Q 230 2106 444 2477 
+Q 659 2848 1004 3049 
+Q 1350 3251 1728 3251 
+Q 2182 3251 2483 3049 
+Q 2784 2848 2931 2502 
+Q 3078 2157 3078 1728 
+Q 3078 1606 3065 1488 
+Q 3053 1370 3040 1299 
+L 960 1299 
+L 947 1952 
+L 2272 1952 
+Q 2272 2202 2150 2365 
+Q 2029 2528 1747 2528 
+Q 1594 2528 1446 2445 
+Q 1299 2362 1203 2157 
+Q 1107 1952 1114 1587 
+Q 1120 1229 1245 1024 
+Q 1370 819 1562 732 
+Q 1754 646 1965 646 
+Q 2150 646 2320 700 
+Q 2490 755 2656 851 
+L 2963 275 
+Q 2726 109 2425 16 
+Q 2125 -77 1837 -77 
+z
+M 1162 3648 
+L 1898 4819 
+L 2890 4819 
+L 2941 4717 
+L 1878 3648 
+L 1162 3648 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#EKSansChart-Bold-4f"/>
+     <use xlink:href="#EKSansChart-Bold-62" transform="translate(68.399994 0)"/>
+     <use xlink:href="#EKSansChart-Bold-73" transform="translate(125.699982 0)"/>
+     <use xlink:href="#EKSansChart-Bold-65" transform="translate(169.999969 0)"/>
+     <use xlink:href="#EKSansChart-Bold-72" transform="translate(221.799957 0)"/>
+     <use xlink:href="#EKSansChart-Bold-76" transform="translate(261.599945 0)"/>
+     <use xlink:href="#EKSansChart-Bold-e9" transform="translate(313.899933 0)"/>
+    </g>
+   </g>
+   <g id="patch_5">
+    <path d="M 147.88987 190.534922 
+L 163.388571 190.534922 
+Q 165.772987 190.534922 165.772987 188.813976 
+L 165.772987 181.930188 
+Q 165.772987 180.209241 163.388571 180.209241 
+L 147.88987 180.209241 
+Q 145.505455 180.209241 145.505455 181.930188 
+L 145.505455 188.813976 
+Q 145.505455 190.534922 147.88987 190.534922 
+z
+" clip-path="url(#p47baf7bba1)" style="fill: #f1d9a6; stroke: #9a6724; stroke-width: 1.75; stroke-linecap: round"/>
+   </g>
+   <g id="text_2">
+    <!-- Fragilité -->
+    <g style="fill: #163d48" transform="translate(171.734026 188.07885) scale(0.084 -0.084)">
+     <defs>
+      <path id="EKSansChart-Bold-46" d="M 493 0 
+L 493 4173 
+L 3123 4173 
+L 3123 3379 
+L 1434 3379 
+L 1434 2413 
+L 2880 2413 
+L 2880 1619 
+L 1434 1619 
+L 1434 0 
+L 493 0 
+z
+" transform="scale(0.015625)"/>
+      <path id="EKSansChart-Bold-61" d="M 1216 -77 
+Q 928 -77 713 51 
+Q 499 179 384 396 
+Q 269 614 269 883 
+Q 269 1395 691 1673 
+Q 1114 1952 2054 2048 
+Q 2048 2189 1993 2288 
+Q 1939 2387 1830 2441 
+Q 1722 2496 1555 2496 
+Q 1357 2496 1152 2425 
+Q 947 2355 710 2221 
+L 378 2835 
+Q 582 2963 800 3056 
+Q 1018 3149 1251 3200 
+Q 1485 3251 1734 3251 
+Q 2144 3251 2422 3094 
+Q 2701 2938 2848 2621 
+Q 2995 2304 2995 1811 
+L 2995 0 
+L 2227 0 
+L 2163 326 
+L 2138 326 
+Q 1933 147 1709 35 
+Q 1485 -77 1216 -77 
+z
+M 1530 659 
+Q 1690 659 1811 729 
+Q 1933 800 2054 922 
+L 2054 1459 
+Q 1722 1414 1526 1344 
+Q 1331 1274 1251 1174 
+Q 1171 1075 1171 954 
+Q 1171 806 1270 732 
+Q 1370 659 1530 659 
+z
+" transform="scale(0.015625)"/>
+      <path id="EKSansChart-Bold-67" d="M 1549 -1350 
+Q 1178 -1350 874 -1264 
+Q 570 -1178 394 -1002 
+Q 218 -826 218 -544 
+Q 218 -346 336 -186 
+Q 454 -26 672 96 
+L 672 122 
+Q 550 205 464 336 
+Q 378 467 378 659 
+Q 378 832 480 989 
+Q 582 1146 736 1254 
+L 736 1280 
+Q 563 1395 435 1612 
+Q 307 1830 307 2106 
+Q 307 2483 492 2739 
+Q 678 2995 979 3123 
+Q 1280 3251 1619 3251 
+Q 1754 3251 1878 3232 
+Q 2003 3213 2112 3174 
+L 3270 3174 
+L 3270 2490 
+L 2739 2490 
+L 2739 2464 
+Q 2803 2381 2835 2281 
+Q 2867 2182 2867 2061 
+Q 2867 1702 2700 1468 
+Q 2534 1235 2249 1120 
+Q 1965 1005 1619 1005 
+Q 1536 1005 1440 1021 
+Q 1344 1037 1235 1069 
+Q 1178 1018 1149 966 
+Q 1120 915 1120 832 
+Q 1120 717 1229 656 
+Q 1338 595 1600 595 
+L 2112 595 
+Q 2701 595 3011 406 
+Q 3322 218 3322 -211 
+Q 3322 -538 3104 -797 
+Q 2886 -1056 2489 -1203 
+Q 2093 -1350 1549 -1350 
+z
+M 1619 1574 
+Q 1747 1574 1843 1635 
+Q 1939 1696 1996 1811 
+Q 2054 1926 2054 2106 
+Q 2054 2362 1929 2490 
+Q 1805 2618 1619 2618 
+Q 1434 2618 1309 2490 
+Q 1184 2362 1184 2106 
+Q 1184 1926 1245 1811 
+Q 1306 1696 1402 1635 
+Q 1498 1574 1619 1574 
+z
+M 1696 -762 
+Q 1907 -762 2070 -710 
+Q 2234 -659 2330 -569 
+Q 2426 -480 2426 -371 
+Q 2426 -218 2298 -170 
+Q 2170 -122 1939 -122 
+L 1613 -122 
+Q 1446 -122 1347 -112 
+Q 1248 -102 1165 -83 
+Q 1075 -160 1033 -233 
+Q 992 -307 992 -397 
+Q 992 -576 1187 -669 
+Q 1382 -762 1696 -762 
+z
+" transform="scale(0.015625)"/>
+      <path id="EKSansChart-Bold-69" d="M 416 0 
+L 416 3174 
+L 1357 3174 
+L 1357 0 
+L 416 0 
+z
+M 880 3642 
+Q 643 3642 496 3776 
+Q 349 3910 349 4134 
+Q 349 4358 496 4492 
+Q 643 4627 880 4627 
+Q 1117 4627 1264 4492 
+Q 1411 4358 1411 4134 
+Q 1411 3910 1264 3776 
+Q 1117 3642 880 3642 
+z
+" transform="scale(0.015625)"/>
+      <path id="EKSansChart-Bold-6c" d="M 1280 -70 
+Q 960 -70 771 61 
+Q 582 192 499 432 
+Q 416 672 416 992 
+L 416 4480 
+L 1357 4480 
+L 1357 954 
+Q 1357 800 1411 745 
+Q 1466 691 1530 691 
+Q 1555 691 1577 694 
+Q 1600 698 1638 704 
+L 1754 6 
+Q 1677 -26 1558 -48 
+Q 1440 -70 1280 -70 
+z
+" transform="scale(0.015625)"/>
+      <path id="EKSansChart-Bold-74" d="M 1638 -70 
+Q 1050 -70 794 272 
+Q 538 614 538 1158 
+L 538 2438 
+L 109 2438 
+L 109 3136 
+L 595 3174 
+L 704 4147 
+L 1485 4147 
+L 1485 3174 
+L 2246 3174 
+L 2246 2438 
+L 1485 2438 
+L 1485 1171 
+Q 1485 902 1597 784 
+Q 1709 666 1894 666 
+Q 1971 666 2048 678 
+Q 2125 691 2195 717 
+L 2349 58 
+Q 2227 6 2044 -32 
+Q 1862 -70 1638 -70 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#EKSansChart-Bold-46"/>
+     <use xlink:href="#EKSansChart-Bold-72" transform="translate(52.399994 0)"/>
+     <use xlink:href="#EKSansChart-Bold-61" transform="translate(92.199982 0)"/>
+     <use xlink:href="#EKSansChart-Bold-67" transform="translate(144.899979 0)"/>
+     <use xlink:href="#EKSansChart-Bold-69" transform="translate(198.299973 0)"/>
+     <use xlink:href="#EKSansChart-Bold-6c" transform="translate(225.899963 0)"/>
+     <use xlink:href="#EKSansChart-Bold-69" transform="translate(254.499954 0)"/>
+     <use xlink:href="#EKSansChart-Bold-74" transform="translate(282.099945 0)"/>
+     <use xlink:href="#EKSansChart-Bold-e9" transform="translate(320.399933 0)"/>
+    </g>
+   </g>
+   <g id="patch_6">
+    <path d="M 305.857403 190.534922 
+L 321.356104 190.534922 
+Q 323.740519 190.534922 323.740519 188.813976 
+L 323.740519 181.930188 
+Q 323.740519 180.209241 321.356104 180.209241 
+L 305.857403 180.209241 
+Q 303.472987 180.209241 303.472987 181.930188 
+L 303.472987 188.813976 
+Q 303.472987 190.534922 305.857403 190.534922 
+z
+" clip-path="url(#p47baf7bba1)" style="fill: #f5efdf; stroke-dasharray: 7,5.25; stroke-dashoffset: 0; stroke: #52656b; stroke-width: 1.75; stroke-linecap: round"/>
+   </g>
+   <g id="text_3">
+    <!-- Non constaté -->
+    <g style="fill: #163d48" transform="translate(329.701558 187.969256) scale(0.084 -0.084)">
+     <defs>
+      <path id="EKSansChart-Bold-4e" d="M 493 0 
+L 493 4173 
+L 1478 4173 
+L 2547 2118 
+Q 2662 1907 2761 1667 
+Q 2861 1427 2957 1178 
+L 2982 1178 
+Q 2950 1517 2905 1920 
+Q 2861 2323 2861 2694 
+L 2861 4173 
+L 3763 4173 
+L 3763 0 
+L 2778 0 
+L 1709 2054 
+Q 1600 2266 1494 2509 
+Q 1389 2752 1293 2995 
+L 1267 2995 
+Q 1306 2650 1350 2250 
+Q 1395 1850 1395 1478 
+L 1395 0 
+L 493 0 
+z
+" transform="scale(0.015625)"/>
+      <path id="EKSansChart-Bold-6f" d="M 1779 -77 
+Q 1376 -77 1024 118 
+Q 672 314 451 688 
+Q 230 1062 230 1587 
+Q 230 2112 451 2486 
+Q 672 2861 1024 3056 
+Q 1376 3251 1779 3251 
+Q 2176 3251 2528 3056 
+Q 2880 2861 3101 2486 
+Q 3322 2112 3322 1587 
+Q 3322 1062 3101 688 
+Q 2880 314 2528 118 
+Q 2176 -77 1779 -77 
+z
+M 1779 685 
+Q 1971 685 2102 793 
+Q 2234 902 2298 1107 
+Q 2362 1312 2362 1587 
+Q 2362 1862 2298 2067 
+Q 2234 2272 2102 2381 
+Q 1971 2490 1779 2490 
+Q 1581 2490 1453 2381 
+Q 1325 2272 1261 2067 
+Q 1197 1862 1197 1587 
+Q 1197 1312 1261 1107 
+Q 1325 902 1453 793 
+Q 1581 685 1779 685 
+z
+" transform="scale(0.015625)"/>
+      <path id="EKSansChart-Bold-6e" d="M 416 0 
+L 416 3174 
+L 1184 3174 
+L 1248 2771 
+L 1274 2771 
+Q 1472 2970 1721 3110 
+Q 1971 3251 2291 3251 
+Q 2816 3251 3046 2908 
+Q 3277 2566 3277 1971 
+L 3277 0 
+L 2336 0 
+L 2336 1850 
+Q 2336 2195 2243 2323 
+Q 2150 2451 1946 2451 
+Q 1766 2451 1638 2371 
+Q 1510 2291 1357 2144 
+L 1357 0 
+L 416 0 
+z
+" transform="scale(0.015625)"/>
+      <path id="EKSansChart-Bold-20" transform="scale(0.015625)"/>
+      <path id="EKSansChart-Bold-63" d="M 1818 -77 
+Q 1370 -77 1008 121 
+Q 646 320 438 691 
+Q 230 1062 230 1587 
+Q 230 2112 460 2483 
+Q 691 2854 1068 3052 
+Q 1446 3251 1882 3251 
+Q 2176 3251 2409 3158 
+Q 2643 3066 2810 2912 
+L 2368 2330 
+Q 2285 2400 2179 2445 
+Q 2074 2490 1939 2490 
+Q 1715 2490 1548 2381 
+Q 1382 2272 1286 2067 
+Q 1190 1862 1190 1587 
+Q 1190 1312 1286 1107 
+Q 1382 902 1545 793 
+Q 1709 685 1914 685 
+Q 2074 685 2214 742 
+Q 2355 800 2477 890 
+L 2848 314 
+Q 2650 134 2381 28 
+Q 2112 -77 1818 -77 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#EKSansChart-Bold-4e"/>
+     <use xlink:href="#EKSansChart-Bold-6f" transform="translate(66.499985 0)"/>
+     <use xlink:href="#EKSansChart-Bold-6e" transform="translate(121.999969 0)"/>
+     <use xlink:href="#EKSansChart-Bold-20" transform="translate(179.199966 0)"/>
+     <use xlink:href="#EKSansChart-Bold-63" transform="translate(199.199951 0)"/>
+     <use xlink:href="#EKSansChart-Bold-6f" transform="translate(245.999939 0)"/>
+     <use xlink:href="#EKSansChart-Bold-6e" transform="translate(301.499924 0)"/>
+     <use xlink:href="#EKSansChart-Bold-73" transform="translate(358.699921 0)"/>
+     <use xlink:href="#EKSansChart-Bold-74" transform="translate(402.999908 0)"/>
+     <use xlink:href="#EKSansChart-Bold-61" transform="translate(441.299896 0)"/>
+     <use xlink:href="#EKSansChart-Bold-74" transform="translate(493.999893 0)"/>
+     <use xlink:href="#EKSansChart-Bold-e9" transform="translate(532.299881 0)"/>
+    </g>
+   </g>
+   <g id="patch_7">
+    <path d="M 127.622338 254.640196 
+L 330.297662 254.640196 
+Q 336.258701 254.640196 336.258701 250.337829 
+L 336.258701 205.162971 
+Q 336.258701 200.860604 330.297662 200.860604 
+L 127.622338 200.860604 
+Q 121.661299 200.860604 121.661299 205.162971 
+L 121.661299 250.337829 
+Q 121.661299 254.640196 127.622338 254.640196 
+z
+" clip-path="url(#p47baf7bba1)" style="fill: #175463; stroke: #175463; stroke-width: 2; stroke-linecap: round"/>
+   </g>
+   <g id="text_4">
+    <!-- CHAÎNE PRIVÉE -->
+    <g style="fill: #9a6724" transform="translate(111.905875 284.789764) scale(0.078 -0.078)">
+     <defs>
+      <path id="EKSansChart-Bold-43" d="M 2259 -77 
+Q 1722 -77 1277 163 
+Q 832 403 563 883 
+Q 294 1363 294 2061 
+Q 294 2579 451 2985 
+Q 608 3392 883 3673 
+Q 1158 3955 1513 4102 
+Q 1869 4250 2266 4250 
+Q 2669 4250 2989 4090 
+Q 3309 3930 3520 3706 
+L 3021 3136 
+Q 2867 3283 2688 3356 
+Q 2509 3430 2285 3430 
+Q 2010 3430 1776 3267 
+Q 1542 3104 1401 2803 
+Q 1261 2502 1261 2093 
+Q 1261 1664 1395 1360 
+Q 1530 1056 1770 896 
+Q 2010 736 2323 736 
+Q 2566 736 2758 838 
+Q 2950 941 3098 1082 
+L 3571 525 
+Q 3302 224 2976 73 
+Q 2650 -77 2259 -77 
+z
+" transform="scale(0.015625)"/>
+      <path id="EKSansChart-Bold-48" d="M 493 0 
+L 493 4173 
+L 1434 4173 
+L 1434 2566 
+L 2874 2566 
+L 2874 4173 
+L 3821 4173 
+L 3821 0 
+L 2874 0 
+L 2874 1741 
+L 1434 1741 
+L 1434 0 
+L 493 0 
+z
+" transform="scale(0.015625)"/>
+      <path id="EKSansChart-Bold-41" d="M -38 0 
+L 1267 4173 
+L 2394 4173 
+L 3706 0 
+L 2707 0 
+L 2163 2112 
+Q 2074 2426 1990 2778 
+Q 1907 3130 1824 3456 
+L 1798 3456 
+Q 1728 3130 1645 2778 
+Q 1562 2426 1472 2112 
+L 922 0 
+L -38 0 
+z
+M 819 992 
+L 819 1728 
+L 2829 1728 
+L 2829 992 
+L 819 992 
+z
+" transform="scale(0.015625)"/>
+      <path id="EKSansChart-Bold-ce" d="M 493 0 
+L 493 4173 
+L 1434 4173 
+L 1434 0 
+L 493 0 
+z
+M -355 4493 
+L 490 5472 
+L 1462 5472 
+L 2307 4493 
+L 1584 4493 
+L 989 4941 
+L 963 4941 
+L 368 4493 
+L -355 4493 
+z
+" transform="scale(0.015625)"/>
+      <path id="EKSansChart-Bold-45" d="M 493 0 
+L 493 4173 
+L 3104 4173 
+L 3104 3379 
+L 1434 3379 
+L 1434 2541 
+L 2854 2541 
+L 2854 1754 
+L 1434 1754 
+L 1434 794 
+L 3168 794 
+L 3168 0 
+L 493 0 
+z
+" transform="scale(0.015625)"/>
+      <path id="EKSansChart-Bold-50" d="M 493 0 
+L 493 4173 
+L 1926 4173 
+Q 2387 4173 2761 4048 
+Q 3136 3923 3360 3628 
+Q 3584 3334 3584 2829 
+Q 3584 2342 3360 2028 
+Q 3136 1715 2765 1564 
+Q 2394 1414 1952 1414 
+L 1434 1414 
+L 1434 0 
+L 493 0 
+z
+M 1434 2163 
+L 1894 2163 
+Q 2285 2163 2473 2336 
+Q 2662 2509 2662 2829 
+Q 2662 3162 2457 3293 
+Q 2253 3424 1869 3424 
+L 1434 3424 
+L 1434 2163 
+z
+" transform="scale(0.015625)"/>
+      <path id="EKSansChart-Bold-52" d="M 493 0 
+L 493 4173 
+L 1997 4173 
+Q 2438 4173 2803 4054 
+Q 3168 3936 3385 3651 
+Q 3603 3366 3603 2874 
+Q 3603 2394 3385 2093 
+Q 3168 1792 2803 1648 
+Q 2438 1504 1997 1504 
+L 1434 1504 
+L 1434 0 
+L 493 0 
+z
+M 1434 2253 
+L 1920 2253 
+Q 2291 2253 2486 2409 
+Q 2682 2566 2682 2874 
+Q 2682 3181 2486 3302 
+Q 2291 3424 1920 3424 
+L 1434 3424 
+L 1434 2253 
+z
+M 2752 0 
+L 1824 1747 
+L 2477 2355 
+L 3808 0 
+L 2752 0 
+z
+" transform="scale(0.015625)"/>
+      <path id="EKSansChart-Bold-49" d="M 493 0 
+L 493 4173 
+L 1434 4173 
+L 1434 0 
+L 493 0 
+z
+" transform="scale(0.015625)"/>
+      <path id="EKSansChart-Bold-56" d="M 1190 0 
+L -45 4173 
+L 954 4173 
+L 1427 2227 
+Q 1485 2003 1539 1779 
+Q 1594 1555 1648 1337 
+Q 1702 1120 1766 890 
+L 1792 890 
+Q 1850 1120 1901 1337 
+Q 1952 1555 2009 1779 
+Q 2067 2003 2125 2227 
+L 2643 4173 
+L 3603 4173 
+L 2323 0 
+L 1190 0 
+z
+" transform="scale(0.015625)"/>
+      <path id="EKSansChart-Bold-c9" d="M 493 0 
+L 493 4173 
+L 3104 4173 
+L 3104 3379 
+L 1434 3379 
+L 1434 2541 
+L 2854 2541 
+L 2854 1754 
+L 1434 1754 
+L 1434 794 
+L 3168 794 
+L 3168 0 
+L 493 0 
+z
+M 1306 4493 
+L 2093 5472 
+L 3149 5472 
+L 3206 5370 
+L 2080 4493 
+L 1306 4493 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#EKSansChart-Bold-43"/>
+     <use xlink:href="#EKSansChart-Bold-48" transform="translate(58.199997 0)"/>
+     <use xlink:href="#EKSansChart-Bold-41" transform="translate(125.599991 0)"/>
+     <use xlink:href="#EKSansChart-Bold-ce" transform="translate(182.899979 0)"/>
+     <use xlink:href="#EKSansChart-Bold-4e" transform="translate(212.999969 0)"/>
+     <use xlink:href="#EKSansChart-Bold-45" transform="translate(279.499954 0)"/>
+     <use xlink:href="#EKSansChart-Bold-20" transform="translate(334.299942 0)"/>
+     <use xlink:href="#EKSansChart-Bold-50" transform="translate(354.299927 0)"/>
+     <use xlink:href="#EKSansChart-Bold-52" transform="translate(413.899918 0)"/>
+     <use xlink:href="#EKSansChart-Bold-49" transform="translate(475.199905 0)"/>
+     <use xlink:href="#EKSansChart-Bold-56" transform="translate(505.299896 0)"/>
+     <use xlink:href="#EKSansChart-Bold-c9" transform="translate(560.899887 0)"/>
+     <use xlink:href="#EKSansChart-Bold-45" transform="translate(615.699875 0)"/>
+    </g>
+    <!-- délais et refinancement -->
+    <g style="fill: #9a6724" transform="translate(97.315609 293.050451) scale(0.078 -0.078)">
+     <defs>
+      <path id="EKSansChart-Bold-64" d="M 1549 -77 
+Q 960 -77 605 368 
+Q 250 813 250 1587 
+Q 250 2106 438 2477 
+Q 627 2848 931 3049 
+Q 1235 3251 1568 3251 
+Q 1830 3251 2009 3161 
+Q 2189 3072 2349 2918 
+L 2310 3405 
+L 2310 4486 
+L 3251 4486 
+L 3251 0 
+L 2483 0 
+L 2419 314 
+L 2394 314 
+Q 2227 147 2003 35 
+Q 1779 -77 1549 -77 
+z
+M 1792 691 
+Q 1946 691 2074 755 
+Q 2202 819 2310 979 
+L 2310 2278 
+Q 2189 2394 2054 2438 
+Q 1920 2483 1786 2483 
+Q 1632 2483 1504 2387 
+Q 1376 2291 1296 2096 
+Q 1216 1901 1216 1600 
+Q 1216 1133 1369 912 
+Q 1523 691 1792 691 
+z
+" transform="scale(0.015625)"/>
+      <path id="EKSansChart-Bold-66" d="M 576 0 
+L 576 3341 
+Q 576 3680 688 3955 
+Q 800 4230 1059 4396 
+Q 1318 4563 1747 4563 
+Q 1946 4563 2112 4524 
+Q 2278 4486 2381 4448 
+L 2195 3776 
+Q 2035 3821 1882 3821 
+Q 1709 3821 1613 3715 
+Q 1517 3610 1517 3366 
+L 1517 0 
+L 576 0 
+z
+M 109 2438 
+L 109 3136 
+L 640 3174 
+L 2086 3174 
+L 2086 2438 
+L 109 2438 
+z
+" transform="scale(0.015625)"/>
+      <path id="EKSansChart-Bold-6d" d="M 416 0 
+L 416 3174 
+L 1184 3174 
+L 1248 2765 
+L 1274 2765 
+Q 1466 2963 1693 3107 
+Q 1920 3251 2234 3251 
+Q 2573 3251 2784 3113 
+Q 2995 2976 3110 2720 
+Q 3322 2938 3558 3094 
+Q 3795 3251 4109 3251 
+Q 4627 3251 4864 2908 
+Q 5101 2566 5101 1971 
+L 5101 0 
+L 4160 0 
+L 4160 1850 
+Q 4160 2195 4067 2323 
+Q 3974 2451 3770 2451 
+Q 3648 2451 3513 2377 
+Q 3379 2304 3226 2144 
+L 3226 0 
+L 2285 0 
+L 2285 1850 
+Q 2285 2195 2192 2323 
+Q 2099 2451 1894 2451 
+Q 1651 2451 1357 2144 
+L 1357 0 
+L 416 0 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#EKSansChart-Bold-64"/>
+     <use xlink:href="#EKSansChart-Bold-e9" transform="translate(57.299988 0)"/>
+     <use xlink:href="#EKSansChart-Bold-6c" transform="translate(109.099976 0)"/>
+     <use xlink:href="#EKSansChart-Bold-61" transform="translate(137.699966 0)"/>
+     <use xlink:href="#EKSansChart-Bold-69" transform="translate(190.399963 0)"/>
+     <use xlink:href="#EKSansChart-Bold-73" transform="translate(217.999954 0)"/>
+     <use xlink:href="#EKSansChart-Bold-20" transform="translate(262.299942 0)"/>
+     <use xlink:href="#EKSansChart-Bold-65" transform="translate(282.299927 0)"/>
+     <use xlink:href="#EKSansChart-Bold-74" transform="translate(334.099915 0)"/>
+     <use xlink:href="#EKSansChart-Bold-20" transform="translate(372.399902 0)"/>
+     <use xlink:href="#EKSansChart-Bold-72" transform="translate(392.399887 0)"/>
+     <use xlink:href="#EKSansChart-Bold-65" transform="translate(432.199875 0)"/>
+     <use xlink:href="#EKSansChart-Bold-66" transform="translate(483.999863 0)"/>
+     <use xlink:href="#EKSansChart-Bold-69" transform="translate(518.099854 0)"/>
+     <use xlink:href="#EKSansChart-Bold-6e" transform="translate(545.699844 0)"/>
+     <use xlink:href="#EKSansChart-Bold-61" transform="translate(602.899841 0)"/>
+     <use xlink:href="#EKSansChart-Bold-6e" transform="translate(655.599838 0)"/>
+     <use xlink:href="#EKSansChart-Bold-63" transform="translate(712.799835 0)"/>
+     <use xlink:href="#EKSansChart-Bold-65" transform="translate(759.599823 0)"/>
+     <use xlink:href="#EKSansChart-Bold-6d" transform="translate(811.399811 0)"/>
+     <use xlink:href="#EKSansChart-Bold-65" transform="translate(897.099792 0)"/>
+     <use xlink:href="#EKSansChart-Bold-6e" transform="translate(948.89978 0)"/>
+     <use xlink:href="#EKSansChart-Bold-74" transform="translate(1006.099777 0)"/>
+    </g>
+   </g>
+   <g id="text_5">
+    <!-- CHAÎNE PUBLIQUE -->
+    <g style="fill: #9a6724" transform="translate(288.178954 285.276959) scale(0.078 -0.078)">
+     <defs>
+      <path id="EKSansChart-Bold-55" d="M 2138 -77 
+Q 1728 -77 1417 35 
+Q 1107 147 896 387 
+Q 685 627 576 998 
+Q 467 1370 467 1882 
+L 467 4173 
+L 1414 4173 
+L 1414 1786 
+Q 1414 1395 1497 1168 
+Q 1581 941 1741 838 
+Q 1901 736 2138 736 
+Q 2368 736 2534 838 
+Q 2701 941 2787 1168 
+Q 2874 1395 2874 1786 
+L 2874 4173 
+L 3782 4173 
+L 3782 1882 
+Q 3782 1370 3676 998 
+Q 3571 627 3363 387 
+Q 3155 147 2848 35 
+Q 2541 -77 2138 -77 
+z
+" transform="scale(0.015625)"/>
+      <path id="EKSansChart-Bold-42" d="M 493 0 
+L 493 4173 
+L 1920 4173 
+Q 2355 4173 2704 4080 
+Q 3053 3987 3254 3760 
+Q 3456 3533 3456 3136 
+Q 3456 2822 3315 2576 
+Q 3174 2330 2912 2234 
+L 2912 2208 
+Q 3264 2131 3462 1904 
+Q 3661 1677 3661 1274 
+Q 3661 832 3443 550 
+Q 3226 269 2858 134 
+Q 2490 0 2042 0 
+L 493 0 
+z
+M 1434 2502 
+L 1875 2502 
+Q 2221 2502 2377 2636 
+Q 2534 2771 2534 2995 
+Q 2534 3238 2374 3340 
+Q 2214 3443 1882 3443 
+L 1434 3443 
+L 1434 2502 
+z
+M 1434 730 
+L 1965 730 
+Q 2349 730 2544 867 
+Q 2739 1005 2739 1293 
+Q 2739 1562 2544 1683 
+Q 2349 1805 1965 1805 
+L 1434 1805 
+L 1434 730 
+z
+" transform="scale(0.015625)"/>
+      <path id="EKSansChart-Bold-4c" d="M 493 0 
+L 493 4173 
+L 1434 4173 
+L 1434 794 
+L 3085 794 
+L 3085 0 
+L 493 0 
+z
+" transform="scale(0.015625)"/>
+      <path id="EKSansChart-Bold-51" d="M 2189 -77 
+Q 1626 -77 1200 185 
+Q 774 448 534 934 
+Q 294 1421 294 2106 
+Q 294 2784 534 3264 
+Q 774 3744 1200 3997 
+Q 1626 4250 2189 4250 
+Q 2752 4250 3177 3997 
+Q 3603 3744 3843 3264 
+Q 4083 2784 4083 2106 
+Q 4083 1421 3843 934 
+Q 3603 448 3177 185 
+Q 2752 -77 2189 -77 
+z
+M 2189 691 
+Q 2477 691 2685 860 
+Q 2893 1030 3005 1344 
+Q 3117 1658 3117 2106 
+Q 3117 2522 3005 2819 
+Q 2893 3117 2685 3277 
+Q 2477 3437 2189 3437 
+Q 1907 3437 1696 3277 
+Q 1485 3117 1373 2819 
+Q 1261 2522 1261 2106 
+Q 1261 1658 1373 1344 
+Q 1485 1030 1696 860 
+Q 1907 691 2189 691 
+z
+M 3565 -1165 
+Q 2880 -1165 2413 -825 
+Q 1946 -486 1728 32 
+L 2688 128 
+Q 2765 -70 2925 -188 
+Q 3085 -307 3280 -358 
+Q 3475 -410 3674 -410 
+Q 3808 -410 3926 -390 
+Q 4045 -371 4134 -346 
+L 4301 -1024 
+Q 4192 -1082 4000 -1123 
+Q 3808 -1165 3565 -1165 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#EKSansChart-Bold-43"/>
+     <use xlink:href="#EKSansChart-Bold-48" transform="translate(58.199997 0)"/>
+     <use xlink:href="#EKSansChart-Bold-41" transform="translate(125.599991 0)"/>
+     <use xlink:href="#EKSansChart-Bold-ce" transform="translate(182.899979 0)"/>
+     <use xlink:href="#EKSansChart-Bold-4e" transform="translate(212.999969 0)"/>
+     <use xlink:href="#EKSansChart-Bold-45" transform="translate(279.499954 0)"/>
+     <use xlink:href="#EKSansChart-Bold-20" transform="translate(334.299942 0)"/>
+     <use xlink:href="#EKSansChart-Bold-50" transform="translate(354.299927 0)"/>
+     <use xlink:href="#EKSansChart-Bold-55" transform="translate(413.899918 0)"/>
+     <use xlink:href="#EKSansChart-Bold-42" transform="translate(480.399902 0)"/>
+     <use xlink:href="#EKSansChart-Bold-4c" transform="translate(540.899887 0)"/>
+     <use xlink:href="#EKSansChart-Bold-49" transform="translate(592.699875 0)"/>
+     <use xlink:href="#EKSansChart-Bold-51" transform="translate(622.799866 0)"/>
+     <use xlink:href="#EKSansChart-Bold-55" transform="translate(691.19986 0)"/>
+     <use xlink:href="#EKSansChart-Bold-45" transform="translate(757.699844 0)"/>
+    </g>
+    <!-- budget et demande -->
+    <g style="fill: #9a6724" transform="translate(286.373375 293.546787) scale(0.078 -0.078)">
+     <defs>
+      <path id="EKSansChart-Bold-75" d="M 1370 -77 
+Q 851 -77 617 265 
+Q 384 608 384 1203 
+L 384 3174 
+L 1325 3174 
+L 1325 1325 
+Q 1325 979 1421 851 
+Q 1517 723 1722 723 
+Q 1894 723 2022 806 
+Q 2150 890 2285 1075 
+L 2285 3174 
+L 3226 3174 
+L 3226 0 
+L 2458 0 
+L 2387 442 
+L 2368 442 
+Q 2170 205 1933 64 
+Q 1696 -77 1370 -77 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#EKSansChart-Bold-62"/>
+     <use xlink:href="#EKSansChart-Bold-75" transform="translate(57.299988 0)"/>
+     <use xlink:href="#EKSansChart-Bold-64" transform="translate(114.099976 0)"/>
+     <use xlink:href="#EKSansChart-Bold-67" transform="translate(171.399963 0)"/>
+     <use xlink:href="#EKSansChart-Bold-65" transform="translate(224.799957 0)"/>
+     <use xlink:href="#EKSansChart-Bold-74" transform="translate(276.599945 0)"/>
+     <use xlink:href="#EKSansChart-Bold-20" transform="translate(314.899933 0)"/>
+     <use xlink:href="#EKSansChart-Bold-65" transform="translate(334.899918 0)"/>
+     <use xlink:href="#EKSansChart-Bold-74" transform="translate(386.699905 0)"/>
+     <use xlink:href="#EKSansChart-Bold-20" transform="translate(424.999893 0)"/>
+     <use xlink:href="#EKSansChart-Bold-64" transform="translate(444.999878 0)"/>
+     <use xlink:href="#EKSansChart-Bold-65" transform="translate(502.299866 0)"/>
+     <use xlink:href="#EKSansChart-Bold-6d" transform="translate(554.099854 0)"/>
+     <use xlink:href="#EKSansChart-Bold-61" transform="translate(639.799835 0)"/>
+     <use xlink:href="#EKSansChart-Bold-6e" transform="translate(692.499832 0)"/>
+     <use xlink:href="#EKSansChart-Bold-64" transform="translate(749.699829 0)"/>
+     <use xlink:href="#EKSansChart-Bold-65" transform="translate(806.999817 0)"/>
+    </g>
+   </g>
+   <g id="patch_8">
+    <path d="M 65.031429 360.048196 
+L 211.076883 360.048196 
+Q 217.037922 360.048196 217.037922 355.745829 
+L 217.037922 308.419788 
+Q 217.037922 304.11742 211.076883 304.11742 
+L 65.031429 304.11742 
+Q 59.07039 304.11742 59.07039 308.419788 
+L 59.07039 355.745829 
+Q 59.07039 360.048196 65.031429 360.048196 
+z
+" clip-path="url(#p47baf7bba1)" style="fill: #175463; stroke: #175463; stroke-width: 2; stroke-linecap: round"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 246.843117 360.048196 
+L 392.888571 360.048196 
+Q 398.84961 360.048196 398.84961 355.745829 
+L 398.84961 308.419788 
+Q 398.84961 304.11742 392.888571 304.11742 
+L 246.843117 304.11742 
+Q 240.882078 304.11742 240.882078 308.419788 
+L 240.882078 355.745829 
+Q 240.882078 360.048196 246.843117 360.048196 
+z
+" clip-path="url(#p47baf7bba1)" style="fill: #f5efdf; stroke-dasharray: 8,6; stroke-dashoffset: 0; stroke: #52656b; stroke-width: 2; stroke-linecap: round"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 65.031429 431.037257 
+L 211.076883 431.037257 
+Q 217.037922 431.037257 217.037922 426.73489 
+L 217.037922 379.408849 
+Q 217.037922 375.106482 211.076883 375.106482 
+L 65.031429 375.106482 
+Q 59.07039 375.106482 59.07039 379.408849 
+L 59.07039 426.73489 
+Q 59.07039 431.037257 65.031429 431.037257 
+z
+" clip-path="url(#p47baf7bba1)" style="fill: #f1d9a6; stroke: #9a6724; stroke-width: 2; stroke-linecap: round"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 246.843117 431.037257 
+L 392.888571 431.037257 
+Q 398.84961 431.037257 398.84961 426.73489 
+L 398.84961 379.408849 
+Q 398.84961 375.106482 392.888571 375.106482 
+L 246.843117 375.106482 
+Q 240.882078 375.106482 240.882078 379.408849 
+L 240.882078 426.73489 
+Q 240.882078 431.037257 246.843117 431.037257 
+z
+" clip-path="url(#p47baf7bba1)" style="fill: #f5efdf; stroke-dasharray: 8,6; stroke-dashoffset: 0; stroke: #52656b; stroke-width: 2; stroke-linecap: round"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 65.031429 503.317029 
+L 211.076883 503.317029 
+Q 217.037922 503.317029 217.037922 499.014661 
+L 217.037922 451.68862 
+Q 217.037922 447.386253 211.076883 447.386253 
+L 65.031429 447.386253 
+Q 59.07039 447.386253 59.07039 451.68862 
+L 59.07039 499.014661 
+Q 59.07039 503.317029 65.031429 503.317029 
+z
+" clip-path="url(#p47baf7bba1)" style="fill: #f1d9a6; stroke: #9a6724; stroke-width: 2; stroke-linecap: round"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 91.856104 590.224849 
+L 366.063896 590.224849 
+Q 372.024935 590.224849 372.024935 585.922482 
+L 372.024935 538.596441 
+Q 372.024935 534.294073 366.063896 534.294073 
+L 91.856104 534.294073 
+Q 85.895065 534.294073 85.895065 538.596441 
+L 85.895065 585.922482 
+Q 85.895065 590.224849 91.856104 590.224849 
+z
+" clip-path="url(#p47baf7bba1)" style="fill: #f5efdf; stroke-dasharray: 8,6; stroke-dashoffset: 0; stroke: #52656b; stroke-width: 2; stroke-linecap: round"/>
+   </g>
+   <g id="text_6">
+    <!-- La prime de l'État -->
+    <g style="fill: #f5efdf" transform="translate(192.133255 220.168016) scale(0.0946 -0.0946)">
+     <defs>
+      <path id="EKSansChart-Bold-70" d="M 416 -1178 
+L 416 3174 
+L 1184 3174 
+L 1248 2861 
+L 1274 2861 
+Q 1459 3034 1696 3142 
+Q 1933 3251 2176 3251 
+Q 2560 3251 2838 3052 
+Q 3117 2854 3267 2489 
+Q 3418 2125 3418 1638 
+Q 3418 1094 3226 710 
+Q 3034 326 2730 124 
+Q 2426 -77 2080 -77 
+Q 1882 -77 1686 9 
+Q 1491 96 1325 256 
+L 1357 -250 
+L 1357 -1178 
+L 416 -1178 
+z
+M 1862 691 
+Q 2022 691 2160 787 
+Q 2298 883 2374 1091 
+Q 2451 1299 2451 1626 
+Q 2451 1914 2390 2102 
+Q 2330 2291 2208 2387 
+Q 2086 2483 1901 2483 
+Q 1760 2483 1629 2416 
+Q 1498 2349 1357 2195 
+L 1357 896 
+Q 1485 787 1616 739 
+Q 1747 691 1862 691 
+z
+" transform="scale(0.015625)"/>
+      <path id="EKSansChart-Bold-27" d="M 704 2266 
+L 518 3539 
+L 486 4390 
+L 1434 4390 
+L 1402 3539 
+L 1216 2266 
+L 704 2266 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#EKSansChart-Bold-4c"/>
+     <use xlink:href="#EKSansChart-Bold-61" transform="translate(51.799988 0)"/>
+     <use xlink:href="#EKSansChart-Bold-20" transform="translate(104.499985 0)"/>
+     <use xlink:href="#EKSansChart-Bold-70" transform="translate(124.499969 0)"/>
+     <use xlink:href="#EKSansChart-Bold-72" transform="translate(181.799957 0)"/>
+     <use xlink:href="#EKSansChart-Bold-69" transform="translate(221.599945 0)"/>
+     <use xlink:href="#EKSansChart-Bold-6d" transform="translate(249.199936 0)"/>
+     <use xlink:href="#EKSansChart-Bold-65" transform="translate(334.899918 0)"/>
+     <use xlink:href="#EKSansChart-Bold-20" transform="translate(386.699905 0)"/>
+     <use xlink:href="#EKSansChart-Bold-64" transform="translate(406.69989 0)"/>
+     <use xlink:href="#EKSansChart-Bold-65" transform="translate(463.999878 0)"/>
+     <use xlink:href="#EKSansChart-Bold-20" transform="translate(515.799866 0)"/>
+     <use xlink:href="#EKSansChart-Bold-6c" transform="translate(535.79985 0)"/>
+     <use xlink:href="#EKSansChart-Bold-27" transform="translate(564.399841 0)"/>
+     <use xlink:href="#EKSansChart-Bold-c9" transform="translate(594.399826 0)"/>
+     <use xlink:href="#EKSansChart-Bold-74" transform="translate(649.199814 0)"/>
+     <use xlink:href="#EKSansChart-Bold-61" transform="translate(687.499802 0)"/>
+     <use xlink:href="#EKSansChart-Bold-74" transform="translate(740.199799 0)"/>
+    </g>
+   </g>
+   <g id="text_7">
+    <!-- écart avec l'Allemagne : -->
+    <g style="fill: #f5efdf" transform="translate(190.008853 235.00644) scale(0.07912 -0.07912)">
+     <defs>
+      <path id="EKSansChart-Regular-e9" d="M 1786 -77 
+Q 1370 -77 1027 118 
+Q 685 314 486 675 
+Q 288 1037 288 1555 
+Q 288 2061 493 2425 
+Q 698 2790 1018 2988 
+Q 1338 3187 1696 3187 
+Q 2093 3187 2371 3004 
+Q 2650 2822 2790 2496 
+Q 2931 2170 2931 1728 
+Q 2931 1645 2928 1568 
+Q 2925 1491 2906 1414 
+L 666 1414 
+L 666 1830 
+L 2458 1830 
+Q 2458 2278 2262 2518 
+Q 2067 2758 1702 2758 
+Q 1491 2758 1286 2640 
+Q 1082 2522 950 2259 
+Q 819 1997 819 1562 
+Q 819 1165 956 896 
+Q 1094 627 1331 489 
+Q 1568 352 1850 352 
+Q 2074 352 2269 416 
+Q 2464 480 2624 589 
+L 2816 243 
+Q 2611 102 2358 12 
+Q 2106 -77 1786 -77 
+z
+M 1195 3648 
+L 2021 4704 
+L 2597 4704 
+L 2629 4646 
+L 1618 3648 
+L 1195 3648 
+z
+" transform="scale(0.015625)"/>
+      <path id="EKSansChart-Regular-63" d="M 1760 -77 
+Q 1344 -77 1011 115 
+Q 678 307 486 672 
+Q 294 1037 294 1549 
+Q 294 2074 502 2438 
+Q 710 2803 1052 2995 
+Q 1395 3187 1792 3187 
+Q 2099 3187 2320 3084 
+Q 2541 2982 2701 2822 
+L 2438 2496 
+Q 2323 2611 2166 2678 
+Q 2010 2746 1811 2746 
+Q 1536 2746 1315 2595 
+Q 1094 2445 966 2176 
+Q 838 1907 838 1549 
+Q 838 1197 960 928 
+Q 1082 659 1299 508 
+Q 1517 358 1805 358 
+Q 2022 358 2208 441 
+Q 2394 525 2528 653 
+L 2758 333 
+Q 2560 147 2310 35 
+Q 2061 -77 1760 -77 
+z
+" transform="scale(0.015625)"/>
+      <path id="EKSansChart-Regular-61" d="M 1242 -77 
+Q 986 -77 778 28 
+Q 570 134 448 329 
+Q 326 525 326 806 
+Q 326 1331 787 1600 
+Q 1248 1869 2246 1978 
+Q 2240 2170 2185 2349 
+Q 2131 2528 1990 2637 
+Q 1850 2746 1600 2746 
+Q 1331 2746 1094 2646 
+Q 858 2547 672 2426 
+L 467 2784 
+Q 608 2880 800 2973 
+Q 992 3066 1216 3126 
+Q 1440 3187 1690 3187 
+Q 2067 3187 2307 3030 
+Q 2547 2874 2659 2586 
+Q 2771 2298 2771 1907 
+L 2771 0 
+L 2336 0 
+L 2291 371 
+L 2272 371 
+Q 2048 186 1792 54 
+Q 1536 -77 1242 -77 
+z
+M 1389 358 
+Q 1619 358 1820 460 
+Q 2022 563 2246 762 
+L 2246 1600 
+Q 1722 1536 1418 1437 
+Q 1114 1338 979 1190 
+Q 845 1043 845 838 
+Q 845 582 1005 470 
+Q 1165 358 1389 358 
+z
+" transform="scale(0.015625)"/>
+      <path id="EKSansChart-Regular-72" d="M 525 0 
+L 525 3110 
+L 960 3110 
+L 1005 2547 
+L 1024 2547 
+Q 1178 2842 1408 3014 
+Q 1638 3187 1907 3187 
+Q 2010 3187 2086 3174 
+Q 2163 3162 2240 3123 
+L 2125 2675 
+Q 2054 2694 1993 2704 
+Q 1933 2714 1837 2714 
+Q 1638 2714 1424 2554 
+Q 1210 2394 1050 1997 
+L 1050 0 
+L 525 0 
+z
+" transform="scale(0.015625)"/>
+      <path id="EKSansChart-Regular-74" d="M 1504 -58 
+Q 1011 -58 812 230 
+Q 614 518 614 979 
+L 614 2682 
+L 154 2682 
+L 154 3078 
+L 640 3110 
+L 704 4109 
+L 1146 4109 
+L 1146 3110 
+L 1990 3110 
+L 1990 2682 
+L 1146 2682 
+L 1146 973 
+Q 1146 691 1251 531 
+Q 1357 371 1626 371 
+Q 1709 371 1798 387 
+Q 1888 403 1978 448 
+L 2093 77 
+Q 1971 19 1817 -19 
+Q 1664 -58 1504 -58 
+z
+" transform="scale(0.015625)"/>
+      <path id="EKSansChart-Regular-20" transform="scale(0.015625)"/>
+      <path id="EKSansChart-Regular-76" d="M 1197 0 
+L 77 3110 
+L 621 3110 
+L 1210 1344 
+Q 1280 1120 1353 886 
+Q 1427 653 1498 429 
+L 1523 429 
+Q 1587 653 1664 886 
+Q 1741 1120 1805 1344 
+L 2394 3110 
+L 2912 3110 
+L 1811 0 
+L 1197 0 
+z
+" transform="scale(0.015625)"/>
+      <path id="EKSansChart-Regular-65" d="M 1786 -77 
+Q 1370 -77 1027 118 
+Q 685 314 486 675 
+Q 288 1037 288 1555 
+Q 288 2061 493 2425 
+Q 698 2790 1018 2988 
+Q 1338 3187 1696 3187 
+Q 2093 3187 2371 3004 
+Q 2650 2822 2790 2496 
+Q 2931 2170 2931 1728 
+Q 2931 1645 2928 1568 
+Q 2925 1491 2906 1414 
+L 666 1414 
+L 666 1830 
+L 2458 1830 
+Q 2458 2278 2262 2518 
+Q 2067 2758 1702 2758 
+Q 1491 2758 1286 2640 
+Q 1082 2522 950 2259 
+Q 819 1997 819 1562 
+Q 819 1165 956 896 
+Q 1094 627 1331 489 
+Q 1568 352 1850 352 
+Q 2074 352 2269 416 
+Q 2464 480 2624 589 
+L 2816 243 
+Q 2611 102 2358 12 
+Q 2106 -77 1786 -77 
+z
+" transform="scale(0.015625)"/>
+      <path id="EKSansChart-Regular-6c" d="M 1082 -58 
+Q 883 -58 761 22 
+Q 640 102 582 259 
+Q 525 416 525 640 
+L 525 4557 
+L 1050 4557 
+L 1050 602 
+Q 1050 474 1094 426 
+Q 1139 378 1203 378 
+Q 1229 378 1251 381 
+Q 1274 384 1312 390 
+L 1389 -6 
+Q 1331 -26 1257 -42 
+Q 1184 -58 1082 -58 
+z
+" transform="scale(0.015625)"/>
+      <path id="EKSansChart-Regular-27" d="M 634 2758 
+L 531 3827 
+L 512 4416 
+L 1075 4416 
+L 1056 3827 
+L 954 2758 
+L 634 2758 
+z
+" transform="scale(0.015625)"/>
+      <path id="EKSansChart-Regular-41" d="M 19 0 
+L 1440 4198 
+L 2042 4198 
+L 3462 0 
+L 2899 0 
+L 2163 2349 
+Q 2048 2701 1945 3049 
+Q 1843 3398 1741 3763 
+L 1715 3763 
+Q 1619 3398 1516 3049 
+Q 1414 2701 1299 2349 
+L 557 0 
+L 19 0 
+z
+M 762 1280 
+L 762 1702 
+L 2701 1702 
+L 2701 1280 
+L 762 1280 
+z
+" transform="scale(0.015625)"/>
+      <path id="EKSansChart-Regular-6d" d="M 525 0 
+L 525 3110 
+L 960 3110 
+L 1005 2662 
+L 1024 2662 
+Q 1229 2880 1469 3033 
+Q 1709 3187 1990 3187 
+Q 2349 3187 2550 3027 
+Q 2752 2867 2848 2592 
+Q 3091 2861 3340 3024 
+Q 3590 3187 3872 3187 
+Q 4358 3187 4588 2876 
+Q 4819 2566 4819 1971 
+L 4819 0 
+L 4294 0 
+L 4294 1901 
+Q 4294 2342 4153 2537 
+Q 4013 2733 3718 2733 
+Q 3533 2733 3344 2614 
+Q 3155 2496 2938 2253 
+L 2938 0 
+L 2413 0 
+L 2413 1901 
+Q 2413 2342 2272 2537 
+Q 2131 2733 1830 2733 
+Q 1478 2733 1050 2253 
+L 1050 0 
+L 525 0 
+z
+" transform="scale(0.015625)"/>
+      <path id="EKSansChart-Regular-67" d="M 1574 -1434 
+Q 1197 -1434 905 -1334 
+Q 614 -1235 451 -1049 
+Q 288 -864 288 -595 
+Q 288 -397 409 -214 
+Q 531 -32 742 109 
+L 742 134 
+Q 627 211 547 336 
+Q 467 461 467 640 
+Q 467 838 579 985 
+Q 691 1133 806 1216 
+L 806 1242 
+Q 659 1370 531 1587 
+Q 403 1805 403 2080 
+Q 403 2419 566 2668 
+Q 730 2918 995 3052 
+Q 1261 3187 1574 3187 
+Q 1702 3187 1817 3164 
+Q 1933 3142 2016 3110 
+L 3098 3110 
+L 3098 2707 
+L 2451 2707 
+L 2451 2682 
+Q 2566 2579 2640 2425 
+Q 2714 2272 2714 2061 
+Q 2714 1728 2560 1488 
+Q 2406 1248 2150 1117 
+Q 1894 986 1574 986 
+Q 1459 986 1337 1014 
+Q 1216 1043 1107 1094 
+Q 1030 1024 969 941 
+Q 909 858 909 723 
+Q 909 576 1027 480 
+Q 1146 384 1459 384 
+L 2061 384 
+Q 2605 384 2877 208 
+Q 3149 32 3149 -358 
+Q 3149 -646 2957 -889 
+Q 2765 -1133 2409 -1283 
+Q 2054 -1434 1574 -1434 
+z
+M 1574 1338 
+Q 1754 1338 1904 1430 
+Q 2054 1523 2144 1689 
+Q 2234 1856 2234 2080 
+Q 2234 2426 2042 2614 
+Q 1850 2803 1574 2803 
+Q 1299 2803 1107 2614 
+Q 915 2426 915 2080 
+Q 915 1856 1004 1689 
+Q 1094 1523 1244 1430 
+Q 1395 1338 1574 1338 
+z
+M 1651 -1069 
+Q 1946 -1069 2166 -979 
+Q 2387 -890 2512 -742 
+Q 2637 -595 2637 -435 
+Q 2637 -218 2473 -134 
+Q 2310 -51 2010 -51 
+L 1472 -51 
+Q 1382 -51 1276 -38 
+Q 1171 -26 1069 0 
+Q 896 -122 822 -256 
+Q 749 -390 749 -525 
+Q 749 -774 989 -921 
+Q 1229 -1069 1651 -1069 
+z
+" transform="scale(0.015625)"/>
+      <path id="EKSansChart-Regular-6e" d="M 525 0 
+L 525 3110 
+L 960 3110 
+L 1005 2662 
+L 1024 2662 
+Q 1248 2886 1497 3036 
+Q 1747 3187 2067 3187 
+Q 2560 3187 2787 2876 
+Q 3014 2566 3014 1971 
+L 3014 0 
+L 2490 0 
+L 2490 1901 
+Q 2490 2342 2352 2537 
+Q 2214 2733 1901 2733 
+Q 1664 2733 1475 2611 
+Q 1286 2490 1050 2253 
+L 1050 0 
+L 525 0 
+z
+" transform="scale(0.015625)"/>
+      <path id="EKSansChart-Regular-3a" d="M 800 2227 
+Q 646 2227 531 2339 
+Q 416 2451 416 2624 
+Q 416 2810 531 2922 
+Q 646 3034 800 3034 
+Q 960 3034 1069 2922 
+Q 1178 2810 1178 2624 
+Q 1178 2451 1069 2339 
+Q 960 2227 800 2227 
+z
+M 800 -77 
+Q 646 -77 531 35 
+Q 416 147 416 320 
+Q 416 506 531 618 
+Q 646 730 800 730 
+Q 960 730 1069 618 
+Q 1178 506 1178 320 
+Q 1178 147 1069 35 
+Q 960 -77 800 -77 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#EKSansChart-Regular-e9"/>
+     <use xlink:href="#EKSansChart-Regular-63" transform="translate(49.599991 0)"/>
+     <use xlink:href="#EKSansChart-Regular-61" transform="translate(95.199982 0)"/>
+     <use xlink:href="#EKSansChart-Regular-72" transform="translate(145.599976 0)"/>
+     <use xlink:href="#EKSansChart-Regular-74" transform="translate(180.299973 0)"/>
+     <use xlink:href="#EKSansChart-Regular-20" transform="translate(214.09996 0)"/>
+     <use xlink:href="#EKSansChart-Regular-61" transform="translate(234.099945 0)"/>
+     <use xlink:href="#EKSansChart-Regular-76" transform="translate(284.499939 0)"/>
+     <use xlink:href="#EKSansChart-Regular-65" transform="translate(331.199936 0)"/>
+     <use xlink:href="#EKSansChart-Regular-63" transform="translate(380.799927 0)"/>
+     <use xlink:href="#EKSansChart-Regular-20" transform="translate(426.399918 0)"/>
+     <use xlink:href="#EKSansChart-Regular-6c" transform="translate(446.399902 0)"/>
+     <use xlink:href="#EKSansChart-Regular-27" transform="translate(471.899887 0)"/>
+     <use xlink:href="#EKSansChart-Regular-41" transform="translate(496.799881 0)"/>
+     <use xlink:href="#EKSansChart-Regular-6c" transform="translate(551.099869 0)"/>
+     <use xlink:href="#EKSansChart-Regular-6c" transform="translate(576.599854 0)"/>
+     <use xlink:href="#EKSansChart-Regular-65" transform="translate(602.099838 0)"/>
+     <use xlink:href="#EKSansChart-Regular-6d" transform="translate(651.699829 0)"/>
+     <use xlink:href="#EKSansChart-Regular-61" transform="translate(734.599823 0)"/>
+     <use xlink:href="#EKSansChart-Regular-67" transform="translate(784.999817 0)"/>
+     <use xlink:href="#EKSansChart-Regular-6e" transform="translate(835.399811 0)"/>
+     <use xlink:href="#EKSansChart-Regular-65" transform="translate(890.099808 0)"/>
+     <use xlink:href="#EKSansChart-Regular-20" transform="translate(939.699799 0)"/>
+     <use xlink:href="#EKSansChart-Regular-3a" transform="translate(959.699783 0)"/>
+    </g>
+    <!-- de 72 à 147 points de base -->
+    <g style="fill: #f5efdf" transform="translate(185.795095 244.048373) scale(0.07912 -0.07912)">
+     <defs>
+      <path id="EKSansChart-Regular-64" d="M 1587 -77 
+Q 998 -77 649 348 
+Q 301 774 301 1549 
+Q 301 2054 489 2422 
+Q 678 2790 985 2988 
+Q 1293 3187 1651 3187 
+Q 1926 3187 2121 3094 
+Q 2317 3002 2522 2829 
+L 2496 3360 
+L 2496 4557 
+L 3027 4557 
+L 3027 0 
+L 2592 0 
+L 2547 365 
+L 2528 365 
+Q 2349 186 2105 54 
+Q 1862 -77 1587 -77 
+z
+M 1702 365 
+Q 1920 365 2112 473 
+Q 2304 582 2496 794 
+L 2496 2419 
+Q 2304 2598 2118 2672 
+Q 1933 2746 1741 2746 
+Q 1491 2746 1289 2595 
+Q 1088 2445 966 2179 
+Q 845 1914 845 1555 
+Q 845 998 1069 681 
+Q 1293 365 1702 365 
+z
+" transform="scale(0.015625)"/>
+      <path id="EKSansChart-Regular-37" d="M 1094 0 
+Q 1120 576 1200 1059 
+Q 1280 1542 1424 1968 
+Q 1568 2394 1789 2800 
+Q 2010 3206 2323 3629 
+L 282 3629 
+L 282 4083 
+L 2912 4083 
+L 2912 3757 
+Q 2547 3296 2307 2870 
+Q 2067 2445 1929 2009 
+Q 1792 1574 1728 1088 
+Q 1664 602 1638 0 
+L 1094 0 
+z
+" transform="scale(0.015625)"/>
+      <path id="EKSansChart-Regular-32" d="M 256 0 
+L 256 320 
+Q 864 922 1296 1386 
+Q 1728 1850 1952 2227 
+Q 2176 2605 2176 2931 
+Q 2176 3283 1984 3507 
+Q 1792 3731 1402 3731 
+Q 1146 3731 928 3590 
+Q 710 3450 531 3238 
+L 237 3526 
+Q 493 3814 784 3987 
+Q 1075 4160 1466 4160 
+Q 1843 4160 2118 4009 
+Q 2394 3859 2541 3590 
+Q 2688 3322 2688 2963 
+Q 2688 2566 2467 2176 
+Q 2246 1786 1862 1357 
+Q 1478 928 979 416 
+Q 1146 435 1325 444 
+Q 1504 454 1664 454 
+L 2893 454 
+L 2893 0 
+L 256 0 
+z
+" transform="scale(0.015625)"/>
+      <path id="EKSansChart-Regular-e0" d="M 1242 -77 
+Q 986 -77 778 28 
+Q 570 134 448 329 
+Q 326 525 326 806 
+Q 326 1331 787 1600 
+Q 1248 1869 2246 1978 
+Q 2240 2170 2185 2349 
+Q 2131 2528 1990 2637 
+Q 1850 2746 1600 2746 
+Q 1331 2746 1094 2646 
+Q 858 2547 672 2426 
+L 467 2784 
+Q 608 2880 800 2973 
+Q 992 3066 1216 3126 
+Q 1440 3187 1690 3187 
+Q 2067 3187 2307 3030 
+Q 2547 2874 2659 2586 
+Q 2771 2298 2771 1907 
+L 2771 0 
+L 2336 0 
+L 2291 371 
+L 2272 371 
+Q 2048 186 1792 54 
+Q 1536 -77 1242 -77 
+z
+M 1389 358 
+Q 1619 358 1820 460 
+Q 2022 563 2246 762 
+L 2246 1600 
+Q 1722 1536 1418 1437 
+Q 1114 1338 979 1190 
+Q 845 1043 845 838 
+Q 845 582 1005 470 
+Q 1165 358 1389 358 
+z
+M 1782 3648 
+L 771 4646 
+L 803 4704 
+L 1379 4704 
+L 2205 3648 
+L 1782 3648 
+z
+" transform="scale(0.015625)"/>
+      <path id="EKSansChart-Regular-31" d="M 506 0 
+L 506 435 
+L 1440 435 
+L 1440 3443 
+L 698 3443 
+L 698 3782 
+Q 973 3834 1184 3907 
+Q 1395 3981 1562 4083 
+L 1965 4083 
+L 1965 435 
+L 2810 435 
+L 2810 0 
+L 506 0 
+z
+" transform="scale(0.015625)"/>
+      <path id="EKSansChart-Regular-34" d="M 1946 0 
+L 1946 2733 
+Q 1946 2893 1958 3126 
+Q 1971 3360 1978 3520 
+L 1952 3520 
+Q 1875 3373 1792 3235 
+Q 1709 3098 1619 2944 
+L 666 1549 
+L 3002 1549 
+L 3002 1126 
+L 109 1126 
+L 109 1472 
+L 1856 4083 
+L 2445 4083 
+L 2445 0 
+L 1946 0 
+z
+" transform="scale(0.015625)"/>
+      <path id="EKSansChart-Regular-70" d="M 525 -1312 
+L 525 3110 
+L 960 3110 
+L 1005 2752 
+L 1024 2752 
+Q 1235 2931 1491 3059 
+Q 1747 3187 2016 3187 
+Q 2413 3187 2688 2992 
+Q 2963 2797 3104 2441 
+Q 3245 2086 3245 1600 
+Q 3245 1075 3056 697 
+Q 2867 320 2560 121 
+Q 2253 -77 1901 -77 
+Q 1690 -77 1472 19 
+Q 1254 115 1037 282 
+L 1050 -262 
+L 1050 -1312 
+L 525 -1312 
+z
+M 1811 365 
+Q 2067 365 2268 512 
+Q 2470 659 2585 937 
+Q 2701 1216 2701 1600 
+Q 2701 1939 2617 2198 
+Q 2534 2458 2355 2602 
+Q 2176 2746 1882 2746 
+Q 1690 2746 1485 2640 
+Q 1280 2534 1050 2323 
+L 1050 691 
+Q 1267 512 1462 438 
+Q 1658 365 1811 365 
+z
+" transform="scale(0.015625)"/>
+      <path id="EKSansChart-Regular-6f" d="M 1734 -77 
+Q 1357 -77 1027 115 
+Q 698 307 496 672 
+Q 294 1037 294 1549 
+Q 294 2074 496 2438 
+Q 698 2803 1027 2995 
+Q 1357 3187 1734 3187 
+Q 2118 3187 2444 2995 
+Q 2771 2803 2972 2438 
+Q 3174 2074 3174 1549 
+Q 3174 1037 2972 672 
+Q 2771 307 2444 115 
+Q 2118 -77 1734 -77 
+z
+M 1734 358 
+Q 2003 358 2208 508 
+Q 2413 659 2521 928 
+Q 2630 1197 2630 1549 
+Q 2630 1907 2521 2179 
+Q 2413 2451 2208 2601 
+Q 2003 2752 1734 2752 
+Q 1466 2752 1264 2601 
+Q 1062 2451 950 2179 
+Q 838 1907 838 1549 
+Q 838 1197 950 928 
+Q 1062 659 1264 508 
+Q 1466 358 1734 358 
+z
+" transform="scale(0.015625)"/>
+      <path id="EKSansChart-Regular-69" d="M 525 0 
+L 525 3110 
+L 1050 3110 
+L 1050 0 
+L 525 0 
+z
+M 784 3750 
+Q 630 3750 531 3846 
+Q 432 3942 432 4096 
+Q 432 4250 531 4346 
+Q 630 4442 784 4442 
+Q 938 4442 1037 4346 
+Q 1136 4250 1136 4096 
+Q 1136 3942 1037 3846 
+Q 938 3750 784 3750 
+z
+" transform="scale(0.015625)"/>
+      <path id="EKSansChart-Regular-73" d="M 1338 -77 
+Q 998 -77 694 41 
+Q 390 160 179 371 
+L 422 678 
+Q 627 512 848 422 
+Q 1069 333 1357 333 
+Q 1664 333 1817 477 
+Q 1971 621 1971 819 
+Q 1971 979 1865 1084 
+Q 1760 1190 1603 1264 
+Q 1446 1338 1267 1402 
+Q 1037 1485 825 1597 
+Q 614 1709 483 1878 
+Q 352 2048 352 2304 
+Q 352 2682 637 2934 
+Q 922 3187 1427 3187 
+Q 1715 3187 1964 3088 
+Q 2214 2989 2394 2835 
+L 2150 2534 
+Q 1984 2650 1811 2714 
+Q 1638 2778 1427 2778 
+Q 1133 2778 995 2643 
+Q 858 2509 858 2330 
+Q 858 2189 941 2096 
+Q 1024 2003 1174 1932 
+Q 1325 1862 1517 1798 
+Q 1760 1709 1981 1597 
+Q 2202 1485 2339 1309 
+Q 2477 1133 2477 851 
+Q 2477 595 2345 387 
+Q 2214 179 1961 51 
+Q 1709 -77 1338 -77 
+z
+" transform="scale(0.015625)"/>
+      <path id="EKSansChart-Regular-62" d="M 1901 -77 
+Q 1683 -77 1452 28 
+Q 1222 134 1011 320 
+L 992 320 
+L 947 0 
+L 525 0 
+L 525 4557 
+L 1050 4557 
+L 1050 3315 
+L 1037 2752 
+Q 1248 2938 1501 3062 
+Q 1754 3187 2010 3187 
+Q 2413 3187 2688 2992 
+Q 2963 2797 3104 2441 
+Q 3245 2086 3245 1606 
+Q 3245 1075 3056 697 
+Q 2867 320 2560 121 
+Q 2253 -77 1901 -77 
+z
+M 1811 365 
+Q 2067 365 2268 512 
+Q 2470 659 2585 937 
+Q 2701 1216 2701 1600 
+Q 2701 1939 2617 2198 
+Q 2534 2458 2355 2602 
+Q 2176 2746 1882 2746 
+Q 1690 2746 1482 2640 
+Q 1274 2534 1050 2323 
+L 1050 691 
+Q 1254 512 1456 438 
+Q 1658 365 1811 365 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#EKSansChart-Regular-64"/>
+     <use xlink:href="#EKSansChart-Regular-65" transform="translate(55.499985 0)"/>
+     <use xlink:href="#EKSansChart-Regular-20" transform="translate(105.099976 0)"/>
+     <use xlink:href="#EKSansChart-Regular-37" transform="translate(125.09996 0)"/>
+     <use xlink:href="#EKSansChart-Regular-32" transform="translate(174.799957 0)"/>
+     <use xlink:href="#EKSansChart-Regular-20" transform="translate(224.499954 0)"/>
+     <use xlink:href="#EKSansChart-Regular-e0" transform="translate(244.499939 0)"/>
+     <use xlink:href="#EKSansChart-Regular-20" transform="translate(294.899933 0)"/>
+     <use xlink:href="#EKSansChart-Regular-31" transform="translate(314.899918 0)"/>
+     <use xlink:href="#EKSansChart-Regular-34" transform="translate(364.599915 0)"/>
+     <use xlink:href="#EKSansChart-Regular-37" transform="translate(414.299911 0)"/>
+     <use xlink:href="#EKSansChart-Regular-20" transform="translate(463.999908 0)"/>
+     <use xlink:href="#EKSansChart-Regular-70" transform="translate(483.999893 0)"/>
+     <use xlink:href="#EKSansChart-Regular-6f" transform="translate(539.499878 0)"/>
+     <use xlink:href="#EKSansChart-Regular-69" transform="translate(593.699875 0)"/>
+     <use xlink:href="#EKSansChart-Regular-6e" transform="translate(618.299866 0)"/>
+     <use xlink:href="#EKSansChart-Regular-74" transform="translate(672.999863 0)"/>
+     <use xlink:href="#EKSansChart-Regular-73" transform="translate(706.79985 0)"/>
+     <use xlink:href="#EKSansChart-Regular-20" transform="translate(748.699844 0)"/>
+     <use xlink:href="#EKSansChart-Regular-64" transform="translate(768.699829 0)"/>
+     <use xlink:href="#EKSansChart-Regular-65" transform="translate(824.199814 0)"/>
+     <use xlink:href="#EKSansChart-Regular-20" transform="translate(873.799805 0)"/>
+     <use xlink:href="#EKSansChart-Regular-62" transform="translate(893.799789 0)"/>
+     <use xlink:href="#EKSansChart-Regular-61" transform="translate(949.099777 0)"/>
+     <use xlink:href="#EKSansChart-Regular-73" transform="translate(999.499771 0)"/>
+     <use xlink:href="#EKSansChart-Regular-65" transform="translate(1041.399765 0)"/>
+    </g>
+   </g>
+   <g id="text_8">
+    <!-- Grands groupes -->
+    <g style="fill: #f5efdf" transform="translate(105.228695 323.214353) scale(0.0946 -0.0946)">
+     <defs>
+      <path id="EKSansChart-Bold-47" d="M 2336 -77 
+Q 1766 -77 1302 163 
+Q 838 403 566 880 
+Q 294 1357 294 2061 
+Q 294 2579 454 2985 
+Q 614 3392 896 3673 
+Q 1178 3955 1546 4102 
+Q 1914 4250 2330 4250 
+Q 2784 4250 3110 4090 
+Q 3437 3930 3642 3706 
+L 3149 3136 
+Q 2995 3277 2812 3357 
+Q 2630 3437 2362 3437 
+Q 2042 3437 1792 3273 
+Q 1542 3110 1401 2809 
+Q 1261 2509 1261 2093 
+Q 1261 1664 1392 1360 
+Q 1523 1056 1782 896 
+Q 2042 736 2432 736 
+Q 2560 736 2681 768 
+Q 2803 800 2880 864 
+L 2880 1581 
+L 2189 1581 
+L 2189 2349 
+L 3712 2349 
+L 3712 429 
+Q 3501 218 3139 70 
+Q 2778 -77 2336 -77 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#EKSansChart-Bold-47"/>
+     <use xlink:href="#EKSansChart-Bold-72" transform="translate(63.799988 0)"/>
+     <use xlink:href="#EKSansChart-Bold-61" transform="translate(103.599976 0)"/>
+     <use xlink:href="#EKSansChart-Bold-6e" transform="translate(156.299973 0)"/>
+     <use xlink:href="#EKSansChart-Bold-64" transform="translate(213.499969 0)"/>
+     <use xlink:href="#EKSansChart-Bold-73" transform="translate(270.799957 0)"/>
+     <use xlink:href="#EKSansChart-Bold-20" transform="translate(315.099945 0)"/>
+     <use xlink:href="#EKSansChart-Bold-67" transform="translate(335.09993 0)"/>
+     <use xlink:href="#EKSansChart-Bold-72" transform="translate(388.499924 0)"/>
+     <use xlink:href="#EKSansChart-Bold-6f" transform="translate(428.299911 0)"/>
+     <use xlink:href="#EKSansChart-Bold-75" transform="translate(483.799896 0)"/>
+     <use xlink:href="#EKSansChart-Bold-70" transform="translate(540.599884 0)"/>
+     <use xlink:href="#EKSansChart-Bold-65" transform="translate(597.899872 0)"/>
+     <use xlink:href="#EKSansChart-Bold-73" transform="translate(649.69986 0)"/>
+    </g>
+   </g>
+   <g id="text_9">
+    <!-- dette de marché : -->
+    <g style="fill: #f5efdf" transform="translate(109.179683 339.824189) scale(0.07912 -0.07912)">
+     <defs>
+      <path id="EKSansChart-Regular-68" d="M 525 0 
+L 525 4557 
+L 1050 4557 
+L 1050 3315 
+L 1030 2675 
+Q 1254 2886 1500 3036 
+Q 1747 3187 2067 3187 
+Q 2560 3187 2787 2876 
+Q 3014 2566 3014 1971 
+L 3014 0 
+L 2490 0 
+L 2490 1901 
+Q 2490 2342 2352 2537 
+Q 2214 2733 1901 2733 
+Q 1664 2733 1475 2611 
+Q 1286 2490 1050 2253 
+L 1050 0 
+L 525 0 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#EKSansChart-Regular-64"/>
+     <use xlink:href="#EKSansChart-Regular-65" transform="translate(55.499985 0)"/>
+     <use xlink:href="#EKSansChart-Regular-74" transform="translate(105.099976 0)"/>
+     <use xlink:href="#EKSansChart-Regular-74" transform="translate(138.899963 0)"/>
+     <use xlink:href="#EKSansChart-Regular-65" transform="translate(172.699951 0)"/>
+     <use xlink:href="#EKSansChart-Regular-20" transform="translate(222.299942 0)"/>
+     <use xlink:href="#EKSansChart-Regular-64" transform="translate(242.299927 0)"/>
+     <use xlink:href="#EKSansChart-Regular-65" transform="translate(297.799911 0)"/>
+     <use xlink:href="#EKSansChart-Regular-20" transform="translate(347.399902 0)"/>
+     <use xlink:href="#EKSansChart-Regular-6d" transform="translate(367.399887 0)"/>
+     <use xlink:href="#EKSansChart-Regular-61" transform="translate(450.299881 0)"/>
+     <use xlink:href="#EKSansChart-Regular-72" transform="translate(500.699875 0)"/>
+     <use xlink:href="#EKSansChart-Regular-63" transform="translate(535.399872 0)"/>
+     <use xlink:href="#EKSansChart-Regular-68" transform="translate(580.999863 0)"/>
+     <use xlink:href="#EKSansChart-Regular-e9" transform="translate(635.399857 0)"/>
+     <use xlink:href="#EKSansChart-Regular-20" transform="translate(684.999847 0)"/>
+     <use xlink:href="#EKSansChart-Regular-3a" transform="translate(704.999832 0)"/>
+    </g>
+    <!-- de 3,34 à 4,40 % -->
+    <g style="fill: #f5efdf" transform="translate(111.709668 348.488138) scale(0.07912 -0.07912)">
+     <defs>
+      <path id="EKSansChart-Regular-33" d="M 1510 -77 
+Q 1184 -77 931 6 
+Q 678 90 492 218 
+Q 307 346 166 499 
+L 435 845 
+Q 621 653 867 505 
+Q 1114 358 1478 358 
+Q 1850 358 2086 563 
+Q 2323 768 2323 1107 
+Q 2323 1350 2198 1532 
+Q 2074 1715 1789 1817 
+Q 1504 1920 1018 1920 
+L 1018 2323 
+Q 1453 2323 1705 2425 
+Q 1958 2528 2067 2697 
+Q 2176 2867 2176 3085 
+Q 2176 3386 1987 3558 
+Q 1798 3731 1472 3731 
+Q 1216 3731 998 3616 
+Q 781 3501 602 3315 
+L 320 3648 
+Q 557 3872 845 4016 
+Q 1133 4160 1491 4160 
+Q 1850 4160 2125 4038 
+Q 2400 3917 2557 3686 
+Q 2714 3456 2714 3123 
+Q 2714 2752 2509 2515 
+Q 2304 2278 1971 2150 
+L 1971 2125 
+Q 2221 2067 2419 1929 
+Q 2618 1792 2736 1581 
+Q 2854 1370 2854 1088 
+Q 2854 723 2675 464 
+Q 2496 205 2189 64 
+Q 1882 -77 1510 -77 
+z
+" transform="scale(0.015625)"/>
+      <path id="EKSansChart-Regular-2c" d="M 429 -1088 
+L 301 -781 
+Q 576 -659 729 -451 
+Q 883 -243 877 13 
+L 819 486 
+L 1082 102 
+Q 1024 45 957 19 
+Q 890 -6 813 -6 
+Q 659 -6 547 90 
+Q 435 186 435 358 
+Q 435 531 553 630 
+Q 672 730 826 730 
+Q 1037 730 1152 566 
+Q 1267 403 1267 109 
+Q 1267 -301 1043 -614 
+Q 819 -928 429 -1088 
+z
+" transform="scale(0.015625)"/>
+      <path id="EKSansChart-Regular-30" d="M 1594 -77 
+Q 979 -77 630 476 
+Q 282 1030 282 2054 
+Q 282 3085 630 3622 
+Q 979 4160 1594 4160 
+Q 2202 4160 2550 3619 
+Q 2899 3078 2899 2054 
+Q 2899 1030 2550 476 
+Q 2202 -77 1594 -77 
+z
+M 1594 346 
+Q 1830 346 2009 525 
+Q 2189 704 2288 1081 
+Q 2387 1459 2387 2054 
+Q 2387 2656 2288 3027 
+Q 2189 3398 2009 3568 
+Q 1830 3738 1594 3738 
+Q 1350 3738 1171 3568 
+Q 992 3398 893 3027 
+Q 794 2656 794 2054 
+Q 794 1459 893 1081 
+Q 992 704 1171 525 
+Q 1350 346 1594 346 
+z
+" transform="scale(0.015625)"/>
+      <path id="EKSansChart-Regular-25" d="M 1178 1651 
+Q 890 1651 675 1808 
+Q 461 1965 342 2262 
+Q 224 2560 224 2982 
+Q 224 3616 486 3958 
+Q 749 4301 1178 4301 
+Q 1606 4301 1868 3958 
+Q 2131 3616 2131 2982 
+Q 2131 2560 2012 2262 
+Q 1894 1965 1680 1808 
+Q 1466 1651 1178 1651 
+z
+M 1178 1978 
+Q 1427 1978 1577 2230 
+Q 1728 2483 1728 2982 
+Q 1728 3488 1577 3731 
+Q 1427 3974 1178 3974 
+Q 934 3974 777 3731 
+Q 621 3488 621 2982 
+Q 621 2483 777 2230 
+Q 934 1978 1178 1978 
+z
+M 1299 -77 
+L 3616 4275 
+L 3974 4275 
+L 1658 -77 
+L 1299 -77 
+z
+M 4106 -77 
+Q 3818 -77 3603 80 
+Q 3389 237 3270 534 
+Q 3152 832 3152 1254 
+Q 3152 1888 3414 2230 
+Q 3677 2573 4106 2573 
+Q 4534 2573 4796 2230 
+Q 5059 1888 5059 1254 
+Q 5059 832 4940 534 
+Q 4822 237 4608 80 
+Q 4394 -77 4106 -77 
+z
+M 4106 250 
+Q 4355 250 4505 502 
+Q 4656 755 4656 1254 
+Q 4656 1760 4505 2003 
+Q 4355 2246 4106 2246 
+Q 3862 2246 3705 2003 
+Q 3549 1760 3549 1254 
+Q 3549 755 3705 502 
+Q 3862 250 4106 250 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#EKSansChart-Regular-64"/>
+     <use xlink:href="#EKSansChart-Regular-65" transform="translate(55.499985 0)"/>
+     <use xlink:href="#EKSansChart-Regular-20" transform="translate(105.099976 0)"/>
+     <use xlink:href="#EKSansChart-Regular-33" transform="translate(125.09996 0)"/>
+     <use xlink:href="#EKSansChart-Regular-2c" transform="translate(174.799957 0)"/>
+     <use xlink:href="#EKSansChart-Regular-33" transform="translate(199.699951 0)"/>
+     <use xlink:href="#EKSansChart-Regular-34" transform="translate(249.399948 0)"/>
+     <use xlink:href="#EKSansChart-Regular-20" transform="translate(299.099945 0)"/>
+     <use xlink:href="#EKSansChart-Regular-e0" transform="translate(319.09993 0)"/>
+     <use xlink:href="#EKSansChart-Regular-20" transform="translate(369.499924 0)"/>
+     <use xlink:href="#EKSansChart-Regular-34" transform="translate(389.499908 0)"/>
+     <use xlink:href="#EKSansChart-Regular-2c" transform="translate(439.199905 0)"/>
+     <use xlink:href="#EKSansChart-Regular-34" transform="translate(464.099899 0)"/>
+     <use xlink:href="#EKSansChart-Regular-30" transform="translate(513.799896 0)"/>
+     <use xlink:href="#EKSansChart-Regular-20" transform="translate(563.499893 0)"/>
+     <use xlink:href="#EKSansChart-Regular-25" transform="translate(583.499878 0)"/>
+    </g>
+   </g>
+   <g id="text_10">
+    <!-- Budget de l'État -->
+    <g style="fill: #163d48" transform="translate(286.288757 323.943069) scale(0.0946 -0.0946)">
+     <use xlink:href="#EKSansChart-Bold-42"/>
+     <use xlink:href="#EKSansChart-Bold-75" transform="translate(60.499985 0)"/>
+     <use xlink:href="#EKSansChart-Bold-64" transform="translate(117.299973 0)"/>
+     <use xlink:href="#EKSansChart-Bold-67" transform="translate(174.59996 0)"/>
+     <use xlink:href="#EKSansChart-Bold-65" transform="translate(227.999954 0)"/>
+     <use xlink:href="#EKSansChart-Bold-74" transform="translate(279.799942 0)"/>
+     <use xlink:href="#EKSansChart-Bold-20" transform="translate(318.09993 0)"/>
+     <use xlink:href="#EKSansChart-Bold-64" transform="translate(338.099915 0)"/>
+     <use xlink:href="#EKSansChart-Bold-65" transform="translate(395.399902 0)"/>
+     <use xlink:href="#EKSansChart-Bold-20" transform="translate(447.19989 0)"/>
+     <use xlink:href="#EKSansChart-Bold-6c" transform="translate(467.199875 0)"/>
+     <use xlink:href="#EKSansChart-Bold-27" transform="translate(495.799866 0)"/>
+     <use xlink:href="#EKSansChart-Bold-c9" transform="translate(525.79985 0)"/>
+     <use xlink:href="#EKSansChart-Bold-74" transform="translate(580.599838 0)"/>
+     <use xlink:href="#EKSansChart-Bold-61" transform="translate(618.899826 0)"/>
+     <use xlink:href="#EKSansChart-Bold-74" transform="translate(671.599823 0)"/>
+    </g>
+   </g>
+   <g id="text_11">
+    <!-- intérêts : -->
+    <g style="fill: #163d48" transform="translate(305.319509 339.824189) scale(0.07912 -0.07912)">
+     <defs>
+      <path id="EKSansChart-Regular-ea" d="M 1786 -77 
+Q 1370 -77 1027 118 
+Q 685 314 486 675 
+Q 288 1037 288 1555 
+Q 288 2061 493 2425 
+Q 698 2790 1018 2988 
+Q 1338 3187 1696 3187 
+Q 2093 3187 2371 3004 
+Q 2650 2822 2790 2496 
+Q 2931 2170 2931 1728 
+Q 2931 1645 2928 1568 
+Q 2925 1491 2906 1414 
+L 666 1414 
+L 666 1830 
+L 2458 1830 
+Q 2458 2278 2262 2518 
+Q 2067 2758 1702 2758 
+Q 1491 2758 1286 2640 
+Q 1082 2522 950 2259 
+Q 819 1997 819 1562 
+Q 819 1165 956 896 
+Q 1094 627 1331 489 
+Q 1568 352 1850 352 
+Q 2074 352 2269 416 
+Q 2464 480 2624 589 
+L 2816 243 
+Q 2611 102 2358 12 
+Q 2106 -77 1786 -77 
+z
+M 587 3648 
+L 1458 4704 
+L 1918 4704 
+L 2789 3648 
+L 2360 3648 
+L 1701 4307 
+L 1675 4307 
+L 1016 3648 
+L 587 3648 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#EKSansChart-Regular-69"/>
+     <use xlink:href="#EKSansChart-Regular-6e" transform="translate(24.599991 0)"/>
+     <use xlink:href="#EKSansChart-Regular-74" transform="translate(79.299988 0)"/>
+     <use xlink:href="#EKSansChart-Regular-e9" transform="translate(113.099976 0)"/>
+     <use xlink:href="#EKSansChart-Regular-72" transform="translate(162.699966 0)"/>
+     <use xlink:href="#EKSansChart-Regular-ea" transform="translate(197.399963 0)"/>
+     <use xlink:href="#EKSansChart-Regular-74" transform="translate(246.999954 0)"/>
+     <use xlink:href="#EKSansChart-Regular-73" transform="translate(280.799942 0)"/>
+     <use xlink:href="#EKSansChart-Regular-20" transform="translate(322.699936 0)"/>
+     <use xlink:href="#EKSansChart-Regular-3a" transform="translate(342.699921 0)"/>
+    </g>
+    <!-- de 79 à 91 Md€ -->
+    <g style="fill: #163d48" transform="translate(295.64647 348.488138) scale(0.07912 -0.07912)">
+     <defs>
+      <path id="EKSansChart-Regular-39" d="M 1312 -77 
+Q 986 -77 742 48 
+Q 499 173 326 352 
+L 621 685 
+Q 749 538 925 448 
+Q 1101 358 1293 358 
+Q 1587 358 1830 534 
+Q 2074 710 2224 1110 
+Q 2374 1510 2374 2195 
+Q 2374 2701 2265 3043 
+Q 2157 3386 1955 3565 
+Q 1754 3744 1459 3744 
+Q 1261 3744 1101 3632 
+Q 941 3520 845 3318 
+Q 749 3117 749 2848 
+Q 749 2586 835 2390 
+Q 922 2195 1088 2089 
+Q 1254 1984 1504 1984 
+Q 1702 1984 1939 2115 
+Q 2176 2246 2381 2560 
+L 2400 2144 
+Q 2214 1888 1945 1737 
+Q 1677 1587 1414 1587 
+Q 1062 1587 800 1728 
+Q 538 1869 397 2150 
+Q 256 2432 256 2848 
+Q 256 3238 419 3536 
+Q 582 3834 857 3997 
+Q 1133 4160 1459 4160 
+Q 1760 4160 2019 4038 
+Q 2278 3917 2467 3670 
+Q 2656 3424 2761 3056 
+Q 2867 2688 2867 2195 
+Q 2867 1581 2739 1145 
+Q 2611 710 2393 441 
+Q 2176 173 1897 48 
+Q 1619 -77 1312 -77 
+z
+" transform="scale(0.015625)"/>
+      <path id="EKSansChart-Regular-4d" d="M 576 0 
+L 576 4198 
+L 1248 4198 
+L 2042 1952 
+Q 2118 1741 2185 1529 
+Q 2253 1318 2323 1082 
+L 2349 1082 
+Q 2419 1318 2483 1529 
+Q 2547 1741 2618 1952 
+L 3411 4198 
+L 4077 4198 
+L 4077 0 
+L 3578 0 
+L 3578 2310 
+Q 3578 2496 3590 2726 
+Q 3603 2957 3619 3184 
+Q 3635 3411 3654 3597 
+L 3629 3597 
+L 3302 2586 
+L 2515 416 
+L 2125 416 
+L 1338 2586 
+L 1011 3597 
+L 986 3597 
+Q 1005 3411 1021 3184 
+Q 1037 2957 1049 2726 
+Q 1062 2496 1062 2310 
+L 1062 0 
+L 576 0 
+z
+" transform="scale(0.015625)"/>
+      <path id="EKSansChart-Regular-20ac" d="M 2067 -77 
+Q 1606 -77 1257 176 
+Q 909 429 713 902 
+Q 518 1376 518 2035 
+Q 518 2694 720 3171 
+Q 922 3648 1277 3904 
+Q 1632 4160 2093 4160 
+Q 2426 4160 2675 4013 
+Q 2925 3866 3066 3629 
+L 2778 3386 
+Q 2650 3558 2490 3648 
+Q 2330 3738 2112 3738 
+Q 1773 3738 1539 3533 
+Q 1306 3328 1181 2950 
+Q 1056 2573 1056 2054 
+Q 1056 1530 1177 1146 
+Q 1299 762 1532 554 
+Q 1766 346 2093 346 
+Q 2330 346 2509 451 
+Q 2688 557 2822 768 
+L 3110 570 
+Q 2944 269 2685 96 
+Q 2426 -77 2067 -77 
+z
+M 147 1485 
+L 147 1786 
+L 582 1818 
+L 2470 1818 
+L 2470 1485 
+L 147 1485 
+z
+M 147 2253 
+L 147 2554 
+L 589 2586 
+L 2726 2586 
+L 2726 2253 
+L 147 2253 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#EKSansChart-Regular-64"/>
+     <use xlink:href="#EKSansChart-Regular-65" transform="translate(55.499985 0)"/>
+     <use xlink:href="#EKSansChart-Regular-20" transform="translate(105.099976 0)"/>
+     <use xlink:href="#EKSansChart-Regular-37" transform="translate(125.09996 0)"/>
+     <use xlink:href="#EKSansChart-Regular-39" transform="translate(174.799957 0)"/>
+     <use xlink:href="#EKSansChart-Regular-20" transform="translate(224.499954 0)"/>
+     <use xlink:href="#EKSansChart-Regular-e0" transform="translate(244.499939 0)"/>
+     <use xlink:href="#EKSansChart-Regular-20" transform="translate(294.899933 0)"/>
+     <use xlink:href="#EKSansChart-Regular-39" transform="translate(314.899918 0)"/>
+     <use xlink:href="#EKSansChart-Regular-31" transform="translate(364.599915 0)"/>
+     <use xlink:href="#EKSansChart-Regular-20" transform="translate(414.299911 0)"/>
+     <use xlink:href="#EKSansChart-Regular-4d" transform="translate(434.299896 0)"/>
+     <use xlink:href="#EKSansChart-Regular-64" transform="translate(506.999878 0)"/>
+     <use xlink:href="#EKSansChart-Regular-20ac" transform="translate(562.499863 0)"/>
+    </g>
+   </g>
+   <g id="text_12">
+    <!-- Fournisseurs -->
+    <g style="fill: #163d48" transform="translate(111.060637 394.326099) scale(0.0946 -0.0946)">
+     <use xlink:href="#EKSansChart-Bold-46"/>
+     <use xlink:href="#EKSansChart-Bold-6f" transform="translate(52.399994 0)"/>
+     <use xlink:href="#EKSansChart-Bold-75" transform="translate(107.899979 0)"/>
+     <use xlink:href="#EKSansChart-Bold-72" transform="translate(164.699966 0)"/>
+     <use xlink:href="#EKSansChart-Bold-6e" transform="translate(204.499954 0)"/>
+     <use xlink:href="#EKSansChart-Bold-69" transform="translate(261.699951 0)"/>
+     <use xlink:href="#EKSansChart-Bold-73" transform="translate(289.299942 0)"/>
+     <use xlink:href="#EKSansChart-Bold-73" transform="translate(333.59993 0)"/>
+     <use xlink:href="#EKSansChart-Bold-65" transform="translate(377.899918 0)"/>
+     <use xlink:href="#EKSansChart-Bold-75" transform="translate(429.699905 0)"/>
+     <use xlink:href="#EKSansChart-Bold-72" transform="translate(486.499893 0)"/>
+     <use xlink:href="#EKSansChart-Bold-73" transform="translate(526.299881 0)"/>
+    </g>
+   </g>
+   <g id="text_13">
+    <!-- trésorerie des PME : -->
+    <g style="fill: #163d48" transform="translate(106.430015 406.659679) scale(0.077 -0.077)">
+     <defs>
+      <path id="EKSansChart-Regular-50" d="M 576 0 
+L 576 4198 
+L 1773 4198 
+Q 2246 4198 2598 4080 
+Q 2950 3962 3148 3693 
+Q 3347 3424 3347 2963 
+Q 3347 2522 3152 2237 
+Q 2957 1952 2608 1808 
+Q 2259 1664 1798 1664 
+L 1107 1664 
+L 1107 0 
+L 576 0 
+z
+M 1107 2099 
+L 1734 2099 
+Q 2285 2099 2550 2310 
+Q 2816 2522 2816 2963 
+Q 2816 3418 2537 3594 
+Q 2259 3770 1709 3770 
+L 1107 3770 
+L 1107 2099 
+z
+" transform="scale(0.015625)"/>
+      <path id="EKSansChart-Regular-45" d="M 576 0 
+L 576 4198 
+L 2995 4198 
+L 2995 3750 
+L 1107 3750 
+L 1107 2432 
+L 2701 2432 
+L 2701 1978 
+L 1107 1978 
+L 1107 454 
+L 3059 454 
+L 3059 0 
+L 576 0 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#EKSansChart-Regular-74"/>
+     <use xlink:href="#EKSansChart-Regular-72" transform="translate(33.799988 0)"/>
+     <use xlink:href="#EKSansChart-Regular-e9" transform="translate(68.499985 0)"/>
+     <use xlink:href="#EKSansChart-Regular-73" transform="translate(118.099976 0)"/>
+     <use xlink:href="#EKSansChart-Regular-6f" transform="translate(159.999969 0)"/>
+     <use xlink:href="#EKSansChart-Regular-72" transform="translate(214.199966 0)"/>
+     <use xlink:href="#EKSansChart-Regular-65" transform="translate(248.899963 0)"/>
+     <use xlink:href="#EKSansChart-Regular-72" transform="translate(298.499954 0)"/>
+     <use xlink:href="#EKSansChart-Regular-69" transform="translate(333.199951 0)"/>
+     <use xlink:href="#EKSansChart-Regular-65" transform="translate(357.799942 0)"/>
+     <use xlink:href="#EKSansChart-Regular-20" transform="translate(407.399933 0)"/>
+     <use xlink:href="#EKSansChart-Regular-64" transform="translate(427.399918 0)"/>
+     <use xlink:href="#EKSansChart-Regular-65" transform="translate(482.899902 0)"/>
+     <use xlink:href="#EKSansChart-Regular-73" transform="translate(532.499893 0)"/>
+     <use xlink:href="#EKSansChart-Regular-20" transform="translate(574.399887 0)"/>
+     <use xlink:href="#EKSansChart-Regular-50" transform="translate(594.399872 0)"/>
+     <use xlink:href="#EKSansChart-Regular-4d" transform="translate(650.999863 0)"/>
+     <use xlink:href="#EKSansChart-Regular-45" transform="translate(723.699844 0)"/>
+     <use xlink:href="#EKSansChart-Regular-20" transform="translate(776.399841 0)"/>
+     <use xlink:href="#EKSansChart-Regular-3a" transform="translate(796.399826 0)"/>
+    </g>
+    <!-- 13 Md€ manquants -->
+    <g style="fill: #163d48" transform="translate(107.406351 415.091479) scale(0.077 -0.077)">
+     <defs>
+      <path id="EKSansChart-Regular-71" d="M 2496 -1312 
+L 2496 -205 
+L 2522 358 
+Q 2336 179 2096 51 
+Q 1856 -77 1587 -77 
+Q 998 -77 649 348 
+Q 301 774 301 1549 
+Q 301 2054 489 2422 
+Q 678 2790 985 2988 
+Q 1293 3187 1651 3187 
+Q 1920 3187 2128 3091 
+Q 2336 2995 2541 2816 
+L 2554 2816 
+L 2605 3110 
+L 3027 3110 
+L 3027 -1312 
+L 2496 -1312 
+z
+M 1702 365 
+Q 1920 365 2112 473 
+Q 2304 582 2496 794 
+L 2496 2419 
+Q 2304 2598 2118 2672 
+Q 1933 2746 1741 2746 
+Q 1491 2746 1289 2595 
+Q 1088 2445 966 2179 
+Q 845 1914 845 1555 
+Q 845 998 1069 681 
+Q 1293 365 1702 365 
+z
+" transform="scale(0.015625)"/>
+      <path id="EKSansChart-Regular-75" d="M 1434 -77 
+Q 941 -77 713 233 
+Q 486 544 486 1139 
+L 486 3110 
+L 1011 3110 
+L 1011 1210 
+Q 1011 774 1148 579 
+Q 1286 384 1594 384 
+Q 1830 384 2019 509 
+Q 2208 634 2432 902 
+L 2432 3110 
+L 2957 3110 
+L 2957 0 
+L 2522 0 
+L 2477 486 
+L 2458 486 
+Q 2246 230 2000 76 
+Q 1754 -77 1434 -77 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#EKSansChart-Regular-31"/>
+     <use xlink:href="#EKSansChart-Regular-33" transform="translate(49.699997 0)"/>
+     <use xlink:href="#EKSansChart-Regular-20" transform="translate(99.399994 0)"/>
+     <use xlink:href="#EKSansChart-Regular-4d" transform="translate(119.399979 0)"/>
+     <use xlink:href="#EKSansChart-Regular-64" transform="translate(192.09996 0)"/>
+     <use xlink:href="#EKSansChart-Regular-20ac" transform="translate(247.599945 0)"/>
+     <use xlink:href="#EKSansChart-Regular-20" transform="translate(297.299942 0)"/>
+     <use xlink:href="#EKSansChart-Regular-6d" transform="translate(317.299927 0)"/>
+     <use xlink:href="#EKSansChart-Regular-61" transform="translate(400.199921 0)"/>
+     <use xlink:href="#EKSansChart-Regular-6e" transform="translate(450.599915 0)"/>
+     <use xlink:href="#EKSansChart-Regular-71" transform="translate(505.299911 0)"/>
+     <use xlink:href="#EKSansChart-Regular-75" transform="translate(560.799896 0)"/>
+     <use xlink:href="#EKSansChart-Regular-61" transform="translate(615.19989 0)"/>
+     <use xlink:href="#EKSansChart-Regular-6e" transform="translate(665.599884 0)"/>
+     <use xlink:href="#EKSansChart-Regular-74" transform="translate(720.299881 0)"/>
+     <use xlink:href="#EKSansChart-Regular-73" transform="translate(754.099869 0)"/>
+    </g>
+    <!-- (simulation, 2025) -->
+    <g style="fill: #163d48" transform="translate(109.119601 423.52328) scale(0.077 -0.077)">
+     <defs>
+      <path id="EKSansChart-Regular-28" d="M 1370 -1126 
+Q 973 -480 749 227 
+Q 525 934 525 1779 
+Q 525 2624 749 3334 
+Q 973 4045 1370 4685 
+L 1696 4531 
+Q 1325 3923 1142 3216 
+Q 960 2509 960 1779 
+Q 960 1050 1142 346 
+Q 1325 -358 1696 -973 
+L 1370 -1126 
+z
+" transform="scale(0.015625)"/>
+      <path id="EKSansChart-Regular-35" d="M 1498 -77 
+Q 1171 -77 921 3 
+Q 672 83 486 211 
+Q 301 339 160 480 
+L 416 826 
+Q 602 646 845 502 
+Q 1088 358 1446 358 
+Q 1696 358 1897 473 
+Q 2099 589 2220 797 
+Q 2342 1005 2342 1293 
+Q 2342 1715 2105 1952 
+Q 1869 2189 1472 2189 
+Q 1267 2189 1113 2125 
+Q 960 2061 774 1939 
+L 493 2118 
+L 627 4083 
+L 2669 4083 
+L 2669 3629 
+L 1088 3629 
+L 979 2419 
+Q 1126 2496 1273 2541 
+Q 1421 2586 1606 2586 
+Q 1958 2586 2246 2451 
+Q 2534 2317 2704 2032 
+Q 2874 1747 2874 1306 
+Q 2874 864 2678 553 
+Q 2483 243 2169 83 
+Q 1856 -77 1498 -77 
+z
+" transform="scale(0.015625)"/>
+      <path id="EKSansChart-Regular-29" d="M 570 -1126 
+L 243 -973 
+Q 614 -358 796 346 
+Q 979 1050 979 1779 
+Q 979 2509 796 3216 
+Q 614 3923 243 4531 
+L 570 4685 
+Q 973 4045 1193 3334 
+Q 1414 2624 1414 1779 
+Q 1414 934 1193 227 
+Q 973 -480 570 -1126 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#EKSansChart-Regular-28"/>
+     <use xlink:href="#EKSansChart-Regular-73" transform="translate(30.299988 0)"/>
+     <use xlink:href="#EKSansChart-Regular-69" transform="translate(72.199982 0)"/>
+     <use xlink:href="#EKSansChart-Regular-6d" transform="translate(96.799973 0)"/>
+     <use xlink:href="#EKSansChart-Regular-75" transform="translate(179.699966 0)"/>
+     <use xlink:href="#EKSansChart-Regular-6c" transform="translate(234.09996 0)"/>
+     <use xlink:href="#EKSansChart-Regular-61" transform="translate(259.599945 0)"/>
+     <use xlink:href="#EKSansChart-Regular-74" transform="translate(309.999939 0)"/>
+     <use xlink:href="#EKSansChart-Regular-69" transform="translate(343.799927 0)"/>
+     <use xlink:href="#EKSansChart-Regular-6f" transform="translate(368.399918 0)"/>
+     <use xlink:href="#EKSansChart-Regular-6e" transform="translate(422.599915 0)"/>
+     <use xlink:href="#EKSansChart-Regular-2c" transform="translate(477.299911 0)"/>
+     <use xlink:href="#EKSansChart-Regular-20" transform="translate(502.199905 0)"/>
+     <use xlink:href="#EKSansChart-Regular-32" transform="translate(522.19989 0)"/>
+     <use xlink:href="#EKSansChart-Regular-30" transform="translate(571.899887 0)"/>
+     <use xlink:href="#EKSansChart-Regular-32" transform="translate(621.599884 0)"/>
+     <use xlink:href="#EKSansChart-Regular-35" transform="translate(671.299881 0)"/>
+     <use xlink:href="#EKSansChart-Regular-29" transform="translate(720.999878 0)"/>
+    </g>
+   </g>
+   <g id="text_14">
+    <!-- Demande -->
+    <g style="fill: #163d48" transform="translate(299.999844 394.326099) scale(0.0946 -0.0946)">
+     <defs>
+      <path id="EKSansChart-Bold-44" d="M 493 0 
+L 493 4173 
+L 1670 4173 
+Q 2310 4173 2780 3955 
+Q 3251 3738 3507 3280 
+Q 3763 2822 3763 2106 
+Q 3763 1389 3507 921 
+Q 3251 454 2793 227 
+Q 2336 0 1728 0 
+L 493 0 
+z
+M 1434 762 
+L 1613 762 
+Q 1971 762 2236 890 
+Q 2502 1018 2649 1312 
+Q 2797 1606 2797 2106 
+Q 2797 2605 2649 2889 
+Q 2502 3174 2236 3292 
+Q 1971 3411 1613 3411 
+L 1434 3411 
+L 1434 762 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#EKSansChart-Bold-44"/>
+     <use xlink:href="#EKSansChart-Bold-65" transform="translate(63.499985 0)"/>
+     <use xlink:href="#EKSansChart-Bold-6d" transform="translate(115.299973 0)"/>
+     <use xlink:href="#EKSansChart-Bold-61" transform="translate(200.999954 0)"/>
+     <use xlink:href="#EKSansChart-Bold-6e" transform="translate(253.699951 0)"/>
+     <use xlink:href="#EKSansChart-Bold-64" transform="translate(310.899948 0)"/>
+     <use xlink:href="#EKSansChart-Bold-65" transform="translate(368.199936 0)"/>
+    </g>
+   </g>
+   <g id="text_15">
+    <!-- environ −0,5 point -->
+    <g style="fill: #163d48" transform="translate(289.949212 406.306964) scale(0.07912 -0.07912)">
+     <defs>
+      <path id="EKSansChart-Regular-2212" d="M 218 1914 
+L 218 2310 
+L 2963 2310 
+L 2963 1914 
+L 218 1914 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#EKSansChart-Regular-65"/>
+     <use xlink:href="#EKSansChart-Regular-6e" transform="translate(49.599991 0)"/>
+     <use xlink:href="#EKSansChart-Regular-76" transform="translate(104.299988 0)"/>
+     <use xlink:href="#EKSansChart-Regular-69" transform="translate(150.999985 0)"/>
+     <use xlink:href="#EKSansChart-Regular-72" transform="translate(175.599976 0)"/>
+     <use xlink:href="#EKSansChart-Regular-6f" transform="translate(210.299973 0)"/>
+     <use xlink:href="#EKSansChart-Regular-6e" transform="translate(264.499969 0)"/>
+     <use xlink:href="#EKSansChart-Regular-20" transform="translate(319.199966 0)"/>
+     <use xlink:href="#EKSansChart-Regular-2212" transform="translate(339.199951 0)"/>
+     <use xlink:href="#EKSansChart-Regular-30" transform="translate(388.899948 0)"/>
+     <use xlink:href="#EKSansChart-Regular-2c" transform="translate(438.599945 0)"/>
+     <use xlink:href="#EKSansChart-Regular-35" transform="translate(463.499939 0)"/>
+     <use xlink:href="#EKSansChart-Regular-20" transform="translate(513.199936 0)"/>
+     <use xlink:href="#EKSansChart-Regular-70" transform="translate(533.199921 0)"/>
+     <use xlink:href="#EKSansChart-Regular-6f" transform="translate(588.699905 0)"/>
+     <use xlink:href="#EKSansChart-Regular-69" transform="translate(642.899902 0)"/>
+     <use xlink:href="#EKSansChart-Regular-6e" transform="translate(667.499893 0)"/>
+     <use xlink:href="#EKSansChart-Regular-74" transform="translate(722.19989 0)"/>
+    </g>
+    <!-- de croissance en 2027 -->
+    <g style="fill: #163d48" transform="translate(283.806286 414.970913) scale(0.07912 -0.07912)">
+     <use xlink:href="#EKSansChart-Regular-64"/>
+     <use xlink:href="#EKSansChart-Regular-65" transform="translate(55.499985 0)"/>
+     <use xlink:href="#EKSansChart-Regular-20" transform="translate(105.099976 0)"/>
+     <use xlink:href="#EKSansChart-Regular-63" transform="translate(125.09996 0)"/>
+     <use xlink:href="#EKSansChart-Regular-72" transform="translate(170.699951 0)"/>
+     <use xlink:href="#EKSansChart-Regular-6f" transform="translate(205.399948 0)"/>
+     <use xlink:href="#EKSansChart-Regular-69" transform="translate(259.599945 0)"/>
+     <use xlink:href="#EKSansChart-Regular-73" transform="translate(284.199936 0)"/>
+     <use xlink:href="#EKSansChart-Regular-73" transform="translate(326.09993 0)"/>
+     <use xlink:href="#EKSansChart-Regular-61" transform="translate(367.999924 0)"/>
+     <use xlink:href="#EKSansChart-Regular-6e" transform="translate(418.399918 0)"/>
+     <use xlink:href="#EKSansChart-Regular-63" transform="translate(473.099915 0)"/>
+     <use xlink:href="#EKSansChart-Regular-65" transform="translate(518.699905 0)"/>
+     <use xlink:href="#EKSansChart-Regular-20" transform="translate(568.299896 0)"/>
+     <use xlink:href="#EKSansChart-Regular-65" transform="translate(588.299881 0)"/>
+     <use xlink:href="#EKSansChart-Regular-6e" transform="translate(637.899872 0)"/>
+     <use xlink:href="#EKSansChart-Regular-20" transform="translate(692.599869 0)"/>
+     <use xlink:href="#EKSansChart-Regular-32" transform="translate(712.599854 0)"/>
+     <use xlink:href="#EKSansChart-Regular-30" transform="translate(762.29985 0)"/>
+     <use xlink:href="#EKSansChart-Regular-32" transform="translate(811.999847 0)"/>
+     <use xlink:href="#EKSansChart-Regular-37" transform="translate(861.699844 0)"/>
+    </g>
+    <!-- (projet de budget initial) -->
+    <g style="fill: #163d48" transform="translate(279.684629 423.832662) scale(0.07912 -0.07912)">
+     <defs>
+      <path id="EKSansChart-Regular-6a" d="M 205 -1389 
+Q 70 -1389 -51 -1363 
+Q -173 -1338 -256 -1299 
+L -147 -902 
+Q -90 -922 -10 -941 
+Q 70 -960 147 -960 
+Q 378 -960 454 -797 
+Q 531 -634 531 -346 
+L 531 3110 
+L 1056 3110 
+L 1056 -352 
+Q 1056 -666 969 -899 
+Q 883 -1133 697 -1261 
+Q 512 -1389 205 -1389 
+z
+M 784 3750 
+Q 630 3750 531 3846 
+Q 432 3942 432 4096 
+Q 432 4250 531 4346 
+Q 630 4442 784 4442 
+Q 938 4442 1037 4346 
+Q 1136 4250 1136 4096 
+Q 1136 3942 1037 3846 
+Q 938 3750 784 3750 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#EKSansChart-Regular-28"/>
+     <use xlink:href="#EKSansChart-Regular-70" transform="translate(30.299988 0)"/>
+     <use xlink:href="#EKSansChart-Regular-72" transform="translate(85.799973 0)"/>
+     <use xlink:href="#EKSansChart-Regular-6f" transform="translate(120.499969 0)"/>
+     <use xlink:href="#EKSansChart-Regular-6a" transform="translate(174.699966 0)"/>
+     <use xlink:href="#EKSansChart-Regular-65" transform="translate(199.399963 0)"/>
+     <use xlink:href="#EKSansChart-Regular-74" transform="translate(248.999954 0)"/>
+     <use xlink:href="#EKSansChart-Regular-20" transform="translate(282.799942 0)"/>
+     <use xlink:href="#EKSansChart-Regular-64" transform="translate(302.799927 0)"/>
+     <use xlink:href="#EKSansChart-Regular-65" transform="translate(358.299911 0)"/>
+     <use xlink:href="#EKSansChart-Regular-20" transform="translate(407.899902 0)"/>
+     <use xlink:href="#EKSansChart-Regular-62" transform="translate(427.899887 0)"/>
+     <use xlink:href="#EKSansChart-Regular-75" transform="translate(483.199875 0)"/>
+     <use xlink:href="#EKSansChart-Regular-64" transform="translate(537.599869 0)"/>
+     <use xlink:href="#EKSansChart-Regular-67" transform="translate(593.099854 0)"/>
+     <use xlink:href="#EKSansChart-Regular-65" transform="translate(643.499847 0)"/>
+     <use xlink:href="#EKSansChart-Regular-74" transform="translate(693.099838 0)"/>
+     <use xlink:href="#EKSansChart-Regular-20" transform="translate(726.899826 0)"/>
+     <use xlink:href="#EKSansChart-Regular-69" transform="translate(746.899811 0)"/>
+     <use xlink:href="#EKSansChart-Regular-6e" transform="translate(771.499802 0)"/>
+     <use xlink:href="#EKSansChart-Regular-69" transform="translate(826.199799 0)"/>
+     <use xlink:href="#EKSansChart-Regular-74" transform="translate(850.799789 0)"/>
+     <use xlink:href="#EKSansChart-Regular-69" transform="translate(884.599777 0)"/>
+     <use xlink:href="#EKSansChart-Regular-61" transform="translate(909.199768 0)"/>
+     <use xlink:href="#EKSansChart-Regular-6c" transform="translate(959.599762 0)"/>
+     <use xlink:href="#EKSansChart-Regular-29" transform="translate(985.099747 0)"/>
+    </g>
+   </g>
+   <g id="text_16">
+    <!-- ETI -->
+    <g style="fill: #163d48" transform="translate(131.409245 466.60587) scale(0.0946 -0.0946)">
+     <defs>
+      <path id="EKSansChart-Bold-54" d="M 1306 0 
+L 1306 3379 
+L 160 3379 
+L 160 4173 
+L 3398 4173 
+L 3398 3379 
+L 2253 3379 
+L 2253 0 
+L 1306 0 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#EKSansChart-Bold-45"/>
+     <use xlink:href="#EKSansChart-Bold-54" transform="translate(54.799988 0)"/>
+     <use xlink:href="#EKSansChart-Bold-49" transform="translate(110.399979 0)"/>
+    </g>
+   </g>
+   <g id="text_17">
+    <!-- intérêts : 10 % de -->
+    <g style="fill: #163d48" transform="translate(109.784209 482.931845) scale(0.07912 -0.07912)">
+     <use xlink:href="#EKSansChart-Regular-69"/>
+     <use xlink:href="#EKSansChart-Regular-6e" transform="translate(24.599991 0)"/>
+     <use xlink:href="#EKSansChart-Regular-74" transform="translate(79.299988 0)"/>
+     <use xlink:href="#EKSansChart-Regular-e9" transform="translate(113.099976 0)"/>
+     <use xlink:href="#EKSansChart-Regular-72" transform="translate(162.699966 0)"/>
+     <use xlink:href="#EKSansChart-Regular-ea" transform="translate(197.399963 0)"/>
+     <use xlink:href="#EKSansChart-Regular-74" transform="translate(246.999954 0)"/>
+     <use xlink:href="#EKSansChart-Regular-73" transform="translate(280.799942 0)"/>
+     <use xlink:href="#EKSansChart-Regular-20" transform="translate(322.699936 0)"/>
+     <use xlink:href="#EKSansChart-Regular-3a" transform="translate(342.699921 0)"/>
+     <use xlink:href="#EKSansChart-Regular-20" transform="translate(367.599915 0)"/>
+     <use xlink:href="#EKSansChart-Regular-31" transform="translate(387.599899 0)"/>
+     <use xlink:href="#EKSansChart-Regular-30" transform="translate(437.299896 0)"/>
+     <use xlink:href="#EKSansChart-Regular-20" transform="translate(486.999893 0)"/>
+     <use xlink:href="#EKSansChart-Regular-25" transform="translate(506.999878 0)"/>
+     <use xlink:href="#EKSansChart-Regular-20" transform="translate(589.399872 0)"/>
+     <use xlink:href="#EKSansChart-Regular-64" transform="translate(609.399857 0)"/>
+     <use xlink:href="#EKSansChart-Regular-65" transform="translate(664.899841 0)"/>
+    </g>
+    <!-- la valeur ajoutée -->
+    <g style="fill: #163d48" transform="translate(110.602606 491.822955) scale(0.07912 -0.07912)">
+     <use xlink:href="#EKSansChart-Regular-6c"/>
+     <use xlink:href="#EKSansChart-Regular-61" transform="translate(25.499985 0)"/>
+     <use xlink:href="#EKSansChart-Regular-20" transform="translate(75.899979 0)"/>
+     <use xlink:href="#EKSansChart-Regular-76" transform="translate(95.899963 0)"/>
+     <use xlink:href="#EKSansChart-Regular-61" transform="translate(142.59996 0)"/>
+     <use xlink:href="#EKSansChart-Regular-6c" transform="translate(192.999954 0)"/>
+     <use xlink:href="#EKSansChart-Regular-65" transform="translate(218.499939 0)"/>
+     <use xlink:href="#EKSansChart-Regular-75" transform="translate(268.09993 0)"/>
+     <use xlink:href="#EKSansChart-Regular-72" transform="translate(322.499924 0)"/>
+     <use xlink:href="#EKSansChart-Regular-20" transform="translate(357.199921 0)"/>
+     <use xlink:href="#EKSansChart-Regular-61" transform="translate(377.199905 0)"/>
+     <use xlink:href="#EKSansChart-Regular-6a" transform="translate(427.599899 0)"/>
+     <use xlink:href="#EKSansChart-Regular-6f" transform="translate(452.299896 0)"/>
+     <use xlink:href="#EKSansChart-Regular-75" transform="translate(506.499893 0)"/>
+     <use xlink:href="#EKSansChart-Regular-74" transform="translate(560.899887 0)"/>
+     <use xlink:href="#EKSansChart-Regular-e9" transform="translate(594.699875 0)"/>
+     <use xlink:href="#EKSansChart-Regular-65" transform="translate(644.299866 0)"/>
+    </g>
+   </g>
+   <g id="text_18">
+    <!-- Entreprises -->
+    <g style="fill: #163d48" transform="translate(204.975205 553.622333) scale(0.0946 -0.0946)">
+     <use xlink:href="#EKSansChart-Bold-45"/>
+     <use xlink:href="#EKSansChart-Bold-6e" transform="translate(54.799988 0)"/>
+     <use xlink:href="#EKSansChart-Bold-74" transform="translate(111.999985 0)"/>
+     <use xlink:href="#EKSansChart-Bold-72" transform="translate(150.299973 0)"/>
+     <use xlink:href="#EKSansChart-Bold-65" transform="translate(190.09996 0)"/>
+     <use xlink:href="#EKSansChart-Bold-70" transform="translate(241.899948 0)"/>
+     <use xlink:href="#EKSansChart-Bold-72" transform="translate(299.199936 0)"/>
+     <use xlink:href="#EKSansChart-Bold-69" transform="translate(338.999924 0)"/>
+     <use xlink:href="#EKSansChart-Bold-73" transform="translate(366.599915 0)"/>
+     <use xlink:href="#EKSansChart-Bold-65" transform="translate(410.899902 0)"/>
+     <use xlink:href="#EKSansChart-Bold-73" transform="translate(462.69989 0)"/>
+    </g>
+   </g>
+   <g id="text_19">
+    <!-- trésorerie, commandes, investissement : -->
+    <g style="fill: #163d48" transform="translate(163.877555 569.952634) scale(0.077 -0.077)">
+     <use xlink:href="#EKSansChart-Regular-74"/>
+     <use xlink:href="#EKSansChart-Regular-72" transform="translate(33.799988 0)"/>
+     <use xlink:href="#EKSansChart-Regular-e9" transform="translate(68.499985 0)"/>
+     <use xlink:href="#EKSansChart-Regular-73" transform="translate(118.099976 0)"/>
+     <use xlink:href="#EKSansChart-Regular-6f" transform="translate(159.999969 0)"/>
+     <use xlink:href="#EKSansChart-Regular-72" transform="translate(214.199966 0)"/>
+     <use xlink:href="#EKSansChart-Regular-65" transform="translate(248.899963 0)"/>
+     <use xlink:href="#EKSansChart-Regular-72" transform="translate(298.499954 0)"/>
+     <use xlink:href="#EKSansChart-Regular-69" transform="translate(333.199951 0)"/>
+     <use xlink:href="#EKSansChart-Regular-65" transform="translate(357.799942 0)"/>
+     <use xlink:href="#EKSansChart-Regular-2c" transform="translate(407.399933 0)"/>
+     <use xlink:href="#EKSansChart-Regular-20" transform="translate(432.299927 0)"/>
+     <use xlink:href="#EKSansChart-Regular-63" transform="translate(452.299911 0)"/>
+     <use xlink:href="#EKSansChart-Regular-6f" transform="translate(497.899902 0)"/>
+     <use xlink:href="#EKSansChart-Regular-6d" transform="translate(552.099899 0)"/>
+     <use xlink:href="#EKSansChart-Regular-6d" transform="translate(634.999893 0)"/>
+     <use xlink:href="#EKSansChart-Regular-61" transform="translate(717.899887 0)"/>
+     <use xlink:href="#EKSansChart-Regular-6e" transform="translate(768.299881 0)"/>
+     <use xlink:href="#EKSansChart-Regular-64" transform="translate(822.999878 0)"/>
+     <use xlink:href="#EKSansChart-Regular-65" transform="translate(878.499863 0)"/>
+     <use xlink:href="#EKSansChart-Regular-73" transform="translate(928.099854 0)"/>
+     <use xlink:href="#EKSansChart-Regular-2c" transform="translate(969.999847 0)"/>
+     <use xlink:href="#EKSansChart-Regular-20" transform="translate(994.899841 0)"/>
+     <use xlink:href="#EKSansChart-Regular-69" transform="translate(1014.899826 0)"/>
+     <use xlink:href="#EKSansChart-Regular-6e" transform="translate(1039.499817 0)"/>
+     <use xlink:href="#EKSansChart-Regular-76" transform="translate(1094.199814 0)"/>
+     <use xlink:href="#EKSansChart-Regular-65" transform="translate(1140.899811 0)"/>
+     <use xlink:href="#EKSansChart-Regular-73" transform="translate(1190.499802 0)"/>
+     <use xlink:href="#EKSansChart-Regular-74" transform="translate(1232.399796 0)"/>
+     <use xlink:href="#EKSansChart-Regular-69" transform="translate(1266.199783 0)"/>
+     <use xlink:href="#EKSansChart-Regular-73" transform="translate(1290.799774 0)"/>
+     <use xlink:href="#EKSansChart-Regular-73" transform="translate(1332.699768 0)"/>
+     <use xlink:href="#EKSansChart-Regular-65" transform="translate(1374.599762 0)"/>
+     <use xlink:href="#EKSansChart-Regular-6d" transform="translate(1424.199753 0)"/>
+     <use xlink:href="#EKSansChart-Regular-65" transform="translate(1507.099747 0)"/>
+     <use xlink:href="#EKSansChart-Regular-6e" transform="translate(1556.699738 0)"/>
+     <use xlink:href="#EKSansChart-Regular-74" transform="translate(1611.399734 0)"/>
+     <use xlink:href="#EKSansChart-Regular-20" transform="translate(1645.199722 0)"/>
+     <use xlink:href="#EKSansChart-Regular-3a" transform="translate(1665.199707 0)"/>
+    </g>
+    <!-- effet propre de la prime non établi -->
+    <g style="fill: #163d48" transform="translate(174.024109 578.605509) scale(0.077 -0.077)">
+     <defs>
+      <path id="EKSansChart-Regular-66" d="M 614 0 
+L 614 3603 
+Q 614 3917 710 4150 
+Q 806 4384 1008 4509 
+Q 1210 4634 1523 4634 
+Q 1664 4634 1801 4605 
+Q 1939 4576 2042 4531 
+L 1926 4147 
+Q 1741 4205 1574 4205 
+Q 1357 4205 1248 4054 
+Q 1139 3904 1139 3603 
+L 1139 0 
+L 614 0 
+z
+M 154 2682 
+L 154 3078 
+L 640 3110 
+L 1798 3110 
+L 1798 2682 
+L 154 2682 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#EKSansChart-Regular-65"/>
+     <use xlink:href="#EKSansChart-Regular-66" transform="translate(49.599991 0)"/>
+     <use xlink:href="#EKSansChart-Regular-66" transform="translate(78.799988 0)"/>
+     <use xlink:href="#EKSansChart-Regular-65" transform="translate(107.999985 0)"/>
+     <use xlink:href="#EKSansChart-Regular-74" transform="translate(157.599976 0)"/>
+     <use xlink:href="#EKSansChart-Regular-20" transform="translate(191.399963 0)"/>
+     <use xlink:href="#EKSansChart-Regular-70" transform="translate(211.399948 0)"/>
+     <use xlink:href="#EKSansChart-Regular-72" transform="translate(266.899933 0)"/>
+     <use xlink:href="#EKSansChart-Regular-6f" transform="translate(301.59993 0)"/>
+     <use xlink:href="#EKSansChart-Regular-70" transform="translate(355.799927 0)"/>
+     <use xlink:href="#EKSansChart-Regular-72" transform="translate(411.299911 0)"/>
+     <use xlink:href="#EKSansChart-Regular-65" transform="translate(445.999908 0)"/>
+     <use xlink:href="#EKSansChart-Regular-20" transform="translate(495.599899 0)"/>
+     <use xlink:href="#EKSansChart-Regular-64" transform="translate(515.599884 0)"/>
+     <use xlink:href="#EKSansChart-Regular-65" transform="translate(571.099869 0)"/>
+     <use xlink:href="#EKSansChart-Regular-20" transform="translate(620.69986 0)"/>
+     <use xlink:href="#EKSansChart-Regular-6c" transform="translate(640.699844 0)"/>
+     <use xlink:href="#EKSansChart-Regular-61" transform="translate(666.199829 0)"/>
+     <use xlink:href="#EKSansChart-Regular-20" transform="translate(716.599823 0)"/>
+     <use xlink:href="#EKSansChart-Regular-70" transform="translate(736.599808 0)"/>
+     <use xlink:href="#EKSansChart-Regular-72" transform="translate(792.099792 0)"/>
+     <use xlink:href="#EKSansChart-Regular-69" transform="translate(826.799789 0)"/>
+     <use xlink:href="#EKSansChart-Regular-6d" transform="translate(851.39978 0)"/>
+     <use xlink:href="#EKSansChart-Regular-65" transform="translate(934.299774 0)"/>
+     <use xlink:href="#EKSansChart-Regular-20" transform="translate(983.899765 0)"/>
+     <use xlink:href="#EKSansChart-Regular-6e" transform="translate(1003.89975 0)"/>
+     <use xlink:href="#EKSansChart-Regular-6f" transform="translate(1058.599747 0)"/>
+     <use xlink:href="#EKSansChart-Regular-6e" transform="translate(1112.799744 0)"/>
+     <use xlink:href="#EKSansChart-Regular-20" transform="translate(1167.499741 0)"/>
+     <use xlink:href="#EKSansChart-Regular-e9" transform="translate(1187.499725 0)"/>
+     <use xlink:href="#EKSansChart-Regular-74" transform="translate(1237.099716 0)"/>
+     <use xlink:href="#EKSansChart-Regular-61" transform="translate(1270.899704 0)"/>
+     <use xlink:href="#EKSansChart-Regular-62" transform="translate(1321.299698 0)"/>
+     <use xlink:href="#EKSansChart-Regular-6c" transform="translate(1376.599686 0)"/>
+     <use xlink:href="#EKSansChart-Regular-69" transform="translate(1402.09967 0)"/>
+    </g>
+   </g>
+   <g id="patch_14">
+    <path d="M 178.569137 255.94057 
+Q 163.387369 263.245509 149.865438 269.751793 
+" style="fill: none; stroke-dasharray: 5.4,5.4; stroke-dashoffset: 0; stroke: #d65b3d; stroke-width: 1.8; stroke-linecap: round"/>
+    <path d="M 154.727099 270.053708 
+L 149.865438 269.751793 
+L 152.663238 265.764411 
+z
+" style="fill: #d65b3d; stroke-dasharray: 5.4,5.4; stroke-dashoffset: 0; stroke: #d65b3d; stroke-width: 1.8; stroke-linecap: round"/>
+   </g>
+   <g id="patch_15">
+    <path d="M 279.350863 255.94057 
+Q 294.532631 263.245509 308.054562 269.751793 
+" style="fill: none; stroke-dasharray: 5.4,5.4; stroke-dashoffset: 0; stroke: #d65b3d; stroke-width: 1.8; stroke-linecap: round"/>
+    <path d="M 305.256762 265.764411 
+L 308.054562 269.751793 
+L 303.192901 270.053708 
+z
+" style="fill: #d65b3d; stroke-dasharray: 5.4,5.4; stroke-dashoffset: 0; stroke: #d65b3d; stroke-width: 1.8; stroke-linecap: round"/>
+   </g>
+   <g id="patch_16">
+    <path d="M 138.054156 363.051765 
+Q 138.054156 367.579641 138.054156 370.265533 
+" style="fill: none; stroke-dasharray: 5.4,5.4; stroke-dashoffset: 0; stroke: #d65b3d; stroke-width: 1.8; stroke-linecap: round"/>
+    <path d="M 140.434156 366.015533 
+L 138.054156 370.265533 
+L 135.674156 366.015533 
+z
+" style="fill: #d65b3d; stroke-dasharray: 5.4,5.4; stroke-dashoffset: 0; stroke: #d65b3d; stroke-width: 1.8; stroke-linecap: round"/>
+   </g>
+   <g id="patch_17">
+    <path d="M 319.865844 363.051765 
+Q 319.865844 367.579641 319.865844 370.265533 
+" style="fill: none; stroke-dasharray: 5.4,5.4; stroke-dashoffset: 0; stroke: #d65b3d; stroke-width: 1.8; stroke-linecap: round"/>
+    <path d="M 322.245844 366.015533 
+L 319.865844 370.265533 
+L 317.485844 366.015533 
+z
+" style="fill: #d65b3d; stroke-dasharray: 5.4,5.4; stroke-dashoffset: 0; stroke: #d65b3d; stroke-width: 1.8; stroke-linecap: round"/>
+   </g>
+   <g id="patch_18">
+    <path d="M 139.956093 505.642576 
+Q 150.724106 518.808904 160.325993 530.54938 
+" style="fill: none; stroke-dasharray: 5.4,5.4; stroke-dashoffset: 0; stroke: #d65b3d; stroke-width: 1.8; stroke-linecap: round"/>
+    <path d="M 159.477719 525.752784 
+L 160.325993 530.54938 
+L 155.793074 528.766252 
+z
+" style="fill: #d65b3d; stroke-dasharray: 5.4,5.4; stroke-dashoffset: 0; stroke: #d65b3d; stroke-width: 1.8; stroke-linecap: round"/>
+   </g>
+   <g id="patch_19">
+    <path d="M 319.150685 433.952069 
+Q 307.198309 482.666998 295.684853 529.593 
+" style="fill: none; stroke-dasharray: 5.4,5.4; stroke-dashoffset: 0; stroke: #d65b3d; stroke-width: 1.8; stroke-linecap: round"/>
+    <path d="M 299.009013 526.032542 
+L 295.684853 529.593 
+L 294.386125 524.8983 
+z
+" style="fill: #d65b3d; stroke-dasharray: 5.4,5.4; stroke-dashoffset: 0; stroke: #d65b3d; stroke-width: 1.8; stroke-linecap: round"/>
+   </g>
+  </g>
+  <g id="line2d_1">
+   <path d="M 21.6 641.6064 
+L 412.56 641.6064 
+" style="fill: none; stroke: #8c9c9c; stroke-width: 0.65; stroke-linecap: round"/>
+  </g>
+  <g id="text_20">
+   <!-- Comment la prime de l'État peut devenir -->
+   <g style="fill: #163d48" transform="translate(21.6 34.8525) scale(0.155 -0.155)">
+    <use xlink:href="#EKSansChart-Bold-43"/>
+    <use xlink:href="#EKSansChart-Bold-6f" transform="translate(58.199997 0)"/>
+    <use xlink:href="#EKSansChart-Bold-6d" transform="translate(113.699982 0)"/>
+    <use xlink:href="#EKSansChart-Bold-6d" transform="translate(199.399963 0)"/>
+    <use xlink:href="#EKSansChart-Bold-65" transform="translate(285.099945 0)"/>
+    <use xlink:href="#EKSansChart-Bold-6e" transform="translate(336.899933 0)"/>
+    <use xlink:href="#EKSansChart-Bold-74" transform="translate(394.09993 0)"/>
+    <use xlink:href="#EKSansChart-Bold-20" transform="translate(432.399918 0)"/>
+    <use xlink:href="#EKSansChart-Bold-6c" transform="translate(452.399902 0)"/>
+    <use xlink:href="#EKSansChart-Bold-61" transform="translate(480.999893 0)"/>
+    <use xlink:href="#EKSansChart-Bold-20" transform="translate(533.69989 0)"/>
+    <use xlink:href="#EKSansChart-Bold-70" transform="translate(553.699875 0)"/>
+    <use xlink:href="#EKSansChart-Bold-72" transform="translate(610.999863 0)"/>
+    <use xlink:href="#EKSansChart-Bold-69" transform="translate(650.79985 0)"/>
+    <use xlink:href="#EKSansChart-Bold-6d" transform="translate(678.399841 0)"/>
+    <use xlink:href="#EKSansChart-Bold-65" transform="translate(764.099823 0)"/>
+    <use xlink:href="#EKSansChart-Bold-20" transform="translate(815.899811 0)"/>
+    <use xlink:href="#EKSansChart-Bold-64" transform="translate(835.899796 0)"/>
+    <use xlink:href="#EKSansChart-Bold-65" transform="translate(893.199783 0)"/>
+    <use xlink:href="#EKSansChart-Bold-20" transform="translate(944.999771 0)"/>
+    <use xlink:href="#EKSansChart-Bold-6c" transform="translate(964.999756 0)"/>
+    <use xlink:href="#EKSansChart-Bold-27" transform="translate(993.599747 0)"/>
+    <use xlink:href="#EKSansChart-Bold-c9" transform="translate(1023.599731 0)"/>
+    <use xlink:href="#EKSansChart-Bold-74" transform="translate(1078.399719 0)"/>
+    <use xlink:href="#EKSansChart-Bold-61" transform="translate(1116.699707 0)"/>
+    <use xlink:href="#EKSansChart-Bold-74" transform="translate(1169.399704 0)"/>
+    <use xlink:href="#EKSansChart-Bold-20" transform="translate(1207.699692 0)"/>
+    <use xlink:href="#EKSansChart-Bold-70" transform="translate(1227.699677 0)"/>
+    <use xlink:href="#EKSansChart-Bold-65" transform="translate(1284.999664 0)"/>
+    <use xlink:href="#EKSansChart-Bold-75" transform="translate(1336.799652 0)"/>
+    <use xlink:href="#EKSansChart-Bold-74" transform="translate(1393.59964 0)"/>
+    <use xlink:href="#EKSansChart-Bold-20" transform="translate(1431.899628 0)"/>
+    <use xlink:href="#EKSansChart-Bold-64" transform="translate(1451.899612 0)"/>
+    <use xlink:href="#EKSansChart-Bold-65" transform="translate(1509.1996 0)"/>
+    <use xlink:href="#EKSansChart-Bold-76" transform="translate(1560.999588 0)"/>
+    <use xlink:href="#EKSansChart-Bold-65" transform="translate(1613.299576 0)"/>
+    <use xlink:href="#EKSansChart-Bold-6e" transform="translate(1665.099564 0)"/>
+    <use xlink:href="#EKSansChart-Bold-69" transform="translate(1722.299561 0)"/>
+    <use xlink:href="#EKSansChart-Bold-72" transform="translate(1749.899551 0)"/>
+   </g>
+   <!-- un retard de paiement ou une vente perdue -->
+   <g style="fill: #163d48" transform="translate(21.6 50.592387) scale(0.155 -0.155)">
+    <use xlink:href="#EKSansChart-Bold-75"/>
+    <use xlink:href="#EKSansChart-Bold-6e" transform="translate(56.799988 0)"/>
+    <use xlink:href="#EKSansChart-Bold-20" transform="translate(113.999985 0)"/>
+    <use xlink:href="#EKSansChart-Bold-72" transform="translate(133.999969 0)"/>
+    <use xlink:href="#EKSansChart-Bold-65" transform="translate(173.799957 0)"/>
+    <use xlink:href="#EKSansChart-Bold-74" transform="translate(225.599945 0)"/>
+    <use xlink:href="#EKSansChart-Bold-61" transform="translate(263.899933 0)"/>
+    <use xlink:href="#EKSansChart-Bold-72" transform="translate(316.59993 0)"/>
+    <use xlink:href="#EKSansChart-Bold-64" transform="translate(356.399918 0)"/>
+    <use xlink:href="#EKSansChart-Bold-20" transform="translate(413.699905 0)"/>
+    <use xlink:href="#EKSansChart-Bold-64" transform="translate(433.69989 0)"/>
+    <use xlink:href="#EKSansChart-Bold-65" transform="translate(490.999878 0)"/>
+    <use xlink:href="#EKSansChart-Bold-20" transform="translate(542.799866 0)"/>
+    <use xlink:href="#EKSansChart-Bold-70" transform="translate(562.79985 0)"/>
+    <use xlink:href="#EKSansChart-Bold-61" transform="translate(620.099838 0)"/>
+    <use xlink:href="#EKSansChart-Bold-69" transform="translate(672.799835 0)"/>
+    <use xlink:href="#EKSansChart-Bold-65" transform="translate(700.399826 0)"/>
+    <use xlink:href="#EKSansChart-Bold-6d" transform="translate(752.199814 0)"/>
+    <use xlink:href="#EKSansChart-Bold-65" transform="translate(837.899796 0)"/>
+    <use xlink:href="#EKSansChart-Bold-6e" transform="translate(889.699783 0)"/>
+    <use xlink:href="#EKSansChart-Bold-74" transform="translate(946.89978 0)"/>
+    <use xlink:href="#EKSansChart-Bold-20" transform="translate(985.199768 0)"/>
+    <use xlink:href="#EKSansChart-Bold-6f" transform="translate(1005.199753 0)"/>
+    <use xlink:href="#EKSansChart-Bold-75" transform="translate(1060.699738 0)"/>
+    <use xlink:href="#EKSansChart-Bold-20" transform="translate(1117.499725 0)"/>
+    <use xlink:href="#EKSansChart-Bold-75" transform="translate(1137.49971 0)"/>
+    <use xlink:href="#EKSansChart-Bold-6e" transform="translate(1194.299698 0)"/>
+    <use xlink:href="#EKSansChart-Bold-65" transform="translate(1251.499695 0)"/>
+    <use xlink:href="#EKSansChart-Bold-20" transform="translate(1303.299683 0)"/>
+    <use xlink:href="#EKSansChart-Bold-76" transform="translate(1323.299667 0)"/>
+    <use xlink:href="#EKSansChart-Bold-65" transform="translate(1375.599655 0)"/>
+    <use xlink:href="#EKSansChart-Bold-6e" transform="translate(1427.399643 0)"/>
+    <use xlink:href="#EKSansChart-Bold-74" transform="translate(1484.59964 0)"/>
+    <use xlink:href="#EKSansChart-Bold-65" transform="translate(1522.899628 0)"/>
+    <use xlink:href="#EKSansChart-Bold-20" transform="translate(1574.699615 0)"/>
+    <use xlink:href="#EKSansChart-Bold-70" transform="translate(1594.6996 0)"/>
+    <use xlink:href="#EKSansChart-Bold-65" transform="translate(1651.999588 0)"/>
+    <use xlink:href="#EKSansChart-Bold-72" transform="translate(1703.799576 0)"/>
+    <use xlink:href="#EKSansChart-Bold-64" transform="translate(1743.599564 0)"/>
+    <use xlink:href="#EKSansChart-Bold-75" transform="translate(1800.899551 0)"/>
+    <use xlink:href="#EKSansChart-Bold-65" transform="translate(1857.699539 0)"/>
+   </g>
+  </g>
+  <g id="text_21">
+   <!-- France, au 14 décembre 2026 -->
+   <g style="fill: #52656b" transform="translate(21.6 85.042697) scale(0.095 -0.095)">
+    <defs>
+     <path id="EKSansChart-Regular-46" d="M 576 0 
+L 576 4198 
+L 2995 4198 
+L 2995 3750 
+L 1107 3750 
+L 1107 2330 
+L 2707 2330 
+L 2707 1882 
+L 1107 1882 
+L 1107 0 
+L 576 0 
+z
+" transform="scale(0.015625)"/>
+     <path id="EKSansChart-Regular-36" d="M 1715 -77 
+Q 1414 -77 1158 44 
+Q 902 166 713 412 
+Q 525 659 416 1027 
+Q 307 1395 307 1888 
+Q 307 2502 435 2934 
+Q 563 3366 780 3635 
+Q 998 3904 1276 4032 
+Q 1555 4160 1862 4160 
+Q 2195 4160 2435 4035 
+Q 2675 3910 2848 3725 
+L 2554 3398 
+Q 2432 3546 2253 3632 
+Q 2074 3718 1882 3718 
+Q 1594 3718 1347 3545 
+Q 1101 3373 953 2973 
+Q 806 2573 806 1888 
+Q 806 1382 912 1036 
+Q 1018 691 1222 515 
+Q 1427 339 1715 339 
+Q 1914 339 2077 451 
+Q 2240 563 2333 764 
+Q 2426 966 2426 1235 
+Q 2426 1498 2342 1693 
+Q 2259 1888 2092 1993 
+Q 1926 2099 1670 2099 
+Q 1472 2099 1238 1968 
+Q 1005 1837 794 1523 
+L 774 1939 
+Q 973 2195 1235 2345 
+Q 1498 2496 1760 2496 
+Q 2112 2496 2374 2355 
+Q 2637 2214 2781 1932 
+Q 2925 1651 2925 1235 
+Q 2925 845 2758 550 
+Q 2592 256 2317 89 
+Q 2042 -77 1715 -77 
+z
+" transform="scale(0.015625)"/>
+    </defs>
+    <use xlink:href="#EKSansChart-Regular-46"/>
+    <use xlink:href="#EKSansChart-Regular-72" transform="translate(49.399994 0)"/>
+    <use xlink:href="#EKSansChart-Regular-61" transform="translate(84.099991 0)"/>
+    <use xlink:href="#EKSansChart-Regular-6e" transform="translate(134.499985 0)"/>
+    <use xlink:href="#EKSansChart-Regular-63" transform="translate(189.199982 0)"/>
+    <use xlink:href="#EKSansChart-Regular-65" transform="translate(234.799973 0)"/>
+    <use xlink:href="#EKSansChart-Regular-2c" transform="translate(284.399963 0)"/>
+    <use xlink:href="#EKSansChart-Regular-20" transform="translate(309.299957 0)"/>
+    <use xlink:href="#EKSansChart-Regular-61" transform="translate(329.299942 0)"/>
+    <use xlink:href="#EKSansChart-Regular-75" transform="translate(379.699936 0)"/>
+    <use xlink:href="#EKSansChart-Regular-20" transform="translate(434.09993 0)"/>
+    <use xlink:href="#EKSansChart-Regular-31" transform="translate(454.099915 0)"/>
+    <use xlink:href="#EKSansChart-Regular-34" transform="translate(503.799911 0)"/>
+    <use xlink:href="#EKSansChart-Regular-20" transform="translate(553.499908 0)"/>
+    <use xlink:href="#EKSansChart-Regular-64" transform="translate(573.499893 0)"/>
+    <use xlink:href="#EKSansChart-Regular-e9" transform="translate(628.999878 0)"/>
+    <use xlink:href="#EKSansChart-Regular-63" transform="translate(678.599869 0)"/>
+    <use xlink:href="#EKSansChart-Regular-65" transform="translate(724.19986 0)"/>
+    <use xlink:href="#EKSansChart-Regular-6d" transform="translate(773.79985 0)"/>
+    <use xlink:href="#EKSansChart-Regular-62" transform="translate(856.699844 0)"/>
+    <use xlink:href="#EKSansChart-Regular-72" transform="translate(911.999832 0)"/>
+    <use xlink:href="#EKSansChart-Regular-65" transform="translate(946.699829 0)"/>
+    <use xlink:href="#EKSansChart-Regular-20" transform="translate(996.29982 0)"/>
+    <use xlink:href="#EKSansChart-Regular-32" transform="translate(1016.299805 0)"/>
+    <use xlink:href="#EKSansChart-Regular-30" transform="translate(1065.999802 0)"/>
+    <use xlink:href="#EKSansChart-Regular-32" transform="translate(1115.699799 0)"/>
+    <use xlink:href="#EKSansChart-Regular-36" transform="translate(1165.399796 0)"/>
+   </g>
+   <!-- Flèches : canaux possibles, non mesurés ici -->
+   <g style="fill: #52656b" transform="translate(21.6 95.718322) scale(0.095 -0.095)">
+    <defs>
+     <path id="EKSansChart-Regular-e8" d="M 1786 -77 
+Q 1370 -77 1027 118 
+Q 685 314 486 675 
+Q 288 1037 288 1555 
+Q 288 2061 493 2425 
+Q 698 2790 1018 2988 
+Q 1338 3187 1696 3187 
+Q 2093 3187 2371 3004 
+Q 2650 2822 2790 2496 
+Q 2931 2170 2931 1728 
+Q 2931 1645 2928 1568 
+Q 2925 1491 2906 1414 
+L 666 1414 
+L 666 1830 
+L 2458 1830 
+Q 2458 2278 2262 2518 
+Q 2067 2758 1702 2758 
+Q 1491 2758 1286 2640 
+Q 1082 2522 950 2259 
+Q 819 1997 819 1562 
+Q 819 1165 956 896 
+Q 1094 627 1331 489 
+Q 1568 352 1850 352 
+Q 2074 352 2269 416 
+Q 2464 480 2624 589 
+L 2816 243 
+Q 2611 102 2358 12 
+Q 2106 -77 1786 -77 
+z
+M 1758 3648 
+L 747 4646 
+L 779 4704 
+L 1355 4704 
+L 2181 3648 
+L 1758 3648 
+z
+" transform="scale(0.015625)"/>
+     <path id="EKSansChart-Regular-78" d="M 90 0 
+L 1107 1626 
+L 166 3110 
+L 736 3110 
+L 1152 2426 
+Q 1222 2304 1302 2173 
+Q 1382 2042 1459 1907 
+L 1485 1907 
+Q 1555 2042 1625 2173 
+Q 1696 2304 1766 2426 
+L 2144 3110 
+L 2694 3110 
+L 1754 1568 
+L 2765 0 
+L 2195 0 
+L 1741 723 
+Q 1658 864 1571 1005 
+Q 1485 1146 1402 1280 
+L 1376 1280 
+Q 1293 1146 1216 1008 
+Q 1139 870 1062 723 
+L 640 0 
+L 90 0 
+z
+" transform="scale(0.015625)"/>
+    </defs>
+    <use xlink:href="#EKSansChart-Regular-46"/>
+    <use xlink:href="#EKSansChart-Regular-6c" transform="translate(49.399994 0)"/>
+    <use xlink:href="#EKSansChart-Regular-e8" transform="translate(74.899979 0)"/>
+    <use xlink:href="#EKSansChart-Regular-63" transform="translate(124.499969 0)"/>
+    <use xlink:href="#EKSansChart-Regular-68" transform="translate(170.09996 0)"/>
+    <use xlink:href="#EKSansChart-Regular-65" transform="translate(224.499954 0)"/>
+    <use xlink:href="#EKSansChart-Regular-73" transform="translate(274.099945 0)"/>
+    <use xlink:href="#EKSansChart-Regular-20" transform="translate(315.999939 0)"/>
+    <use xlink:href="#EKSansChart-Regular-3a" transform="translate(335.999924 0)"/>
+    <use xlink:href="#EKSansChart-Regular-20" transform="translate(360.899918 0)"/>
+    <use xlink:href="#EKSansChart-Regular-63" transform="translate(380.899902 0)"/>
+    <use xlink:href="#EKSansChart-Regular-61" transform="translate(426.499893 0)"/>
+    <use xlink:href="#EKSansChart-Regular-6e" transform="translate(476.899887 0)"/>
+    <use xlink:href="#EKSansChart-Regular-61" transform="translate(531.599884 0)"/>
+    <use xlink:href="#EKSansChart-Regular-75" transform="translate(581.999878 0)"/>
+    <use xlink:href="#EKSansChart-Regular-78" transform="translate(636.399872 0)"/>
+    <use xlink:href="#EKSansChart-Regular-20" transform="translate(680.999863 0)"/>
+    <use xlink:href="#EKSansChart-Regular-70" transform="translate(700.999847 0)"/>
+    <use xlink:href="#EKSansChart-Regular-6f" transform="translate(756.499832 0)"/>
+    <use xlink:href="#EKSansChart-Regular-73" transform="translate(810.699829 0)"/>
+    <use xlink:href="#EKSansChart-Regular-73" transform="translate(852.599823 0)"/>
+    <use xlink:href="#EKSansChart-Regular-69" transform="translate(894.499817 0)"/>
+    <use xlink:href="#EKSansChart-Regular-62" transform="translate(919.099808 0)"/>
+    <use xlink:href="#EKSansChart-Regular-6c" transform="translate(974.399796 0)"/>
+    <use xlink:href="#EKSansChart-Regular-65" transform="translate(999.89978 0)"/>
+    <use xlink:href="#EKSansChart-Regular-73" transform="translate(1049.499771 0)"/>
+    <use xlink:href="#EKSansChart-Regular-2c" transform="translate(1091.399765 0)"/>
+    <use xlink:href="#EKSansChart-Regular-20" transform="translate(1116.299759 0)"/>
+    <use xlink:href="#EKSansChart-Regular-6e" transform="translate(1136.299744 0)"/>
+    <use xlink:href="#EKSansChart-Regular-6f" transform="translate(1190.999741 0)"/>
+    <use xlink:href="#EKSansChart-Regular-6e" transform="translate(1245.199738 0)"/>
+    <use xlink:href="#EKSansChart-Regular-20" transform="translate(1299.899734 0)"/>
+    <use xlink:href="#EKSansChart-Regular-6d" transform="translate(1319.899719 0)"/>
+    <use xlink:href="#EKSansChart-Regular-65" transform="translate(1402.799713 0)"/>
+    <use xlink:href="#EKSansChart-Regular-73" transform="translate(1452.399704 0)"/>
+    <use xlink:href="#EKSansChart-Regular-75" transform="translate(1494.299698 0)"/>
+    <use xlink:href="#EKSansChart-Regular-72" transform="translate(1548.699692 0)"/>
+    <use xlink:href="#EKSansChart-Regular-e9" transform="translate(1583.399689 0)"/>
+    <use xlink:href="#EKSansChart-Regular-73" transform="translate(1632.99968 0)"/>
+    <use xlink:href="#EKSansChart-Regular-20" transform="translate(1674.899673 0)"/>
+    <use xlink:href="#EKSansChart-Regular-69" transform="translate(1694.899658 0)"/>
+    <use xlink:href="#EKSansChart-Regular-63" transform="translate(1719.499649 0)"/>
+    <use xlink:href="#EKSansChart-Regular-69" transform="translate(1765.09964 0)"/>
+   </g>
+  </g>
+  <g id="text_22">
+   <!-- Source : BCE, Banque de France, Haut Conseil des finances publiques, Fédération bancaire -->
+   <g style="fill: #52656b" transform="translate(21.6 656.5017) scale(0.071 -0.071)">
+    <defs>
+     <path id="EKSansChart-Regular-53" d="M 1741 -77 
+Q 1293 -77 921 92 
+Q 550 262 269 550 
+L 570 896 
+Q 794 659 1104 524 
+Q 1414 390 1747 390 
+Q 2163 390 2393 579 
+Q 2624 768 2624 1075 
+Q 2624 1293 2531 1421 
+Q 2438 1549 2281 1638 
+Q 2125 1728 1926 1818 
+L 1325 2080 
+Q 1120 2170 925 2304 
+Q 730 2438 602 2646 
+Q 474 2854 474 3162 
+Q 474 3482 643 3734 
+Q 813 3987 1110 4131 
+Q 1408 4275 1792 4275 
+Q 2176 4275 2496 4134 
+Q 2816 3994 3034 3770 
+L 2746 3424 
+Q 2547 3597 2310 3702 
+Q 2074 3808 1792 3808 
+Q 1440 3808 1225 3641 
+Q 1011 3475 1011 3194 
+Q 1011 2995 1113 2867 
+Q 1216 2739 1379 2656 
+Q 1542 2573 1709 2496 
+L 2304 2240 
+Q 2554 2131 2749 1990 
+Q 2944 1850 3056 1638 
+Q 3168 1427 3168 1120 
+Q 3168 787 2998 515 
+Q 2829 243 2505 83 
+Q 2182 -77 1741 -77 
+z
+" transform="scale(0.015625)"/>
+     <path id="EKSansChart-Regular-42" d="M 576 0 
+L 576 4198 
+L 1824 4198 
+Q 2246 4198 2572 4096 
+Q 2899 3994 3081 3766 
+Q 3264 3539 3264 3174 
+Q 3264 2848 3107 2601 
+Q 2950 2355 2650 2259 
+L 2650 2234 
+Q 3046 2163 3276 1916 
+Q 3507 1670 3507 1248 
+Q 3507 826 3305 550 
+Q 3104 275 2745 137 
+Q 2387 0 1914 0 
+L 576 0 
+z
+M 1107 2413 
+L 1728 2413 
+Q 2266 2413 2502 2598 
+Q 2739 2784 2739 3104 
+Q 2739 3475 2489 3625 
+Q 2240 3776 1754 3776 
+L 1107 3776 
+L 1107 2413 
+z
+M 1107 422 
+L 1837 422 
+Q 2381 422 2681 624 
+Q 2982 826 2982 1248 
+Q 2982 1638 2688 1820 
+Q 2394 2003 1837 2003 
+L 1107 2003 
+L 1107 422 
+z
+" transform="scale(0.015625)"/>
+     <path id="EKSansChart-Regular-43" d="M 2170 -77 
+Q 1645 -77 1225 182 
+Q 806 442 569 928 
+Q 333 1414 333 2099 
+Q 333 2605 470 3008 
+Q 608 3411 864 3696 
+Q 1120 3981 1456 4128 
+Q 1792 4275 2195 4275 
+Q 2573 4275 2870 4121 
+Q 3168 3968 3347 3757 
+L 3059 3430 
+Q 2893 3610 2678 3709 
+Q 2464 3808 2202 3808 
+Q 1811 3808 1513 3600 
+Q 1216 3392 1049 3011 
+Q 883 2630 883 2112 
+Q 883 1581 1043 1197 
+Q 1203 813 1504 605 
+Q 1805 397 2208 397 
+Q 2502 397 2736 509 
+Q 2970 621 3162 838 
+L 3443 525 
+Q 3194 237 2886 80 
+Q 2579 -77 2170 -77 
+z
+" transform="scale(0.015625)"/>
+     <path id="EKSansChart-Regular-48" d="M 576 0 
+L 576 4198 
+L 1107 4198 
+L 1107 2438 
+L 3066 2438 
+L 3066 4198 
+L 3597 4198 
+L 3597 0 
+L 3066 0 
+L 3066 1978 
+L 1107 1978 
+L 1107 0 
+L 576 0 
+z
+" transform="scale(0.015625)"/>
+    </defs>
+    <use xlink:href="#EKSansChart-Regular-53"/>
+    <use xlink:href="#EKSansChart-Regular-6f" transform="translate(53.399994 0)"/>
+    <use xlink:href="#EKSansChart-Regular-75" transform="translate(107.599991 0)"/>
+    <use xlink:href="#EKSansChart-Regular-72" transform="translate(161.999985 0)"/>
+    <use xlink:href="#EKSansChart-Regular-63" transform="translate(196.699982 0)"/>
+    <use xlink:href="#EKSansChart-Regular-65" transform="translate(242.299973 0)"/>
+    <use xlink:href="#EKSansChart-Regular-20" transform="translate(291.899963 0)"/>
+    <use xlink:href="#EKSansChart-Regular-3a" transform="translate(311.899948 0)"/>
+    <use xlink:href="#EKSansChart-Regular-20" transform="translate(336.799942 0)"/>
+    <use xlink:href="#EKSansChart-Regular-42" transform="translate(356.799927 0)"/>
+    <use xlink:href="#EKSansChart-Regular-43" transform="translate(415.599915 0)"/>
+    <use xlink:href="#EKSansChart-Regular-45" transform="translate(472.699905 0)"/>
+    <use xlink:href="#EKSansChart-Regular-2c" transform="translate(525.399902 0)"/>
+    <use xlink:href="#EKSansChart-Regular-20" transform="translate(550.299896 0)"/>
+    <use xlink:href="#EKSansChart-Regular-42" transform="translate(570.299881 0)"/>
+    <use xlink:href="#EKSansChart-Regular-61" transform="translate(629.099869 0)"/>
+    <use xlink:href="#EKSansChart-Regular-6e" transform="translate(679.499863 0)"/>
+    <use xlink:href="#EKSansChart-Regular-71" transform="translate(734.19986 0)"/>
+    <use xlink:href="#EKSansChart-Regular-75" transform="translate(789.699844 0)"/>
+    <use xlink:href="#EKSansChart-Regular-65" transform="translate(844.099838 0)"/>
+    <use xlink:href="#EKSansChart-Regular-20" transform="translate(893.699829 0)"/>
+    <use xlink:href="#EKSansChart-Regular-64" transform="translate(913.699814 0)"/>
+    <use xlink:href="#EKSansChart-Regular-65" transform="translate(969.199799 0)"/>
+    <use xlink:href="#EKSansChart-Regular-20" transform="translate(1018.799789 0)"/>
+    <use xlink:href="#EKSansChart-Regular-46" transform="translate(1038.799774 0)"/>
+    <use xlink:href="#EKSansChart-Regular-72" transform="translate(1088.199768 0)"/>
+    <use xlink:href="#EKSansChart-Regular-61" transform="translate(1122.899765 0)"/>
+    <use xlink:href="#EKSansChart-Regular-6e" transform="translate(1173.299759 0)"/>
+    <use xlink:href="#EKSansChart-Regular-63" transform="translate(1227.999756 0)"/>
+    <use xlink:href="#EKSansChart-Regular-65" transform="translate(1273.599747 0)"/>
+    <use xlink:href="#EKSansChart-Regular-2c" transform="translate(1323.199738 0)"/>
+    <use xlink:href="#EKSansChart-Regular-20" transform="translate(1348.099731 0)"/>
+    <use xlink:href="#EKSansChart-Regular-48" transform="translate(1368.099716 0)"/>
+    <use xlink:href="#EKSansChart-Regular-61" transform="translate(1433.299713 0)"/>
+    <use xlink:href="#EKSansChart-Regular-75" transform="translate(1483.699707 0)"/>
+    <use xlink:href="#EKSansChart-Regular-74" transform="translate(1538.099701 0)"/>
+    <use xlink:href="#EKSansChart-Regular-20" transform="translate(1571.899689 0)"/>
+    <use xlink:href="#EKSansChart-Regular-43" transform="translate(1591.899673 0)"/>
+    <use xlink:href="#EKSansChart-Regular-6f" transform="translate(1648.999664 0)"/>
+    <use xlink:href="#EKSansChart-Regular-6e" transform="translate(1703.199661 0)"/>
+    <use xlink:href="#EKSansChart-Regular-73" transform="translate(1757.899658 0)"/>
+    <use xlink:href="#EKSansChart-Regular-65" transform="translate(1799.799652 0)"/>
+    <use xlink:href="#EKSansChart-Regular-69" transform="translate(1849.399643 0)"/>
+    <use xlink:href="#EKSansChart-Regular-6c" transform="translate(1873.999634 0)"/>
+    <use xlink:href="#EKSansChart-Regular-20" transform="translate(1899.499619 0)"/>
+    <use xlink:href="#EKSansChart-Regular-64" transform="translate(1919.499603 0)"/>
+    <use xlink:href="#EKSansChart-Regular-65" transform="translate(1974.999588 0)"/>
+    <use xlink:href="#EKSansChart-Regular-73" transform="translate(2024.599579 0)"/>
+    <use xlink:href="#EKSansChart-Regular-20" transform="translate(2066.499573 0)"/>
+    <use xlink:href="#EKSansChart-Regular-66" transform="translate(2086.499557 0)"/>
+    <use xlink:href="#EKSansChart-Regular-69" transform="translate(2115.699554 0)"/>
+    <use xlink:href="#EKSansChart-Regular-6e" transform="translate(2140.299545 0)"/>
+    <use xlink:href="#EKSansChart-Regular-61" transform="translate(2194.999542 0)"/>
+    <use xlink:href="#EKSansChart-Regular-6e" transform="translate(2245.399536 0)"/>
+    <use xlink:href="#EKSansChart-Regular-63" transform="translate(2300.099533 0)"/>
+    <use xlink:href="#EKSansChart-Regular-65" transform="translate(2345.699524 0)"/>
+    <use xlink:href="#EKSansChart-Regular-73" transform="translate(2395.299515 0)"/>
+    <use xlink:href="#EKSansChart-Regular-20" transform="translate(2437.199509 0)"/>
+    <use xlink:href="#EKSansChart-Regular-70" transform="translate(2457.199493 0)"/>
+    <use xlink:href="#EKSansChart-Regular-75" transform="translate(2512.699478 0)"/>
+    <use xlink:href="#EKSansChart-Regular-62" transform="translate(2567.099472 0)"/>
+    <use xlink:href="#EKSansChart-Regular-6c" transform="translate(2622.39946 0)"/>
+    <use xlink:href="#EKSansChart-Regular-69" transform="translate(2647.899445 0)"/>
+    <use xlink:href="#EKSansChart-Regular-71" transform="translate(2672.499435 0)"/>
+    <use xlink:href="#EKSansChart-Regular-75" transform="translate(2727.99942 0)"/>
+    <use xlink:href="#EKSansChart-Regular-65" transform="translate(2782.399414 0)"/>
+    <use xlink:href="#EKSansChart-Regular-73" transform="translate(2831.999405 0)"/>
+    <use xlink:href="#EKSansChart-Regular-2c" transform="translate(2873.899399 0)"/>
+    <use xlink:href="#EKSansChart-Regular-20" transform="translate(2898.799393 0)"/>
+    <use xlink:href="#EKSansChart-Regular-46" transform="translate(2918.799377 0)"/>
+    <use xlink:href="#EKSansChart-Regular-e9" transform="translate(2968.199371 0)"/>
+    <use xlink:href="#EKSansChart-Regular-64" transform="translate(3017.799362 0)"/>
+    <use xlink:href="#EKSansChart-Regular-e9" transform="translate(3073.299347 0)"/>
+    <use xlink:href="#EKSansChart-Regular-72" transform="translate(3122.899338 0)"/>
+    <use xlink:href="#EKSansChart-Regular-61" transform="translate(3157.599335 0)"/>
+    <use xlink:href="#EKSansChart-Regular-74" transform="translate(3207.999329 0)"/>
+    <use xlink:href="#EKSansChart-Regular-69" transform="translate(3241.799316 0)"/>
+    <use xlink:href="#EKSansChart-Regular-6f" transform="translate(3266.399307 0)"/>
+    <use xlink:href="#EKSansChart-Regular-6e" transform="translate(3320.599304 0)"/>
+    <use xlink:href="#EKSansChart-Regular-20" transform="translate(3375.299301 0)"/>
+    <use xlink:href="#EKSansChart-Regular-62" transform="translate(3395.299286 0)"/>
+    <use xlink:href="#EKSansChart-Regular-61" transform="translate(3450.599274 0)"/>
+    <use xlink:href="#EKSansChart-Regular-6e" transform="translate(3500.999268 0)"/>
+    <use xlink:href="#EKSansChart-Regular-63" transform="translate(3555.699265 0)"/>
+    <use xlink:href="#EKSansChart-Regular-61" transform="translate(3601.299255 0)"/>
+    <use xlink:href="#EKSansChart-Regular-69" transform="translate(3651.699249 0)"/>
+    <use xlink:href="#EKSansChart-Regular-72" transform="translate(3676.29924 0)"/>
+    <use xlink:href="#EKSansChart-Regular-65" transform="translate(3710.999237 0)"/>
+   </g>
+   <!-- française ; calculs de l'auteur. -->
+   <g style="fill: #52656b" transform="translate(21.6 664.640297) scale(0.071 -0.071)">
+    <defs>
+     <path id="EKSansChart-Regular-e7" d="M 1760 -77 
+Q 1344 -77 1011 115 
+Q 678 307 486 672 
+Q 294 1037 294 1549 
+Q 294 2074 502 2438 
+Q 710 2803 1052 2995 
+Q 1395 3187 1792 3187 
+Q 2099 3187 2320 3084 
+Q 2541 2982 2701 2822 
+L 2438 2496 
+Q 2323 2611 2166 2678 
+Q 2010 2746 1811 2746 
+Q 1536 2746 1315 2595 
+Q 1094 2445 966 2176 
+Q 838 1907 838 1549 
+Q 838 1197 960 928 
+Q 1082 659 1299 508 
+Q 1517 358 1805 358 
+Q 2022 358 2208 441 
+Q 2394 525 2528 653 
+L 2758 333 
+Q 2560 147 2310 35 
+Q 2061 -77 1760 -77 
+z
+M 1147 -1446 
+L 1096 -1190 
+Q 1499 -1158 1646 -1084 
+Q 1794 -1011 1794 -870 
+Q 1794 -742 1685 -672 
+Q 1576 -602 1301 -563 
+L 1582 19 
+L 1922 19 
+L 1736 -410 
+Q 1960 -461 2081 -563 
+Q 2203 -666 2203 -864 
+Q 2203 -1139 1931 -1280 
+Q 1659 -1421 1147 -1446 
+z
+" transform="scale(0.015625)"/>
+     <path id="EKSansChart-Regular-3b" d="M 800 2227 
+Q 646 2227 531 2339 
+Q 416 2451 416 2624 
+Q 416 2810 531 2922 
+Q 646 3034 800 3034 
+Q 960 3034 1069 2922 
+Q 1178 2810 1178 2624 
+Q 1178 2451 1069 2339 
+Q 960 2227 800 2227 
+z
+M 429 -1088 
+L 301 -781 
+Q 576 -659 729 -451 
+Q 883 -243 877 13 
+L 819 486 
+L 1082 102 
+Q 1024 45 957 19 
+Q 890 -6 813 -6 
+Q 659 -6 547 90 
+Q 435 186 435 358 
+Q 435 531 553 630 
+Q 672 730 826 730 
+Q 1037 730 1152 566 
+Q 1267 403 1267 109 
+Q 1267 -301 1043 -614 
+Q 819 -928 429 -1088 
+z
+" transform="scale(0.015625)"/>
+     <path id="EKSansChart-Regular-2e" d="M 800 -77 
+Q 646 -77 531 35 
+Q 416 147 416 320 
+Q 416 506 531 618 
+Q 646 730 800 730 
+Q 960 730 1069 618 
+Q 1178 506 1178 320 
+Q 1178 147 1069 35 
+Q 960 -77 800 -77 
+z
+" transform="scale(0.015625)"/>
+    </defs>
+    <use xlink:href="#EKSansChart-Regular-66"/>
+    <use xlink:href="#EKSansChart-Regular-72" transform="translate(29.199997 0)"/>
+    <use xlink:href="#EKSansChart-Regular-61" transform="translate(63.899994 0)"/>
+    <use xlink:href="#EKSansChart-Regular-6e" transform="translate(114.299988 0)"/>
+    <use xlink:href="#EKSansChart-Regular-e7" transform="translate(168.999985 0)"/>
+    <use xlink:href="#EKSansChart-Regular-61" transform="translate(214.599976 0)"/>
+    <use xlink:href="#EKSansChart-Regular-69" transform="translate(264.999969 0)"/>
+    <use xlink:href="#EKSansChart-Regular-73" transform="translate(289.59996 0)"/>
+    <use xlink:href="#EKSansChart-Regular-65" transform="translate(331.499954 0)"/>
+    <use xlink:href="#EKSansChart-Regular-20" transform="translate(381.099945 0)"/>
+    <use xlink:href="#EKSansChart-Regular-3b" transform="translate(401.09993 0)"/>
+    <use xlink:href="#EKSansChart-Regular-20" transform="translate(425.999924 0)"/>
+    <use xlink:href="#EKSansChart-Regular-63" transform="translate(445.999908 0)"/>
+    <use xlink:href="#EKSansChart-Regular-61" transform="translate(491.599899 0)"/>
+    <use xlink:href="#EKSansChart-Regular-6c" transform="translate(541.999893 0)"/>
+    <use xlink:href="#EKSansChart-Regular-63" transform="translate(567.499878 0)"/>
+    <use xlink:href="#EKSansChart-Regular-75" transform="translate(613.099869 0)"/>
+    <use xlink:href="#EKSansChart-Regular-6c" transform="translate(667.499863 0)"/>
+    <use xlink:href="#EKSansChart-Regular-73" transform="translate(692.999847 0)"/>
+    <use xlink:href="#EKSansChart-Regular-20" transform="translate(734.899841 0)"/>
+    <use xlink:href="#EKSansChart-Regular-64" transform="translate(754.899826 0)"/>
+    <use xlink:href="#EKSansChart-Regular-65" transform="translate(810.399811 0)"/>
+    <use xlink:href="#EKSansChart-Regular-20" transform="translate(859.999802 0)"/>
+    <use xlink:href="#EKSansChart-Regular-6c" transform="translate(879.999786 0)"/>
+    <use xlink:href="#EKSansChart-Regular-27" transform="translate(905.499771 0)"/>
+    <use xlink:href="#EKSansChart-Regular-61" transform="translate(930.399765 0)"/>
+    <use xlink:href="#EKSansChart-Regular-75" transform="translate(980.799759 0)"/>
+    <use xlink:href="#EKSansChart-Regular-74" transform="translate(1035.199753 0)"/>
+    <use xlink:href="#EKSansChart-Regular-65" transform="translate(1068.999741 0)"/>
+    <use xlink:href="#EKSansChart-Regular-75" transform="translate(1118.599731 0)"/>
+    <use xlink:href="#EKSansChart-Regular-72" transform="translate(1172.999725 0)"/>
+    <use xlink:href="#EKSansChart-Regular-2e" transform="translate(1207.699722 0)"/>
+   </g>
+  </g>
+  <g id="text_23">
+   <!-- erickilama.com -->
+   <g style="fill: #52656b" transform="translate(357.681875 683.4095) scale(0.085 -0.085)">
+    <defs>
+     <path id="EKSansChart-Regular-6b" d="M 525 0 
+L 525 4557 
+L 1050 4557 
+L 1050 1478 
+L 1062 1478 
+L 2381 3110 
+L 2970 3110 
+L 1933 1856 
+L 3110 0 
+L 2534 0 
+L 1626 1498 
+L 1050 819 
+L 1050 0 
+L 525 0 
+z
+" transform="scale(0.015625)"/>
+    </defs>
+    <use xlink:href="#EKSansChart-Regular-65"/>
+    <use xlink:href="#EKSansChart-Regular-72" transform="translate(49.599991 0)"/>
+    <use xlink:href="#EKSansChart-Regular-69" transform="translate(84.299988 0)"/>
+    <use xlink:href="#EKSansChart-Regular-63" transform="translate(108.899979 0)"/>
+    <use xlink:href="#EKSansChart-Regular-6b" transform="translate(154.499969 0)"/>
+    <use xlink:href="#EKSansChart-Regular-69" transform="translate(203.999954 0)"/>
+    <use xlink:href="#EKSansChart-Regular-6c" transform="translate(228.599945 0)"/>
+    <use xlink:href="#EKSansChart-Regular-61" transform="translate(254.09993 0)"/>
+    <use xlink:href="#EKSansChart-Regular-6d" transform="translate(304.499924 0)"/>
+    <use xlink:href="#EKSansChart-Regular-61" transform="translate(387.399918 0)"/>
+    <use xlink:href="#EKSansChart-Regular-2e" transform="translate(437.799911 0)"/>
+    <use xlink:href="#EKSansChart-Regular-63" transform="translate(462.699905 0)"/>
+    <use xlink:href="#EKSansChart-Regular-6f" transform="translate(508.299896 0)"/>
+    <use xlink:href="#EKSansChart-Regular-6d" transform="translate(562.499893 0)"/>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p47baf7bba1">
+   <rect x="45.36" y="175.0464" width="367.2" height="421.632"/>
+  </clipPath>
+ </defs>
+</svg>

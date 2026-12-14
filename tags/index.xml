@@ -7,10 +7,10 @@
     <generator>Hugo</generator>
     <language>fr</language>
     <copyright>&amp;copy; {year} Eric Gabin Kilama</copyright>
-    <lastBuildDate>Sat, 12 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://erickilama.com/tags/index.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Expertise Comptable</title>
+      <title>Expertise-Comptable</title>
       <link>https://erickilama.com/tags/expertise-comptable/</link>
       <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
       <guid>https://erickilama.com/tags/expertise-comptable/</guid>
@@ -24,7 +24,7 @@
       <description></description>
     </item>
     <item>
-      <title>IA</title>
+      <title>Ia</title>
       <link>https://erickilama.com/tags/ia/</link>
       <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
       <guid>https://erickilama.com/tags/ia/</guid>
@@ -87,6 +87,13 @@
       <description></description>
     </item>
     <item>
+      <title>Budget Européen</title>
+      <link>https://erickilama.com/tags/budget-europ%C3%A9en/</link>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://erickilama.com/tags/budget-europ%C3%A9en/</guid>
+      <description></description>
+    </item>
+    <item>
       <title>Compétitivité</title>
       <link>https://erickilama.com/tags/comp%C3%A9titivit%C3%A9/</link>
       <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
@@ -98,6 +105,13 @@
       <link>https://erickilama.com/tags/corridors/</link>
       <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
       <guid>https://erickilama.com/tags/corridors/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Défense</title>
+      <link>https://erickilama.com/tags/d%C3%A9fense/</link>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://erickilama.com/tags/d%C3%A9fense/</guid>
       <description></description>
     </item>
     <item>
@@ -140,13 +154,6 @@
       <link>https://erickilama.com/tags/union-europ%C3%A9enne/</link>
       <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
       <guid>https://erickilama.com/tags/union-europ%C3%A9enne/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title>Budget Européen</title>
-      <link>https://erickilama.com/tags/budget-europ%C3%A9en/</link>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-      <guid>https://erickilama.com/tags/budget-europ%C3%A9en/</guid>
       <description></description>
     </item>
     <item>
@@ -290,10 +297,24 @@
       <description></description>
     </item>
     <item>
+      <title>Délais De Paiement</title>
+      <link>https://erickilama.com/tags/d%C3%A9lais-de-paiement/</link>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://erickilama.com/tags/d%C3%A9lais-de-paiement/</guid>
+      <description></description>
+    </item>
+    <item>
       <title>Dette</title>
       <link>https://erickilama.com/tags/dette/</link>
       <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
       <guid>https://erickilama.com/tags/dette/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Dette Publique</title>
+      <link>https://erickilama.com/tags/dette-publique/</link>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://erickilama.com/tags/dette-publique/</guid>
       <description></description>
     </item>
     <item>
@@ -318,7 +339,7 @@
       <description></description>
     </item>
     <item>
-      <title>PME</title>
+      <title>Pme</title>
       <link>https://erickilama.com/tags/pme/</link>
       <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
       <guid>https://erickilama.com/tags/pme/</guid>
@@ -819,13 +840,6 @@
       <link>https://erickilama.com/tags/d%C3%A9dollarisation/</link>
       <pubDate>Fri, 15 May 2026 00:00:00 +0000</pubDate>
       <guid>https://erickilama.com/tags/d%C3%A9dollarisation/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title>Défense</title>
-      <link>https://erickilama.com/tags/d%C3%A9fense/</link>
-      <pubDate>Fri, 15 May 2026 00:00:00 +0000</pubDate>
-      <guid>https://erickilama.com/tags/d%C3%A9fense/</guid>
       <description></description>
     </item>
     <item>

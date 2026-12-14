@@ -7,8 +7,15 @@
     <generator>Hugo</generator>
     <language>en</language>
     <copyright>&amp;copy; {year} Eric Gabin Kilama</copyright>
-    <lastBuildDate>Sat, 12 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://erickilama.com/en/tags/european-union/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>The EU budget. Competitiveness bears the cuts</title>
+      <link>https://erickilama.com/en/policy/notes/budget-europeen-competitivite-variable-ajustement/</link>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://erickilama.com/en/policy/notes/budget-europeen-competitivite-variable-ajustement/</guid>
+      <description>The European Union wants industrial champions that can withstand Chinese competition and reduce its dependencies. Yet in the negotiations on the 2028–2034 budget, agriculture and cohesion account for 38% of the commitments proposed by the European Commission and less than €2 of every €100 saved. Research, digital technologies, energy networks and defence account for 20% of commitments and provide 34% of the savings. This note explains the political logic behind that imbalance and how the January negotiations could address it.</description>
+    </item>
     <item>
       <title>Ukraine 2027. Financing the war, securing cash flow</title>
       <link>https://erickilama.com/en/policy/notes/budget-europeen-deux-prets-ukraine/</link>
@@ -17,11 +24,11 @@
       <description>European commitments give Kyiv a financing horizon, but their amount does not establish when funds can pay a bill. Two €45 billion envelopes concern 2027: one is opened under an existing loan, while the other remains proposed. Their status, conditions and European guarantee illuminate public-service continuity, defence capacity and the risks that delays shift across actors.</description>
     </item>
     <item>
-      <title>The new China shock. Europe’s industrial divide</title>
+      <title>China’s trade shock. Europe’s industrial divides</title>
       <link>https://erickilama.com/en/policy/notes/china-shock-2-0-trier/</link>
       <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
       <guid>https://erickilama.com/en/policy/notes/china-shock-2-0-trier/</guid>
-      <description>Chinese exports compete with European factories while lowering the cost of their equipment and inputs. Our indicator locates exposure across all 27 EU countries: Poland and Slovakia rank ahead of France, and recent pressure involves different goods. This geography, lessons from the first shock and scenarios for 2027 inform a European response that must consider industry, prices and dependencies together.</description>
+      <description>We have constructed an indicator comparing the 27 EU economies’ exposure to China’s advance in their export markets. Combined with their purchases of Chinese inputs and capital goods, it identifies four industrial profiles. Countries with similar profiles have nevertheless voted differently. A European response therefore needs common criteria rather than the expectation that national interests will eventually converge.</description>
     </item>
   </channel>
 </rss>
