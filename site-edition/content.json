@@ -3283,6 +3283,24 @@
         ]
       },
       {
+        "id": "prime-souveraine-credit-des-entreprises",
+        "kicker": [
+          "France · Crédit",
+          "France · Credit"
+        ],
+        "title": [
+          "Prime souveraine française. Quelles incidences pour les entreprises ?",
+          "France’s sovereign risk premium. What does it mean for businesses?"
+        ],
+        "dek": [
+          "En dix mois, la France a vu doubler l’écart entre son taux d’emprunt et celui de l’Allemagne. Peu d’entreprises le voient encore dans leurs comptes. Cette note suit les canaux par lesquels elle pourrait atteindre la trésorerie d’un fournisseur : coût du financement, délais de paiement et commandes. Les hausses de taux sont observées ; leur transmission aux paiements et aux ventes reste à établir. Deux chaînes peuvent l’amplifier, l’une privée, l’autre publique.",
+          "In ten months, the gap between French and German borrowing costs has doubled. Few companies have yet seen it in their accounts. This note traces the channels through which the premium could reach a supplier’s cash flow: financing costs, payment delays and orders. Higher interest rates are observed; their transmission to payments and sales remains to be established. Two chains could amplify the shock, one private and one public."
+        ],
+        "href": "/policy/notes/prime-souveraine-credit-des-entreprises/",
+        "enhref": "/en/policy/notes/prime-souveraine-credit-des-entreprises/",
+        "dek_source": "article"
+      },
+      {
         "id": "ia-cabinets-comptables",
         "kicker": [
           "Expertise comptable · IA",
@@ -3332,24 +3350,6 @@
         ],
         "href": "/policy/notes/gigafactories-la-prise-et-le-calendrier/",
         "enhref": "/en/policy/notes/gigafactories-la-prise-et-le-calendrier/"
-      },
-      {
-        "id": "prime-souveraine-credit-des-entreprises",
-        "kicker": [
-          "France · Crédit",
-          "France · Credit"
-        ],
-        "title": [
-          "Prime souveraine française. Quelles incidences pour les entreprises ?",
-          "France’s sovereign risk premium. What does it mean for businesses?"
-        ],
-        "dek": [
-          "En dix mois, la France a vu doubler l’écart entre son taux d’emprunt et celui de l’Allemagne. Peu d’entreprises le voient encore dans leurs comptes. Cette note suit les canaux par lesquels elle pourrait atteindre la trésorerie d’un fournisseur : coût du financement, délais de paiement et commandes. Les hausses de taux sont observées ; leur transmission aux paiements et aux ventes reste à établir. Deux chaînes peuvent l’amplifier, l’une privée, l’autre publique.",
-          "In ten months, the gap between French and German borrowing costs has doubled. Few companies have yet seen it in their accounts. This note traces the channels through which the premium could reach a supplier’s cash flow: financing costs, payment delays and orders. Higher interest rates are observed; their transmission to payments and sales remains to be established. Two chains could amplify the shock, one private and one public."
-        ],
-        "href": "/policy/notes/prime-souveraine-credit-des-entreprises/",
-        "enhref": "/en/policy/notes/prime-souveraine-credit-des-entreprises/",
-        "dek_source": "article"
       },
       {
         "id": "budget-europeen-competitivite-variable-ajustement",
