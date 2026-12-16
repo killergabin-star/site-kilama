@@ -7,7 +7,7 @@
     <generator>Hugo</generator>
     <language>en</language>
     <copyright>&amp;copy; {year} Eric Gabin Kilama</copyright>
-    <lastBuildDate>Mon, 14 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://erickilama.com/en/tags/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Accountancy</title>
@@ -38,6 +38,13 @@
       <description></description>
     </item>
     <item>
+      <title>Data Centres</title>
+      <link>https://erickilama.com/en/tags/data-centres/</link>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://erickilama.com/en/tags/data-centres/</guid>
+      <description></description>
+    </item>
+    <item>
       <title>Electricity</title>
       <link>https://erickilama.com/en/tags/electricity/</link>
       <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
@@ -45,10 +52,31 @@
       <description></description>
     </item>
     <item>
+      <title>European Industrial Policy</title>
+      <link>https://erickilama.com/en/tags/european-industrial-policy/</link>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://erickilama.com/en/tags/european-industrial-policy/</guid>
+      <description></description>
+    </item>
+    <item>
       <title>Industrial Policy</title>
       <link>https://erickilama.com/en/tags/industrial-policy/</link>
       <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
       <guid>https://erickilama.com/en/tags/industrial-policy/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Power Grids</title>
+      <link>https://erickilama.com/en/tags/power-grids/</link>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://erickilama.com/en/tags/power-grids/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Technological Sovereignty</title>
+      <link>https://erickilama.com/en/tags/technological-sovereignty/</link>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://erickilama.com/en/tags/technological-sovereignty/</guid>
       <description></description>
     </item>
     <item>
@@ -304,6 +332,13 @@
       <description></description>
     </item>
     <item>
+      <title>AfCRA</title>
+      <link>https://erickilama.com/en/tags/afcra/</link>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://erickilama.com/en/tags/afcra/</guid>
+      <description></description>
+    </item>
+    <item>
       <title>Africa</title>
       <link>https://erickilama.com/en/tags/africa/</link>
       <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
@@ -318,6 +353,13 @@
       <description></description>
     </item>
     <item>
+      <title>Business Financing</title>
+      <link>https://erickilama.com/en/tags/business-financing/</link>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://erickilama.com/en/tags/business-financing/</guid>
+      <description></description>
+    </item>
+    <item>
       <title>Credit</title>
       <link>https://erickilama.com/en/tags/credit/</link>
       <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
@@ -325,10 +367,24 @@
       <description></description>
     </item>
     <item>
+      <title>Credit Ratings</title>
+      <link>https://erickilama.com/en/tags/credit-ratings/</link>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://erickilama.com/en/tags/credit-ratings/</guid>
+      <description></description>
+    </item>
+    <item>
       <title>Debt</title>
       <link>https://erickilama.com/en/tags/debt/</link>
       <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
       <guid>https://erickilama.com/en/tags/debt/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Financial Sovereignty</title>
+      <link>https://erickilama.com/en/tags/financial-sovereignty/</link>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://erickilama.com/en/tags/financial-sovereignty/</guid>
       <description></description>
     </item>
     <item>
@@ -371,6 +427,13 @@
       <link>https://erickilama.com/en/tags/sovereign-credit-ratings/</link>
       <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
       <guid>https://erickilama.com/en/tags/sovereign-credit-ratings/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Sovereign Debt</title>
+      <link>https://erickilama.com/en/tags/sovereign-debt/</link>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://erickilama.com/en/tags/sovereign-debt/</guid>
       <description></description>
     </item>
     <item>

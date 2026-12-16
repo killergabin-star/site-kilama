@@ -16,7 +16,7 @@
                 />
   </url><url>
     <loc>https://erickilama.com/</loc>
-    <lastmod>2026-12-14T00:00:00+00:00</lastmod>
+    <lastmod>2026-12-16T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
@@ -38,7 +38,7 @@
     <lastmod>2026-12-12T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://erickilama.com/policy/</loc>
-    <lastmod>2026-12-14T00:00:00+00:00</lastmod>
+    <lastmod>2026-12-16T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
@@ -51,7 +51,7 @@
                 />
   </url><url>
     <loc>https://erickilama.com/tags/</loc>
-    <lastmod>2026-12-14T00:00:00+00:00</lastmod>
+    <lastmod>2026-12-16T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
@@ -63,17 +63,14 @@
                 href="https://erickilama.com/tags/"
                 />
   </url><url>
+    <loc>https://erickilama.com/tags/centres-de-donn%C3%A9es/</loc>
+    <lastmod>2026-12-16T00:00:00+00:00</lastmod>
+  </url><url>
     <loc>https://erickilama.com/tags/%C3%A9lectricit%C3%A9/</loc>
-    <lastmod>2026-12-12T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>https://erickilama.com/tags/intelligence-artificielle/</loc>
-    <lastmod>2026-12-12T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>https://erickilama.com/tags/politique-industrielle/</loc>
-    <lastmod>2026-12-14T00:00:00+00:00</lastmod>
+    <lastmod>2026-12-16T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://erickilama.com/policy/notes/gigafactories-la-prise-et-le-calendrier/</loc>
-    <lastmod>2026-12-12T00:00:00+00:00</lastmod>
+    <lastmod>2026-12-16T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
@@ -84,6 +81,21 @@
                 hreflang="fr"
                 href="https://erickilama.com/policy/notes/gigafactories-la-prise-et-le-calendrier/"
                 />
+  </url><url>
+    <loc>https://erickilama.com/tags/intelligence-artificielle/</loc>
+    <lastmod>2026-12-16T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://erickilama.com/tags/politique-industrielle/</loc>
+    <lastmod>2026-12-16T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://erickilama.com/tags/politique-industrielle-europ%C3%A9enne/</loc>
+    <lastmod>2026-12-16T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://erickilama.com/tags/r%C3%A9seau/</loc>
+    <lastmod>2026-12-16T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://erickilama.com/tags/souverainet%C3%A9-technologique/</loc>
+    <lastmod>2026-12-16T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://erickilama.com/policy/notes/donnees-climat-reports-charge-preuve/</loc>
     <lastmod>2026-12-12T00:00:00+00:00</lastmod>
@@ -438,8 +450,21 @@
     <loc>https://erickilama.com/tags/s%C3%A9curit%C3%A9-alimentaire/</loc>
     <lastmod>2026-12-12T00:00:00+00:00</lastmod>
   </url><url>
+    <loc>https://erickilama.com/tags/afcra/</loc>
+    <lastmod>2026-12-16T00:00:00+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://erickilama.com/en/tags/afcra/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="fr"
+                href="https://erickilama.com/tags/afcra/"
+                />
+  </url><url>
     <loc>https://erickilama.com/policy/notes/afcra-qui-utilisera-la-note/</loc>
-    <lastmod>2026-12-12T00:00:00+00:00</lastmod>
+    <lastmod>2026-12-16T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
@@ -452,7 +477,7 @@
                 />
   </url><url>
     <loc>https://erickilama.com/tags/afrique/</loc>
-    <lastmod>2026-12-12T00:00:00+00:00</lastmod>
+    <lastmod>2026-12-16T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://erickilama.com/tags/cr%C3%A9dit/</loc>
     <lastmod>2026-12-14T00:00:00+00:00</lastmod>
@@ -461,13 +486,19 @@
     <lastmod>2026-12-14T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://erickilama.com/tags/dette/</loc>
-    <lastmod>2026-12-12T00:00:00+00:00</lastmod>
+    <lastmod>2026-12-16T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://erickilama.com/tags/dette-publique/</loc>
     <lastmod>2026-12-14T00:00:00+00:00</lastmod>
   </url><url>
+    <loc>https://erickilama.com/tags/dette-souveraine/</loc>
+    <lastmod>2026-12-16T00:00:00+00:00</lastmod>
+  </url><url>
     <loc>https://erickilama.com/tags/eti/</loc>
     <lastmod>2026-12-14T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://erickilama.com/tags/financement-des-entreprises/</loc>
+    <lastmod>2026-12-16T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://erickilama.com/tags/france/</loc>
     <lastmod>2026-12-14T00:00:00+00:00</lastmod>
@@ -482,8 +513,11 @@
                 href="https://erickilama.com/tags/france/"
                 />
   </url><url>
+    <loc>https://erickilama.com/tags/notation/</loc>
+    <lastmod>2026-12-16T00:00:00+00:00</lastmod>
+  </url><url>
     <loc>https://erickilama.com/tags/notation-souveraine/</loc>
-    <lastmod>2026-12-12T00:00:00+00:00</lastmod>
+    <lastmod>2026-12-16T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://erickilama.com/tags/pme/</loc>
     <lastmod>2026-12-14T00:00:00+00:00</lastmod>
@@ -500,6 +534,9 @@
                 hreflang="fr"
                 href="https://erickilama.com/policy/notes/prime-souveraine-credit-des-entreprises/"
                 />
+  </url><url>
+    <loc>https://erickilama.com/tags/souverainet%C3%A9-financi%C3%A8re/</loc>
+    <lastmod>2026-12-16T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://erickilama.com/tags/business/</loc>
     <lastmod>2026-07-12T00:00:00+00:00</lastmod>
@@ -1097,9 +1134,6 @@
   </url><url>
     <loc>https://erickilama.com/tags/vigie/</loc>
     <lastmod>2026-04-16T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>https://erickilama.com/tags/dette-souveraine/</loc>
-    <lastmod>2026-04-15T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://erickilama.com/tags/empire/</loc>
     <lastmod>2026-04-15T00:00:00+00:00</lastmod>

@@ -1,0 +1,41 @@
+indicateur,pays_zone,periode,valeur,unite,produit_ou_perimetre,source,url,repere,statut
+prix_gros_moyen,France,2025,61.07,EUR/MWh,day-ahead moyenne annuelle,SMARD (Bundesnetzagentur),https://www.smard.de/page/en/topic-article/5892/219038/record-high-for-solar-generation-in-each-quarter,tableau des prix 2025 des pays voisins (article du 05/01/2026),primaire
+prix_gros_moyen,Allemagne-Luxembourg,2025,89.32,EUR/MWh,day-ahead moyenne annuelle,SMARD (Bundesnetzagentur),https://www.smard.de/page/en/topic-article/5892/219038/record-high-for-solar-generation-in-each-quarter,tableau des prix 2025 des pays voisins (article du 05/01/2026),primaire
+prix_gros_moyen,Pays-Bas,2025,86.81,EUR/MWh,day-ahead moyenne annuelle,SMARD (Bundesnetzagentur),https://www.smard.de/page/en/topic-article/5892/219038/record-high-for-solar-generation-in-each-quarter,tableau des prix 2025 des pays voisins (article du 05/01/2026),primaire
+prix_gros_moyen,Suède zone SE4,2025,60.43,EUR/MWh,day-ahead moyenne annuelle,SMARD (Bundesnetzagentur),https://www.smard.de/page/en/topic-article/5892/219038/record-high-for-solar-generation-in-each-quarter,tableau des prix 2025 des pays voisins (article du 05/01/2026),primaire ; zone sud seulement
+prix_gros_moyen,Espagne,2025,65.28,EUR/MWh,prix moyen spot annuel,CNMC IS/DE/003/25,https://cnmc.es/sites/default/files/6769856.pdf,p. 3 Hechos relevantes (bulletin du 20/07/2026),primaire
+prix_gros_moyen,Finlande,2025,,EUR/MWh,day-ahead moyenne annuelle,non établi par source primaire lue,https://analysesetdonnees.rte-france.com/bilan-electrique-2025/prix,RTE classe la France 4e derrière Norvège Finlande Suède (sans valeur),lacune
+prix_industriel_IG,France,2025-S1,0.0693,EUR/kWh,bande IG >=150 GWh hors TVA et taxes récupérables,Eurostat nrg_pc_205,https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nrg_pc_205?lang=en&geo=FR&geo=DE&geo=ES&geo=FI&geo=SE&geo=NL&geo=EU27_2020&sinceTimePeriod=2025-S1&nrg_cons=MWH_GE150000&tax=X_VAT&currency=EUR&unit=KWH,mise à jour 19/10/2026,primaire
+prix_industriel_IG,France,2025-S2,0.0614,EUR/kWh,bande IG >=150 GWh hors TVA et taxes récupérables,Eurostat nrg_pc_205,idem,mise à jour 19/10/2026,primaire
+prix_industriel_IG,France,2026-S1,0.0722,EUR/kWh,bande IG >=150 GWh hors TVA et taxes récupérables,Eurostat nrg_pc_205,idem,mise à jour 19/10/2026,primaire
+prix_industriel_IG,Allemagne,2025-S1,0.1338,EUR/kWh,bande IG >=150 GWh hors TVA et taxes récupérables,Eurostat nrg_pc_205,idem,mise à jour 19/10/2026,primaire
+prix_industriel_IG,Allemagne,2025-S2,0.1307,EUR/kWh,bande IG >=150 GWh hors TVA et taxes récupérables,Eurostat nrg_pc_205,idem,mise à jour 19/10/2026,primaire
+prix_industriel_IG,Allemagne,2026-S1,0.1267,EUR/kWh,bande IG >=150 GWh hors TVA et taxes récupérables,Eurostat nrg_pc_205,idem,mise à jour 19/10/2026,primaire ; provisoire (p)
+prix_industriel_IG,Espagne,2025-S1,0.0883,EUR/kWh,bande IG >=150 GWh hors TVA et taxes récupérables,Eurostat nrg_pc_205,idem,mise à jour 19/10/2026,primaire
+prix_industriel_IG,Espagne,2025-S2,0.0932,EUR/kWh,bande IG >=150 GWh hors TVA et taxes récupérables,Eurostat nrg_pc_205,idem,mise à jour 19/10/2026,primaire
+prix_industriel_IG,Espagne,2026-S1,0.0777,EUR/kWh,bande IG >=150 GWh hors TVA et taxes récupérables,Eurostat nrg_pc_205,idem,mise à jour 19/10/2026,primaire
+prix_industriel_IG,Pays-Bas,2025-S1,0.1062,EUR/kWh,bande IG >=150 GWh hors TVA et taxes récupérables,Eurostat nrg_pc_205,idem,mise à jour 19/10/2026,primaire
+prix_industriel_IG,Pays-Bas,2025-S2,0.0951,EUR/kWh,bande IG >=150 GWh hors TVA et taxes récupérables,Eurostat nrg_pc_205,idem,mise à jour 19/10/2026,primaire
+prix_industriel_IG,Pays-Bas,2026-S1,0.1058,EUR/kWh,bande IG >=150 GWh hors TVA et taxes récupérables,Eurostat nrg_pc_205,idem,mise à jour 19/10/2026,primaire
+prix_industriel_IG,Suède,2025-S1,0.0567,EUR/kWh,bande IG >=150 GWh hors TVA et taxes récupérables,Eurostat nrg_pc_205,idem,mise à jour 19/10/2026,primaire
+prix_industriel_IG,Suède,2025-S2,0.0644,EUR/kWh,bande IG >=150 GWh hors TVA et taxes récupérables,Eurostat nrg_pc_205,idem,mise à jour 19/10/2026,primaire
+prix_industriel_IG,Suède,2026-S1,0.0881,EUR/kWh,bande IG >=150 GWh hors TVA et taxes récupérables,Eurostat nrg_pc_205,idem,mise à jour 19/10/2026,primaire
+prix_industriel_IG,Finlande,2025-S1,,EUR/kWh,bande IG >=150 GWh hors TVA et taxes récupérables,Eurostat nrg_pc_205,idem,valeur confidentielle (C),lacune
+prix_industriel_IG,Finlande,2025-S2,,EUR/kWh,bande IG >=150 GWh hors TVA et taxes récupérables,Eurostat nrg_pc_205,idem,valeur confidentielle (C),lacune
+prix_industriel_IG,Finlande,2026-S1,,EUR/kWh,bande IG >=150 GWh hors TVA et taxes récupérables,Eurostat nrg_pc_205,idem,valeur confidentielle (C),lacune
+prix_industriel_IG,UE-27,2025-S1,0.1130,EUR/kWh,bande IG >=150 GWh hors TVA et taxes récupérables,Eurostat nrg_pc_205,idem,mise à jour 19/10/2026,primaire
+prix_industriel_IG,UE-27,2025-S2,0.1096,EUR/kWh,bande IG >=150 GWh hors TVA et taxes récupérables,Eurostat nrg_pc_205,idem,mise à jour 19/10/2026,primaire
+prix_industriel_IG,UE-27,2026-S1,0.1128,EUR/kWh,bande IG >=150 GWh hors TVA et taxes récupérables,Eurostat nrg_pc_205,idem,mise à jour 19/10/2026,primaire
+prix_industriel_IF,Finlande,2025-S1,0.0513,EUR/kWh,bande IF 70-150 GWh hors TVA et taxes récupérables,Eurostat nrg_pc_205,https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nrg_pc_205?lang=en&geo=FR&geo=DE&geo=ES&geo=FI&geo=SE&geo=NL&geo=EU27_2020&sinceTimePeriod=2025-S1&nrg_cons=MWH70000-149999&tax=X_VAT&currency=EUR&unit=KWH,mise à jour 19/10/2026,primaire ; bande inférieure faute de IG
+prix_industriel_IF,Finlande,2025-S2,0.0422,EUR/kWh,bande IF 70-150 GWh hors TVA et taxes récupérables,Eurostat nrg_pc_205,idem,mise à jour 19/10/2026,primaire ; bande inférieure faute de IG
+prix_industriel_IF,Finlande,2026-S1,0.0793,EUR/kWh,bande IF 70-150 GWh hors TVA et taxes récupérables,Eurostat nrg_pc_205,idem,mise à jour 19/10/2026,primaire ; bande inférieure faute de IG
+prix_industriel_IF,France,2025-S1,0.0820,EUR/kWh,bande IF 70-150 GWh hors TVA et taxes récupérables,Eurostat nrg_pc_205,idem,mise à jour 19/10/2026,primaire
+prix_industriel_IF,France,2025-S2,0.0715,EUR/kWh,bande IF 70-150 GWh hors TVA et taxes récupérables,Eurostat nrg_pc_205,idem,mise à jour 19/10/2026,primaire
+prix_industriel_IF,Allemagne,2025-S1,0.1447,EUR/kWh,bande IF 70-150 GWh hors TVA et taxes récupérables,Eurostat nrg_pc_205,idem,mise à jour 19/10/2026,primaire
+prix_industriel_IF,Allemagne,2025-S2,0.1440,EUR/kWh,bande IF 70-150 GWh hors TVA et taxes récupérables,Eurostat nrg_pc_205,idem,mise à jour 19/10/2026,primaire
+prix_industriel_IF,Espagne,2025-S1,0.1010,EUR/kWh,bande IF 70-150 GWh hors TVA et taxes récupérables,Eurostat nrg_pc_205,idem,mise à jour 19/10/2026,primaire
+prix_industriel_IF,Espagne,2025-S2,0.0971,EUR/kWh,bande IF 70-150 GWh hors TVA et taxes récupérables,Eurostat nrg_pc_205,idem,mise à jour 19/10/2026,primaire
+prix_industriel_IF,Pays-Bas,2025-S1,0.1388,EUR/kWh,bande IF 70-150 GWh hors TVA et taxes récupérables,Eurostat nrg_pc_205,idem,mise à jour 19/10/2026,primaire
+prix_industriel_IF,Pays-Bas,2025-S2,0.1211,EUR/kWh,bande IF 70-150 GWh hors TVA et taxes récupérables,Eurostat nrg_pc_205,idem,mise à jour 19/10/2026,primaire
+prix_industriel_IF,Suède,2025-S1,0.0683,EUR/kWh,bande IF 70-150 GWh hors TVA et taxes récupérables,Eurostat nrg_pc_205,idem,mise à jour 19/10/2026,primaire
+prix_industriel_IF,Suède,2025-S2,0.0734,EUR/kWh,bande IF 70-150 GWh hors TVA et taxes récupérables,Eurostat nrg_pc_205,idem,mise à jour 19/10/2026,primaire

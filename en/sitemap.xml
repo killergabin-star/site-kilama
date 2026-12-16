@@ -9,7 +9,7 @@
     <lastmod>2026-12-12T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://erickilama.com/en/</loc>
-    <lastmod>2026-12-14T00:00:00+00:00</lastmod>
+    <lastmod>2026-12-16T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="fr"
@@ -35,7 +35,7 @@
                 />
   </url><url>
     <loc>https://erickilama.com/en/policy/</loc>
-    <lastmod>2026-12-14T00:00:00+00:00</lastmod>
+    <lastmod>2026-12-16T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="fr"
@@ -48,7 +48,7 @@
                 />
   </url><url>
     <loc>https://erickilama.com/en/tags/</loc>
-    <lastmod>2026-12-14T00:00:00+00:00</lastmod>
+    <lastmod>2026-12-16T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="fr"
@@ -63,17 +63,8 @@
     <loc>https://erickilama.com/en/tags/training/</loc>
     <lastmod>2026-12-12T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>https://erickilama.com/en/tags/artificial-intelligence/</loc>
-    <lastmod>2026-12-12T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>https://erickilama.com/en/tags/electricity/</loc>
-    <lastmod>2026-12-12T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>https://erickilama.com/en/tags/industrial-policy/</loc>
-    <lastmod>2026-12-14T00:00:00+00:00</lastmod>
-  </url><url>
     <loc>https://erickilama.com/en/policy/notes/gigafactories-la-prise-et-le-calendrier/</loc>
-    <lastmod>2026-12-12T00:00:00+00:00</lastmod>
+    <lastmod>2026-12-16T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="fr"
@@ -84,6 +75,27 @@
                 hreflang="en"
                 href="https://erickilama.com/en/policy/notes/gigafactories-la-prise-et-le-calendrier/"
                 />
+  </url><url>
+    <loc>https://erickilama.com/en/tags/artificial-intelligence/</loc>
+    <lastmod>2026-12-16T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://erickilama.com/en/tags/data-centres/</loc>
+    <lastmod>2026-12-16T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://erickilama.com/en/tags/electricity/</loc>
+    <lastmod>2026-12-16T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://erickilama.com/en/tags/european-industrial-policy/</loc>
+    <lastmod>2026-12-16T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://erickilama.com/en/tags/industrial-policy/</loc>
+    <lastmod>2026-12-16T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://erickilama.com/en/tags/power-grids/</loc>
+    <lastmod>2026-12-16T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://erickilama.com/en/tags/technological-sovereignty/</loc>
+    <lastmod>2026-12-16T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://erickilama.com/en/policy/notes/donnees-climat-reports-charge-preuve/</loc>
     <lastmod>2026-12-12T00:00:00+00:00</lastmod>
@@ -457,8 +469,21 @@
     <loc>https://erickilama.com/en/tags/west-africa/</loc>
     <lastmod>2026-12-12T00:00:00+00:00</lastmod>
   </url><url>
+    <loc>https://erickilama.com/en/tags/afcra/</loc>
+    <lastmod>2026-12-16T00:00:00+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="fr"
+                href="https://erickilama.com/tags/afcra/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://erickilama.com/en/tags/afcra/"
+                />
+  </url><url>
     <loc>https://erickilama.com/en/policy/notes/afcra-qui-utilisera-la-note/</loc>
-    <lastmod>2026-12-12T00:00:00+00:00</lastmod>
+    <lastmod>2026-12-16T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="fr"
@@ -471,10 +496,13 @@
                 />
   </url><url>
     <loc>https://erickilama.com/en/tags/africa/</loc>
-    <lastmod>2026-12-12T00:00:00+00:00</lastmod>
+    <lastmod>2026-12-16T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://erickilama.com/en/tags/bank-lending/</loc>
     <lastmod>2026-12-14T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://erickilama.com/en/tags/business-financing/</loc>
+    <lastmod>2026-12-16T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://erickilama.com/en/tags/credit/</loc>
     <lastmod>2026-12-14T00:00:00+00:00</lastmod>
@@ -489,8 +517,14 @@
                 href="https://erickilama.com/en/tags/credit/"
                 />
   </url><url>
+    <loc>https://erickilama.com/en/tags/credit-ratings/</loc>
+    <lastmod>2026-12-16T00:00:00+00:00</lastmod>
+  </url><url>
     <loc>https://erickilama.com/en/tags/debt/</loc>
-    <lastmod>2026-12-12T00:00:00+00:00</lastmod>
+    <lastmod>2026-12-16T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://erickilama.com/en/tags/financial-sovereignty/</loc>
+    <lastmod>2026-12-16T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://erickilama.com/en/tags/france/</loc>
     <lastmod>2026-12-14T00:00:00+00:00</lastmod>
@@ -531,7 +565,10 @@
     <lastmod>2026-12-14T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://erickilama.com/en/tags/sovereign-credit-ratings/</loc>
-    <lastmod>2026-12-12T00:00:00+00:00</lastmod>
+    <lastmod>2026-12-16T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://erickilama.com/en/tags/sovereign-debt/</loc>
+    <lastmod>2026-12-16T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://erickilama.com/en/tags/aid/</loc>
     <lastmod>2024-06-15T00:00:00+00:00</lastmod>

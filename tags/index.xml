@@ -7,7 +7,7 @@
     <generator>Hugo</generator>
     <language>fr</language>
     <copyright>&amp;copy; {year} Eric Gabin Kilama</copyright>
-    <lastBuildDate>Mon, 14 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://erickilama.com/tags/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Expertise-Comptable</title>
@@ -24,10 +24,17 @@
       <description></description>
     </item>
     <item>
-      <title>Ia</title>
+      <title>IA</title>
       <link>https://erickilama.com/tags/ia/</link>
       <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
       <guid>https://erickilama.com/tags/ia/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Centres De Données</title>
+      <link>https://erickilama.com/tags/centres-de-donn%C3%A9es/</link>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://erickilama.com/tags/centres-de-donn%C3%A9es/</guid>
       <description></description>
     </item>
     <item>
@@ -49,6 +56,27 @@
       <link>https://erickilama.com/tags/politique-industrielle/</link>
       <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
       <guid>https://erickilama.com/tags/politique-industrielle/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Politique Industrielle Européenne</title>
+      <link>https://erickilama.com/tags/politique-industrielle-europ%C3%A9enne/</link>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://erickilama.com/tags/politique-industrielle-europ%C3%A9enne/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Réseau</title>
+      <link>https://erickilama.com/tags/r%C3%A9seau/</link>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://erickilama.com/tags/r%C3%A9seau/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Souveraineté Technologique</title>
+      <link>https://erickilama.com/tags/souverainet%C3%A9-technologique/</link>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://erickilama.com/tags/souverainet%C3%A9-technologique/</guid>
       <description></description>
     </item>
     <item>
@@ -283,6 +311,13 @@
       <description></description>
     </item>
     <item>
+      <title>AfCRA</title>
+      <link>https://erickilama.com/tags/afcra/</link>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://erickilama.com/tags/afcra/</guid>
+      <description></description>
+    </item>
+    <item>
       <title>Afrique</title>
       <link>https://erickilama.com/tags/afrique/</link>
       <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
@@ -318,6 +353,13 @@
       <description></description>
     </item>
     <item>
+      <title>Dette-Souveraine</title>
+      <link>https://erickilama.com/tags/dette-souveraine/</link>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://erickilama.com/tags/dette-souveraine/</guid>
+      <description></description>
+    </item>
+    <item>
       <title>ETI</title>
       <link>https://erickilama.com/tags/eti/</link>
       <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
@@ -325,10 +367,24 @@
       <description></description>
     </item>
     <item>
+      <title>Financement Des Entreprises</title>
+      <link>https://erickilama.com/tags/financement-des-entreprises/</link>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://erickilama.com/tags/financement-des-entreprises/</guid>
+      <description></description>
+    </item>
+    <item>
       <title>France</title>
       <link>https://erickilama.com/tags/france/</link>
       <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
       <guid>https://erickilama.com/tags/france/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Notation</title>
+      <link>https://erickilama.com/tags/notation/</link>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://erickilama.com/tags/notation/</guid>
       <description></description>
     </item>
     <item>
@@ -343,6 +399,13 @@
       <link>https://erickilama.com/tags/pme/</link>
       <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
       <guid>https://erickilama.com/tags/pme/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Souveraineté Financière</title>
+      <link>https://erickilama.com/tags/souverainet%C3%A9-financi%C3%A8re/</link>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://erickilama.com/tags/souverainet%C3%A9-financi%C3%A8re/</guid>
       <description></description>
     </item>
     <item>
@@ -1365,13 +1428,6 @@
       <link>https://erickilama.com/tags/vigie/</link>
       <pubDate>Thu, 16 Apr 2026 00:00:00 +0000</pubDate>
       <guid>https://erickilama.com/tags/vigie/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title>Dette-Souveraine</title>
-      <link>https://erickilama.com/tags/dette-souveraine/</link>
-      <pubDate>Wed, 15 Apr 2026 00:00:00 +0000</pubDate>
-      <guid>https://erickilama.com/tags/dette-souveraine/</guid>
       <description></description>
     </item>
     <item>
