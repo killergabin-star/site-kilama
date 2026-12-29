@@ -34,7 +34,102 @@ const themes=[['entreprises','Entreprises et chaînes de valeur','Firms and valu
 function editionStrip(items){
  return `<div class="edition-strip">${items.map(x=>`<article><a class="strip-link" href="${articleHref(x)}"><span class="strip-art">${publicationImage(x)}</span><span class="eyebrow">${esc(tx(x.kicker))}</span><h3>${esc(tx(x.title))}</h3></a></article>`).join('')}</div>`;
 }
-function home(){let lead=featuredArticles()[0];return `<main id="main"><section class="home-opening"><div class="home-promise"><p class="eyebrow">${t('Économie internationale · Géopolitique · Prospective','International economics · Geopolitics · Foresight')}</p><h1>${t('Comprendre les chocs et les recompositions de l’économie mondiale','Understanding shocks and structural shifts in the global economy')}</h1><p>${t('Des rapports de puissance aux transformations productives et financières : analyser les interdépendances et leurs conséquences pour les États et les entreprises.','From power relations to shifts in production and finance: examining interdependencies and their consequences for states and firms.')}</p></div><article class="home-feature"><a href="${articleHref(lead)}" aria-label="${esc(tx(lead.title))}">${publicationImage(lead,{placement:'frontpage',eager:true})}</a><div><p class="eyebrow">Policy / ${t('À lire','Selected reading')}</p><h2>${a(articleHref(lead),esc(tx(lead.title)))}</h2><p>${esc(tx(lead.opening_teaser||lead.dek))}</p>${en()&&!lead.enhref?badge():''}</div></article></section>${readingEntrances()}<section class="edition-edit section-pad"><header class="section-head"><h2>${t("À lire aussi","More to read")}</h2>${a(path("policy"),t("Toutes les analyses","All analyses"))}</header>${editionStrip(featuredArticles().slice(1,4))}</section><section class="home-crossing"><div><p class="eyebrow">${t('Recherche / Finance du développement','Research / Development finance')}</p><h2>${t('L’aide suit-elle<br>le pétrole ?','Does aid follow<br>oil?')}</h2><p>${t('Retrouver l’article sur le rôle du pétrole dans l’allocation de l’aide des donateurs du G7, puis explorer les autres questions de recherche.','Read the paper on the role of oil in G7 donors’ aid allocation, then explore the wider research agenda.')}</p>${a(path('research',{field:1}),t('Lire la recherche','Explore the research'),'arrow')}</div><div class="home-data"><p class="eyebrow">${t('Données / Une mesure à examiner','Data / A measure to examine')}</p>${figure('gpr-index',{compact:true})}${a(path('data',{indicator:'gpr-index'}),t('Entrer dans la salle de données','Enter the data room'),'arrow')}</div></section><section class="home-case section-pad"><div><p class="eyebrow">${t('Prospective / Dossier de situation','Foresight / Situation dossier')}</p><h2>${t('Ormuz : d’un passage contraint<br>aux arbitrages des entreprises.','Hormuz: from constrained transit<br>to firms’ trade-offs.')}</h2><p>${t('Un dossier à explorer par ses hypothèses, ses canaux et les observations nécessaires pour réviser l’analyse.','Explore one dossier through its assumptions, channels and the observations needed to revise the assessment.')}</p>${a(foresightDossierPath('ormuz'),t('Ouvrir le dossier','Open the dossier'),'arrow')}</div><a class="home-case-cover" href="${foresightDossierPath('ormuz')}">${dossierCover('ormuz')}</a></section>${reportShelf()}<section class="home-signature"><img src="${C.portrait}" alt="Eric Gabin Kilama" width="180" height="180"><div><p class="eyebrow">Eric Gabin Kilama</p><p>${t('Économie internationale, géopolitique et prospective. Des travaux pour relier les mécanismes aux décisions.','International economics, geopolitics and foresight. Research connecting mechanisms to decisions.')}</p>${a(`${en()?'/en':''}/about/`,t('La démarche','The approach'))}</div></section></main>`;}
+// Elliptic line engraving. This ornament carries no data.
+function shockPrint(){
+ const points=Array.from({length:92},(_,i)=>{
+   const t=i/91;
+   const n=x=>Math.round(x*100)/100;
+   return '<ellipse cx="'+n(353+62*t)+'" cy="'+n(186+36*t)+'" rx="'+n(181+157*t)+'" ry="'+n(107+49*t)+'" transform="rotate('+n(-49+195*t)+' 372 220)"/>';
+ }).join('');
+ return '<div class="shock-print" aria-hidden="true"><svg viewBox="0 0 720 420" focusable="false" xmlns="http://www.w3.org/2000/svg"><circle cx="386" cy="207" r="146" fill="#ff5c2e"/><g fill="none" stroke="#fff9e9" stroke-width="1.15">'+points+'</g></svg></div>';
+}
+function bindShockPrint(){
+ const plate=document.querySelector('.shock-print');
+ if(!plate || plate.dataset.ready)return;
+ plate.dataset.ready='true';
+ const reduce=matchMedia('(prefers-reduced-motion: reduce), (hover: none), (max-width: 760px)');
+ const curves=Array.from(plate.querySelectorAll('ellipse'));
+ const sun=plate.querySelector('circle');
+ let u=0,v=0,du=0,dv=0,id=0;
+ function impress(){
+   u+=(du-u)*.13;v+=(dv-v)*.13;
+   const stop=Math.abs(du-u)+Math.abs(dv-v)<.002;
+   if(stop){u=du;v=dv}
+   for(let i=0;i<curves.length;i++){
+     const t=i/(curves.length-1);
+     const theta=-49+195*t+u*(34*t-11)+v*16*Math.sin(5.5*t);
+     const sx=u*77*(t-.5),sy=v*46*(t-.5);
+     curves[i].setAttribute('transform','translate('+sx.toFixed(2)+' '+sy.toFixed(2)+') rotate('+theta.toFixed(2)+' 372 220)');
+   }
+   sun.setAttribute('transform','translate('+(u*18).toFixed(2)+' '+(v*14).toFixed(2)+')');
+   id=stop?0:requestAnimationFrame(impress);
+ }
+ function aim(a,b){
+   du=a;dv=b;
+   if(!id)id=requestAnimationFrame(impress);
+ }
+ plate.addEventListener('pointermove',ev=>{
+   if(reduce.matches||ev.pointerType==='touch')return;
+   const rect=plate.getBoundingClientRect();
+   aim(2*(ev.clientX-rect.left)/rect.width-1,2*(ev.clientY-rect.top)/rect.height-1);
+ },{passive:true});
+ plate.addEventListener('pointerleave',()=>{if(u||v||id)aim(0,0)});
+}
+
+// Keep the site's remit and the shortcut to its reading paths first.
+function siteApproach() {
+ return `<section class="site-intro" aria-labelledby="site-remit">
+   <div class="shock-copy">
+   <p class="site-approach-name">${t('Notre approche','Our approach')}</p>
+   <h1 id="site-remit">${t('Comprendre les chocs <br>et les recompositions <br><em>de l’économie mondiale</em>','Understanding shocks <br>and structural shifts <br><em>in the global economy</em>')}</h1>
+   <div class="site-approach">
+     <p class="site-approach-body">${t('Des rapports de puissance aux transformations productives et financières : analyser les interdépendances et leurs conséquences pour les États et les entreprises.','From power relations to shifts in production and finance: examining interdependencies and their consequences for states and firms.')}</p>
+     <a class="site-approach-jump" href="#explore">${t('Explorer les travaux','Explore the work')}<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 2v19m-7-7 7 7 7-7"/></svg></a>
+   </div>
+   </div>
+   ${shockPrint()}
+ </section>`;
+}
+// The dossier is featured only while this particular story leads the edition.
+function outlookOpening(lead) {
+ const root = '/perspectives-2027/';
+ const landing = root + t('', 'global-outlook-2027.html');
+ const art = publicationImage(lead,{placement:'frontpage',eager:true}).replace(/sizes="[^"]+"/, 'sizes="(max-width: 760px) 39vw, (max-width: 1100px) 45vw, 388px"');
+ const title = t('Perspectives <br>mondiales','Global <br>Outlook');
+ const arrow = '<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M2 12h19m-7-7 7 7-7 7"/></svg>';
+ const volumes = [
+   ['boussole','compass','Boussole','Compass','La reprise redessine les rapports de force','The Recovery Shifts the Balance of Power'],
+   ['rapport','analytical-report','Rapport analytique','Analytical Report','Un rebond concentré, une diffusion incertaine','A Narrow Rebound That May Not Spread'],
+   ['focus','in-focus','Focus','In Focus','La reprise vue du terrain','The Recovery on the Ground'],
+   ['prospective','foresight','Prospective','Foresight','Le monde est à prendre','A World Up for Grabs']
+ ];
+ return `<section class="op27" aria-labelledby="outlook-title">
+ <div class="op27-inner">
+   <div class="op27-imprint"><span class="op27-mark">Vigie<span aria-hidden="true"><i></i><b></b></span></span><span class="op27-meta">${t('Dossier spécial','Special report')} <i></i> ${t('Décembre 2026','December 2026')}</span></div>
+   <h2 id="outlook-title"><a href="${landing}">${title} <em>2027</em></a></h2>
+   <p class="op27-deck">${esc(tx(lead.opening_teaser||lead.dek))}</p>
+   <div class="op27-links"><a class="op27-read" href="${landing}">${t('Lire le dossier','Full edition')}${arrow}</a><a class="op27-article" href="${articleHref(lead)}#article-text">${t('Lire l’article','Read the article')}</a></div>
+   <a class="op27-art" href="${landing}" tabindex="-1" aria-label="${esc(tx(lead.kicker))}">${art}</a>
+ </div>
+ <div class="op27-edition">
+   <h3>${t('Les quatre volumes','The four volumes')}</h3>
+   <nav class="op27-volumes" aria-label="${esc(tx(lead.kicker))}">
+   ${volumes.map(([fr,eng,lfr,len,tfr,ten],i)=>`<a href="${root}${t(fr,eng)}.html">
+     <img src="${root}img/mini/${t('fr','en')}-0${i+1}.webp" width="216" height="306" alt="" decoding="async">
+     <span class="op27-type"><b>0${i+1}</b>${t(lfr,len)}</span>
+     <span class="op27-title">${t(tfr,ten)}</span>
+     ${arrow}
+     <span class="op27-preview" aria-hidden="true"><img src="${root}img/mini/${t('fr','en')}-0${i+1}.webp" width="216" height="306" alt=""></span></a>`).join('')}
+   </nav>
+   <div class="op27-index"><a href="${root}${t('graphiques','charts')}.html"><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.45"><path d="M2.5 2v15H18M5 12l5-6 3.5 3L18 3"/></svg>${t('Les graphiques','Charts')}</a>
+    <a href="${root}${t('comparaison','compare')}.html"><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.45"><path d="M2 4h6v12H2zM12 4h6v12h-6z"/></svg>${t('Comparer les scénarios','Compare scenarios')}</a></div>
+ </div></section>`;
+}
+
+function home(){let lead=featuredArticles()[0];
+ const outlook=lead.id==='perspectives-mondiales-2027';
+ const opening=outlook ? siteApproach()+outlookOpening(lead) : `<section class="home-opening"><div class="home-promise"><p class="eyebrow">${t('Économie internationale · Géopolitique · Prospective','International economics · Geopolitics · Foresight')}</p><h1>${t('Comprendre les chocs et les recompositions de l’économie mondiale','Understanding shocks and structural shifts in the global economy')}</h1><p>${t('Des rapports de puissance aux transformations productives et financières : analyser les interdépendances et leurs conséquences pour les États et les entreprises.','From power relations to shifts in production and finance: examining interdependencies and their consequences for states and firms.')}</p></div><article class="home-feature"><a href="${articleHref(lead)}" aria-label="${esc(tx(lead.title))}">${publicationImage(lead,{placement:'frontpage',eager:true})}</a><div><p class="eyebrow">Policy / ${t('À lire','Selected reading')}</p><h2>${a(articleHref(lead),esc(tx(lead.title)))}</h2><p>${esc(tx(lead.opening_teaser||lead.dek))}</p>${en()&&!lead.enhref?badge():''}</div></article></section>`;
+ return `<main id="main">${opening}${readingEntrances()}<section class="edition-edit section-pad"><header class="section-head"><h2>${t("À lire aussi","More to read")}</h2>${a(path("policy"),t("Toutes les analyses","All analyses"))}</header>${editionStrip(featuredArticles().slice(1,4))}</section><section class="home-crossing"><div><p class="eyebrow">${t('Recherche / Finance du développement','Research / Development finance')}</p><h2>${t('L’aide suit-elle<br>le pétrole ?','Does aid follow<br>oil?')}</h2><p>${t('Retrouver l’article sur le rôle du pétrole dans l’allocation de l’aide des donateurs du G7, puis explorer les autres questions de recherche.','Read the paper on the role of oil in G7 donors’ aid allocation, then explore the wider research agenda.')}</p>${a(path('research',{field:1}),t('Lire la recherche','Explore the research'),'arrow')}</div><div class="home-data"><p class="eyebrow">${t('Données / Une mesure à examiner','Data / A measure to examine')}</p>${figure('gpr-index',{compact:true})}${a(path('data',{indicator:'gpr-index'}),t('Entrer dans la salle de données','Enter the data room'),'arrow')}</div></section><section class="home-case section-pad"><div><p class="eyebrow">${t('Prospective / Dossier de situation','Foresight / Situation dossier')}</p><h2>${t('Ormuz : d’un passage contraint<br>aux arbitrages des entreprises.','Hormuz: from constrained transit<br>to firms’ trade-offs.')}</h2><p>${t('Un dossier à explorer par ses hypothèses, ses canaux et les observations nécessaires pour réviser l’analyse.','Explore one dossier through its assumptions, channels and the observations needed to revise the assessment.')}</p>${a(foresightDossierPath('ormuz'),t('Ouvrir le dossier','Open the dossier'),'arrow')}</div><a class="home-case-cover" href="${foresightDossierPath('ormuz')}">${dossierCover('ormuz')}</a></section>${reportShelf()}<section class="home-signature"><img src="${C.portrait}" alt="Eric Gabin Kilama" width="180" height="180"><div><p class="eyebrow">Eric Gabin Kilama</p><p>${t('Économie internationale, géopolitique et prospective. Des travaux pour relier les mécanismes aux décisions.','International economics, geopolitics and foresight. Research connecting mechanisms to decisions.')}</p>${a(`${en()?'/en':''}/about/`,t('La démarche','The approach'))}</div></section></main>`;}
 function policy(){const all=featuredArticles(), x=all[0], others=all.slice(1).filter(r=>r.id!==C.policy.featured[lang()].depth_article);return `<main id="main"><div class="edition-line"><span>Policy</span><span>${t('Les contraintes qui changent la décision','The constraints that change decisions')}</span><a href="${en()?'/en':''}/policy/catalogue/">${t('Toutes les analyses','All analyses')} ↗</a></div>${policyLenses()}<section class="review-opening"><div class="review-headline"><p class="eyebrow">${esc(tx(x.kicker))}</p><h1>${publicationOpeningTitle(x)}</h1><p>${esc(tx(x.opening_teaser||x.dek))}</p>${a(articleHref(x),esc(tx(x.title))+(en()&&!x.enhref?' '+badge():''),'arrow')}</div><figure><a href="${articleHref(x)}" aria-label="${esc(tx(x.title))}">${publicationImage(x,{placement:'policy-opening',eager:true})}</a></figure></section>${weeklyFigure()}<section class="edition-edit section-pad"><header class="section-head"><h2>${t('Économies et entreprises','Economies and firms')}</h2></header>${editionStrip(others.slice(0,3))}</section>${reportShelf()}<section class="section-pad"><header class="section-head"><h2>${t('Poursuivre la lecture','Continue reading')}</h2>${a(`${en()?'/en':''}/policy/catalogue/`,t('Le catalogue complet','The full catalogue'))}</header>${editionStrip(others.slice(3))}</section></main>`;}
 function researchDesk(){
  const groups=E.currentResearch||[];
@@ -174,9 +269,9 @@ if(typeof restoreRoom==='function'){
 
 function exposureReading(item){if(!item.reading)return '';return `<aside class="exposure-reading"><div><h3>${t('Ce que cette mesure éclaire','What this measure illuminates')}</h3><p>${esc(tx(item.reading.use))}</p><p class="exposure-boundary">${esc(tx(item.reading.boundary))}</p></div><div><h3>${t('Du diagnostic à l’analyse','From diagnosis to analysis')}</h3><p>${esc(tx(item.reading.next))}</p>${a((en()?'/en':'')+'/policy/dossiers/entreprises/',t('Entreprises et chaînes de valeur','Firms and value chains'))}${a((en()?'/en':'')+'/policy/dossiers/normes-expertise/',t('Normes et expertise','Standards and expertise'))}</div></aside>`;}
 
-function bindCompactMenu(){
+function bindCompactMenu(){if(document.querySelector(".shock-print"))bindShockPrint();
  const nav=document.querySelector('.ek-primary');
- if(!nav||!['data','research','figures','panorama'].includes(page()))return;
+ if(!nav||(!['data','research','figures','panorama'].includes(page())&&!document.querySelector('.op27')))return;
  nav.id='compact-sections';
  const btn=document.createElement('button');
  btn.className='compact-trigger';btn.type='button';
