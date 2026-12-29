@@ -2,14 +2,11 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>https://erickilama.com/en/tags/accountancy/</loc>
-    <lastmod>2026-12-12T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>https://erickilama.com/en/tags/ai/</loc>
-    <lastmod>2026-12-12T00:00:00+00:00</lastmod>
+    <loc>https://erickilama.com/en/tags/asia/</loc>
+    <lastmod>2026-12-29T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://erickilama.com/en/</loc>
-    <lastmod>2026-12-16T00:00:00+00:00</lastmod>
+    <lastmod>2026-12-29T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="fr"
@@ -21,21 +18,40 @@
                 href="https://erickilama.com/en/"
                 />
   </url><url>
-    <loc>https://erickilama.com/en/policy/notes/ia-cabinets-comptables/</loc>
-    <lastmod>2026-12-12T00:00:00+00:00</lastmod>
+    <loc>https://erickilama.com/en/tags/global-outlook/</loc>
+    <lastmod>2026-12-29T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://erickilama.com/en/policy/notes/perspectives-mondiales-2027/</loc>
+    <lastmod>2026-12-29T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="fr"
-                href="https://erickilama.com/policy/notes/ia-cabinets-comptables/"
+                href="https://erickilama.com/policy/notes/perspectives-mondiales-2027/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
-                href="https://erickilama.com/en/policy/notes/ia-cabinets-comptables/"
+                href="https://erickilama.com/en/policy/notes/perspectives-mondiales-2027/"
+                />
+  </url><url>
+    <loc>https://erickilama.com/en/tags/growth/</loc>
+    <lastmod>2026-12-29T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://erickilama.com/en/tags/hormuz/</loc>
+    <lastmod>2026-12-29T00:00:00+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="fr"
+                href="https://erickilama.com/tags/hormuz/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://erickilama.com/en/tags/hormuz/"
                 />
   </url><url>
     <loc>https://erickilama.com/en/policy/</loc>
-    <lastmod>2026-12-16T00:00:00+00:00</lastmod>
+    <lastmod>2026-12-29T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="fr"
@@ -48,7 +64,7 @@
                 />
   </url><url>
     <loc>https://erickilama.com/en/tags/</loc>
-    <lastmod>2026-12-16T00:00:00+00:00</lastmod>
+    <lastmod>2026-12-29T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="fr"
@@ -58,6 +74,28 @@
                 rel="alternate"
                 hreflang="en"
                 href="https://erickilama.com/en/tags/"
+                />
+  </url><url>
+    <loc>https://erickilama.com/en/tags/waemu/</loc>
+    <lastmod>2026-12-29T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://erickilama.com/en/tags/accountancy/</loc>
+    <lastmod>2026-12-12T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://erickilama.com/en/tags/ai/</loc>
+    <lastmod>2026-12-12T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://erickilama.com/en/policy/notes/ia-cabinets-comptables/</loc>
+    <lastmod>2026-12-12T00:00:00+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="fr"
+                href="https://erickilama.com/policy/notes/ia-cabinets-comptables/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://erickilama.com/en/policy/notes/ia-cabinets-comptables/"
                 />
   </url><url>
     <loc>https://erickilama.com/en/tags/training/</loc>
@@ -439,19 +477,6 @@
   </url><url>
     <loc>https://erickilama.com/en/tags/growing-season/</loc>
     <lastmod>2026-12-12T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>https://erickilama.com/en/tags/hormuz/</loc>
-    <lastmod>2026-12-12T00:00:00+00:00</lastmod>
-    <xhtml:link
-                rel="alternate"
-                hreflang="fr"
-                href="https://erickilama.com/tags/hormuz/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="en"
-                href="https://erickilama.com/en/tags/hormuz/"
-                />
   </url><url>
     <loc>https://erickilama.com/en/tags/sahel/</loc>
     <lastmod>2026-12-12T00:00:00+00:00</lastmod>

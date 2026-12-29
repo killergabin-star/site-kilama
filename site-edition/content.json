@@ -970,6 +970,7 @@
   },
   "publication_visuals": {
     "fr": {
+      "/policy/notes/perspectives-mondiales-2027/": "<img alt=\"\" class=\"card-note-thumb-img\" decoding=\"async\" height=\"853\" loading=\"lazy\" sizes=\"(max-width: 640px) 90vw, (max-width: 1000px) 45vw, 360px\" src=\"/editorial/illustrations/perspectives-mondiales-2027_hu_8997510949aa9669.webp\" srcset=\"/editorial/illustrations/perspectives-mondiales-2027_hu_f00c65fafe1a3abc.webp 640w, /editorial/illustrations/perspectives-mondiales-2027_hu_8997510949aa9669.webp 1280w\" width=\"1280\"/>",
       "/policy/notes/ia-cabinets-comptables/": "<img alt=\"\" class=\"card-note-thumb-img\" decoding=\"async\" height=\"720\" loading=\"lazy\" sizes=\"(max-width: 640px) 90vw, (max-width: 1000px) 45vw, 360px\" src=\"/editorial/illustrations/ia-cabinets-comptables-202612_hu_97684aff9e5c0ec4.webp\" srcset=\"/editorial/illustrations/ia-cabinets-comptables-202612_hu_d5c44f37350363a5.webp 640w, /editorial/illustrations/ia-cabinets-comptables-202612_hu_97684aff9e5c0ec4.webp 1280w\" width=\"1280\"/>",
       "/policy/notes/gigafactories-la-prise-et-le-calendrier/": "<img alt=\"\" class=\"card-note-thumb-img\" decoding=\"async\" height=\"720\" loading=\"lazy\" sizes=\"(max-width: 640px) 90vw, (max-width: 1000px) 45vw, 360px\" src=\"/editorial/illustrations/ia-grid-cutaway-v1_hu_c7725e2e53051ada.webp\" srcset=\"/editorial/illustrations/ia-grid-cutaway-v1_hu_2d47e92551c67ffc.webp 640w, /editorial/illustrations/ia-grid-cutaway-v1_hu_c7725e2e53051ada.webp 1280w\" width=\"1280\"/>",
       "/policy/notes/donnees-climat-reports-charge-preuve/": "<img alt=\"\" class=\"card-note-thumb-img\" decoding=\"async\" height=\"720\" loading=\"lazy\" sizes=\"(max-width: 640px) 90vw, (max-width: 1000px) 45vw, 360px\" src=\"/editorial/illustrations/donnees-climat-reports-charge-preuve-202612_hu_24ff834ecf9a781b.webp\" srcset=\"/editorial/illustrations/donnees-climat-reports-charge-preuve-202612_hu_8233ff6d0ec2aec7.webp 640w, /editorial/illustrations/donnees-climat-reports-charge-preuve-202612_hu_24ff834ecf9a781b.webp 1280w\" width=\"1280\"/>",
@@ -1094,6 +1095,7 @@
       "/policy/notes/1100-kenyans-haiti/": "<img alt=\"\" class=\"card-note-thumb-img\" decoding=\"async\" height=\"720\" loading=\"lazy\" sizes=\"(max-width: 640px) 90vw, (max-width: 1000px) 45vw, 360px\" src=\"/editorial/illustrations/catalogue/notes-1100-kenyans-haiti_hu_e1032975b6d629b4.webp\" srcset=\"/editorial/illustrations/catalogue/notes-1100-kenyans-haiti_hu_3a9af5e777b15abc.webp 640w, /editorial/illustrations/catalogue/notes-1100-kenyans-haiti_hu_e1032975b6d629b4.webp 1280w\" width=\"1280\"/>"
     },
     "en": {
+      "/policy/notes/perspectives-mondiales-2027/": "<img alt=\"\" class=\"card-note-thumb-img\" decoding=\"async\" height=\"853\" loading=\"lazy\" sizes=\"(max-width: 640px) 90vw, (max-width: 1000px) 45vw, 360px\" src=\"/editorial/illustrations/perspectives-mondiales-2027_hu_8997510949aa9669.webp\" srcset=\"/editorial/illustrations/perspectives-mondiales-2027_hu_f00c65fafe1a3abc.webp 640w, /editorial/illustrations/perspectives-mondiales-2027_hu_8997510949aa9669.webp 1280w\" width=\"1280\"/>",
       "/policy/notes/ia-cabinets-comptables/": "<img alt=\"\" class=\"card-note-thumb-img\" decoding=\"async\" height=\"720\" loading=\"lazy\" sizes=\"(max-width: 640px) 90vw, (max-width: 1000px) 45vw, 360px\" src=\"/editorial/illustrations/ia-cabinets-comptables-202612_hu_97684aff9e5c0ec4.webp\" srcset=\"/editorial/illustrations/ia-cabinets-comptables-202612_hu_d5c44f37350363a5.webp 640w, /editorial/illustrations/ia-cabinets-comptables-202612_hu_97684aff9e5c0ec4.webp 1280w\" width=\"1280\"/>",
       "/policy/notes/gigafactories-la-prise-et-le-calendrier/": "<img alt=\"\" class=\"card-note-thumb-img\" decoding=\"async\" height=\"720\" loading=\"lazy\" sizes=\"(max-width: 640px) 90vw, (max-width: 1000px) 45vw, 360px\" src=\"/editorial/illustrations/ia-grid-cutaway-v1_hu_c7725e2e53051ada.webp\" srcset=\"/editorial/illustrations/ia-grid-cutaway-v1_hu_2d47e92551c67ffc.webp 640w, /editorial/illustrations/ia-grid-cutaway-v1_hu_c7725e2e53051ada.webp 1280w\" width=\"1280\"/>",
       "/policy/notes/donnees-climat-reports-charge-preuve/": "<img alt=\"\" class=\"card-note-thumb-img\" decoding=\"async\" height=\"720\" loading=\"lazy\" sizes=\"(max-width: 640px) 90vw, (max-width: 1000px) 45vw, 360px\" src=\"/editorial/illustrations/donnees-climat-reports-charge-preuve-202612_hu_24ff834ecf9a781b.webp\" srcset=\"/editorial/illustrations/donnees-climat-reports-charge-preuve-202612_hu_8233ff6d0ec2aec7.webp 640w, /editorial/illustrations/donnees-climat-reports-charge-preuve-202612_hu_24ff834ecf9a781b.webp 1280w\" width=\"1280\"/>",
@@ -1220,6 +1222,15 @@
   },
   "publication_placement_visuals": {
     "fr": {
+      "/policy/notes/perspectives-mondiales-2027/": {
+        "default": {
+          "alt": "Un globe terrestre découpé en strates décalées, rouge, bleue, verte et noire.",
+          "height": 853,
+          "path": "/editorial/illustrations/perspectives-mondiales-2027_hu_8997510949aa9669.webp",
+          "srcset": "/editorial/illustrations/perspectives-mondiales-2027_hu_f00c65fafe1a3abc.webp 640w, /editorial/illustrations/perspectives-mondiales-2027_hu_8997510949aa9669.webp 1280w",
+          "width": 1280
+        }
+      },
       "/policy/notes/ia-cabinets-comptables/": {
         "default": {
           "alt": "Un quart de cadran détaché d’une horloge devient une feuille de comptes sur laquelle une main trace une coche rouge.",
@@ -2237,6 +2248,15 @@
       }
     },
     "en": {
+      "/policy/notes/perspectives-mondiales-2027/": {
+        "default": {
+          "alt": "A globe split into offset layers of red, blue, green and black.",
+          "height": 853,
+          "path": "/editorial/illustrations/perspectives-mondiales-2027_hu_8997510949aa9669.webp",
+          "srcset": "/editorial/illustrations/perspectives-mondiales-2027_hu_f00c65fafe1a3abc.webp 640w, /editorial/illustrations/perspectives-mondiales-2027_hu_8997510949aa9669.webp 1280w",
+          "width": 1280
+        }
+      },
       "/policy/notes/ia-cabinets-comptables/": {
         "default": {
           "alt": "A quarter of a clock face becomes a ledger sheet on which a hand draws a red tick.",
@@ -3538,6 +3558,32 @@
         "image": null,
         "href": "/policy/notes/aide-crise-identite/",
         "enhref": "/en/policy/notes/aide-crise-identite/"
+      },
+      {
+        "id": "perspectives-mondiales-2027",
+        "kicker": [
+          "Perspectives mondiales 2027",
+          "Global Outlook 2027"
+        ],
+        "title": [
+          "Perspectives mondiales 2027. La reprise redessine les rapports de force",
+          "Global Outlook 2027. The Recovery Shifts the Balance of Power"
+        ],
+        "href": "/policy/notes/perspectives-mondiales-2027/",
+        "enhref": "/en/policy/notes/perspectives-mondiales-2027/",
+        "opening_title": [
+          "La reprise\nen 2027.",
+          "Recovery\nin 2027."
+        ],
+        "dek_source": "article",
+        "opening_teaser": [
+          "La reprise pourrait défaire les accords conclus dans l’urgence. Les premiers à sortir de la crise auraient de nouveau les moyens de dire non, même à leurs alliés.",
+          "Deals struck in a crisis may not survive the recovery. The first countries to rebound could once again afford to say no, even to an ally."
+        ],
+        "dek": [
+          "La reprise pourrait défaire les accords conclus dans l’urgence. Les premiers à sortir de la crise auraient de nouveau les moyens de dire non, même à leurs alliés.",
+          "Deals struck in a crisis may not survive the recovery. The first countries to rebound could once again afford to say no, even to an ally."
+        ]
       }
     ],
     "report": {
@@ -3597,11 +3643,11 @@
     },
     "featured": {
       "fr": {
-        "primary": "china-shock-2-0-trier",
+        "primary": "perspectives-mondiales-2027",
         "depth_article": "budget-europeen-competitivite-variable-ajustement"
       },
       "en": {
-        "primary": "china-shock-2-0-trier",
+        "primary": "perspectives-mondiales-2027",
         "depth_article": "budget-europeen-competitivite-variable-ajustement"
       }
     },
