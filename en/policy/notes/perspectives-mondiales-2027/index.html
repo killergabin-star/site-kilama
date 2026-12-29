@@ -262,6 +262,33 @@
 <link href="/css/reader-shell.css?v=b550a4b71aa5" rel="stylesheet"/>
 <link href="/css/site-continuity.css?v=318500d12132" rel="stylesheet"/>
 <style>
+
+.vg27{color:#182127;background:#f8f1e4;border-block:1px solid #d5caba;font-family:var(--font-ui,Arial,sans-serif)}
+.vg27 *{box-sizing:border-box}
+.vg27 .vg27-wrap{width:min(90%,1230px);margin:auto;display:grid;grid-template-columns:30fr 70fr;align-items:center;gap:4%;padding:clamp(28px,3vw,48px) 0}
+.vg27 .vg27-label{display:block;color:#91361e;font:660 .82rem/1.3 var(--font-ui,Arial,sans-serif);text-transform:uppercase;letter-spacing:.13em;margin-bottom:1.15em}
+.vg27 .vg27-title{display:block;font:normal clamp(2.5rem,3.8vw,3.95rem)/1 Georgia,serif;letter-spacing:-.052em;color:#182127;margin:0 0 .45em}
+.vg27 .vg27-title em{font-weight:normal;color:#a23820;white-space:nowrap;letter-spacing:-.065em}
+.vg27 a{color:inherit;text-decoration:none}
+.vg27 a:hover,.vg27 a:focus-visible{color:#852d1c;text-decoration:underline;text-underline-offset:.2em}
+.vg27 .vg27-open{display:inline-flex;align-items:center;justify-content:space-between;gap:1em;background:#182127;color:white;padding:.8em 1.07em;font-size:1rem;font-weight:600;line-height:1.25;border-radius:2px}
+.vg27 .vg27-open:hover,.vg27 .vg27-open:focus-visible{background:#93381e;color:#fff;text-decoration:none}
+.vg27 .vg27-books{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(10px,1.3vw,21px)}
+.vg27 .vg27-books a{display:flex;flex-direction:column;align-items:stretch;line-height:1.2;font-size:clamp(.89rem,1.12vw,1.01rem);font-weight:640;letter-spacing:-.018em}
+.vg27 .vg27-books img{display:block;width:100%;height:auto;box-shadow:0 5px 13px #32251322,0 1px 2px #32251326;margin:0 0 13px;aspect-ratio:210/297}
+.vg27 .vg27-books span{display:flex;justify-content:space-between;align-items:baseline;gap:3px}
+.vg27 .vg27-books i{font-style:normal;color:#a4381f;font-weight:500}
+.vg27 .vg27-quick{list-style:none;padding:0;display:flex;align-items:center;flex-wrap:wrap;column-gap:1.2em;row-gap:.54em;grid-column:1/-1;border-top:1px solid #c5b9a8;padding-top:1rem;margin-top:1.5rem;font:580 .99rem/1.32 var(--font-ui,Arial,sans-serif)}
+.vg27 .vg27-quick a:last-child{margin-left:auto;color:#89321e}
+.vg27 .vg27-wrap{row-gap:0}
+@media (max-width:970px){
+.vg27 .vg27-wrap{display:block;width:90%}.vg27 .vg27-lead{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:1.1rem;margin:0 0 1.5rem}.vg27 .vg27-title{font-size:clamp(2rem,4.2vw,2.7rem);margin:0}.vg27 .vg27-label{margin-bottom:.55em}
+}
+@media(max-width:650px){
+.vg27 .vg27-wrap{padding:1.4rem 0}.vg27 .vg27-lead{gap:.82rem;margin-bottom:1.12rem}.vg27 .vg27-title{font-size:clamp(2rem,8.2vw,2.65rem);max-width:15ch;text-wrap:balance}.vg27 .vg27-open{font-size:.95rem;background:none;color:#94321d;text-decoration:underline;text-underline-offset:.22em;padding:0}.vg27 .vg27-books{grid-template-columns:1fr 1fr;gap:1.1rem 1.25rem}.vg27 .vg27-books span{font-size:.94rem}.vg27 .vg27-books img{margin:0 0 .6rem}.vg27 .vg27-quick{font-size:.95rem;display:grid;gap:.8rem;margin-top:1.2rem}.vg27 .vg27-quick a:last-child{margin-left:0}
+}
+@media print{.vg27{display:none}}
+
 .publication-reader .pub-reader-header h1{text-wrap:balance;font-size:clamp(2rem,3.8vw,3.75rem);letter-spacing:-.04em;line-height:1.04}
 .publication-reader .pub-opening img{height:auto;object-fit:contain;max-height:490px}
 .pub-prose h2{border-top:2px solid currentColor;padding-top:.7em;text-wrap:balance;line-height:1.17}
@@ -319,7 +346,12 @@
 <div class="ek-nav-item"><a href="/en/reports/">Reports</a><details class="ek-nav-group"><summary aria-label="Sections: Reports"></summary><div class="ek-nav-panel"><div class="ek-nav-intro"><a href="/en/reports/">Reports ↗</a><p>Long-form studies and their reading dossiers.</p></div><div class="ek-nav-links"><a href="/en/reports/">All reports</a><a href="/en/policy/catalogue/">Notes and policy briefs</a><a href="/en/research/#publications">Research papers</a></div></div></details></div></nav>
 <div class="ek-language"><span aria-current="true" class="active" lang="en">EN</span>/ <a class="language" data-language-link="" href="/policy/notes/perspectives-mondiales-2027/" hreflang="fr" lang="fr" title="Lire cette page en français">FR</a></div>
 </header>
-<main class="publication-reader" id="main-content">
+<section aria-label="Full report" class="vg27">
+<div class="vg27-wrap"><div class="vg27-lead"><div><span class="vg27-label">Vigie  ·  Full edition</span>
+<a class="vg27-title" href="/perspectives-2027/global-outlook-2027.html">Global Outlook <em>2027</em></a></div>
+<a class="vg27-open" href="/perspectives-2027/global-outlook-2027.html">Explore the report <span aria-hidden="true">→</span></a></div>
+<nav aria-label="Read all four volumes" class="vg27-books"><a aria-label="Compass · The Recovery Shifts the Balance of Power" href="/perspectives-2027/compass.html"><img alt="" height="1137" src="/perspectives-2027/img/cover-1.png" width="804"/><span>Compass<i aria-hidden="true">→</i></span></a><a aria-label="Analytical Report · A Narrow Rebound That May Not Spread" href="/perspectives-2027/analytical-report.html"><img alt="" height="1137" src="/perspectives-2027/img/cover-2.png" width="804"/><span>Analytical Report<i aria-hidden="true">→</i></span></a><a aria-label="In Focus · The Recovery on the Ground" href="/perspectives-2027/in-focus.html"><img alt="" height="1137" src="/perspectives-2027/img/cover-3.png" width="804"/><span>In Focus<i aria-hidden="true">→</i></span></a><a aria-label="Foresight · A World Up for Grabs" href="/perspectives-2027/foresight.html"><img alt="" height="1137" src="/perspectives-2027/img/cover-4.png" width="804"/><span>Foresight<i aria-hidden="true">→</i></span></a></nav>
+<nav aria-label="Quick links" class="vg27-quick"><a href="/perspectives-2027/charts.html">21 charts →</a><a href="/perspectives-2027/in-focus.html">12 articles in focus →</a><a href="/perspectives-2027/compare.html">Compare the four worlds →</a><a href="#main-content">Launch article ↓</a></nav></div></section><main class="publication-reader" id="main-content">
 <nav aria-label="Analysis and reports" class="pub-breadcrumb"><a href="/en/policy/">Analysis and reports</a><span aria-hidden="true"> / </span><a href="/en/policy/catalogue/?theme=geoeconomie#catalogue">Geoeconomics</a></nav>
 <header class="pub-reader-header pub-reader-header--illustrated">
 <div>

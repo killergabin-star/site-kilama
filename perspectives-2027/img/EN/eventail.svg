@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" version="1.1" width="481.5" height="110.3184" viewBox="0 0 481.5 110.3184">
+<defs>
+<clipPath id="clip_1">
+<path transform="matrix(1,0,0,-1,0,110.3184)" d="M3.6 3.6H477.9V106.7184H3.6Z"/>
+</clipPath>
+<clipPath id="clip_2">
+<path transform="matrix(1,0,0,-1,0,110.3184)" d="M3.6 3.6H477.9V106.7184H3.6Z"/>
+</clipPath>
+<clipPath id="clip_3">
+<path transform="matrix(1,0,0,-1,0,110.3184)" d="M3.6 3.6H477.9V106.7184H3.6Z"/>
+</clipPath>
+<clipPath id="clip_4">
+<path transform="matrix(1,0,0,-1,0,110.3184)" d="M3.6 3.6H477.9V106.7184H3.6Z"/>
+</clipPath>
+</defs>
+<path transform="matrix(1,0,0,-1,0,110.3184)" d="M0 0H481.5V110.3184H0Z" fill="#ffffff"/>
+<g clip-path="url(#clip_1)">
+<path transform="matrix(1,0,0,-1,0,110.3184)" d="M84.33192 42.583787H427.44258V65.21953H84.33192Z" fill="#dce7ea"/>
+</g>
+<g clip-path="url(#clip_2)">
+<path transform="matrix(1,0,0,-1,0,110.3184)" d="M154.97234 42.583787H397.1681V65.21953H154.97234Z" fill="#80b9ba"/>
+</g>
+<g clip-path="url(#clip_3)">
+<path transform="matrix(1,0,0,-1,0,110.3184)" d="M205.4298 42.583787H326.52766V65.21953H205.4298Z" fill="#183ea7"/>
+</g>
+<g clip-path="url(#clip_4)">
+<path transform="matrix(1,0,0,-1,0,110.3184)" stroke-width="2.2" stroke-linecap="butt" stroke-linejoin="round" fill="none" stroke="#c14c22" d="M276.07023 35.66731V82.19634"/>
+</g>
+<text font-weight="700" font-size="8.899999618530273" font-family="Arial, sans-serif" x="74.2317071880579" y="82.79440307617188" fill="#152644">1.5%</text><text font-weight="400" font-size="8.5" font-family="Arial, sans-serif" x="79.85535430908203" y="99.14244079589844" fill="#546b7c" textLength="9.174263000488281" lengthAdjust="spacingAndGlyphs">5th</text><text font-weight="700" font-size="8.899999618530273" font-family="Arial, sans-serif" x="144.8721223797083" y="82.79440307617188" fill="#152644">2.2%</text><text font-weight="400" font-size="8.5" font-family="Arial, sans-serif" x="147.7926483154297" y="99.14244079589844" fill="#546b7c" textLength="14.715403366088866" lengthAdjust="spacingAndGlyphs">10th</text><text font-weight="700" font-size="8.899999618530273" font-family="Arial, sans-serif" x="195.32956561701297" y="82.79440307617188" fill="#152644">2.7%</text><text font-weight="400" font-size="8.5" font-family="Arial, sans-serif" x="198.25009155273438" y="99.14244079589844" fill="#546b7c" textLength="14.715403366088866" lengthAdjust="spacingAndGlyphs">25th</text><text font-weight="700" font-size="8.899999618530273" font-family="Arial, sans-serif" x="316.42743549005985" y="82.79440307617188" fill="#152644">3.9%</text><text font-weight="400" font-size="8.5" font-family="Arial, sans-serif" x="319.34796142578125" y="99.14244079589844" fill="#546b7c" textLength="14.715419006347656" lengthAdjust="spacingAndGlyphs">75th</text><text font-weight="700" font-size="8.899999618530273" font-family="Arial, sans-serif" x="382.8294435467005" y="82.79440307617188" fill="#152644">4.6%</text><text font-weight="400" font-size="8.5" font-family="Arial, sans-serif" x="385.7499694824219" y="99.14244079589844" fill="#546b7c" textLength="14.715419006347656" lengthAdjust="spacingAndGlyphs">90th</text><text font-weight="700" font-size="8.899999618530273" font-family="Arial, sans-serif" x="421.58075580255985" y="82.79440307617188" fill="#152644">4.9%</text><text font-weight="400" font-size="8.5" font-family="Arial, sans-serif" x="424.50128173828125" y="99.14244079589844" fill="#546b7c" textLength="14.715419006347656" lengthAdjust="spacingAndGlyphs">95th</text><text font-weight="700" font-size="10.0" font-family="Arial, sans-serif" x="210.63270568847656" y="18.8941650390625" fill="#c14c22">IMF projection   3.4%</text><text font-weight="400" font-size="8.5" font-family="Arial, sans-serif" x="7.636595726013184" y="99.14244079589844" fill="#546b7c" textLength="30.580878949165342" lengthAdjust="spacingAndGlyphs">Percentile</text></svg>

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" version="1.1" width="481.5" height="141.3648" viewBox="0 0 481.5 141.3648">
+<defs>
+<clipPath id="clip_1">
+<path transform="matrix(1,0,0,-1,0,141.3648)" d="M3.6 3.6H477.9V137.7648H3.6Z"/>
+</clipPath>
+<clipPath id="clip_2">
+<path transform="matrix(1,0,0,-1,0,141.3648)" d="M3.6 3.6H477.9V137.7648H3.6Z"/>
+</clipPath>
+<clipPath id="clip_3">
+<path transform="matrix(1,0,0,-1,0,141.3648)" d="M3.6 3.6H477.9V137.7648H3.6Z"/>
+</clipPath>
+<clipPath id="clip_4">
+<path transform="matrix(1,0,0,-1,0,141.3648)" d="M3.6 3.6H477.9V137.7648H3.6Z"/>
+</clipPath>
+</defs>
+<path transform="matrix(1,0,0,-1,0,141.3648)" d="M0 0H481.5V141.3648H0Z" fill="#ffffff"/>
+<g clip-path="url(#clip_1)">
+<path transform="matrix(1,0,0,-1,0,141.3648)" d="M147.07575 84.43015H225.27523V109.60676H147.07575Z" fill="#c14c22"/>
+</g>
+<g clip-path="url(#clip_2)">
+<path transform="matrix(1,0,0,-1,0,141.3648)" d="M225.27523 84.43015H471.18077V109.60676H225.27523Z" fill="#152644"/>
+</g>
+<g clip-path="url(#clip_3)">
+<path transform="matrix(1,0,0,-1,0,141.3648)" d="M147.07575 34.408216H152.809V59.58482H147.07575Z" fill="#c14c22"/>
+</g>
+<g clip-path="url(#clip_4)">
+<path transform="matrix(1,0,0,-1,0,141.3648)" d="M152.809 34.408216H471.18077V59.58482H152.809Z" fill="#152644"/>
+</g>
+<text font-weight="700" font-size="10.399999618530273" font-family="Arial, sans-serif" x="3.5999999046325684" y="47.307289123535156" fill="#152644">Recorded exports</text><text font-weight="700" font-size="10.0" font-family="Arial, sans-serif" x="334.06486827135086" y="47.104164123535156" fill="#ffffff">75.9%</text><text font-weight="700" font-size="9.699999809265137" font-family="Arial, sans-serif" x="172.341467415452" y="47.104164123535156" fill="#ffffff">24.1%</text><text font-weight="700" font-size="10.399999618530273" font-family="Arial, sans-serif" x="3.5999999046325684" y="97.1260986328125" fill="#152644">Annual increase</text><text font-weight="700" font-size="10.0" font-family="Arial, sans-serif" x="297.831744492054" y="97.1260986328125" fill="#ffffff">98.2%</text><text font-weight="700" font-size="9.699999809265137" font-family="Arial, sans-serif" x="138.81999635078907" y="119.65254211425781" fill="#c14c22">1.8%</text><text font-weight="700" font-size="9.800000190734863" font-family="Arial, sans-serif" x="147.07574462890625" y="16.627227783203125" fill="#c14c22" textLength="64.89069862365722" lengthAdjust="spacingAndGlyphs">Motor vehicles</text><text font-weight="700" font-size="9.800000190734863" font-family="Arial, sans-serif" x="360.3995056152344" y="16.627227783203125" fill="#152644">Other manufactures</text></svg>
